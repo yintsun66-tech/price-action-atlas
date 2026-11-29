@@ -6431,6 +6431,87 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "a12ab90adb13fe936c5a",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FGlobalTradeSettings.html",
+    "sourceTitle": "Global Trade Settings",
+    "titleZh": "近期成交量的保留時間與重置",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "近期成交欄位按價位及成交側累加。離開後返回時，保留時間和報價重置設定決定是否沿用先前的量。Current 欄位有自己的累計與清除條件。",
+    "readScope": "實讀 Recent／Current 成交欄定義、保留時間與報價變更重置的段落，未測軟體。",
+    "checked": "2026-11-29",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b49-sierra-recent-volume"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b49-sierra-recent-volume",
+        "url": "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
+        "sourceTitle": "Global Trade Settings",
+        "sourceTitleZh": "近期成交量的保留時間與重置",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "動態文件未核對發布或修訂確日。2026-11-28 初讀，2026-11-29 複核。",
+        "checked": "2026-11-29",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Recent／Current 成交欄定義、保留時間與報價變更重置的段落，未測軟體。",
+        "summaryZh": "近期成交欄位按價位及成交側累加。離開後返回時，保留時間和報價重置設定決定是否沿用先前的量。Current 欄位有自己的累計與清除條件。",
+        "keyPointsZh": [
+          "先辨識欄位和統計起點，再比較相同價位的數值。"
+        ],
+        "shortExcerpt": {
+          "en": "continues to accumulate",
+          "zh": "繼續累計",
+          "scope": "指保留時間內返回時，近期成交欄可延續原本累計。"
+        },
+        "limitsZh": "指定平台的欄位定義，未測等於門檻時的行為。無獨立獲利證據或可比評分。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
+            "https://www.sierrachart.com/SupportBoard.php?PostID=446134"
+          ],
+          "accessMethod": "實讀官方指定段落與公開支援回覆",
+          "scope": "以官方文件的欄位與重置條件為主。支援回覆用於核對同一行為。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "動態文件未核對發布或修訂確日。2026-11-28 初讀，2026-11-29 複核。",
+    "keyPointsZh": [
+      "先辨識欄位和統計起點，再比較相同價位的數值。"
+    ],
+    "limitsZh": "指定平台的欄位定義，未測等於門檻時的行為。無獨立獲利證據或可比評分。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
+        "https://www.sierrachart.com/SupportBoard.php?PostID=446134"
+      ],
+      "accessMethod": "實讀官方指定段落與公開支援回覆",
+      "scope": "以官方文件的欄位與重置條件為主。支援回覆用於核對同一行為。"
+    },
+    "shortExcerpt": {
+      "en": "continues to accumulate",
+      "zh": "繼續累計",
+      "scope": "指保留時間內返回時，近期成交欄可延續原本累計。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "a38fbe527b13fd0335d4",
     "url": "https://www.brookstradingcourse.com/price-action/professional-price-action-trader/",
     "sourceTitle": "Becoming a professional price action trader",
@@ -9451,44 +9532,5 @@
     },
     "published": "2021-04-09",
     "dateNoteZh": "原頁明列發布日；本輪新收錄，不是新發布。"
-  },
-  {
-    "id": "2617ab025c0fe09d104e",
-    "url": "https://www.tradingsetupsreview.com/beginners-guide-reading-price-action/",
-    "sourceTitle": "從一根到三根棒：把預期與結果分開",
-    "titleZh": "從一根到三根棒：把預期與結果分開",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "文章由單棒外觀擴展到兩棒背景、價位測試與第三棒對預期的確認或否定，強調讀圖還不是完整交易方法。",
-    "readScope": "已讀公開正文；來源圖未搬入本站。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "community-three-bar-notes",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "woods-three-bars"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Galen Woods"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "文章由單棒外觀擴展到兩棒背景、價位測試與第三棒對預期的確認或否定，強調讀圖還不是完整交易方法。",
-      "readScope": "已讀公開正文；來源圖未搬入本站。",
-      "checked": "2026-10-28",
-      "translationScope": "必要短句翻譯、繁中短摘要與本站自編練習。",
-      "cardId": "woods-three-bars"
-    },
-    "published": null,
-    "dateNoteZh": "原頁未顯示可核對的發布日；不以搜尋估算年份代替。"
   }
 ]

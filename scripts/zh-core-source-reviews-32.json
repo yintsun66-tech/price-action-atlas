@@ -1,0 +1,28 @@
+[
+  {
+    "resourceId": "source-b49-sierra-recent-volume",
+    "url": "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
+    "sourceTitle": "Global Trade Settings",
+    "sourceTitleZh": "近期成交量的保留時間與重置",
+    "authorConfirmed": "Sierra Chart",
+    "published": null,
+    "dateNoteZh": "動態文件未核對發布或修訂確日。2026-11-28 初讀，2026-11-29 複核。",
+    "checked": "2026-11-29",
+    "status": "excerpt-summary",
+    "readScope": "實讀 Recent／Current 成交欄定義、保留時間與報價變更重置的段落，未測軟體。",
+    "summaryZh": "近期成交欄位按價位及成交側累加。離開後返回時，保留時間和報價重置設定決定是否沿用先前的量。Current 欄位有自己的累計與清除條件。",
+    "keyPointsZh": ["先辨識欄位和統計起點，再比較相同價位的數值。"],
+    "shortExcerpt": {
+      "en": "continues to accumulate",
+      "zh": "繼續累計",
+      "scope": "指保留時間內返回時，近期成交欄可延續原本累計。"
+    },
+    "limitsZh": "指定平台的欄位定義，未測等於門檻時的行為。無獨立獲利證據或可比評分。",
+    "evidence": {
+      "urls": ["https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html", "https://www.sierrachart.com/SupportBoard.php?PostID=446134"],
+      "accessMethod": "實讀官方指定段落與公開支援回覆",
+      "scope": "以官方文件的欄位與重置條件為主。支援回覆用於核對同一行為。"
+    },
+    "courseRefs": []
+  }
+]

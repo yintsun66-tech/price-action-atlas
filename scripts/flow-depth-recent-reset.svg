@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="title description">
+  <title id="title">同一價位的兩種累計起點</title>
+  <desc id="description">價位一百先成交七，再成交四。離開一千毫秒保留原量，顯示十一。離開三千毫秒則重新累計，顯示四。</desc>
+  <rect width="900" height="450" rx="22" fill="#fff"/>
+  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#172536">
+    <text x="34" y="52" font-size="32" font-weight="700">同一價位的兩種累計起點</text>
+    <text x="34" y="88" font-size="24">保留時間 2,000 毫秒 · 時距為標示值</text>
+    <rect x="34" y="112" width="832" height="117" rx="16" fill="#e6f2fa"/>
+    <text x="56" y="151" font-size="26" font-weight="700">短於保留時間</text>
+    <text x="56" y="197" font-size="27">價位 100 成交 7 → 離開 1,000 毫秒 → 返回成交 4</text>
+    <text x="720" y="151" font-size="26" font-weight="700">顯示 11</text>
+    <rect x="34" y="246" width="832" height="117" rx="16" fill="#f7eedb"/>
+    <text x="56" y="285" font-size="26" font-weight="700">超過保留時間</text>
+    <text x="56" y="331" font-size="27">價位 100 成交 7 → 離開 3,000 毫秒 → 返回成交 4</text>
+    <text x="720" y="285" font-size="26" font-weight="700">顯示 4</text>
+    <text x="34" y="409" font-size="23">兩列在價位 100 都成交 11 個教學單位 · 本站合成資料</text>
+  </g>
+</svg>

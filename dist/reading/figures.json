@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-11-14",
+  "checked": "2026-11-29",
   "original": true,
   "figures": [
     {
@@ -937,6 +937,18 @@
       "afterSection": 0,
       "caption": "本站虛構14/20及140/200，雙側95% Wilson區間。獨立同分布近似、分母及成本限制仍須另外核對；不是市場勝率實證。",
       "alt": "兩組70%觀察比例；小樣本區間48.1%到85.5%，大樣本63.3%到75.9%。",
+      "synthetic": true
+    },
+    {
+      "id": "flow-depth-recent-reset",
+      "article": "flow-depth",
+      "title": "同一價位的兩種累計起點",
+      "src": "images/study/flow-depth-recent-reset.svg",
+      "width": 900,
+      "height": 450,
+      "afterSection": 5,
+      "caption": "本站合成圖。以 2,000 毫秒為保留時間，兩列均從價位 100 成交 7 開始，回到 100 時再成交 4。",
+      "alt": "離開 1,000 毫秒保留累計而顯示 11。離開 3,000 毫秒重新累計而顯示 4。兩列在價位 100 都成交 11。",
       "synthetic": true
     }
   ]
