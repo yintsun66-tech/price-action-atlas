@@ -1,0 +1,20 @@
+[
+  {
+    "resourceId": "source-b50-tradingview-session-profile",
+    "url": "https://www.tradingview.com/support/solutions/43000745275-session-volume-profile-charts-explained/",
+    "sourceTitle": "Session volume profile charts explained",
+    "sourceTitleZh": "時段成交量分布與成交量最大的價位",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-01",
+    "dateNoteZh": "動態說明，發布與修訂確日未確認。2026-11-30 初讀配套指標文章，2026-12-01 實讀此圖表說明。",
+    "status": "excerpt-summary",
+    "readScope": "實讀圖表定義、時段選項、價位列設定、形成中 POC 與摘要。未實機比對或驗證獲利。",
+    "summaryZh": "可選合併、分段、指定時段或自訂時間範圍，並固定價位列粒度。POC 標記指定窗口成交量最大的價位列，形成中數值可隨時段內新資料改變。",
+    "keyPointsZh": ["核對時段、時區與價位列，保存資料截止時間。"],
+    "shortExcerpt": {"en":"the highest volume price","zh":"成交量最大的價位","scope":"此處指指定時段的分布，與圖表的價位列寬一起理解。"},
+    "limitsZh": "官方畫面與設定說明，無獨立績效或評分。合成表沒有套用平台的交易資料或演算法。",
+    "evidence": {"urls":["https://www.tradingview.com/support/solutions/43000745275-session-volume-profile-charts-explained/","https://www.tradingview.com/support/solutions/43000703072-session-volume-profile/"],"accessMethod":"實讀官方公開文字","scope":"圖表定義及設定；配套指標頁核對來源粒度與可選時段。"},
+    "courseRefs": []
+  }
+]

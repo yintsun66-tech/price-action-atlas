@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-11-29",
+  "checked": "2026-12-01",
   "original": true,
   "figures": [
     {
@@ -949,6 +949,18 @@
       "afterSection": 5,
       "caption": "本站合成圖。以 2,000 毫秒為保留時間，兩列均從價位 100 成交 7 開始，回到 100 時再成交 4。",
       "alt": "離開 1,000 毫秒保留累計而顯示 11。離開 3,000 毫秒重新累計而顯示 4。兩列在價位 100 都成交 11。",
+      "synthetic": true
+    },
+    {
+      "id": "session-profile-two-prices",
+      "article": "pa3-session-contract",
+      "title": "同樣兩個價位，兩種時段範圍",
+      "src": "images/study/session-profile-two-prices.svg",
+      "width": 900,
+      "height": 390,
+      "afterSection": 5,
+      "caption": "本站合成資料。每單位的柱長相同，藍色是日盤量，橘色是額外納入的夜盤量。",
+      "alt": "價位 100 的日盤量 8、夜盤量 2，合併為 10。價位 101 的日盤量 5、夜盤量 9，合併為 14。日盤 POC 在 100，合併後在 101。",
       "synthetic": true
     }
   ]
