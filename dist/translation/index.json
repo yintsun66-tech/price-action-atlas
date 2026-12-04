@@ -2,7 +2,7 @@
   "version": 1,
   "updated": "2026-11-11",
   "scope": "站內所有英文文字與所有英文來源；中文優先，英文可展開。",
-  "totalSources": 2392,
+  "totalSources": 2393,
   "englishResourceRecords": 2056,
   "resourceRecords": 2110,
   "statusCounts": {
@@ -11,7 +11,7 @@
     "excerpt-summary": 35,
     "unavailable": 4,
     "licensed-excerpt": 2,
-    "pending": 2277
+    "pending": 2278
   },
   "siteArticles": 62,
   "articleAudit": "reading/text-audit.json",
@@ -30289,6 +30289,17 @@
       ]
     },
     {
+      "id": "db7a0bcf6653ed9d7c2e",
+      "titleZh": "Trading Sessions｜交易時段的時區設定",
+      "sourceTitle": "Trading Sessions｜交易時段的時區設定",
+      "status": "pending",
+      "resourceIds": [],
+      "chunk": "sources-020.json",
+      "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+      "titleCoverage": "existing-label",
+      "authors": []
+    },
+    {
       "id": "dba031f2a9d24a5cc507",
       "titleZh": "Brooks 共享影片｜反轉與陷阱",
       "sourceTitle": "Brooks Trading Course Sample: 42A Trading Climactic Reversals",
@@ -30431,7 +30442,7 @@
       "resourceIds": [
         "brad-post-254495"
       ],
-      "chunk": "sources-020.json",
+      "chunk": "sources-021.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-sell-vacuum-down-to-6700/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -31875,7 +31886,7 @@
       "resourceIds": [
         "brad-post-158339"
       ],
-      "chunk": "sources-021.json",
+      "chunk": "sources-022.json",
       "url": "https://www.brookstradingcourse.com/analysis/bears-want-close-below-week-open/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -33335,7 +33346,7 @@
       "resourceIds": [
         "brad-post-199909"
       ],
-      "chunk": "sources-022.json",
+      "chunk": "sources-023.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-below-support/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -34654,7 +34665,7 @@
   "fullTextProgress": {
     "completeSources": 1,
     "excerptSources": 1,
-    "notAssessedSources": 2390,
+    "notAssessedSources": 2391,
     "bilingualUnits": 6
   }
 }

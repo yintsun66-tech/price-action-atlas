@@ -134,13 +134,23 @@
       "access": "已讀取官方公開文字；不是影片逐字稿",
       "scope": "核對 EST 為 UTC−5、EDT 為 UTC−4；台北相差 12／13 小時為本站算術轉換。",
       "license": "本篇未取得完整素材重刊授權；只摘要公開時間事實並提供來源"
+    },
+    {
+      "title": "Trading Sessions｜交易時段的時區設定",
+      "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+      "author": "TradingView",
+      "language": "英文",
+      "checked": "2026-12-04",
+      "access": "實讀公開說明的時區設定與夏令時間範例；原頁未標示發布或修訂日期。",
+      "scope": "對比固定偏移與 IANA 地區時區的差異。平台文件可核對指標設定，研究日期與練習由本站整理。",
+      "license": "繁中摘要與原文連結；原頁圖像留在原站。"
     }
   ],
   "courseRefs": [],
   "mode": "guide",
   "translationStatus": "繁體中文原創導讀；英文來源僅短摘要，不提供未授權完整譯文",
   "provenance": "ICT 影片只核對公開 metadata，未取得官方逐字稿。CME 與 NIST 官方文字用於資料及時區界線；跨市場比較、時間轉換、數字與練習由本站整理。內容不冒稱完整 ICT 原課策略，不將社群熱門度作為實盤績效評價，也不引用為 Brooks 官方課程出處。",
-  "revision": "2026-10-28",
+  "revision": "2026-12-04",
   "caseQuiz": [
     {
       "question": "一根被標為 OB 的 K 棒，能否直接證明機構尚未平倉的數量？",
