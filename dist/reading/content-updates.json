@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch69-20261211",
+      "collected": "2026-12-11",
+      "updated": "2026-12-11",
+      "timezone": "Asia/Taipei",
+      "description": "補齊紐約時段來源，新增圖表顯示與腳本判定的反例及自測。",
+      "articles": [],
+      "referencedArticles": [
+        "ict-liquidity"
+      ],
+      "sources": [
+        "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+        "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
+        "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+        "https://www.tradingview.com/pine-script-docs/concepts/time/"
+      ],
+      "notes": [
+        "來源的實讀範圍、去重與日期說明見 docs/content-batch69.md。"
+      ]
+    },
+    {
       "id": "content-batch68-20261211",
       "collected": "2026-12-11",
       "updated": "2026-12-11",

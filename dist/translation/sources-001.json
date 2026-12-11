@@ -1,5 +1,244 @@
 [
   {
+    "id": "d5a3bd62e871a3f9b972",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+    "sourceTitle": "Daylight Saving Time Rules",
+    "titleZh": "美國夏令時間規則與 2026 年轉換日期",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
+    "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-nist-dst"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-nist-dst",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+        "sourceTitle": "Daylight Saving Time Rules",
+        "sourceTitleZh": "美國夏令時間規則與 2026 年轉換日期",
+        "authorConfirmed": "National Institute of Standards and Technology (NIST)",
+        "published": "2010-03-02",
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
+        "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
+        "keyPointsZh": [
+          "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
+          "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
+        ],
+        "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
+        "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
+        "evidence": {
+          "urls": [
+            "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2010-03-02",
+    "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
+    "keyPointsZh": [
+      "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
+      "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
+    ],
+    "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
+    "evidence": {
+      "urls": [
+        "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "National Institute of Standards and Technology (NIST)"
+  },
+  {
+    "id": "d61508d16a01e82fd3cc",
+    "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
+    "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
+    "titleZh": "順勢方法：成功、失敗與評級的界線",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "繁中摘要與必要短句集中於新文選讀；原方法與 Woods 整理分開，沒有核發策略成效。",
+    "readScope": "已讀公開規則、兩例、檢討及頁尾限制；原圖、外連與程式未核驗。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "woods-trend-method-counterexample"
+      },
+      {
+        "kind": "review",
+        "id": "source-woods-trend-method-counterexample"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-woods-trend-method-counterexample",
+        "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
+        "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
+        "sourceTitleZh": "順勢方法：成功、失敗與評級的界線",
+        "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）",
+        "published": null,
+        "checked": "2026-10-30",
+        "status": "body-summary",
+        "readScope": "已讀公開規則、兩例、檢討及頁尾限制；原圖、外連與程式未核驗。",
+        "summaryZh": "繁中摘要與必要短句集中於新文選讀；原方法與 Woods 整理分開，沒有核發策略成效。",
+        "keyPointsZh": [],
+        "limitsZh": "選例不代表實際交易；未取得全文翻譯授權。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/"
+          ],
+          "accessMethod": "實際讀取英文原作者公開文章",
+          "scope": "多空條件、成功與失敗文字例子、方法限制及署名；外連串及 PDF 未讀。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Galen Woods（整理）；Trade price／Sho（原方法）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "Woods 整理 Sho 的順勢想法，以肯特納通道、回檔與訊號棒搭配，並展示停損反例。他明說這只是方法的一種整理，並非規則固定的交易系統。",
+      "readScope": "已讀規則、多空例子、檢討與頁尾限制；未核驗圖表、外連討論串或 PDF。",
+      "checked": "2026-10-30",
+      "translationScope": "短摘要與必要短句，非全文翻譯。",
+      "cardId": "woods-trend-method-counterexample"
+    },
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [],
+    "limitsZh": "選例不代表實際交易；未取得全文翻譯授權。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/"
+      ],
+      "accessMethod": "實際讀取英文原作者公開文章",
+      "scope": "多空條件、成功與失敗文字例子、方法限制及署名；外連串及 PDF 未讀。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）"
+  },
+  {
+    "id": "d6c541d5510dda5c4c4c",
+    "url": "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599",
+    "sourceTitle": "Heikin-Ashi study questions",
+    "titleZh": "同樣叫 Last：先確認是原始價還是平均 K 欄位",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
+    "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
+    "checked": "2026-11-10",
+    "inventoried": "2026-11-10",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-signal-gap",
+        "index": 3
+      },
+      {
+        "kind": "community",
+        "id": "sierra-ha-last-vs-average"
+      },
+      {
+        "kind": "review",
+        "id": "source-b32-sierra-ha-last-vs-average"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b32-sierra-ha-last-vs-average",
+        "url": "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599",
+        "sourceTitle": "Heikin-Ashi study questions",
+        "sourceTitleZh": "同樣叫 Last：先確認是原始價還是平均 K 欄位",
+        "authorConfirmed": "User512353；John - SC Support",
+        "published": "2024-07-18",
+        "dateNoteZh": "兩則貼文同為 2024-07-18；頁面時區未標。工具返回較早頁首時間，不作即時互動量快照。",
+        "checked": "2026-11-10",
+        "status": "excerpt-summary",
+        "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
+        "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
+        "keyPointsZh": [
+          "原始收盤、平均 K 收盤與平均 K OHLC Avg 分欄核對，不能只憑 Last 名稱串接資料。"
+        ],
+        "shortExcerpt": {
+          "en": "We use the terms Last and Close interchangeably.",
+          "zh": "我們交替使用 Last 與 Close 這兩個名稱。",
+          "scope": "客服在此平均 K 指標欄位語境的說明；不把所有商品的 Last 都改定義成平均價。"
+        },
+        "limitsZh": "原答以 only 描述最末棒覆寫條件；本站另作算術校註：合成平均也可能偶然等於原始收盤，同值不證明來源相同。未採未核驗的顏色規則。 貼文感謝數或檢視數不作獲利證明，未列為即時熱門排名。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599"
+          ],
+          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+          "scope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "User512353；John - SC Support"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
+      "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
+      "checked": "2026-11-10",
+      "translationScope": "指定答覆的繁中摘要與八詞短句；不是整串逐字翻譯。",
+      "cardId": "sierra-ha-last-vs-average"
+    },
+    "published": "2024-07-18",
+    "dateNoteZh": "兩則貼文同為 2024-07-18；頁面時區未標。工具返回較早頁首時間，不作即時互動量快照。",
+    "keyPointsZh": [
+      "原始收盤、平均 K 收盤與平均 K OHLC Avg 分欄核對，不能只憑 Last 名稱串接資料。"
+    ],
+    "limitsZh": "原答以 only 描述最末棒覆寫條件；本站另作算術校註：合成平均也可能偶然等於原始收盤，同值不證明來源相同。未採未核驗的顏色規則。 貼文感謝數或檢視數不作獲利證明，未列為即時熱門排名。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599"
+      ],
+      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+      "scope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。"
+    },
+    "shortExcerpt": {
+      "en": "We use the terms Last and Close interchangeably.",
+      "zh": "我們交替使用 Last 與 Close 這兩個名稱。",
+      "scope": "客服在此平均 K 指標欄位語境的說明；不把所有商品的 Last 都改定義成平均價。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User512353；John - SC Support"
+  },
+  {
     "id": "d8568ed27ccd1ae348e9",
     "url": "https://www.tradingview.com/support/solutions/43000474024-how-do-i-turn-bar-replay-on/",
     "sourceTitle": "How do I turn Bar Replay on?",
@@ -322,6 +561,78 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "db7a0bcf6653ed9d7c2e",
+    "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+    "sourceTitle": "Trading Sessions",
+    "titleZh": "TradingView 交易時段指標：時段設定與夏令時間",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
+    "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-tradingview-sessions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-tradingview-sessions",
+        "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+        "sourceTitle": "Trading Sessions",
+        "sourceTitleZh": "TradingView 交易時段指標：時段設定與夏令時間",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
+        "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
+        "keyPointsZh": [
+          "指標的時段時區留空時，使用圖上商品的交易所時區。",
+          "結束時刻早於起始時刻時，此指標視為跨日。"
+        ],
+        "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
+        "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
+    "keyPointsZh": [
+      "指標的時段時區留空時，使用圖上商品的交易所時區。",
+      "結束時刻早於起始時刻時，此指標視為跨日。"
+    ],
+    "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
   },
   {
     "id": "dc077a4c44eb66cbd5a4",
@@ -4435,139 +4746,6 @@
     "courseRefs": [],
     "authors": [
       "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "012edd7f43701888cf23",
-    "url": "https://www.youtube.com/watch?v=S-8zP0KNa6A",
-    "sourceTitle": "E-Mini S&P 500 Lower TR, Bull BO, Upper TR - September 24, 2026",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-S-8zP0KNa6A"
-      }
-    ],
-    "resourceIds": [
-      "yt-S-8zP0KNa6A"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-S-8zP0KNa6A",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "013eb1fffe918c6820b2",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-likely-rally-200-points/",
-    "sourceTitle": "Emini likely to try and rally 200 points soon",
-    "titleZh": "Brad 日內案例｜2022-06-17｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-153807"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-153807"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-153807",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01872109ae1934f5e4fb",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-daily-downside-risk-is-limited/",
-    "sourceTitle": "E-mini Daily Downside Risk is Limited",
-    "titleZh": "E-mini 日線的下跌風險有限",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-273835"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-273835"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-273835",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "「風險有限」是歷史文章的原題判斷，不是目前行情或風控保證。",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01897d64c13f72b819af",
-    "url": "https://www.quantsystems.ca/course/ptm-202409",
-    "sourceTitle": "QuantSystem's Pro Trader Mentoring",
-    "titleZh": "PTM 月課綱｜2024/09",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-ptm-202409"
-      }
-    ],
-    "resourceIds": [
-      "qs-ptm-202409"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-ptm-202409",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
     ]
   }
 ]

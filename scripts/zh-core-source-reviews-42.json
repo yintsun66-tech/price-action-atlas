@@ -1,0 +1,98 @@
+[
+  {
+    "resourceId": "source-b69-nist-dst",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+    "sourceTitle": "Daylight Saving Time Rules",
+    "sourceTitleZh": "美國夏令時間規則與 2026 年轉換日期",
+    "authorConfirmed": "National Institute of Standards and Technology (NIST)",
+    "published": "2010-03-02",
+    "checked": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
+    "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
+    "keyPointsZh": [
+      "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
+      "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
+    ],
+    "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
+    "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
+    "evidence": {
+      "urls": ["https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"],
+      "accessMethod": "公開原文",
+      "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b69-nist-utc",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
+    "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
+    "sourceTitleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
+    "authorConfirmed": "National Institute of Standards and Technology (NIST)",
+    "published": "2024-09-16",
+    "checked": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
+    "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
+    "keyPointsZh": [
+      "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
+    ],
+    "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
+    "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
+    "evidence": {
+      "urls": ["https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"],
+      "accessMethod": "公開原文",
+      "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b69-tradingview-sessions",
+    "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+    "sourceTitle": "Trading Sessions",
+    "sourceTitleZh": "TradingView 交易時段指標：時段設定與夏令時間",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
+    "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
+    "keyPointsZh": [
+      "指標的時段時區留空時，使用圖上商品的交易所時區。",
+      "結束時刻早於起始時刻時，此指標視為跨日。"
+    ],
+    "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
+    "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
+    "evidence": {
+      "urls": ["https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"],
+      "accessMethod": "公開原文",
+      "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b69-pine-time",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
+    "sourceTitle": "Time",
+    "sourceTitleZh": "Pine Script 時間：圖表顯示、交易所時區與腳本條件",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀 Pine Script v6 時間章的 Introduction、UNIX timestamps、Time zones 與 Testing for sessions 相關段落。",
+    "summaryZh": "圖表的顯示時區只改變畫面上的鐘面時間，Pine 腳本無法讀取這項設定。使用時段條件的 time() 或 time_close() 時，timezone 決定如何解讀時段的起訖，未指定時使用交易所時區。已取得的 UNIX 時間戳始終指向同一瞬間。",
+    "keyPointsZh": [
+      "若時段定義採紐約地方時間，在腳本的時段條件填 America/New_York。單改圖表顯示為台北，原本條件仍會選到相同的 K 棒。",
+      "在有時區的時段條件中，改 timezone 可能會改選中的 K 棒。格式化同一筆時間戳則只改顯示方式。"
+    ],
+    "limitsZh": "選段適用 Pine Script v6 文件中的時段寫法。文章未驗證其他腳本，也未聲稱時段條件可帶來正報酬。",
+    "dateNoteZh": "頁面版本為 v6，未列可核對的章節發布或修訂日期。",
+    "evidence": {
+      "urls": ["https://www.tradingview.com/pine-script-docs/concepts/time/"],
+      "accessMethod": "公開原文",
+      "scope": "時間基礎、時區、time()／time_close() 中 timezone 與 session 的定義及時段範例。"
+    },
+    "courseRefs": []
+  }
+]

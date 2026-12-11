@@ -3508,6 +3508,76 @@
     "attributionNoteZh": "官方頁署名 Ali，並非 Brooks 親筆。與既有視覺化學習選讀主題重疊；本次補核對 Brooks 網站客座版，不新增閱讀單元。"
   },
   {
+    "id": "4dafe14f46dc1e65b2c4",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
+    "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
+    "titleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
+    "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-nist-utc"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-nist-utc",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
+        "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
+        "sourceTitleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
+        "authorConfirmed": "National Institute of Standards and Technology (NIST)",
+        "published": "2024-09-16",
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
+        "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
+        "keyPointsZh": [
+          "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
+        ],
+        "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
+        "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
+        "evidence": {
+          "urls": [
+            "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2024-09-16",
+    "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
+    "keyPointsZh": [
+      "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
+    ],
+    "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
+    "evidence": {
+      "urls": [
+        "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "National Institute of Standards and Technology (NIST)"
+  },
+  {
     "id": "4eba6ba22c59480e29b1",
     "url": "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf",
     "sourceTitle": "Distinguishing Strong Legs within Trading Ranges and Trends",
@@ -6283,6 +6353,79 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "949b132716a1cefc0af6",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
+    "sourceTitle": "Time",
+    "titleZh": "Pine Script 時間：圖表顯示、交易所時區與腳本條件",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "圖表的顯示時區只改變畫面上的鐘面時間，Pine 腳本無法讀取這項設定。使用時段條件的 time() 或 time_close() 時，timezone 決定如何解讀時段的起訖，未指定時使用交易所時區。已取得的 UNIX 時間戳始終指向同一瞬間。",
+    "readScope": "實讀 Pine Script v6 時間章的 Introduction、UNIX timestamps、Time zones 與 Testing for sessions 相關段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-pine-time"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-pine-time",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
+        "sourceTitle": "Time",
+        "sourceTitleZh": "Pine Script 時間：圖表顯示、交易所時區與腳本條件",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Pine Script v6 時間章的 Introduction、UNIX timestamps、Time zones 與 Testing for sessions 相關段落。",
+        "summaryZh": "圖表的顯示時區只改變畫面上的鐘面時間，Pine 腳本無法讀取這項設定。使用時段條件的 time() 或 time_close() 時，timezone 決定如何解讀時段的起訖，未指定時使用交易所時區。已取得的 UNIX 時間戳始終指向同一瞬間。",
+        "keyPointsZh": [
+          "若時段定義採紐約地方時間，在腳本的時段條件填 America/New_York。單改圖表顯示為台北，原本條件仍會選到相同的 K 棒。",
+          "在有時區的時段條件中，改 timezone 可能會改選中的 K 棒。格式化同一筆時間戳則只改顯示方式。"
+        ],
+        "limitsZh": "選段適用 Pine Script v6 文件中的時段寫法。文章未驗證其他腳本，也未聲稱時段條件可帶來正報酬。",
+        "dateNoteZh": "頁面版本為 v6，未列可核對的章節發布或修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/concepts/time/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "時間基礎、時區、time()／time_close() 中 timezone 與 session 的定義及時段範例。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面版本為 v6，未列可核對的章節發布或修訂日期。",
+    "keyPointsZh": [
+      "若時段定義採紐約地方時間，在腳本的時段條件填 America/New_York。單改圖表顯示為台北，原本條件仍會選到相同的 K 棒。",
+      "在有時區的時段條件中，改 timezone 可能會改選中的 K 棒。格式化同一筆時間戳則只改顯示方式。"
+    ],
+    "limitsZh": "選段適用 Pine Script v6 文件中的時段寫法。文章未驗證其他腳本，也未聲稱時段條件可帶來正報酬。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/time/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "時間基礎、時區、time()／time_close() 中 timezone 與 session 的定義及時段範例。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
   },
   {
     "id": "94c05e994c2a489ce5ce",
@@ -9316,172 +9459,5 @@
     ],
     "authorConfirmed": "Ali Moin-Afshari",
     "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。"
-  },
-  {
-    "id": "d61508d16a01e82fd3cc",
-    "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
-    "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
-    "titleZh": "順勢方法：成功、失敗與評級的界線",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "繁中摘要與必要短句集中於新文選讀；原方法與 Woods 整理分開，沒有核發策略成效。",
-    "readScope": "已讀公開規則、兩例、檢討及頁尾限制；原圖、外連與程式未核驗。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "woods-trend-method-counterexample"
-      },
-      {
-        "kind": "review",
-        "id": "source-woods-trend-method-counterexample"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-woods-trend-method-counterexample",
-        "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
-        "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
-        "sourceTitleZh": "順勢方法：成功、失敗與評級的界線",
-        "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）",
-        "published": null,
-        "checked": "2026-10-30",
-        "status": "body-summary",
-        "readScope": "已讀公開規則、兩例、檢討及頁尾限制；原圖、外連與程式未核驗。",
-        "summaryZh": "繁中摘要與必要短句集中於新文選讀；原方法與 Woods 整理分開，沒有核發策略成效。",
-        "keyPointsZh": [],
-        "limitsZh": "選例不代表實際交易；未取得全文翻譯授權。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/"
-          ],
-          "accessMethod": "實際讀取英文原作者公開文章",
-          "scope": "多空條件、成功與失敗文字例子、方法限制及署名；外連串及 PDF 未讀。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Galen Woods（整理）；Trade price／Sho（原方法）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Woods 整理 Sho 的順勢想法，以肯特納通道、回檔與訊號棒搭配，並展示停損反例。他明說這只是方法的一種整理，並非規則固定的交易系統。",
-      "readScope": "已讀規則、多空例子、檢討與頁尾限制；未核驗圖表、外連討論串或 PDF。",
-      "checked": "2026-10-30",
-      "translationScope": "短摘要與必要短句，非全文翻譯。",
-      "cardId": "woods-trend-method-counterexample"
-    },
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "選例不代表實際交易；未取得全文翻譯授權。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/"
-      ],
-      "accessMethod": "實際讀取英文原作者公開文章",
-      "scope": "多空條件、成功與失敗文字例子、方法限制及署名；外連串及 PDF 未讀。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）"
-  },
-  {
-    "id": "d6c541d5510dda5c4c4c",
-    "url": "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599",
-    "sourceTitle": "Heikin-Ashi study questions",
-    "titleZh": "同樣叫 Last：先確認是原始價還是平均 K 欄位",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
-    "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
-    "checked": "2026-11-10",
-    "inventoried": "2026-11-10",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-signal-gap",
-        "index": 3
-      },
-      {
-        "kind": "community",
-        "id": "sierra-ha-last-vs-average"
-      },
-      {
-        "kind": "review",
-        "id": "source-b32-sierra-ha-last-vs-average"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b32-sierra-ha-last-vs-average",
-        "url": "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599",
-        "sourceTitle": "Heikin-Ashi study questions",
-        "sourceTitleZh": "同樣叫 Last：先確認是原始價還是平均 K 欄位",
-        "authorConfirmed": "User512353；John - SC Support",
-        "published": "2024-07-18",
-        "dateNoteZh": "兩則貼文同為 2024-07-18；頁面時區未標。工具返回較早頁首時間，不作即時互動量快照。",
-        "checked": "2026-11-10",
-        "status": "excerpt-summary",
-        "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
-        "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
-        "keyPointsZh": [
-          "原始收盤、平均 K 收盤與平均 K OHLC Avg 分欄核對，不能只憑 Last 名稱串接資料。"
-        ],
-        "shortExcerpt": {
-          "en": "We use the terms Last and Close interchangeably.",
-          "zh": "我們交替使用 Last 與 Close 這兩個名稱。",
-          "scope": "客服在此平均 K 指標欄位語境的說明；不把所有商品的 Last 都改定義成平均價。"
-        },
-        "limitsZh": "原答以 only 描述最末棒覆寫條件；本站另作算術校註：合成平均也可能偶然等於原始收盤，同值不證明來源相同。未採未核驗的顏色規則。 貼文感謝數或檢視數不作獲利證明，未列為即時熱門排名。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599"
-          ],
-          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
-          "scope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "User512353；John - SC Support"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
-      "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
-      "checked": "2026-11-10",
-      "translationScope": "指定答覆的繁中摘要與八詞短句；不是整串逐字翻譯。",
-      "cardId": "sierra-ha-last-vs-average"
-    },
-    "published": "2024-07-18",
-    "dateNoteZh": "兩則貼文同為 2024-07-18；頁面時區未標。工具返回較早頁首時間，不作即時互動量快照。",
-    "keyPointsZh": [
-      "原始收盤、平均 K 收盤與平均 K OHLC Avg 分欄核對，不能只憑 Last 名稱串接資料。"
-    ],
-    "limitsZh": "原答以 only 描述最末棒覆寫條件；本站另作算術校註：合成平均也可能偶然等於原始收盤，同值不證明來源相同。未採未核驗的顏色規則。 貼文感謝數或檢視數不作獲利證明，未列為即時熱門排名。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599"
-      ],
-      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
-      "scope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。"
-    },
-    "shortExcerpt": {
-      "en": "We use the terms Last and Close interchangeably.",
-      "zh": "我們交替使用 Last 與 Close 這兩個名稱。",
-      "scope": "客服在此平均 K 指標欄位語境的說明；不把所有商品的 Last 都改定義成平均價。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "User512353；John - SC Support"
   }
 ]
