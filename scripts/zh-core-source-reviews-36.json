@@ -1,0 +1,33 @@
+[
+  {
+    "resourceId": "source-b63-ibkr-stop-trigger",
+    "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
+    "sourceTitle": "What is the default trigger method for my Stop order?",
+    "sourceTitleZh": "Interactive Brokers 的停止單觸發方法",
+    "authorConfirmed": "Interactive Brokers",
+    "published": null,
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀官方 FAQ 正文，包含依商品區分觸發依據、調整方式及券商模擬與交易所原生委託的差異。",
+    "summaryZh": "IBKR 的說明依商品區分觸發方式。期貨的預設採文件定義的最新成交價（Last），而美國選擇權有雙次買賣報價條件。TWS 的設定適用於 IBKR 模擬的停止單，交易所原生處理的單可能依交易所方式判斷。",
+    "keyPointsZh": [
+      "核對實際接單方與觸發資料。Last 在這裡指最新成交價，與收盤價欄位要按語境區分。"
+    ],
+    "shortExcerpt": {
+      "en": "handled natively by the exchange",
+      "zh": "由交易所原生處理。",
+      "scope": "描述交易所處理的委託，其觸發規則可能不採 TWS 設定。"
+    },
+    "limitsZh": "券商的操作規格。未登入平台實測，未將設定套用至微台或 Binance。無獨立績效評價。",
+    "dateNoteZh": "正文未列發布及修訂日期。",
+    "evidence": {
+      "urls": [
+        "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253"
+      ],
+      "accessMethod": "公開 FAQ",
+      "scope": "依商品的預設方式、設定範圍與例外。"
+    },
+    "courseRefs": []
+  }
+]

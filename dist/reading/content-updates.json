@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch63-20261211",
+      "collected": "2026-12-11",
+      "updated": "2026-12-11",
+      "timezone": "Asia/Taipei",
+      "description": "校讀停止單、成本算式及回放雙觸價，納入兩筆官方來源。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-order-intent",
+        "brooks-scalp-math",
+        "louie-replay-audit"
+      ],
+      "sources": [
+        "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
+        "https://www.taifex.com.tw/cht/9/tradersQATrading"
+      ],
+      "notes": [
+        "來源日期、查核範圍與略過理由見 docs/content-batch63.md。"
+      ]
+    },
+    {
       "id": "content-batch62-20261211",
       "collected": "2026-12-11",
       "updated": "2026-12-11",
