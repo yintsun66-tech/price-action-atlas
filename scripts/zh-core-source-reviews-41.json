@@ -1,0 +1,133 @@
+[
+  {
+    "resourceId": "source-b68-cme-mbo",
+    "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+    "sourceTitle": "Market by Order (MBO)",
+    "sourceTitleZh": "CME 市場深度：按價位彙總與逐筆委託",
+    "authorConfirmed": "CME Group",
+    "published": null,
+    "checked": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀 FAQ 的 Background、Client Benefits 與 MBP versus MBO 段落。",
+    "summaryZh": "CME 的按價位彙總（MBP）提供指定檔位的掛量與委託數。逐筆委託（MBO）提供匿名委託識別碼、優先順序欄位與個別委託數量。",
+    "keyPointsZh": [
+      "MBP 記同價位的合計，MBO 補充個別委託及優先排序。"
+    ],
+    "limitsZh": "資料格式說明。可見的單號與隊列不足以辨認個人身分，也不能單憑這些欄位推斷某筆委託最後有沒有成交。",
+    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀 FAQ 的 Background、Client Benefits 與 MBP versus MBO 段落。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b68-binance-sequence",
+    "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly",
+    "sourceTitle": "How to manage a local order book correctly",
+    "sourceTitleZh": "Binance USDⓈ-M 委託簿：快照、斷序與掛量",
+    "authorConfirmed": "Binance Developer Docs",
+    "published": null,
+    "checked": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀全部九項公開步驟。舊網址導向新版文件，保留既有索引識別碼。",
+    "summaryZh": "以深度快照接上更新序列。串流如果出現前一更新編號對不上，需重新取得快照。每次更新的數量是該價位的最新總量，零數量表示移除該價位。",
+    "keyPointsZh": [
+      "更新量應覆蓋該價位原數量。發現序號不銜接時，教材例題先把掛量標記為待重建。"
+    ],
+    "limitsZh": "適用所讀的 USDⓈ-M 公開深度文件。未連線實測，也未驗證個別資料商重建結果。",
+    "dateNoteZh": "新版頁面標示 2026-12-09 最後修改，初版發布日期未核實。",
+    "evidence": {
+      "urls": [
+        "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀全部九項公開步驟。舊網址導向新版文件，保留既有索引識別碼。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b68-wyckoff-springs",
+    "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/the-wyckoff-method-a-tutorial",
+    "sourceTitle": "The Wyckoff Method: A Tutorial",
+    "sourceTitleZh": "威科夫教學：吸籌階段與跌破後收回",
+    "authorConfirmed": "Roman Bogomazov、Michael Lipsett",
+    "published": null,
+    "checked": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀 Composite Man、價格循環、吸籌 B–E 段與作者署名。",
+    "summaryZh": "文章把綜合操作者（Composite Man）定位為理解市場行為的思考模型。吸籌範例的一種測試是短暫跌破既有支撐後回到區間；文中也列出不經過這種跌破的測試，並以後續的價量行為核對原判讀。",
+    "keyPointsZh": [
+      "用已知的區間與後續價量核對階段，保留沒有跌破支撐的例子。"
+    ],
+    "limitsZh": "教學示意與作者定性敘述，沒有可移植的勝率。圖表的價格與成交量並不足以辨認參與者身分。",
+    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
+    "evidence": {
+      "urls": [
+        "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/the-wyckoff-method-a-tutorial"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀 Composite Man、價格循環、吸籌 B–E 段與作者署名。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b68-colucci-accumulation",
+    "url": "https://www.wyckoffanalytics.com/accumulation-the-bigger-picture/",
+    "sourceTitle": "Accumulation: The Bigger Picture.",
+    "sourceTitleZh": "John Colucci：把吸籌示意當成可修正的結構假說",
+    "authorConfirmed": "John Colucci／Wyckoff Analytics",
+    "published": "2020-05-12",
+    "checked": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀文章開頭、三段式架構、理想化的 A 階段，以及結尾對篩選問題的說明。",
+    "summaryZh": "Colucci 用開始、中段、結束整理可能的吸籌過程。開始描述原先下跌如何停頓，中段觀察測試，後段再看下一次行為轉變。作者提醒理想化的訊號排列會隨市場而變。",
+    "keyPointsZh": [
+      "先辨認原走勢停頓，再觀察測試有無後續支持。"
+    ],
+    "limitsZh": "作者的公開教學，不當成固定階段或市場績效。未重刊示意圖或查讀付費課程。",
+    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
+    "evidence": {
+      "urls": [
+        "https://www.wyckoffanalytics.com/accumulation-the-bigger-picture/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀文章開頭、三段式架構、理想化的 A 階段，以及結尾對篩選問題的說明。"
+    },
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "our “ideal” version of Phase A",
+      "zh": "我們假設的理想 A 階段。",
+      "scope": "指原圖的停止階段，由四個典型事件組成。"
+    }
+  },
+  {
+    "resourceId": "source-b68-tradingview-dom",
+    "url": "https://tw.tradingview.com/support/solutions/43000516459/",
+    "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
+    "sourceTitleZh": "TradingView 市場深度：買賣掛量與報價來源",
+    "authorConfirmed": "TradingView 支援中心",
+    "published": null,
+    "checked": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
+    "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
+    "keyPointsZh": [
+      "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
+    ],
+    "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
+    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/support/solutions/43000516459/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
+    },
+    "courseRefs": [],
+    "inventoried": "2026-12-11"
+  }
+]

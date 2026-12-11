@@ -2,6 +2,28 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch68-20261211",
+      "collected": "2026-12-11",
+      "updated": "2026-12-11",
+      "timezone": "Asia/Taipei",
+      "description": "複核威科夫與深度資料來源，增補斷序例題及 DOM 資料界線。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-depth",
+        "wyckoff-cycle"
+      ],
+      "sources": [
+        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly",
+        "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/the-wyckoff-method-a-tutorial",
+        "https://www.wyckoffanalytics.com/accumulation-the-bigger-picture/",
+        "https://tw.tradingview.com/support/solutions/43000516459/"
+      ],
+      "notes": [
+        "來源日期、擷取範圍與識別碼保留方式見 docs/content-batch68.md。"
+      ]
+    },
+    {
       "id": "content-batch67-20261211",
       "collected": "2026-12-11",
       "updated": "2026-12-11",

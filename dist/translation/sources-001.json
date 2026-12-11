@@ -1,5 +1,250 @@
 [
   {
+    "id": "d8568ed27ccd1ae348e9",
+    "url": "https://www.tradingview.com/support/solutions/43000474024-how-do-i-turn-bar-replay-on/",
+    "sourceTitle": "How do I turn Bar Replay on?",
+    "titleZh": "TradingView K 線回放的操作與限制",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "K 線回放（Bar Replay）可從指定歷史時間逐步推進。交易面板及報價清單仍可能顯示即時資料，一般模擬交易（Paper Trading）及券商委託依即時資料處理。",
+    "readScope": "實讀公開正文與末段功能限制，涵蓋起點、逐棒、跨圖同步與回到即時圖。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b61-tv-bar-replay"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b61-tv-bar-replay",
+        "url": "https://www.tradingview.com/support/solutions/43000474024-how-do-i-turn-bar-replay-on/",
+        "sourceTitle": "How do I turn Bar Replay on?",
+        "sourceTitleZh": "TradingView K 線回放的操作與限制",
+        "authorConfirmed": "TradingView 支援中心",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開正文與末段功能限制，涵蓋起點、逐棒、跨圖同步與回到即時圖。",
+        "summaryZh": "K 線回放（Bar Replay）可從指定歷史時間逐步推進。交易面板及報價清單仍可能顯示即時資料，一般模擬交易（Paper Trading）及券商委託依即時資料處理。",
+        "keyPointsZh": [
+          "K 線回放（Bar Replay）可從指定歷史時間逐步推進。交易面板及報價清單仍可能顯示即時資料，一般模擬交易（Paper Trading）及券商委託依即時資料處理。"
+        ],
+        "limitsZh": "這是平台說明，須另核對當次工作階段實際使用的交易模式。無獨立績效評分。",
+        "dateNoteZh": "頁面未列發布、修訂確日。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000474024-how-do-i-turn-bar-replay-on/"
+          ],
+          "accessMethod": "公開網頁文字",
+          "scope": "實讀公開正文與末段功能限制，涵蓋起點、逐棒、跨圖同步與回到即時圖。"
+        },
+        "courseRefs": [],
+        "inventoried": "2026-12-11"
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面未列發布、修訂確日。",
+    "keyPointsZh": [
+      "K 線回放（Bar Replay）可從指定歷史時間逐步推進。交易面板及報價清單仍可能顯示即時資料，一般模擬交易（Paper Trading）及券商委託依即時資料處理。"
+    ],
+    "limitsZh": "這是平台說明，須另核對當次工作階段實際使用的交易模式。無獨立績效評分。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000474024-how-do-i-turn-bar-replay-on/"
+      ],
+      "accessMethod": "公開網頁文字",
+      "scope": "實讀公開正文與末段功能限制，涵蓋起點、逐棒、跨圖同步與回到即時圖。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView 支援中心"
+  },
+  {
+    "id": "d91695d26b55824a5afc",
+    "url": "https://www.quantsystems.ca/article-position-sizing",
+    "sourceTitle": "Position Sizing",
+    "titleZh": "部位規模：用停損距離與風險預算建立參考表",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Ali 建議事前輸入商品規格、資金、停損距離及可接受風險，製成部位參考表以減少盤中計算錯誤。波動增加、停損變遠時，部位需隨風險預算調整；保證金所容許的最大口數不等於適合承擔的風險。文末另示範縮短停損後加碼，並明說此管理方式增加工作負荷，不適合初學者。",
+    "readScope": "已讀公開正文、快速部位表、動態加碼案例、使用者輸入、每日調整與首次發表說明；未下載試算表或重新計算原案例。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-sizing"
+      },
+      {
+        "kind": "review",
+        "id": "ali-sizing"
+      }
+    ],
+    "resourceIds": [
+      "ali-sizing"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-sizing",
+        "scope": "公開文章已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "ali-sizing",
+        "url": "https://www.quantsystems.ca/article-position-sizing",
+        "sourceTitle": "Position Sizing",
+        "sourceTitleZh": "部位規模：用停損距離與風險預算建立參考表",
+        "checked": "2026-10-29",
+        "published": "2015-07-28",
+        "dateNoteZh": "原頁 First Publication 明列此日期；不是當前網頁的更新日期。",
+        "status": "body-summary",
+        "readScope": "已讀公開正文、快速部位表、動態加碼案例、使用者輸入、每日調整與首次發表說明；未下載試算表或重新計算原案例。",
+        "summaryZh": "Ali 建議事前輸入商品規格、資金、停損距離及可接受風險，製成部位參考表以減少盤中計算錯誤。波動增加、停損變遠時，部位需隨風險預算調整；保證金所容許的最大口數不等於適合承擔的風險。文末另示範縮短停損後加碼，並明說此管理方式增加工作負荷，不適合初學者。",
+        "keyPointsZh": [
+          "文中的 ES 保證金與風險比例屬原案例輸入，不是現在的微台規格或本站交易設定。",
+          "作者對 Z 分數、系統品質與未來表現的推論未經本站重算，不能當作統計保證。"
+        ],
+        "limitsZh": "僅整理方法與作者立場；未審計計算器、帳戶或動態加碼結果。停損價格也不能保證跳空時的最大實際損失。",
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/article-position-sizing"
+          ],
+          "accessMethod": "實際讀取英文原作者文章",
+          "scope": "公開正文至下載與首次發表說明；未取得下載檔內容。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "published": "2015-07-28",
+    "dateNoteZh": "原頁 First Publication 明列此日期；不是當前網頁的更新日期。",
+    "keyPointsZh": [
+      "文中的 ES 保證金與風險比例屬原案例輸入，不是現在的微台規格或本站交易設定。",
+      "作者對 Z 分數、系統品質與未來表現的推論未經本站重算，不能當作統計保證。"
+    ],
+    "limitsZh": "僅整理方法與作者立場；未審計計算器、帳戶或動態加碼結果。停損價格也不能保證跳空時的最大實際損失。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/article-position-sizing"
+      ],
+      "accessMethod": "實際讀取英文原作者文章",
+      "scope": "公開正文至下載與首次發表說明；未取得下載檔內容。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "d9b705dd273b200e4b65",
+    "url": "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/",
+    "sourceTitle": "Strategy produces unrealistic results on non-standard chart types (Heikin Ashi, Renko, etc.)",
+    "titleZh": "合成圖表上的漂亮成交，可能無法在市場重現",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "預設回測可使用圖表合成價格成交。平均 K 與一般棒一對一對應時間，平台另有標準開高低收成交選項；不能將此例推廣為所有合成圖都已修正。",
+    "readScope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。",
+    "checked": "2026-11-10",
+    "inventoried": "2026-11-10",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-signal-gap",
+        "index": 1
+      },
+      {
+        "kind": "community",
+        "id": "tv-synthetic-chart-fills"
+      },
+      {
+        "kind": "review",
+        "id": "source-b32-tv-synthetic-chart-fills"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b32-tv-synthetic-chart-fills",
+        "url": "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/",
+        "sourceTitle": "Strategy produces unrealistic results on non-standard chart types (Heikin Ashi, Renko, etc.)",
+        "sourceTitleZh": "合成圖表上的漂亮成交，可能無法在市場重現",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "dateNoteZh": "動態說明頁；首次發布與修訂確日未核對。",
+        "checked": "2026-11-10",
+        "status": "body-summary",
+        "readScope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。",
+        "summaryZh": "預設回測可使用圖表合成價格成交。平均 K 與一般棒一對一對應時間，平台另有標準開高低收成交選項；不能將此例推廣為所有合成圖都已修正。",
+        "keyPointsZh": [
+          "訊號計算資料與模擬成交資料分開記錄；原頁選項名稱為 Using standard OHLC。"
+        ],
+        "shortExcerpt": {
+          "en": "rather than from real market prices",
+          "zh": "而非來自真實市場價格。",
+          "scope": "原文在 Renko 範例說明策略使用磚塊價位；不是指每筆合成數值都必定不曾與市價相同。"
+        },
+        "limitsZh": "這是指定圖表的成交來源選項，不能保證成本、棒內路徑或即時執行都正確；本批未確認目前選單文字或宣稱實盤獲利。 未取得獨立教材評分或績效對帳；官方功能描述不是收益證明。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/"
+          ],
+          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+          "scope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "TradingView"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "預設回測可使用圖表合成價格成交。平均 K 與一般棒一對一對應時間，平台另有標準開高低收成交選項；不能將此例推廣為所有合成圖都已修正。",
+      "readScope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。",
+      "checked": "2026-11-10",
+      "translationScope": "精簡繁中摘要與必要短句；非全文翻譯或原程式重刊。",
+      "cardId": "tv-synthetic-chart-fills"
+    },
+    "published": null,
+    "dateNoteZh": "動態說明頁；首次發布與修訂確日未核對。",
+    "keyPointsZh": [
+      "訊號計算資料與模擬成交資料分開記錄；原頁選項名稱為 Using standard OHLC。"
+    ],
+    "limitsZh": "這是指定圖表的成交來源選項，不能保證成本、棒內路徑或即時執行都正確；本批未確認目前選單文字或宣稱實盤獲利。 未取得獨立教材評分或績效對帳；官方功能描述不是收益證明。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/"
+      ],
+      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+      "scope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。"
+    },
+    "shortExcerpt": {
+      "en": "rather than from real market prices",
+      "zh": "而非來自真實市場價格。",
+      "scope": "原文在 Renko 範例說明策略使用磚塊價位；不是指每筆合成數值都必定不曾與市價相同。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "da3162e2ea6c958819af",
     "url": "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/",
     "sourceTitle": "Ask Al #113: How many points to risk per trade?",
@@ -333,6 +578,81 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "e1dc10ee3ff2f9ed3b10",
+    "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+    "sourceTitle": "Market by Order (MBO)",
+    "titleZh": "CME 市場深度：按價位彙總與逐筆委託",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "CME 的按價位彙總（MBP）提供指定檔位的掛量與委託數。逐筆委託（MBO）提供匿名委託識別碼、優先順序欄位與個別委託數量。",
+    "readScope": "實讀 FAQ 的 Background、Client Benefits 與 MBP versus MBO 段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 2
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b68-cme-mbo"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b68-cme-mbo",
+        "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "sourceTitle": "Market by Order (MBO)",
+        "sourceTitleZh": "CME 市場深度：按價位彙總與逐筆委託",
+        "authorConfirmed": "CME Group",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 FAQ 的 Background、Client Benefits 與 MBP versus MBO 段落。",
+        "summaryZh": "CME 的按價位彙總（MBP）提供指定檔位的掛量與委託數。逐筆委託（MBO）提供匿名委託識別碼、優先順序欄位與個別委託數量。",
+        "keyPointsZh": [
+          "MBP 記同價位的合計，MBO 補充個別委託及優先排序。"
+        ],
+        "limitsZh": "資料格式說明。可見的單號與隊列不足以辨認個人身分，也不能單憑這些欄位推斷某筆委託最後有沒有成交。",
+        "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "實讀 FAQ 的 Background、Client Benefits 與 MBP versus MBO 段落。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
+    "keyPointsZh": [
+      "MBP 記同價位的合計，MBO 補充個別委託及優先排序。"
+    ],
+    "limitsZh": "資料格式說明。可見的單號與隊列不足以辨認個人身分，也不能單憑這些欄位推斷某筆委託最後有沒有成交。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀 FAQ 的 Background、Client Benefits 與 MBP versus MBO 段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group"
   },
   {
     "id": "e2423aa28aeb8cf07ffe",
@@ -694,6 +1014,76 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Bruce Fraser"
+  },
+  {
+    "id": "e8596365eba592663738",
+    "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly",
+    "sourceTitle": "How to manage a local order book correctly",
+    "titleZh": "Binance USDⓈ-M 委託簿：快照、斷序與掛量",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "以深度快照接上更新序列。串流如果出現前一更新編號對不上，需重新取得快照。每次更新的數量是該價位的最新總量，零數量表示移除該價位。",
+    "readScope": "實讀全部九項公開步驟。舊網址導向新版文件，保留既有索引識別碼。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b68-binance-sequence"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b68-binance-sequence",
+        "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly",
+        "sourceTitle": "How to manage a local order book correctly",
+        "sourceTitleZh": "Binance USDⓈ-M 委託簿：快照、斷序與掛量",
+        "authorConfirmed": "Binance Developer Docs",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀全部九項公開步驟。舊網址導向新版文件，保留既有索引識別碼。",
+        "summaryZh": "以深度快照接上更新序列。串流如果出現前一更新編號對不上，需重新取得快照。每次更新的數量是該價位的最新總量，零數量表示移除該價位。",
+        "keyPointsZh": [
+          "更新量應覆蓋該價位原數量。發現序號不銜接時，教材例題先把掛量標記為待重建。"
+        ],
+        "limitsZh": "適用所讀的 USDⓈ-M 公開深度文件。未連線實測，也未驗證個別資料商重建結果。",
+        "dateNoteZh": "新版頁面標示 2026-12-09 最後修改，初版發布日期未核實。",
+        "evidence": {
+          "urls": [
+            "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "實讀全部九項公開步驟。舊網址導向新版文件，保留既有索引識別碼。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "新版頁面標示 2026-12-09 最後修改，初版發布日期未核實。",
+    "keyPointsZh": [
+      "更新量應覆蓋該價位原數量。發現序號不銜接時，教材例題先把掛量標記為待重建。"
+    ],
+    "limitsZh": "適用所讀的 USDⓈ-M 公開深度文件。未連線實測，也未驗證個別資料商重建結果。",
+    "evidence": {
+      "urls": [
+        "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "實讀全部九項公開步驟。舊網址導向新版文件，保留既有索引識別碼。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Binance Developer Docs"
   },
   {
     "id": "e90e84d20e47446c170a",
@@ -4178,171 +4568,6 @@
     "courseRefs": [],
     "authors": [
       "Ali Moin-Afshari／Quant Systems"
-    ]
-  },
-  {
-    "id": "018df77cc2514691faa5",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-disappointment-after-last-weeks-outside-up-bar/",
-    "sourceTitle": "Emini Disappointment after Last Week’s Outside Up Bar",
-    "titleZh": "Brad 日內案例｜2025-04-30｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-235746"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-235746"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-235746",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01acfe8f6b4e76ac2fe3",
-    "url": "https://www.youtube.com/watch?v=JMNIaF9r2vg",
-    "sourceTitle": "How to trade foreign exchange weak breakouts, July 21, 2013",
-    "titleZh": "Brooks 共享影片｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-JMNIaF9r2vg"
-      }
-    ],
-    "resourceIds": [
-      "yt-JMNIaF9r2vg"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-JMNIaF9r2vg",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "01c18713c5d87b2a661e",
-    "url": "https://www.brookstradingcourse.com/analysis/bears-want-test-of-february-2nd-high/",
-    "sourceTitle": "Emini Bears Want Test of February 2nd High",
-    "titleZh": "Brad 日內案例｜2023-08-18｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-186055"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-186055"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-186055",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01d7c8fcdd2afde4eaa0",
-    "url": "https://www.youtube.com/watch?v=VB_pN_WL7EU",
-    "sourceTitle": "Recap for 2010-12-01 part 2",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-VB_pN_WL7EU"
-      }
-    ],
-    "resourceIds": [
-      "yt-VB_pN_WL7EU"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-VB_pN_WL7EU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "02aa07562e7cc794c17d",
-    "url": "https://www.youtube.com/watch?v=c3I9AhGgsic",
-    "sourceTitle": "Emini End of Day Review - Thursday August 10, 2023 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-c3I9AhGgsic"
-      }
-    ],
-    "resourceIds": [
-      "yt-c3I9AhGgsic"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-c3I9AhGgsic",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
     ]
   }
 ]
