@@ -12,6 +12,10 @@
   const source=String(value??''),d=dictionary(glossary),keys=Object.keys(d).filter(k=>k.length>1&&d[k]&&d[k]!==k).sort((a,b)=>b.length-a.length);
   if(!keys.length)return source;
   const folded=Object.fromEntries(keys.map(k=>[k.toLocaleLowerCase(),d[k]]));
+  // Keep complete product labels searchable even when their component words are translated.
+  const productLabels=['Bar Replay','Replay Trading','Paper Trading'];
+  for(const label of productLabels)folded[label.toLowerCase()]=label;
+  keys.unshift(...productLabels);
   return source.replace(new RegExp('(^|[^A-Za-z0-9])('+keys.map(rx).join('|')+')(?=$|[^A-Za-z0-9])','gi'),(_,pre,key,offset)=>key.toLowerCase()==='price action'&&source.slice(offset+pre.length+key.length).startsWith(' Atlas')?pre+key:pre+folded[key.toLocaleLowerCase()]).replace(/^([^｜]+)\s*｜\s*\1$/, '$1').replace(/主課程版（主課程）/g,'主課程版').replace(/三棒失衡區間\s*三棒失衡/g,'三棒失衡區間').replace(/三棒\s*三棒失衡區間/g,'三棒失衡區間');
  }
  function original(value,label='展開英文用語與原版文字') {return '<details class="zh-original"><summary>'+E(label)+'</summary><div lang="en">'+E(value)+'</div></details>';}
