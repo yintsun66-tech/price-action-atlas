@@ -1,0 +1,85 @@
+[
+  {
+    "resourceId": "source-b65-cme-bbo-faq",
+    "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
+    "sourceTitle": "Top-of-Book (BBO) Files",
+    "sourceTitleZh": "CME 最佳買賣報價、成交與深度資料的差異",
+    "authorConfirmed": "CME Group DataMine",
+    "published": null,
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
+    "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
+    "keyPointsZh": [
+      "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
+    ],
+    "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b65-sierra-dom-numbers-bars",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770",
+    "sourceTitle": "My Dom shows not correct data",
+    "sourceTitleZh": "Sierra Chart 客服說明市場深度與 Numbers Bars 的差別",
+    "authorConfirmed": "User761234 提問，John（SC Support）回覆",
+    "published": "2024-09-09",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀 #1 至 #5 貼文，引用 #2 的欄位差異與 #5 重設條件。未重現軟體畫面。",
+    "summaryZh": "客服區分可見的待成交限價單與 Numbers Bars 的各價位實際成交量，並提醒近期買賣成交量欄位有自己的重置條件。畫面差異應先核對欄位設定、商品與資料來源。",
+    "keyPointsZh": [
+      "同一價格上的兩個數字可能是庫存掛量與期間成交量，須先辨認欄位。"
+    ],
+    "limitsZh": "公開客服討論，沒有獨立績效證據。未嘗試重建提問者帳號的設定或用票數評價。",
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀 #1 至 #5 貼文，引用 #2 的欄位差異與 #5 重設條件。未重現軟體畫面。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b65-tv-quote-feed",
+    "url": "https://tw.tradingview.com/support/solutions/43000739323/",
+    "sourceTitle": "How does the source of real-time data affect the trading experience?",
+    "sourceTitleZh": "TradingView 訂單面板與圖表可能使用不同的即時報價來源",
+    "authorConfirmed": "TradingView 支援中心",
+    "published": null,
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀公開正文，包含券商驗證、平台訂閱、面板報價來源及商品可交易性。",
+    "summaryZh": "TradingView 說明平台行情與已連接券商的訂單面板可使用不同來源，並可能有不同即時訂閱要求。即使圖表購買了即時資料，仍需核對券商面板所用的行情。",
+    "keyPointsZh": [
+      "在工作區對帳時，將圖表行情與交易回報各自附上來源及時間。"
+    ],
+    "limitsZh": "特定平台的支援文件，並非所有券商的共同規格。未登入帳戶實測，無獨立績效評價。",
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/support/solutions/43000739323/"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀公開正文，包含券商驗證、平台訂閱、面板報價來源及商品可交易性。"
+    },
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "uses data directly from your broker",
+      "zh": "直接使用券商提供的資料。",
+      "scope": "指文中連接券商時訂單面板的報價來源。"
+    }
+  }
+]

@@ -1,5 +1,178 @@
 [
   {
+    "id": "e66ee3c088e6f75e6790",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
+    "sourceTitle": "Secrets of Point and Figure Distribution",
+    "titleZh": "點數圖目標到了，也可能只是趨勢中的停頓",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
+    "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
+    "checked": "2026-11-09",
+    "inventoried": "2026-11-09",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 1
+      },
+      {
+        "kind": "community",
+        "id": "fraser-pnf-objective-window"
+      },
+      {
+        "kind": "review",
+        "id": "source-b31-fraser-pnf-objective-window"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b31-fraser-pnf-objective-window",
+        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
+        "sourceTitle": "Secrets of Point and Figure Distribution",
+        "sourceTitleZh": "點數圖目標到了，也可能只是趨勢中的停頓",
+        "authorConfirmed": "Bruce Fraser",
+        "published": "2016-01-16",
+        "dateNoteZh": "原頁列 January 16, 2016 at 03:08 PM；時區未標。舊網址重新導向至目前文章頁。",
+        "checked": "2026-11-09",
+        "status": "body-summary",
+        "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
+        "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
+        "keyPointsZh": [
+          "將目標區與後續價格反應分開；作者提出以保守目標評估至少三比一的報酬風險準則。"
+        ],
+        "shortExcerpt": {
+          "en": "Reaching a price objective can result in an extended pause",
+          "zh": "到達價格目標可能只帶來較長的停頓。",
+          "scope": "原句後續指出趨勢仍可能延續；不是到價立刻反向進場的指令。"
+        },
+        "limitsZh": "三比一是本文交易篩選準則，並非命中率、所有威科夫版本的必要條件，亦非微台或 BTC 實測門檻。 未取得可比獨立教學評分或帳戶對帳；平台作者介紹不作獲利證明。",
+        "evidence": {
+          "urls": [
+            "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/"
+          ],
+          "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
+          "scope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Bruce Fraser"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
+      "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
+      "checked": "2026-11-09",
+      "translationScope": "精簡繁中摘要與必要短句，原文入口保留；不是全文翻譯或原圖重刊。",
+      "cardId": "fraser-pnf-objective-window"
+    },
+    "published": "2016-01-16",
+    "dateNoteZh": "原頁列 January 16, 2016 at 03:08 PM；時區未標。舊網址重新導向至目前文章頁。",
+    "keyPointsZh": [
+      "將目標區與後續價格反應分開；作者提出以保守目標評估至少三比一的報酬風險準則。"
+    ],
+    "limitsZh": "三比一是本文交易篩選準則，並非命中率、所有威科夫版本的必要條件，亦非微台或 BTC 實測門檻。 未取得可比獨立教學評分或帳戶對帳；平台作者介紹不作獲利證明。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/"
+      ],
+      "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
+      "scope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。"
+    },
+    "shortExcerpt": {
+      "en": "Reaching a price objective can result in an extended pause",
+      "zh": "到達價格目標可能只帶來較長的停頓。",
+      "scope": "原句後續指出趨勢仍可能延續；不是到價立刻反向進場的指令。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Bruce Fraser"
+  },
+  {
+    "id": "e90e84d20e47446c170a",
+    "url": "https://tw.tradingview.com/support/solutions/43000739323/",
+    "sourceTitle": "How does the source of real-time data affect the trading experience?",
+    "titleZh": "TradingView 訂單面板與圖表可能使用不同的即時報價來源",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "TradingView 說明平台行情與已連接券商的訂單面板可使用不同來源，並可能有不同即時訂閱要求。即使圖表購買了即時資料，仍需核對券商面板所用的行情。",
+    "readScope": "實讀公開正文，包含券商驗證、平台訂閱、面板報價來源及商品可交易性。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-workspace-routine",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b65-tv-quote-feed"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b65-tv-quote-feed",
+        "url": "https://tw.tradingview.com/support/solutions/43000739323/",
+        "sourceTitle": "How does the source of real-time data affect the trading experience?",
+        "sourceTitleZh": "TradingView 訂單面板與圖表可能使用不同的即時報價來源",
+        "authorConfirmed": "TradingView 支援中心",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開正文，包含券商驗證、平台訂閱、面板報價來源及商品可交易性。",
+        "summaryZh": "TradingView 說明平台行情與已連接券商的訂單面板可使用不同來源，並可能有不同即時訂閱要求。即使圖表購買了即時資料，仍需核對券商面板所用的行情。",
+        "keyPointsZh": [
+          "在工作區對帳時，將圖表行情與交易回報各自附上來源及時間。"
+        ],
+        "limitsZh": "特定平台的支援文件，並非所有券商的共同規格。未登入帳戶實測，無獨立績效評價。",
+        "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+        "evidence": {
+          "urls": [
+            "https://tw.tradingview.com/support/solutions/43000739323/"
+          ],
+          "accessMethod": "公開文件或論壇正文",
+          "scope": "實讀公開正文，包含券商驗證、平台訂閱、面板報價來源及商品可交易性。"
+        },
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "uses data directly from your broker",
+          "zh": "直接使用券商提供的資料。",
+          "scope": "指文中連接券商時訂單面板的報價來源。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "keyPointsZh": [
+      "在工作區對帳時，將圖表行情與交易回報各自附上來源及時間。"
+    ],
+    "limitsZh": "特定平台的支援文件，並非所有券商的共同規格。未登入帳戶實測，無獨立績效評價。",
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/support/solutions/43000739323/"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀公開正文，包含券商驗證、平台訂閱、面板報價來源及商品可交易性。"
+    },
+    "shortExcerpt": {
+      "en": "uses data directly from your broker",
+      "zh": "直接使用券商提供的資料。",
+      "scope": "指文中連接券商時訂單面板的報價來源。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView 支援中心"
+  },
+  {
     "id": "e9dd329a5e4d0f5e15a6",
     "url": "https://www.adamhgrimes.com/process-matters/",
     "sourceTitle": "What matters more than your process?",
@@ -226,6 +399,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "f118085bf3707cefc21a",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770",
+    "sourceTitle": "My Dom shows not correct data",
+    "titleZh": "Sierra Chart 客服說明市場深度與 Numbers Bars 的差別",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "客服區分可見的待成交限價單與 Numbers Bars 的各價位實際成交量，並提醒近期買賣成交量欄位有自己的重置條件。畫面差異應先核對欄位設定、商品與資料來源。",
+    "readScope": "實讀 #1 至 #5 貼文，引用 #2 的欄位差異與 #5 重設條件。未重現軟體畫面。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school4-comparison",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b65-sierra-dom-numbers-bars"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b65-sierra-dom-numbers-bars",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770",
+        "sourceTitle": "My Dom shows not correct data",
+        "sourceTitleZh": "Sierra Chart 客服說明市場深度與 Numbers Bars 的差別",
+        "authorConfirmed": "User761234 提問，John（SC Support）回覆",
+        "published": "2024-09-09",
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 #1 至 #5 貼文，引用 #2 的欄位差異與 #5 重設條件。未重現軟體畫面。",
+        "summaryZh": "客服區分可見的待成交限價單與 Numbers Bars 的各價位實際成交量，並提醒近期買賣成交量欄位有自己的重置條件。畫面差異應先核對欄位設定、商品與資料來源。",
+        "keyPointsZh": [
+          "同一價格上的兩個數字可能是庫存掛量與期間成交量，須先辨認欄位。"
+        ],
+        "limitsZh": "公開客服討論，沒有獨立績效證據。未嘗試重建提問者帳號的設定或用票數評價。",
+        "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770"
+          ],
+          "accessMethod": "公開文件或論壇正文",
+          "scope": "實讀 #1 至 #5 貼文，引用 #2 的欄位差異與 #5 重設條件。未重現軟體畫面。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2024-09-09",
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "keyPointsZh": [
+      "同一價格上的兩個數字可能是庫存掛量與期間成交量，須先辨認欄位。"
+    ],
+    "limitsZh": "公開客服討論，沒有獨立績效證據。未嘗試重建提問者帳號的設定或用票數評價。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀 #1 至 #5 貼文，引用 #2 的欄位差異與 #5 重設條件。未重現軟體畫面。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User761234 提問，John（SC Support）回覆"
   },
   {
     "id": "f4e7c31eba860a255974",
@@ -3698,94 +3942,6 @@
     "legacyObservations": [
       {
         "id": "yt-brL7mo9u4a0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "033763f46940f48fe074",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-14d-trends/",
-    "sourceTitle": "趨勢",
-    "titleZh": "趨勢",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "趨勢"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "0365fbc13f5f9a194560",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-support-5000-likely-to-bounce/",
-    "sourceTitle": "Emini Support 5,000 Likely to Bounce",
-    "titleZh": "Brad 日內案例｜2024-04-22｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-205792"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-205792"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-205792",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0368c4bf423ecc2de0cc",
-    "url": "https://www.youtube.com/watch?v=2PlrrRq_ccE",
-    "sourceTitle": "E-mini S&P 500 Spike and Bull Channel , Major Trend Reversal - September 30, 2026",
-    "titleZh": "Brooks 共享影片｜區間與通道／反轉與陷阱",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-2PlrrRq_ccE"
-      }
-    ],
-    "resourceIds": [
-      "yt-2PlrrRq_ccE"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-2PlrrRq_ccE",
         "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
         "checked": "2026-10-22"
       }

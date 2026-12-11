@@ -56,7 +56,8 @@ const coreIds=require('./site-maps.json').stages.flatMap(s=>s.ids),coreWorked=co
 const reviewed=Object.keys(guides).filter(id=>guides[id].check&&guides[id].counterexample&&guides[id].table&&figures.figures.some(f=>f.article===id)).length;
 const reviewedIds=Object.keys(guides).filter(id=>guides[id].check&&guides[id].counterexample&&guides[id].table&&figures.figures.some(f=>f.article===id));
 write('reading/editorial-progress.json',{updated:release.released,scope:'原創例題、反例、答案與對應圖的編排；不是外部來源全文校勘、使用者閱讀進度或策略驗證。',total,reviewed:reviewedIds,pending:manifest.articles.filter(a=>!reviewedIds.includes(a.id)).map(a=>a.id),core:{total:coreIds.length,reviewed:coreIds.filter(id=>reviewedIds.includes(id)),pending:coreIds.filter(id=>!reviewedIds.includes(id))}});
-const coverage='<p id="readability-progress" class="readability-progress"><strong>'+reviewed+' / '+total+' 篇已補齊原創例題、反例與答案。</strong>十八篇主線已涵蓋 '+coreWorked+' / '+coreIds.length+' 篇；其餘逐批校讀。這是教材編排進度，與你的已讀紀錄及外部來源翻譯完成度分開。</p>';
+const remainingReview = reviewed < total ? '其餘篇章逐批校讀。' : '';
+const coverage='<p id="readability-progress" class="readability-progress"><strong>'+reviewed+' / '+total+' 篇已補齊原創例題、反例與答案。</strong>十八篇主線已涵蓋 '+coreWorked+' / '+coreIds.length+' 篇。'+remainingReview+'這是教材編排進度，與你的已讀紀錄及外部來源翻譯完成度分開。</p>';
 if(html.includes('id="readability-progress"'))html=html.replace(/<p id="readability-progress"[\s\S]*?<\/p>/,coverage);else html=html.replace('<div class="reading-tools">',coverage+'\n<div class="reading-tools">');
 write('index.html',html);
 const log=json('reading/content-updates.json');

@@ -4040,6 +4040,77 @@
     "authorConfirmed": "Apple Podcasts US（節目資料：Dave Mabe、Michael Nauss）"
   },
   {
+    "id": "66cbaa187e08a1dd329b",
+    "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
+    "sourceTitle": "Top-of-Book (BBO) Files",
+    "titleZh": "CME 最佳買賣報價、成交與深度資料的差異",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
+    "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school4-comparison",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b65-cme-bbo-faq"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b65-cme-bbo-faq",
+        "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
+        "sourceTitle": "Top-of-Book (BBO) Files",
+        "sourceTitleZh": "CME 最佳買賣報價、成交與深度資料的差異",
+        "authorConfirmed": "CME Group DataMine",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
+        "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
+        "keyPointsZh": [
+          "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
+        ],
+        "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
+        "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
+          ],
+          "accessMethod": "公開文件或論壇正文",
+          "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "keyPointsZh": [
+      "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
+    ],
+    "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group DataMine"
+  },
+  {
     "id": "67d78cf8f30d370ca8f1",
     "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
     "sourceTitle": "Trade Simulation",
@@ -9479,98 +9550,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Galen Woods"
-  },
-  {
-    "id": "e66ee3c088e6f75e6790",
-    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
-    "sourceTitle": "Secrets of Point and Figure Distribution",
-    "titleZh": "點數圖目標到了，也可能只是趨勢中的停頓",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
-    "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
-    "checked": "2026-11-09",
-    "inventoried": "2026-11-09",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "fraser-pnf-objective-window"
-      },
-      {
-        "kind": "review",
-        "id": "source-b31-fraser-pnf-objective-window"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b31-fraser-pnf-objective-window",
-        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
-        "sourceTitle": "Secrets of Point and Figure Distribution",
-        "sourceTitleZh": "點數圖目標到了，也可能只是趨勢中的停頓",
-        "authorConfirmed": "Bruce Fraser",
-        "published": "2016-01-16",
-        "dateNoteZh": "原頁列 January 16, 2016 at 03:08 PM；時區未標。舊網址重新導向至目前文章頁。",
-        "checked": "2026-11-09",
-        "status": "body-summary",
-        "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
-        "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
-        "keyPointsZh": [
-          "將目標區與後續價格反應分開；作者提出以保守目標評估至少三比一的報酬風險準則。"
-        ],
-        "shortExcerpt": {
-          "en": "Reaching a price objective can result in an extended pause",
-          "zh": "到達價格目標可能只帶來較長的停頓。",
-          "scope": "原句後續指出趨勢仍可能延續；不是到價立刻反向進場的指令。"
-        },
-        "limitsZh": "三比一是本文交易篩選準則，並非命中率、所有威科夫版本的必要條件，亦非微台或 BTC 實測門檻。 未取得可比獨立教學評分或帳戶對帳；平台作者介紹不作獲利證明。",
-        "evidence": {
-          "urls": [
-            "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/"
-          ],
-          "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
-          "scope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Bruce Fraser"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
-      "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
-      "checked": "2026-11-09",
-      "translationScope": "精簡繁中摘要與必要短句，原文入口保留；不是全文翻譯或原圖重刊。",
-      "cardId": "fraser-pnf-objective-window"
-    },
-    "published": "2016-01-16",
-    "dateNoteZh": "原頁列 January 16, 2016 at 03:08 PM；時區未標。舊網址重新導向至目前文章頁。",
-    "keyPointsZh": [
-      "將目標區與後續價格反應分開；作者提出以保守目標評估至少三比一的報酬風險準則。"
-    ],
-    "limitsZh": "三比一是本文交易篩選準則，並非命中率、所有威科夫版本的必要條件，亦非微台或 BTC 實測門檻。 未取得可比獨立教學評分或帳戶對帳；平台作者介紹不作獲利證明。",
-    "evidence": {
-      "urls": [
-        "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/"
-      ],
-      "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
-      "scope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。"
-    },
-    "shortExcerpt": {
-      "en": "Reaching a price objective can result in an extended pause",
-      "zh": "到達價格目標可能只帶來較長的停頓。",
-      "scope": "原句後續指出趨勢仍可能延續；不是到價立刻反向進場的指令。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Bruce Fraser"
   }
 ]
