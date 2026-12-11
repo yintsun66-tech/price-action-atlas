@@ -1,0 +1,76 @@
+[
+  {
+    "resourceId": "source-b70-tradingview-replay-interval",
+    "url": "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/",
+    "sourceTitle": "How to select replay interval for the Bar Replay",
+    "sourceTitleZh": "TradingView 回放間隔：每次更新會前進多久？",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "body-summary",
+    "readScope": "實讀公開說明的全部正文文字，含單張、多張圖表及自動選擇間隔。",
+    "summaryZh": "回放間隔是每次更新推進的行情時間，另有播放速度設定。多張圖一起回放時，可選間隔須配合各圖週期。官方以 2 分圖和 17 分圖為例，兩者只有 1 分鐘可整除，因此只提供這個間隔。",
+    "keyPointsZh": [
+      "回放間隔設定為 5 分鐘時，一次更新加入對應 5 分鐘的行情。此處的 tick 指回放的一次前進。",
+      "多圖版面的自動選擇採符合各圖週期的最大共同間隔，單圖則用目前圖表週期。"
+    ],
+    "limitsZh": "這一頁說明畫面的推進粒度。底層是否保留逐筆、買賣報價或撮合順序需另查。",
+    "dateNoteZh": "頁面未列可核對的發布或修訂日期。",
+    "evidence": {
+      "urls": ["https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/"],
+      "accessMethod": "公開原文",
+      "scope": "定義、最小間隔、多圖週期例子及自動選擇。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b70-sierra-replaying-charts",
+    "url": "https://www.sierrachart.com/index.php?l=doc/ReplayChart.html",
+    "sourceTitle": "Replaying Charts",
+    "sourceTitleZh": "Sierra Chart 圖表回放：逐資料筆重算與多圖處理步長",
+    "authorConfirmed": "Sierra Chart",
+    "published": null,
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀 Accurate Trading System Back Test Mode、Calculate at Every Tick/Trade 的段落與頁尾日期。",
+    "summaryZh": "在逐筆計算模式，程式會依日內檔的每筆資料重算。若檔中一筆已合併多筆成交，單次計算前仍會加入這些聚合後的價量。同步多圖時，每張圖會先處理指定秒數的資料，再輪到下一張。",
+    "keyPointsZh": [
+      "確認資料檔一筆代表什麼。以 1 筆資料為單位運算時，精度受檔內紀錄限制。",
+      "雙圖使用 5 秒處理步長，表示先在同一張圖處理該 5 秒的資料，再換圖。"
+    ],
+    "limitsZh": "平台文件說明運算順序與資料限制，沒有在本次查核中以實際帳戶重現。",
+    "dateNoteZh": "頁尾標示 2026-08-27 修訂，初版發布日期未知。",
+    "evidence": {
+      "urls": ["https://www.sierrachart.com/index.php?l=doc/ReplayChart.html"],
+      "accessMethod": "公開原文",
+      "scope": "兩種回放計算模式、同步多圖及最後修改日期。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b70-sierra-quote-origin",
+    "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+    "sourceTitle": "Trade Simulation",
+    "sourceTitleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
+    "authorConfirmed": "Sierra Chart",
+    "published": null,
+    "checked": "2026-12-11",
+    "status": "excerpt-summary",
+    "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+    "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+    "keyPointsZh": [
+      "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+      "文件中的估算排隊選項僅適用於非回放圖表。"
+    ],
+    "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
+    "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
+    "evidence": {
+      "urls": ["https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"],
+      "accessMethod": "公開原文",
+      "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
+    },
+    "courseRefs": []
+  }
+]

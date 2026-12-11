@@ -2818,6 +2818,79 @@
     "editorNotesZh": []
   },
   {
+    "id": "31a8298b22e47722cd04",
+    "url": "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/",
+    "sourceTitle": "How to select replay interval for the Bar Replay",
+    "titleZh": "TradingView 回放間隔：每次更新會前進多久？",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "回放間隔是每次更新推進的行情時間，另有播放速度設定。多張圖一起回放時，可選間隔須配合各圖週期。官方以 2 分圖和 17 分圖為例，兩者只有 1 分鐘可整除，因此只提供這個間隔。",
+    "readScope": "實讀公開說明的全部正文文字，含單張、多張圖表及自動選擇間隔。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-replay-audit",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b70-tradingview-replay-interval"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b70-tradingview-replay-interval",
+        "url": "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/",
+        "sourceTitle": "How to select replay interval for the Bar Replay",
+        "sourceTitleZh": "TradingView 回放間隔：每次更新會前進多久？",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開說明的全部正文文字，含單張、多張圖表及自動選擇間隔。",
+        "summaryZh": "回放間隔是每次更新推進的行情時間，另有播放速度設定。多張圖一起回放時，可選間隔須配合各圖週期。官方以 2 分圖和 17 分圖為例，兩者只有 1 分鐘可整除，因此只提供這個間隔。",
+        "keyPointsZh": [
+          "回放間隔設定為 5 分鐘時，一次更新加入對應 5 分鐘的行情。此處的 tick 指回放的一次前進。",
+          "多圖版面的自動選擇採符合各圖週期的最大共同間隔，單圖則用目前圖表週期。"
+        ],
+        "limitsZh": "這一頁說明畫面的推進粒度。底層是否保留逐筆、買賣報價或撮合順序需另查。",
+        "dateNoteZh": "頁面未列可核對的發布或修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "定義、最小間隔、多圖週期例子及自動選擇。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面未列可核對的發布或修訂日期。",
+    "keyPointsZh": [
+      "回放間隔設定為 5 分鐘時，一次更新加入對應 5 分鐘的行情。此處的 tick 指回放的一次前進。",
+      "多圖版面的自動選擇採符合各圖週期的最大共同間隔，單圖則用目前圖表週期。"
+    ],
+    "limitsZh": "這一頁說明畫面的推進粒度。底層是否保留逐筆、買賣報價或撮合順序需另查。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "定義、最小間隔、多圖週期例子及自動選擇。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "3889c07fadb42c09a7ce",
     "url": "https://www.quantsystems.ca/article-visual-learning",
     "sourceTitle": "Visual Learning",
@@ -4496,12 +4569,12 @@
     "id": "67d78cf8f30d370ca8f1",
     "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
     "sourceTitle": "Trade Simulation",
-    "titleZh": "回放成交使用哪些價格？佇列選項又適用何時？",
+    "titleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
     "titleCoverage": "reviewed-title",
     "status": "excerpt-summary",
-    "summaryZh": "限價模擬使用 Bid／Ask；回放可能使用記錄或估算的報價。文件將依佇列追蹤的成交選項限於非回放圖表，不能以回放成交冒充實盤順位。",
-    "readScope": "實讀 Trade Simulation Accuracy and Bid/Ask Prices During Replays、How Orders are Filled 的相關買賣價、紀錄及 Limit Orders 段落；未讀完全部文件、操作軟體或逐項測試設定。",
-    "checked": "2026-11-06",
+    "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+    "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+    "checked": "2026-12-11",
     "inventoried": "2026-11-06",
     "locations": [
       {
@@ -4510,8 +4583,17 @@
         "index": 3
       },
       {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 4
+      },
+      {
         "kind": "review",
         "id": "source-b28-sierra-simulation-limit-scope"
+      },
+      {
+        "kind": "review",
+        "id": "source-b70-sierra-quote-origin"
       }
     ],
     "resourceIds": [],
@@ -4546,27 +4628,50 @@
           "scope": "回放 Bid／Ask 資料、成交紀錄與限價模擬條件"
         },
         "courseRefs": []
+      },
+      {
+        "resourceId": "source-b70-sierra-quote-origin",
+        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+        "sourceTitle": "Trade Simulation",
+        "sourceTitleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+        "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+        "keyPointsZh": [
+          "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+          "文件中的估算排隊選項僅適用於非回放圖表。"
+        ],
+        "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
+        "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
+        },
+        "courseRefs": []
       }
     ],
     "courseRefs": [],
     "published": null,
-    "dateNoteZh": "官方動態文件，發布及修訂確日未核對。",
+    "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
     "keyPointsZh": [
-      "先保存回放／非回放模式、報價來源、設定及成交回報，再討論填單結果。"
+      "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+      "文件中的估算排隊選項僅適用於非回放圖表。"
     ],
-    "limitsZh": "只有指定範圍摘要，未完成全部文件或實測軟體；平台算法不是 TMF 或 Binance 交易所撮合規則。",
+    "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
     "evidence": {
       "urls": [
         "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
       ],
-      "accessMethod": "實讀官方公開指定段落",
-      "scope": "回放 Bid／Ask 資料、成交紀錄與限價模擬條件"
+      "accessMethod": "公開原文",
+      "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
     },
-    "shortExcerpt": {
-      "en": "This option only applies to non-replaying charts.",
-      "zh": "此選項僅適用於非回放中的圖表。",
-      "scope": "特指 Limit Orders 段落的 Estimated Position in Queue Tracking 選項，不泛指所有模擬功能。"
-    },
+    "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
@@ -6121,6 +6226,79 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Al Brooks"
+  },
+  {
+    "id": "8d59328af5cb3108bcfa",
+    "url": "https://www.sierrachart.com/index.php?l=doc%2FReplayChart.html",
+    "sourceTitle": "Replaying Charts",
+    "titleZh": "Sierra Chart 圖表回放：逐資料筆重算與多圖處理步長",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在逐筆計算模式，程式會依日內檔的每筆資料重算。若檔中一筆已合併多筆成交，單次計算前仍會加入這些聚合後的價量。同步多圖時，每張圖會先處理指定秒數的資料，再輪到下一張。",
+    "readScope": "實讀 Accurate Trading System Back Test Mode、Calculate at Every Tick/Trade 的段落與頁尾日期。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-replay-audit",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b70-sierra-replaying-charts"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b70-sierra-replaying-charts",
+        "url": "https://www.sierrachart.com/index.php?l=doc/ReplayChart.html",
+        "sourceTitle": "Replaying Charts",
+        "sourceTitleZh": "Sierra Chart 圖表回放：逐資料筆重算與多圖處理步長",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Accurate Trading System Back Test Mode、Calculate at Every Tick/Trade 的段落與頁尾日期。",
+        "summaryZh": "在逐筆計算模式，程式會依日內檔的每筆資料重算。若檔中一筆已合併多筆成交，單次計算前仍會加入這些聚合後的價量。同步多圖時，每張圖會先處理指定秒數的資料，再輪到下一張。",
+        "keyPointsZh": [
+          "確認資料檔一筆代表什麼。以 1 筆資料為單位運算時，精度受檔內紀錄限制。",
+          "雙圖使用 5 秒處理步長，表示先在同一張圖處理該 5 秒的資料，再換圖。"
+        ],
+        "limitsZh": "平台文件說明運算順序與資料限制，沒有在本次查核中以實際帳戶重現。",
+        "dateNoteZh": "頁尾標示 2026-08-27 修訂，初版發布日期未知。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?l=doc/ReplayChart.html"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "兩種回放計算模式、同步多圖及最後修改日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示 2026-08-27 修訂，初版發布日期未知。",
+    "keyPointsZh": [
+      "確認資料檔一筆代表什麼。以 1 筆資料為單位運算時，精度受檔內紀錄限制。",
+      "雙圖使用 5 秒處理步長，表示先在同一張圖處理該 5 秒的資料，再換圖。"
+    ],
+    "limitsZh": "平台文件說明運算順序與資料限制，沒有在本次查核中以實際帳戶重現。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?l=doc/ReplayChart.html"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "兩種回放計算模式、同步多圖及最後修改日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
   },
   {
     "id": "8e9c0e792e0eb7573cd6",
@@ -9269,195 +9447,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "cfc82eb2428dac533b12",
-    "url": "https://www.sierrachart.com/index.php?ID=292&page=doc%2FStudiesReference.php",
-    "sourceTitle": "Cumulative Delta Bars - Volume",
-    "titleZh": "累積成交量差為什麼重載後不同：先核對來源與重置",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
-    "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
-    "checked": "2026-11-01",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-footprint",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "sierra-cvd-reset-review"
-      },
-      {
-        "kind": "review",
-        "id": "source-b23-sierra-cvd-reset-review"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b23-sierra-cvd-reset-review",
-        "url": "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php",
-        "sourceTitle": "Cumulative Delta Bars - Volume",
-        "sourceTitleZh": "累積成交量差為什麼重載後不同：先核對來源與重置",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "dateNoteZh": "原頁列最後修改 2025-01-24；這不是首次發布日，查核日另列。",
-        "checked": "2026-11-01",
-        "status": "body-summary",
-        "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
-        "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
-        "keyPointsZh": [
-          "先記錄資料、時鐘及重置方式，再比較 CVD。"
-        ],
-        "shortExcerpt": {
-          "en": "The study only works on Intraday charts.",
-          "zh": "這個指標只適用於日內圖表。",
-          "scope": "指 Sierra Chart 本項指標，不是說所有 CVD 定義都只有同一限制。"
-        },
-        "limitsZh": "平台正確性與其他平台比較屬廠商主張，未獨立核驗；數值差異不自動等於交易訊號。 官方文件沒有可比較的學習評分，不造星等。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php"
-          ],
-          "accessMethod": "實際讀取原作者或官方公開文字",
-          "scope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Sierra Chart"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
-      "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
-      "checked": "2026-11-01",
-      "translationScope": "繁中精簡摘要與必要短句，不翻譯或重刊整份文件。",
-      "cardId": "sierra-cvd-reset-review"
-    },
-    "published": null,
-    "dateNoteZh": "原頁列最後修改 2025-01-24；這不是首次發布日，查核日另列。",
-    "keyPointsZh": [
-      "先記錄資料、時鐘及重置方式，再比較 CVD。"
-    ],
-    "limitsZh": "平台正確性與其他平台比較屬廠商主張，未獨立核驗；數值差異不自動等於交易訊號。 官方文件沒有可比較的學習評分，不造星等。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php"
-      ],
-      "accessMethod": "實際讀取原作者或官方公開文字",
-      "scope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。"
-    },
-    "shortExcerpt": {
-      "en": "The study only works on Intraday charts.",
-      "zh": "這個指標只適用於日內圖表。",
-      "scope": "指 Sierra Chart 本項指標，不是說所有 CVD 定義都只有同一限制。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "cfcac12d4a966a28c584",
-    "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
-    "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
-    "titleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
-    "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "ali-post-32566"
-      },
-      {
-        "kind": "review",
-        "id": "ali-post-32566"
-      }
-    ],
-    "resourceIds": [
-      "ali-post-32566"
-    ],
-    "legacyObservations": [
-      {
-        "id": "ali-post-32566",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "ali-post-32566",
-        "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
-        "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
-        "sourceTitleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
-        "checked": "2026-10-30",
-        "published": "2014-11-27",
-        "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
-        "status": "body-summary",
-        "authorConfirmed": "Ali Moin-Afshari",
-        "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。",
-        "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
-        "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
-        "keyPointsZh": [
-          "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
-        ],
-        "editorNotesZh": [
-          "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
-        ],
-        "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
-        "shortExcerpt": {
-          "en": "For this test, I assumed zero slippage and zero transaction fees.",
-          "zh": "這次測試，我假設滑價為零，交易費用也為零。",
-          "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
-          ],
-          "accessMethod": "實際讀取英文客座正文與原刊日期說明",
-          "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "「有效」為作者原標題論點；本輪未讀正文，不是本站驗證。",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": "2014-11-27",
-    "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
-    "keyPointsZh": [
-      "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
-    ],
-    "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
-      ],
-      "accessMethod": "實際讀取英文客座正文與原刊日期說明",
-      "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
-    },
-    "shortExcerpt": {
-      "en": "For this test, I assumed zero slippage and zero transaction fees.",
-      "zh": "這次測試，我假設滑價為零，交易費用也為零。",
-      "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [
-      "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
-    ],
-    "authorConfirmed": "Ali Moin-Afshari",
-    "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。"
   }
 ]

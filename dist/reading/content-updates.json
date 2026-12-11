@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch70-20261211",
+      "collected": "2026-12-11",
+      "updated": "2026-12-11",
+      "timezone": "Asia/Taipei",
+      "description": "區分回放步長、歷史紀錄粒度與撮合方式，補兩篇複盤教材的反例及自測。",
+      "articles": [],
+      "referencedArticles": [
+        "louie-replay-audit",
+        "practice-replay-evidence"
+      ],
+      "sources": [
+        "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/",
+        "https://www.sierrachart.com/index.php?l=doc/ReplayChart.html",
+        "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+        "https://sim2.taifex.com.tw/Portal/TutorialGuide.pdf#page=2"
+      ],
+      "notes": [
+        "來源、實讀範圍與未採用紀錄見 docs/content-batch70.md。"
+      ]
+    },
+    {
       "id": "content-batch69-20261211",
       "collected": "2026-12-11",
       "updated": "2026-12-11",

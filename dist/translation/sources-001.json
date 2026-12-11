@@ -1,5 +1,195 @@
 [
   {
+    "id": "cfc82eb2428dac533b12",
+    "url": "https://www.sierrachart.com/index.php?ID=292&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Cumulative Delta Bars - Volume",
+    "titleZh": "累積成交量差為什麼重載後不同：先核對來源與重置",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
+    "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
+    "checked": "2026-11-01",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 1
+      },
+      {
+        "kind": "community",
+        "id": "sierra-cvd-reset-review"
+      },
+      {
+        "kind": "review",
+        "id": "source-b23-sierra-cvd-reset-review"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b23-sierra-cvd-reset-review",
+        "url": "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php",
+        "sourceTitle": "Cumulative Delta Bars - Volume",
+        "sourceTitleZh": "累積成交量差為什麼重載後不同：先核對來源與重置",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "原頁列最後修改 2025-01-24；這不是首次發布日，查核日另列。",
+        "checked": "2026-11-01",
+        "status": "body-summary",
+        "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
+        "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
+        "keyPointsZh": [
+          "先記錄資料、時鐘及重置方式，再比較 CVD。"
+        ],
+        "shortExcerpt": {
+          "en": "The study only works on Intraday charts.",
+          "zh": "這個指標只適用於日內圖表。",
+          "scope": "指 Sierra Chart 本項指標，不是說所有 CVD 定義都只有同一限制。"
+        },
+        "limitsZh": "平台正確性與其他平台比較屬廠商主張，未獨立核驗；數值差異不自動等於交易訊號。 官方文件沒有可比較的學習評分，不造星等。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php"
+          ],
+          "accessMethod": "實際讀取原作者或官方公開文字",
+          "scope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Sierra Chart"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
+      "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
+      "checked": "2026-11-01",
+      "translationScope": "繁中精簡摘要與必要短句，不翻譯或重刊整份文件。",
+      "cardId": "sierra-cvd-reset-review"
+    },
+    "published": null,
+    "dateNoteZh": "原頁列最後修改 2025-01-24；這不是首次發布日，查核日另列。",
+    "keyPointsZh": [
+      "先記錄資料、時鐘及重置方式，再比較 CVD。"
+    ],
+    "limitsZh": "平台正確性與其他平台比較屬廠商主張，未獨立核驗；數值差異不自動等於交易訊號。 官方文件沒有可比較的學習評分，不造星等。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "實際讀取原作者或官方公開文字",
+      "scope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。"
+    },
+    "shortExcerpt": {
+      "en": "The study only works on Intraday charts.",
+      "zh": "這個指標只適用於日內圖表。",
+      "scope": "指 Sierra Chart 本項指標，不是說所有 CVD 定義都只有同一限制。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
+    "id": "cfcac12d4a966a28c584",
+    "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
+    "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
+    "titleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
+    "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-post-32566"
+      },
+      {
+        "kind": "review",
+        "id": "ali-post-32566"
+      }
+    ],
+    "resourceIds": [
+      "ali-post-32566"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-post-32566",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "ali-post-32566",
+        "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
+        "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
+        "sourceTitleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
+        "checked": "2026-10-30",
+        "published": "2014-11-27",
+        "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
+        "status": "body-summary",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。",
+        "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
+        "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
+        "keyPointsZh": [
+          "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
+        ],
+        "editorNotesZh": [
+          "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
+        ],
+        "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
+        "shortExcerpt": {
+          "en": "For this test, I assumed zero slippage and zero transaction fees.",
+          "zh": "這次測試，我假設滑價為零，交易費用也為零。",
+          "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
+          ],
+          "accessMethod": "實際讀取英文客座正文與原刊日期說明",
+          "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "「有效」為作者原標題論點；本輪未讀正文，不是本站驗證。",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "published": "2014-11-27",
+    "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
+    "keyPointsZh": [
+      "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
+    ],
+    "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
+      ],
+      "accessMethod": "實際讀取英文客座正文與原刊日期說明",
+      "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
+    },
+    "shortExcerpt": {
+      "en": "For this test, I assumed zero slippage and zero transaction fees.",
+      "zh": "這次測試，我假設滑價為零，交易費用也為零。",
+      "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [
+      "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
+    ],
+    "authorConfirmed": "Ali Moin-Afshari",
+    "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。"
+  },
+  {
     "id": "d5a3bd62e871a3f9b972",
     "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
     "sourceTitle": "Daylight Saving Time Rules",
@@ -4681,71 +4871,5 @@
     "legacyObservations": [],
     "reviews": [],
     "courseRefs": []
-  },
-  {
-    "id": "00f28c3a12c12c45aa3b",
-    "url": "https://www.quantsystems.ca/course/sa2i",
-    "sourceTitle": "Systems Academy 2i",
-    "titleZh": "Systems Academy｜公開入門與介紹",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-sa2i"
-      }
-    ],
-    "resourceIds": [
-      "qs-sa2i"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-sa2i",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
-    ]
-  },
-  {
-    "id": "00f47835b97abbc96126",
-    "url": "https://www.youtube.com/watch?v=Fz-2gFbmSMs",
-    "sourceTitle": "Recap for Thursday 2010-07-08 Part 2, Outlook for 2010-07-09",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-Fz-2gFbmSMs"
-      }
-    ],
-    "resourceIds": [
-      "yt-Fz-2gFbmSMs"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-Fz-2gFbmSMs",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
   }
 ]
