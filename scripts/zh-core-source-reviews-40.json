@@ -1,0 +1,119 @@
+[
+  {
+    "resourceId": "source-b67-brooks-strong-legs",
+    "url": "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf",
+    "sourceTitle": "Distinguishing Strong Legs within Trading Ranges and Trends",
+    "sourceTitleZh": "Al Brooks 公開講義：區間裡的強波段與趨勢",
+    "authorConfirmed": "Al Brooks",
+    "published": "2016-05-03（講座日期）",
+    "status": "excerpt-summary",
+    "readScope": "實讀 PDF 第 18 至 22 頁的 Slide 17–21 文字，包括趨勢、區間波段及延續反應。",
+    "summaryZh": "Brooks 用多個例子對照推動之後的行為。一段上推可以先看起來很強，其後卻沒有連續的大實體上漲棒，並且反覆回落、重疊或在前高附近停滯。這些現象讓他重新評估市場是否可能仍在區間。",
+    "keyPointsZh": [
+      "先記推動，再用回檔深度、重疊與後續延續檢查背景。原講義使用多張例圖，本站的合成價格與計數是另設練習。"
+    ],
+    "limitsZh": "只整理選取頁面的文字，未讀全份簡報、重製圖表或觀看錄影。沒有從示範走勢估算適用於微台或 BTC 的勝率。",
+    "courseRefs": [
+      {
+        "version": "Main",
+        "unit": "16D",
+        "topic": "通道：緊通道與寬通道",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "checked": "2026-12-11",
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 PDF 第 18 至 22 頁的 Slide 17–21 文字，包括趨勢、區間波段及延續反應。"
+    }
+  },
+  {
+    "resourceId": "source-b67-brooks-gap-test",
+    "url": "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf",
+    "sourceTitle": "Advanced Gap Techniques",
+    "sourceTitleZh": "Al Brooks 公開講義：缺口、突破後回測與延續",
+    "authorConfirmed": "Al Brooks",
+    "published": "2018-07-20（講座日期）",
+    "status": "excerpt-summary",
+    "readScope": "實讀 PDF 第 3–5、8、11 頁的文字，涵蓋缺口所用價位、前後棒範圍及回測突破點。",
+    "summaryZh": "講義把缺口看成兩項價格參考之間的空間，例子包含相鄰棒的開收價、突破前後的高低點以及價格與均線。回測範例觀察上破之後的回落能否維持在原突破點附近或上方，並等後續反應再判讀。",
+    "keyPointsZh": [
+      "先寫明哪兩個價位構成缺口，再記錄是否回補。本站確認幾棒的作業另有明定時間和價位。"
+    ],
+    "limitsZh": "公開講座的文字選段。原例不提供可移植的數值勝率，未重製講義圖片或把作者觀察改成固定的出入場參數。",
+    "courseRefs": [
+      {
+        "version": "Main",
+        "unit": "15B",
+        "topic": "突破：後續延續",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "checked": "2026-12-11",
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 PDF 第 3–5、8、11 頁的文字，涵蓋缺口所用價位、前後棒範圍及回測突破點。"
+    }
+  },
+  {
+    "resourceId": "source-b67-binance-archive-klines",
+    "url": "https://github.com/binance/binance-public-data",
+    "sourceTitle": "Binance Public Data",
+    "sourceTitleZh": "Binance 公開歷史資料：期貨 K 線欄位與檔案查核",
+    "authorConfirmed": "Binance",
+    "published": null,
+    "status": "excerpt-summary",
+    "readScope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。",
+    "summaryZh": "USD-M 合約 K 線提供開盤與收盤時間、開高低收、成交量、交易筆數與主動買入量等欄位。下載檔附校驗碼，可比對檔案內容。穩定重現資料需另外記錄合約與取得版本。",
+    "keyPointsZh": [
+      "檔案欄位依資料類型讀取。校驗成功只證明檔案與發布的雜湊值一致，仍要檢查時段、缺漏與切棒。"
+    ],
+    "limitsZh": "官方 README 的指定段落摘要。未下載、回測或檢查一段歷史檔的完整性。",
+    "courseRefs": [],
+    "checked": "2026-12-11",
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "evidence": {
+      "urls": [
+        "https://github.com/binance/binance-public-data"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。"
+    }
+  },
+  {
+    "resourceId": "source-b67-tv-session-edges",
+    "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
+    "sourceTitle": "Trading sessions | Advanced Charts Documentation",
+    "sourceTitleZh": "TradingView Advanced Charts：交易時段右端與切棒起點",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "status": "excerpt-summary",
+    "readScope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。",
+    "summaryZh": "Advanced Charts 的時段要用商品交易所的時區設定，右端點排除。官方例子把 09:30–16:30 的一小時圖從 09:30 起算，最後一棒於 15:30 開始、16:30 結束。",
+    "keyPointsZh": [
+      "用文件核對平台標記的開棒時間。到期契約或提前收盤仍要查交易所的時段規格。"
+    ],
+    "limitsZh": "特定圖表函式庫的格式說明。期交所撮合規則、研究上的截止時間及來源檔案收線欄位應分開記錄。",
+    "courseRefs": [],
+    "checked": "2026-12-11",
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。"
+    },
+    "inventoried": "2026-12-11"
+  }
+]

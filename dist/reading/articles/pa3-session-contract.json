@@ -118,13 +118,23 @@
       "access": "實讀圖表定義、時段選項、價位列設定、形成中 POC 與摘要。未實機比對或驗證獲利。",
       "scope": "指定段落繁中摘要及短句。數值與教學圖由本站自編。",
       "license": "未核對全文重刊授權。"
+    },
+    {
+      "title": "TradingView Advanced Charts：交易時段右端與切棒起點",
+      "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
+      "author": "TradingView",
+      "language": "英文",
+      "checked": "2026-12-11",
+      "access": "官方公開文字",
+      "scope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。",
+      "license": "摘要與連結。全文重刊授權未確認。"
     }
   ],
   "courseRefs": [],
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；來源僅短摘要，不提供未授權完整譯文",
   "provenance": "英文來源用於核對概念與使用界線。以下數字、案例、研究流程與測驗由本網站自編，未取得或宣稱觀看付費課程；與現有 PA_BREAKOUT_V1 引擎及績效驗收分開，不因學完本篇產生實盤資格。",
-  "revision": "2026-12-01",
+  "revision": "2026-12-11",
   "caseQuiz": [
     {
       "question": "微台到期月契約最後交易日日盤，08:45–13:30 如何拆？",

@@ -1155,6 +1155,77 @@
     "attributionNoteZh": "文章文字署名 Brad；頁面另標 Al 為圖表作者，本批未核驗或重刊原圖。"
   },
   {
+    "id": "071cf73f8eca567aea67",
+    "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
+    "sourceTitle": "Trading sessions | Advanced Charts Documentation",
+    "titleZh": "TradingView Advanced Charts：交易時段右端與切棒起點",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Advanced Charts 的時段要用商品交易所的時區設定，右端點排除。官方例子把 09:30–16:30 的一小時圖從 09:30 起算，最後一棒於 15:30 開始、16:30 結束。",
+    "readScope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b67-tv-session-edges"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b67-tv-session-edges",
+        "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
+        "sourceTitle": "Trading sessions | Advanced Charts Documentation",
+        "sourceTitleZh": "TradingView Advanced Charts：交易時段右端與切棒起點",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。",
+        "summaryZh": "Advanced Charts 的時段要用商品交易所的時區設定，右端點排除。官方例子把 09:30–16:30 的一小時圖從 09:30 起算，最後一棒於 15:30 開始、16:30 結束。",
+        "keyPointsZh": [
+          "用文件核對平台標記的開棒時間。到期契約或提前收盤仍要查交易所的時段規格。"
+        ],
+        "limitsZh": "特定圖表函式庫的格式說明。期交所撮合規則、研究上的截止時間及來源檔案收線欄位應分開記錄。",
+        "courseRefs": [],
+        "checked": "2026-12-11",
+        "dateNoteZh": "公開原文修訂確日未核實。",
+        "evidence": {
+          "urls": [
+            "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/"
+          ],
+          "accessMethod": "公開 PDF 或產品文件文字",
+          "scope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。"
+        },
+        "inventoried": "2026-12-11"
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "keyPointsZh": [
+      "用文件核對平台標記的開棒時間。到期契約或提前收盤仍要查交易所的時段規格。"
+    ],
+    "limitsZh": "特定圖表函式庫的格式說明。期交所撮合規則、研究上的截止時間及來源檔案收線欄位應分開記錄。",
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀官方文件開頭與 Session formats，核對交易所時區、右端不含與每小時 K 線的例子。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "0cc6c38481d15bbb7c50",
     "url": "https://www.tradingview.com/support/solutions/43000709225-what-are-tick-based-intervals/",
     "sourceTitle": "What are tick-based intervals",
@@ -2989,6 +3060,76 @@
     "editorNotesZh": []
   },
   {
+    "id": "4507569fc04c9edf1790",
+    "url": "https://github.com/binance/binance-public-data",
+    "sourceTitle": "Binance Public Data",
+    "titleZh": "Binance 公開歷史資料：期貨 K 線欄位與檔案查核",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "USD-M 合約 K 線提供開盤與收盤時間、開高低收、成交量、交易筆數與主動買入量等欄位。下載檔附校驗碼，可比對檔案內容。穩定重現資料需另外記錄合約與取得版本。",
+    "readScope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b67-binance-archive-klines"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b67-binance-archive-klines",
+        "url": "https://github.com/binance/binance-public-data",
+        "sourceTitle": "Binance Public Data",
+        "sourceTitleZh": "Binance 公開歷史資料：期貨 K 線欄位與檔案查核",
+        "authorConfirmed": "Binance",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。",
+        "summaryZh": "USD-M 合約 K 線提供開盤與收盤時間、開高低收、成交量、交易筆數與主動買入量等欄位。下載檔附校驗碼，可比對檔案內容。穩定重現資料需另外記錄合約與取得版本。",
+        "keyPointsZh": [
+          "檔案欄位依資料類型讀取。校驗成功只證明檔案與發布的雜湊值一致，仍要檢查時段、缺漏與切棒。"
+        ],
+        "limitsZh": "官方 README 的指定段落摘要。未下載、回測或檢查一段歷史檔的完整性。",
+        "courseRefs": [],
+        "checked": "2026-12-11",
+        "dateNoteZh": "公開原文修訂確日未核實。",
+        "evidence": {
+          "urls": [
+            "https://github.com/binance/binance-public-data"
+          ],
+          "accessMethod": "公開 PDF 或產品文件文字",
+          "scope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "keyPointsZh": [
+      "檔案欄位依資料類型讀取。校驗成功只證明檔案與發布的雜湊值一致，仍要檢查時段、缺漏與切棒。"
+    ],
+    "limitsZh": "官方 README 的指定段落摘要。未下載、回測或檢查一段歷史檔的完整性。",
+    "evidence": {
+      "urls": [
+        "https://github.com/binance/binance-public-data"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Binance"
+  },
+  {
     "id": "46e852045623a247eeea",
     "url": "https://www.tradingsetupsreview.com/uncover-price-action-trading-patterns-scratch/",
     "sourceTitle": "How To Uncover Price Action Trading Patterns From Scratch",
@@ -3365,6 +3506,92 @@
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari",
     "attributionNoteZh": "官方頁署名 Ali，並非 Brooks 親筆。與既有視覺化學習選讀主題重疊；本次補核對 Brooks 網站客座版，不新增閱讀單元。"
+  },
+  {
+    "id": "4eba6ba22c59480e29b1",
+    "url": "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf",
+    "sourceTitle": "Distinguishing Strong Legs within Trading Ranges and Trends",
+    "titleZh": "Al Brooks 公開講義：區間裡的強波段與趨勢",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Brooks 用多個例子對照推動之後的行為。一段上推可以先看起來很強，其後卻沒有連續的大實體上漲棒，並且反覆回落、重疊或在前高附近停滯。這些現象讓他重新評估市場是否可能仍在區間。",
+    "readScope": "實讀 PDF 第 18 至 22 頁的 Slide 17–21 文字，包括趨勢、區間波段及延續反應。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-trend-channel",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b67-brooks-strong-legs"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b67-brooks-strong-legs",
+        "url": "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf",
+        "sourceTitle": "Distinguishing Strong Legs within Trading Ranges and Trends",
+        "sourceTitleZh": "Al Brooks 公開講義：區間裡的強波段與趨勢",
+        "authorConfirmed": "Al Brooks",
+        "published": "2016-05-03（講座日期）",
+        "status": "excerpt-summary",
+        "readScope": "實讀 PDF 第 18 至 22 頁的 Slide 17–21 文字，包括趨勢、區間波段及延續反應。",
+        "summaryZh": "Brooks 用多個例子對照推動之後的行為。一段上推可以先看起來很強，其後卻沒有連續的大實體上漲棒，並且反覆回落、重疊或在前高附近停滯。這些現象讓他重新評估市場是否可能仍在區間。",
+        "keyPointsZh": [
+          "先記推動，再用回檔深度、重疊與後續延續檢查背景。原講義使用多張例圖，本站的合成價格與計數是另設練習。"
+        ],
+        "limitsZh": "只整理選取頁面的文字，未讀全份簡報、重製圖表或觀看錄影。沒有從示範走勢估算適用於微台或 BTC 的勝率。",
+        "courseRefs": [
+          {
+            "version": "Main",
+            "unit": "16D",
+            "topic": "通道：緊通道與寬通道",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+            "relation": "相關主題補讀"
+          }
+        ],
+        "checked": "2026-12-11",
+        "dateNoteZh": "公開原文修訂確日未核實。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf"
+          ],
+          "accessMethod": "公開 PDF 或產品文件文字",
+          "scope": "實讀 PDF 第 18 至 22 頁的 Slide 17–21 文字，包括趨勢、區間波段及延續反應。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main",
+        "unit": "16D",
+        "topic": "通道：緊通道與寬通道",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2016-05-03（講座日期）",
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "keyPointsZh": [
+      "先記推動，再用回檔深度、重疊與後續延續檢查背景。原講義使用多張例圖，本站的合成價格與計數是另設練習。"
+    ],
+    "limitsZh": "只整理選取頁面的文字，未讀全份簡報、重製圖表或觀看錄影。沒有從示範走勢估算適用於微台或 BTC 的勝率。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 PDF 第 18 至 22 頁的 Slide 17–21 文字，包括趨勢、區間波段及延續反應。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Al Brooks"
   },
   {
     "id": "4ed4d94e8f3dbdf17a9e",
@@ -5574,6 +5801,92 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "8d316736ef9aa21aba68",
+    "url": "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf",
+    "sourceTitle": "Advanced Gap Techniques",
+    "titleZh": "Al Brooks 公開講義：缺口、突破後回測與延續",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "講義把缺口看成兩項價格參考之間的空間，例子包含相鄰棒的開收價、突破前後的高低點以及價格與均線。回測範例觀察上破之後的回落能否維持在原突破點附近或上方，並等後續反應再判讀。",
+    "readScope": "實讀 PDF 第 3–5、8、11 頁的文字，涵蓋缺口所用價位、前後棒範圍及回測突破點。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-breakout-followthrough",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b67-brooks-gap-test"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b67-brooks-gap-test",
+        "url": "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf",
+        "sourceTitle": "Advanced Gap Techniques",
+        "sourceTitleZh": "Al Brooks 公開講義：缺口、突破後回測與延續",
+        "authorConfirmed": "Al Brooks",
+        "published": "2018-07-20（講座日期）",
+        "status": "excerpt-summary",
+        "readScope": "實讀 PDF 第 3–5、8、11 頁的文字，涵蓋缺口所用價位、前後棒範圍及回測突破點。",
+        "summaryZh": "講義把缺口看成兩項價格參考之間的空間，例子包含相鄰棒的開收價、突破前後的高低點以及價格與均線。回測範例觀察上破之後的回落能否維持在原突破點附近或上方，並等後續反應再判讀。",
+        "keyPointsZh": [
+          "先寫明哪兩個價位構成缺口，再記錄是否回補。本站確認幾棒的作業另有明定時間和價位。"
+        ],
+        "limitsZh": "公開講座的文字選段。原例不提供可移植的數值勝率，未重製講義圖片或把作者觀察改成固定的出入場參數。",
+        "courseRefs": [
+          {
+            "version": "Main",
+            "unit": "15B",
+            "topic": "突破：後續延續",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
+            "relation": "相關主題補讀"
+          }
+        ],
+        "checked": "2026-12-11",
+        "dateNoteZh": "公開原文修訂確日未核實。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf"
+          ],
+          "accessMethod": "公開 PDF 或產品文件文字",
+          "scope": "實讀 PDF 第 3–5、8、11 頁的文字，涵蓋缺口所用價位、前後棒範圍及回測突破點。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main",
+        "unit": "15B",
+        "topic": "突破：後續延續",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2018-07-20（講座日期）",
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "keyPointsZh": [
+      "先寫明哪兩個價位構成缺口，再記錄是否回補。本站確認幾棒的作業另有明定時間和價位。"
+    ],
+    "limitsZh": "公開講座的文字選段。原例不提供可移植的數值勝率，未重製講義圖片或把作者觀察改成固定的出入場參數。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 PDF 第 3–5、8、11 頁的文字，涵蓋缺口所用價位、前後棒範圍及回測突破點。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Al Brooks"
   },
   {
     "id": "8e9c0e792e0eb7573cd6",
@@ -9180,340 +9493,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "da3162e2ea6c958819af",
-    "url": "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/",
-    "sourceTitle": "Ask Al #113: How many points to risk per trade?",
-    "titleZh": "每筆應冒多少點風險？公開問答選段",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "提問者希望取得 E-mini 或 Micro E-mini 的固定停損點數。可見回答中 Brooks 傾向依價格結構低點安排保護停損，而不是給所有交易同一點數；文中棒號仍依原案例，不能移作現在的微台或比特幣價位。",
-    "readScope": "直接原頁回傳 403；只讀官方搜尋索引所示提問與首段回答，未讀完整逐字稿、觀看七分鐘影片或核對行情圖。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "review",
-        "id": "source-brooks-points-risk"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-brooks-points-risk",
-        "url": "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/",
-        "sourceTitle": "Ask Al #113: How many points to risk per trade?",
-        "sourceTitleZh": "每筆應冒多少點風險？公開問答選段",
-        "checked": "2026-10-29",
-        "published": "2021-05-29",
-        "dateNoteZh": "文章刊登日；頁面標示原問答發生於 2021-05-19。",
-        "status": "excerpt-summary",
-        "readScope": "直接原頁回傳 403；只讀官方搜尋索引所示提問與首段回答，未讀完整逐字稿、觀看七分鐘影片或核對行情圖。",
-        "summaryZh": "提問者希望取得 E-mini 或 Micro E-mini 的固定停損點數。可見回答中 Brooks 傾向依價格結構低點安排保護停損，而不是給所有交易同一點數；文中棒號仍依原案例，不能移作現在的微台或比特幣價位。",
-        "keyPointsZh": [
-          "只取得首段，因此沒有補造其後的管理建議或機率。"
-        ],
-        "limitsZh": "官方問答的部分文字摘要，不等於完整影片或付費課內容完成。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/"
-          ],
-          "accessMethod": "讀取官方搜尋索引選段；直接原頁 403",
-          "scope": "問題與首段停損回答；其餘未取得。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main（主課程）／共用價格行為基礎",
-            "unit": "33A",
-            "topic": "保護停損",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
-            "relation": "相關主題補讀；已核對公開標題，不宣稱問答取自該付費影片。"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main（主課程）／共用價格行為基礎",
-        "unit": "33A",
-        "topic": "保護停損",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
-        "relation": "相關主題補讀；已核對公開標題，不宣稱問答取自該付費影片。"
-      }
-    ],
-    "published": "2021-05-29",
-    "dateNoteZh": "文章刊登日；頁面標示原問答發生於 2021-05-19。",
-    "keyPointsZh": [
-      "只取得首段，因此沒有補造其後的管理建議或機率。"
-    ],
-    "limitsZh": "官方問答的部分文字摘要，不等於完整影片或付費課內容完成。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/"
-      ],
-      "accessMethod": "讀取官方搜尋索引選段；直接原頁 403",
-      "scope": "問題與首段停損回答；其餘未取得。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "dc077a4c44eb66cbd5a4",
-    "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
-    "sourceTitle": "Being Right Being Wrong",
-    "titleZh": "看法、觸發與持有條件分開",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "繁中摘要、短句與搭配練習集中在新文選讀卡；讀取本文不等於驗證作者績效。",
-    "readScope": "已讀公開正文至結語；未核驗原圖、成交或外連服務。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "grimes-trigger-before-opinion"
-      },
-      {
-        "kind": "review",
-        "id": "source-grimes-trigger-before-opinion"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-grimes-trigger-before-opinion",
-        "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
-        "sourceTitle": "Being Right Being Wrong",
-        "sourceTitleZh": "看法、觸發與持有條件分開",
-        "authorConfirmed": "Adam H. Grimes",
-        "published": "2022-10-07",
-        "checked": "2026-10-30",
-        "status": "body-summary",
-        "readScope": "已讀公開正文至結語；未核驗原圖、成交或外連服務。",
-        "summaryZh": "繁中摘要、短句與搭配練習集中在新文選讀卡；讀取本文不等於驗證作者績效。",
-        "keyPointsZh": [],
-        "limitsZh": "歷史個案，不是今日訊號；未取得全文翻譯授權。",
-        "evidence": {
-          "urls": [
-            "https://www.adamhgrimes.com/being-right-being-wrong/"
-          ],
-          "accessMethod": "實際讀取英文原作者公開正文",
-          "scope": "XLE 想法、未觸發、持有條件與結語；詳見新文選讀。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Adam H. Grimes"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Grimes 回顧 XLE 看空想法卻遇到向上跳空；他說因未出現向下突破而沒有下單。重點是事前觸發、持有條件，以及願意放下原先看法。",
-      "readScope": "已讀 XLE 背景、觸發與持有條件、彈性調整及結語；未核驗原圖或成交。",
-      "checked": "2026-10-30",
-      "translationScope": "短摘要與必要短句，非全文翻譯。",
-      "cardId": "grimes-trigger-before-opinion"
-    },
-    "published": "2022-10-07",
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "歷史個案，不是今日訊號；未取得全文翻譯授權。",
-    "evidence": {
-      "urls": [
-        "https://www.adamhgrimes.com/being-right-being-wrong/"
-      ],
-      "accessMethod": "實際讀取英文原作者公開正文",
-      "scope": "XLE 想法、未觸發、持有條件與結語；詳見新文選讀。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Adam H. Grimes"
-  },
-  {
-    "id": "df4df707ac450b2e8e10",
-    "url": "https://www.tradingsetupsreview.com/price-action-trading-strategies/",
-    "sourceTitle": "Price Action Trading Strategies Beyond Price Patterns",
-    "titleZh": "完整策略超越型態：行情背景、進場條件與退出計畫",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Woods 把策略分成方向判斷、進場條件與退出計畫，型態只是其中一部分。他以事後選例說明背景的重要，也承認盤中即時辨識才是難處。進場條件可協助界定停損；退出則同時處理判斷錯誤，以及方向有利時的目標。",
-    "readScope": "已讀原作者公開文字正文至結語及日期：行情背景、進場條件、退出計畫三部分。未核驗圖像、外連教材或付費課程。",
-    "checked": "2026-10-31",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-structural-stop",
-        "index": 0
-      },
-      {
-        "kind": "review",
-        "id": "source-woods-context-setup-exit"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-woods-context-setup-exit",
-        "url": "https://www.tradingsetupsreview.com/price-action-trading-strategies/",
-        "sourceTitle": "Price Action Trading Strategies Beyond Price Patterns",
-        "sourceTitleZh": "完整策略超越型態：行情背景、進場條件與退出計畫",
-        "authorConfirmed": "Galen Woods",
-        "published": "2014-03-27",
-        "dateNoteZh": "頁尾列首次發布 2014-03-27、更新 2022-04-26；本次收錄不表示新發表。",
-        "checked": "2026-10-31",
-        "status": "body-summary",
-        "readScope": "已讀原作者公開文字正文至結語及日期：行情背景、進場條件、退出計畫三部分。未核驗圖像、外連教材或付費課程。",
-        "summaryZh": "Woods 把策略分成方向判斷、進場條件與退出計畫，型態只是其中一部分。他以事後選例說明背景的重要，也承認盤中即時辨識才是難處。進場條件可協助界定停損；退出則同時處理判斷錯誤，以及方向有利時的目標。",
-        "keyPointsZh": [
-          "高低點、趨勢線、支撐阻力等被列為判讀背景的工具，沒有提供可直接套用的通用勝率。",
-          "作者明說範例是事後挑選；不能把圖例的成功視為前瞻或樣本外驗證。"
-        ],
-        "shortExcerpt": {
-          "en": "price patterns form only a part",
-          "zh": "價格型態只構成其中一部分。",
-          "scope": "原文談完整交易策略的組成；沒有否定型態的用途。"
-        },
-        "termNotes": [
-          {
-            "en": "market bias",
-            "zh": "行情方向判斷",
-            "note": "此處指市場偏向上行或下行的背景，不是研究統計中的偏誤。"
-          },
-          {
-            "en": "100% projection",
-            "zh": "百分之百等幅投射",
-            "note": "本文指把先前推進波幅等量延伸的目標距離；百分比不是勝率。"
-          }
-        ],
-        "editorNotesZh": [
-          "機率語氣校註：文中較近支撐阻力是較可能觸及的目標，屬作者的相對、定性判斷；沒有數值估計或實測分母，不能補成固定勝率。"
-        ],
-        "limitsZh": "原作者教學，非獨立績效驗證。站內銷售教材；頁尾將交易圖例列為教育選例，未取得全文翻譯授權。本摘要不驗證方法對微台或 BTC 的效果。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingsetupsreview.com/price-action-trading-strategies/"
-          ],
-          "accessMethod": "實際讀取英文原作者公開文章正文",
-          "scope": "正文三部分、結語、首次發布與更新日期，以及教育用途聲明；未逐項讀取外連、原圖或付費教材。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2014-03-27",
-    "dateNoteZh": "頁尾列首次發布 2014-03-27、更新 2022-04-26；本次收錄不表示新發表。",
-    "keyPointsZh": [
-      "高低點、趨勢線、支撐阻力等被列為判讀背景的工具，沒有提供可直接套用的通用勝率。",
-      "作者明說範例是事後挑選；不能把圖例的成功視為前瞻或樣本外驗證。"
-    ],
-    "limitsZh": "原作者教學，非獨立績效驗證。站內銷售教材；頁尾將交易圖例列為教育選例，未取得全文翻譯授權。本摘要不驗證方法對微台或 BTC 的效果。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingsetupsreview.com/price-action-trading-strategies/"
-      ],
-      "accessMethod": "實際讀取英文原作者公開文章正文",
-      "scope": "正文三部分、結語、首次發布與更新日期，以及教育用途聲明；未逐項讀取外連、原圖或付費教材。"
-    },
-    "shortExcerpt": {
-      "en": "price patterns form only a part",
-      "zh": "價格型態只構成其中一部分。",
-      "scope": "原文談完整交易策略的組成；沒有否定型態的用途。"
-    },
-    "termNotes": [
-      {
-        "en": "market bias",
-        "zh": "行情方向判斷",
-        "note": "此處指市場偏向上行或下行的背景，不是研究統計中的偏誤。"
-      },
-      {
-        "en": "100% projection",
-        "zh": "百分之百等幅投射",
-        "note": "本文指把先前推進波幅等量延伸的目標距離；百分比不是勝率。"
-      }
-    ],
-    "editorNotesZh": [
-      "機率語氣校註：文中較近支撐阻力是較可能觸及的目標，屬作者的相對、定性判斷；沒有數值估計或實測分母，不能補成固定勝率。"
-    ],
-    "authorConfirmed": "Galen Woods"
-  },
-  {
-    "id": "dfafe0282e69d429a562",
-    "url": "https://www.youtube.com/watch?v=guYhIhMkTv8",
-    "sourceTitle": "Brad Wolff - Brooks Trading Room Open House November 1, 2024",
-    "titleZh": "Brad Wolff：Brooks 交易室開放日，2024 年 11 月 1 日（既有標題待影片頁重核）",
-    "titleCoverage": "reviewed-title",
-    "status": "unavailable",
-    "summaryZh": "本輪無法取得內容，尚未完成影片摘要。既有標題只保留為查找線索，不由標題推定片中觀點。",
-    "readScope": "本輪直接開啟影片頁失敗；以精確影片 ID 搜尋無結果。未取得影片說明、字幕或內容。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-guYhIhMkTv8"
-      },
-      {
-        "kind": "review",
-        "id": "yt-guYhIhMkTv8"
-      }
-    ],
-    "resourceIds": [
-      "yt-guYhIhMkTv8"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-guYhIhMkTv8",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "yt-guYhIhMkTv8",
-        "url": "https://www.youtube.com/watch?v=guYhIhMkTv8",
-        "sourceTitle": "Brad Wolff - Brooks Trading Room Open House November 1, 2024",
-        "sourceTitleZh": "Brad Wolff：Brooks 交易室開放日，2024 年 11 月 1 日（既有標題待影片頁重核）",
-        "checked": "2026-10-29",
-        "status": "unavailable",
-        "readScope": "本輪直接開啟影片頁失敗；以精確影片 ID 搜尋無結果。未取得影片說明、字幕或內容。",
-        "summaryZh": "本輪無法取得內容，尚未完成影片摘要。既有標題只保留為查找線索，不由標題推定片中觀點。",
-        "keyPointsZh": [],
-        "limitsZh": "不能稱已看完整場次；官方交易室頁的公開樣片名單不能替代這支影片的內容。",
-        "evidence": {
-          "urls": [
-            "https://www.youtube.com/watch?v=guYhIhMkTv8"
-          ],
-          "accessMethod": "web.open 失敗；精確 ID 搜尋無結果。",
-          "scope": "沒有新取得的影片內容；英文標題沿用既有索引，非本輪影片頁驗證。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "不能稱已看完整場次；官方交易室頁的公開樣片名單不能替代這支影片的內容。",
-    "evidence": {
-      "urls": [
-        "https://www.youtube.com/watch?v=guYhIhMkTv8"
-      ],
-      "accessMethod": "web.open 失敗；精確 ID 搜尋無結果。",
-      "scope": "沒有新取得的影片內容；英文標題沿用既有索引，非本輪影片頁驗證。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
   }
 ]
