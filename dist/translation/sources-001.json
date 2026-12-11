@@ -1,5 +1,311 @@
 [
   {
+    "id": "c5f7326765be153c6069",
+    "url": "https://www.adamhgrimes.com/volatility-has-a-memory/",
+    "sourceTitle": "Volatility Has a Memory",
+    "titleZh": "波動具有記憶：公開索引選段",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Grimes 在可見選段主張，研究市場變化前應先定義量測，並以目前波動作為預估下一期波動的起點，同時保留外部衝擊造成斷裂的例外。他試圖連接量化觀察與裁量解讀；此處尚未取得後續研究細節。",
+    "readScope": "原頁再次無法直接取得；只讀搜尋索引可見的開頭與 Why We Care—A Roadmap 文字，未讀正文全部量化結果、圖表或其餘段落。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "review",
+        "id": "source-grimes-volatility-memory"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-grimes-volatility-memory",
+        "url": "https://www.adamhgrimes.com/volatility-has-a-memory/",
+        "sourceTitle": "Volatility Has a Memory",
+        "sourceTitleZh": "波動具有記憶：公開索引選段",
+        "checked": "2026-10-29",
+        "published": "2026-09-24",
+        "status": "excerpt-summary",
+        "readScope": "原頁再次無法直接取得；只讀搜尋索引可見的開頭與 Why We Care—A Roadmap 文字，未讀正文全部量化結果、圖表或其餘段落。",
+        "summaryZh": "Grimes 在可見選段主張，研究市場變化前應先定義量測，並以目前波動作為預估下一期波動的起點，同時保留外部衝擊造成斷裂的例外。他試圖連接量化觀察與裁量解讀；此處尚未取得後續研究細節。",
+        "keyPointsZh": [
+          "波動幅度的延續不等於價格方向的延續。"
+        ],
+        "limitsZh": "僅公開索引選段，不宣稱已讀整篇八分鐘文章，也不把作者的預測主張當作本站驗證。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/volatility-has-a-memory/"
+          ],
+          "accessMethod": "讀取原作者頁的公開搜尋索引選段；直接原頁取用失敗",
+          "scope": "開頭與 Roadmap 指定文字；其他內容待取得。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-09-24",
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "波動幅度的延續不等於價格方向的延續。"
+    ],
+    "limitsZh": "僅公開索引選段，不宣稱已讀整篇八分鐘文章，也不把作者的預測主張當作本站驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/volatility-has-a-memory/"
+      ],
+      "accessMethod": "讀取原作者頁的公開搜尋索引選段；直接原頁取用失敗",
+      "scope": "開頭與 Roadmap 指定文字；其他內容待取得。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "ce6836c73b86f121c656",
+    "url": "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
+    "sourceTitle": "Relative Strength Index (RSI)",
+    "titleZh": "RSI 的相對強弱：先辨認它比較了什麼",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件把 RSI 定義為價格動能震盪指標，計算使用同一序列的平均上漲與平均下跌。公式中的 RS 不等於兩個標的的價格比率。",
+    "readScope": "實讀 Definition 與 Calculation 指定段落；未驗證完整案例、執行程式或觀看影片。",
+    "checked": "2026-11-05",
+    "inventoried": "2026-11-05",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-cycle",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b27-rsi-definition"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b27-rsi-definition",
+        "url": "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
+        "sourceTitle": "Relative Strength Index (RSI)",
+        "sourceTitleZh": "RSI 的相對強弱：先辨認它比較了什麼",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "dateNoteZh": "官方動態說明，發布及修訂確日未核對。",
+        "checked": "2026-11-05",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Definition 與 Calculation 指定段落；未驗證完整案例、執行程式或觀看影片。",
+        "summaryZh": "文件把 RSI 定義為價格動能震盪指標，計算使用同一序列的平均上漲與平均下跌。公式中的 RS 不等於兩個標的的價格比率。",
+        "keyPointsZh": [
+          "RSI 與標的／基準的價格比率，名稱相近但計算對象不同。"
+        ],
+        "shortExcerpt": {
+          "en": "momentum based oscillator",
+          "zh": "以動能為基礎的震盪指標。",
+          "scope": "定義中的短語；不提供超買、超賣或交易勝率結論。"
+        },
+        "limitsZh": "只有指定段落摘要；跨指標差異由公式核對，不宣稱完成全部文件或實測績效。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/"
+          ],
+          "accessMethod": "實讀官方公開定義及計算段落",
+          "scope": "Definition 與 Calculation"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "官方動態說明，發布及修訂確日未核對。",
+    "keyPointsZh": [
+      "RSI 與標的／基準的價格比率，名稱相近但計算對象不同。"
+    ],
+    "limitsZh": "只有指定段落摘要；跨指標差異由公式核對，不宣稱完成全部文件或實測績效。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/"
+      ],
+      "accessMethod": "實讀官方公開定義及計算段落",
+      "scope": "Definition 與 Calculation"
+    },
+    "shortExcerpt": {
+      "en": "momentum based oscillator",
+      "zh": "以動能為基礎的震盪指標。",
+      "scope": "定義中的短語；不提供超買、超賣或交易勝率結論。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "ce6e97964653ca3bc649",
+    "url": "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/",
+    "sourceTitle": "How I Trade (Part 1 of 2)",
+    "titleZh": "我如何交易（上）：主觀判斷、規則與比較基準",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者指出，主觀判讀可納入行情背景，也容易漏記後來失敗的形態。研究時先找齊符合條件的候選、固定進場口徑，再用同一資產的適當基準衡量結果。",
+    "readScope": "選讀主觀與系統化交易、研究形態及比較基準的段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-discretion-audit",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b71-grimes-how-i-trade"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b71-grimes-how-i-trade",
+        "url": "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/",
+        "sourceTitle": "How I Trade (Part 1 of 2)",
+        "sourceTitleZh": "我如何交易（上）：主觀判斷、規則與比較基準",
+        "authorConfirmed": "Adam H. Grimes",
+        "published": "2023-10-31",
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "選讀主觀與系統化交易、研究形態及比較基準的段落。",
+        "summaryZh": "作者指出，主觀判讀可納入行情背景，也容易漏記後來失敗的形態。研究時先找齊符合條件的候選、固定進場口徑，再用同一資產的適當基準衡量結果。",
+        "keyPointsZh": [
+          "規則化研究仍涉及人對樣本、風險與何時停用的決定。",
+          "例如研究股票偏多策略時，可一併比較相同資產的持有報酬與波動。"
+        ],
+        "limitsZh": "這是作者描述的研究方法。適當基準須依問題選擇，文中示例沒有建立微台或 BTC 策略績效。",
+        "dateNoteZh": "文首標示 2023-10-31，未確認修訂確日。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "Discretionary vs Systematic 及 Importance of doing your own work。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-10-31",
+    "dateNoteZh": "文首標示 2023-10-31，未確認修訂確日。",
+    "keyPointsZh": [
+      "規則化研究仍涉及人對樣本、風險與何時停用的決定。",
+      "例如研究股票偏多策略時，可一併比較相同資產的持有報酬與波動。"
+    ],
+    "limitsZh": "這是作者描述的研究方法。適當基準須依問題選擇，文中示例沒有建立微台或 BTC 策略績效。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "Discretionary vs Systematic 及 Importance of doing your own work。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Adam H. Grimes"
+  },
+  {
+    "id": "cf6a5ca4b64a54c1df49",
+    "url": "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Heikin-Ashi",
+    "titleZh": "平均 K 的開高低收，與最末棒覆寫設定分開",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "文件定義平均 K 的遞迴與平均公式；預設可把圖表最末棒收盤改為當前價。這項覆寫只限最末棒，不會把整份歷史還原成原始價格。",
+    "readScope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。",
+    "checked": "2026-11-10",
+    "inventoried": "2026-11-10",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-signal-gap",
+        "index": 2
+      },
+      {
+        "kind": "community",
+        "id": "sierra-ha-formulas-last-bar"
+      },
+      {
+        "kind": "review",
+        "id": "source-b32-sierra-ha-formulas-last-bar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b32-sierra-ha-formulas-last-bar",
+        "url": "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php",
+        "sourceTitle": "Heikin-Ashi",
+        "sourceTitleZh": "平均 K 的開高低收，與最末棒覆寫設定分開",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "頁尾最後修改日為 2025-01-24；不是首次發布日，查核日另列。",
+        "checked": "2026-11-10",
+        "status": "body-summary",
+        "readScope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。",
+        "summaryZh": "文件定義平均 K 的遞迴與平均公式；預設可把圖表最末棒收盤改為當前價。這項覆寫只限最末棒，不會把整份歷史還原成原始價格。",
+        "keyPointsZh": [
+          "核對是否為首棒、前一棒的合成值，以及 Set Close to Current Price for Last Bar 是否開啟。"
+        ],
+        "shortExcerpt": {
+          "en": "These are average price bars.",
+          "zh": "這些是平均價格棒。",
+          "scope": "指 Heikin-Ashi 棒；不是逐筆委託、主動買賣量或機構行為證據。"
+        },
+        "limitsZh": "本算例用非首根、非最末歷史棒；不得將未完成棒、最末棒覆寫與歷史公式混算。未測試各版本軟體。 未取得可比教學評分；公式可核對不代表策略經過獲利驗證。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php"
+          ],
+          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+          "scope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Sierra Chart"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "文件定義平均 K 的遞迴與平均公式；預設可把圖表最末棒收盤改為當前價。這項覆寫只限最末棒，不會把整份歷史還原成原始價格。",
+      "readScope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。",
+      "checked": "2026-11-10",
+      "translationScope": "精簡繁中摘要及必要短句；算例由本站另設，非全文翻譯。",
+      "cardId": "sierra-ha-formulas-last-bar"
+    },
+    "published": null,
+    "dateNoteZh": "頁尾最後修改日為 2025-01-24；不是首次發布日，查核日另列。",
+    "keyPointsZh": [
+      "核對是否為首棒、前一棒的合成值，以及 Set Close to Current Price for Last Bar 是否開啟。"
+    ],
+    "limitsZh": "本算例用非首根、非最末歷史棒；不得將未完成棒、最末棒覆寫與歷史公式混算。未測試各版本軟體。 未取得可比教學評分；公式可核對不代表策略經過獲利驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php"
+      ],
+      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+      "scope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。"
+    },
+    "shortExcerpt": {
+      "en": "These are average price bars.",
+      "zh": "這些是平均價格棒。",
+      "scope": "指 Heikin-Ashi 棒；不是逐筆委託、主動買賣量或機構行為證據。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "cfc82eb2428dac533b12",
     "url": "https://www.sierrachart.com/index.php?ID=292&page=doc%2FStudiesReference.php",
     "sourceTitle": "Cumulative Delta Bars - Volume",
@@ -1254,6 +1560,78 @@
       "本站校註：一分鐘棒仍無法確定該分鐘內停利與停損誰先發生。雙觸價時，研究引擎仍需事前定義處理規則，或取得更細資料；這不是原文件宣稱的自動解決方案。"
     ],
     "authorConfirmed": "TradingView（官方支援文件；正文未列個人署名）"
+  },
+  {
+    "id": "e303af06a8c92714c5ce",
+    "url": "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/",
+    "sourceTitle": "Trailing stops: 9 ideas you can use today",
+    "titleZh": "追蹤停損的九種思路",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者建議先把出場寫進交易計畫，再選用適合持有時間與市場背景的追蹤方法。文中用既有轉折、近期高低與指標舉例，也討論價格長時間停在進場附近時縮緊停損。",
+    "readScope": "實讀公開正文、九項做法及文首日期。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-target-trailing",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b71-grimes-trailing"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b71-grimes-trailing",
+        "url": "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/",
+        "sourceTitle": "Trailing stops: 9 ideas you can use today",
+        "sourceTitleZh": "追蹤停損的九種思路",
+        "authorConfirmed": "Adam H. Grimes",
+        "published": "2018-09-25",
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開正文、九項做法及文首日期。",
+        "summaryZh": "作者建議先把出場寫進交易計畫，再選用適合持有時間與市場背景的追蹤方法。文中用既有轉折、近期高低與指標舉例，也討論價格長時間停在進場附近時縮緊停損。",
+        "keyPointsZh": [
+          "若遇有利方向的大幅單棒，作者舉的是下一棒再調整的例子。",
+          "以近期幾日最低價追蹤的短期做法，作者明列強趨勢條件。"
+        ],
+        "limitsZh": "這是選擇及設計停損規則的思路。站內自編的十分鐘參數與數字獨立於本文。",
+        "dateNoteZh": "文首標示 2018-09-25，未核對後續修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "前言與九項做法。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2018-09-25",
+    "dateNoteZh": "文首標示 2018-09-25，未核對後續修訂日期。",
+    "keyPointsZh": [
+      "若遇有利方向的大幅單棒，作者舉的是下一棒再調整的例子。",
+      "以近期幾日最低價追蹤的短期做法，作者明列強趨勢條件。"
+    ],
+    "limitsZh": "這是選擇及設計停損規則的思路。站內自編的十分鐘參數與數字獨立於本文。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "前言與九項做法。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Adam H. Grimes"
   },
   {
     "id": "e4efa020bcd54ddc697e",
@@ -4717,159 +5095,5 @@
     "authors": [
       "Brad Wolff"
     ]
-  },
-  {
-    "id": "006b6130a75bf094c1fa",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-5200-likely/",
-    "sourceTitle": "Emini Test of 5,200 Likely",
-    "titleZh": "Brad 日內案例｜2025-04-17｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-234834"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-234834"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-234834",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "00825f89f746dea2eadd",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-bears-need-more-selling-pressure/",
-    "sourceTitle": "E-mini Bears Need More Selling Pressure",
-    "titleZh": "Brad 日內案例｜2026-01-13｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-259604"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-259604"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-259604",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0089eddf1559db1279b2",
-    "url": "https://www.youtube.com/watch?v=LdebksrlWmk",
-    "sourceTitle": "Trade With Me: Live Trading Program",
-    "titleZh": "Trade With Me｜實作交易計畫介紹",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-LdebksrlWmk"
-      }
-    ],
-    "resourceIds": [
-      "yt-LdebksrlWmk"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-LdebksrlWmk",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "0092addc24716665cda9",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-exhausted-bulls-pullback-likely-to-7000/",
-    "sourceTitle": "E-mini Exhausted Bulls Pullback Likely to 7,000",
-    "titleZh": "Brad 日內案例｜2026-04-21｜回檔與第二段",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-267925"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-267925"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-267925",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "00b644cb8c27832dc394",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-19a-support-resistance/",
-    "sourceTitle": "支撐壓力",
-    "titleZh": "支撐壓力",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "支撐壓力"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
   }
 ]
