@@ -1,5 +1,273 @@
 [
   {
+    "id": "e2423aa28aeb8cf07ffe",
+    "url": "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/",
+    "sourceTitle": "What is bar magnifier backtesting mode",
+    "titleZh": "棒內放大回測：較小週期資料如何改變進出場順序",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "棒內放大功能讓模擬器使用較小週期資料。官方例子中，進出場價不變，較小週期資料卻顯示同一根主圖 K 棒內先進場、再觸發停損。對照表目前列十分鐘圖使用一分鐘資料；較小週期最多請求二十萬根，較早交易可能未受此功能影響。",
+    "readScope": "已讀官方文字正文、週期對照表、開關功能的案例與二十萬根資料限制；未執行示例程式、未核驗原圖或付費功能。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-intrabar-path",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-tv-bar-magnifier"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-tv-bar-magnifier",
+        "url": "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/",
+        "sourceTitle": "What is bar magnifier backtesting mode",
+        "sourceTitleZh": "棒內放大回測：較小週期資料如何改變進出場順序",
+        "authorConfirmed": "TradingView（官方支援文件；正文未列個人署名）",
+        "published": null,
+        "checked": "2026-10-30",
+        "status": "body-summary",
+        "readScope": "已讀官方文字正文、週期對照表、開關功能的案例與二十萬根資料限制；未執行示例程式、未核驗原圖或付費功能。",
+        "summaryZh": "棒內放大功能讓模擬器使用較小週期資料。官方例子中，進出場價不變，較小週期資料卻顯示同一根主圖 K 棒內先進場、再觸發停損。對照表目前列十分鐘圖使用一分鐘資料；較小週期最多請求二十萬根，較早交易可能未受此功能影響。",
+        "keyPointsZh": [
+          "相同主圖開高低收，仍可能因棒內先後順序而改變持有時間及出場。",
+          "二十萬根是較小週期資料的請求上限，不是每一張圖都保證涵蓋相同天數。",
+          "官方估算覆蓋區間的方式只是近似；每根主圖對應的小棒數可能不同。"
+        ],
+        "shortExcerpt": {
+          "en": "more similar to what would happen during forward testing",
+          "zh": "更接近同期間向前測試可能發生的情形。",
+          "scope": "原文使用比較語氣；沒有保證與真實成交完全一致。"
+        },
+        "termNotes": [
+          {
+            "en": "intrabar timeframe",
+            "zh": "棒內資料週期",
+            "note": "相對主圖更細的週期；不是逐筆成交資料的同義詞。"
+          }
+        ],
+        "editorNotesZh": [
+          "本站校註：一分鐘棒仍無法確定該分鐘內停利與停損誰先發生。雙觸價時，研究引擎仍需事前定義處理規則，或取得更細資料；這不是原文件宣稱的自動解決方案。"
+        ],
+        "limitsZh": "發布日未確認；為功能提供者的第一手規格說明，沒有獨立效能評分。資料週期、覆蓋與功能可用性會變動，實際研究需保存當時設定；未取得全文翻譯授權，未重刊程式碼及圖片。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/"
+          ],
+          "accessMethod": "實際讀取英文官方支援文件正文",
+          "scope": "功能文字、週期對照、同棒進出例、覆蓋上限及近似公式；未執行策略或購買服務。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "相同主圖開高低收，仍可能因棒內先後順序而改變持有時間及出場。",
+      "二十萬根是較小週期資料的請求上限，不是每一張圖都保證涵蓋相同天數。",
+      "官方估算覆蓋區間的方式只是近似；每根主圖對應的小棒數可能不同。"
+    ],
+    "limitsZh": "發布日未確認；為功能提供者的第一手規格說明，沒有獨立效能評分。資料週期、覆蓋與功能可用性會變動，實際研究需保存當時設定；未取得全文翻譯授權，未重刊程式碼及圖片。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/"
+      ],
+      "accessMethod": "實際讀取英文官方支援文件正文",
+      "scope": "功能文字、週期對照、同棒進出例、覆蓋上限及近似公式；未執行策略或購買服務。"
+    },
+    "shortExcerpt": {
+      "en": "more similar to what would happen during forward testing",
+      "zh": "更接近同期間向前測試可能發生的情形。",
+      "scope": "原文使用比較語氣；沒有保證與真實成交完全一致。"
+    },
+    "termNotes": [
+      {
+        "en": "intrabar timeframe",
+        "zh": "棒內資料週期",
+        "note": "相對主圖更細的週期；不是逐筆成交資料的同義詞。"
+      }
+    ],
+    "editorNotesZh": [
+      "本站校註：一分鐘棒仍無法確定該分鐘內停利與停損誰先發生。雙觸價時，研究引擎仍需事前定義處理規則，或取得更細資料；這不是原文件宣稱的自動解決方案。"
+    ],
+    "authorConfirmed": "TradingView（官方支援文件；正文未列個人署名）"
+  },
+  {
+    "id": "e4efa020bcd54ddc697e",
+    "url": "https://www.adamhgrimes.com/fundamental-trading-patterns/",
+    "sourceTitle": "Fundamental Trading Patterns",
+    "titleZh": "五類型態，先看結構：回檔、失敗測試與突破",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Grimes 區分簡單與複雜回檔、越過舊轉折後快速返回的失敗測試、趨勢改變後的第一次回檔，以及突破。分類以結構為主；複雜回檔可能先使順勢交易停損，突破則要求迅速且有紀律的決策。",
+    "readScope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。",
+    "checked": "2026-11-01",
+    "inventoried": "2026-11-01",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "grimes-pattern-families"
+      },
+      {
+        "kind": "review",
+        "id": "source-b21-grimes-pattern-families"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b21-grimes-pattern-families",
+        "url": "https://www.adamhgrimes.com/fundamental-trading-patterns/",
+        "sourceTitle": "Fundamental Trading Patterns",
+        "sourceTitleZh": "五類型態，先看結構：回檔、失敗測試與突破",
+        "authorConfirmed": "Adam H. Grimes",
+        "published": null,
+        "dateNoteZh": "本次公開正文未列可核對確日；不以搜尋年齡或改版時間補填，屬新收錄的既有教材。",
+        "checked": "2026-11-01",
+        "status": "body-summary",
+        "readScope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。",
+        "summaryZh": "Grimes 區分簡單與複雜回檔、越過舊轉折後快速返回的失敗測試、趨勢改變後的第一次回檔，以及突破。分類以結構為主；複雜回檔可能先使順勢交易停損，突破則要求迅速且有紀律的決策。",
+        "keyPointsZh": [
+          "先把型態拆成事前可見的結構，再保存未成功及未決例子。"
+        ],
+        "shortExcerpt": {
+          "en": "first pullback following a trend change",
+          "zh": "趨勢改變後的第一次回檔。",
+          "scope": "原文對 Anti 的結構描述；作者說可能是新趨勢的首次回檔，沒有保證新趨勢已成立。"
+        },
+        "limitsZh": "作者網站連向其教育產品；本篇沒有微台／BTC 的樣本外績效或可直接照用的量化參數。並列 spring 等名稱不代表各流派定義完全相同。 未取得可比較互動數或獨立評分，不自造熱門順位。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/fundamental-trading-patterns/"
+          ],
+          "accessMethod": "實際讀取原作者／官方公開文字，依各筆範圍標示",
+          "scope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Adam H. Grimes"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "Grimes 區分簡單與複雜回檔、越過舊轉折後快速返回的失敗測試、趨勢改變後的第一次回檔，以及突破。分類以結構為主；複雜回檔可能先使順勢交易停損，突破則要求迅速且有紀律的決策。",
+      "readScope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。",
+      "checked": "2026-11-01",
+      "translationScope": "繁中短摘要與必要短句，非全文翻譯。",
+      "cardId": "grimes-pattern-families"
+    },
+    "published": null,
+    "dateNoteZh": "本次公開正文未列可核對確日；不以搜尋年齡或改版時間補填，屬新收錄的既有教材。",
+    "keyPointsZh": [
+      "先把型態拆成事前可見的結構，再保存未成功及未決例子。"
+    ],
+    "limitsZh": "作者網站連向其教育產品；本篇沒有微台／BTC 的樣本外績效或可直接照用的量化參數。並列 spring 等名稱不代表各流派定義完全相同。 未取得可比較互動數或獨立評分，不自造熱門順位。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/fundamental-trading-patterns/"
+      ],
+      "accessMethod": "實際讀取原作者／官方公開文字，依各筆範圍標示",
+      "scope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。"
+    },
+    "shortExcerpt": {
+      "en": "first pullback following a trend change",
+      "zh": "趨勢改變後的第一次回檔。",
+      "scope": "原文對 Anti 的結構描述；作者說可能是新趨勢的首次回檔，沒有保證新趨勢已成立。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Adam H. Grimes"
+  },
+  {
+    "id": "e660ff49b31aff005195",
+    "url": "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/",
+    "sourceTitle": "Trading Pullbacks Using Trend Lines and Price Channels",
+    "titleZh": "Galen Woods 用趨勢線與通道觀察回檔",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Galen Woods 先用趨勢線界定大方向，再觀察反向回檔通道。他的例子會等趨勢線和回檔通道的邊界共同受到測試，再評估價格反應。兩條線的用途不同，必須先交代畫線資料與時間。",
+    "readScope": "實讀畫線、通道、回檔策略的多空條件及案例文字。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-pullback-language",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b64-woods-trend-lines-pullbacks"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b64-woods-trend-lines-pullbacks",
+        "url": "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/",
+        "sourceTitle": "Trading Pullbacks Using Trend Lines and Price Channels",
+        "sourceTitleZh": "Galen Woods 用趨勢線與通道觀察回檔",
+        "authorConfirmed": "Galen Woods",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀畫線、通道、回檔策略的多空條件及案例文字。",
+        "summaryZh": "Galen Woods 先用趨勢線界定大方向，再觀察反向回檔通道。他的例子會等趨勢線和回檔通道的邊界共同受到測試，再評估價格反應。兩條線的用途不同，必須先交代畫線資料與時間。",
+        "keyPointsZh": [
+          "分別記錄主方向與反向回檔的範圍。先有背景，再討論是否恢復原方向。"
+        ],
+        "shortExcerpt": {
+          "en": "one for marking the pullback against the trend",
+          "zh": "一條用來標示逆著趨勢的回檔。",
+          "scope": "原作者對兩條趨勢線分工的說明。"
+        },
+        "limitsZh": "作者的圖例與自述方法。所讀範圍未提供完整樣本、費用或獨立績效驗證。本站固定門檻的作業另自編。",
+        "dateNoteZh": "公開正文未核實發布及修訂確日。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/"
+          ],
+          "accessMethod": "公開文章文字",
+          "scope": "畫線工具、回檔條件及案例段落。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開正文未核實發布及修訂確日。",
+    "keyPointsZh": [
+      "分別記錄主方向與反向回檔的範圍。先有背景，再討論是否恢復原方向。"
+    ],
+    "limitsZh": "作者的圖例與自述方法。所讀範圍未提供完整樣本、費用或獨立績效驗證。本站固定門檻的作業另自編。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/"
+      ],
+      "accessMethod": "公開文章文字",
+      "scope": "畫線工具、回檔條件及案例段落。"
+    },
+    "shortExcerpt": {
+      "en": "one for marking the pullback against the trend",
+      "zh": "一條用來標示逆著趨勢的回檔。",
+      "scope": "原作者對兩條趨勢線分工的說明。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Galen Woods"
+  },
+  {
     "id": "e66ee3c088e6f75e6790",
     "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
     "sourceTitle": "Secrets of Point and Figure Distribution",
@@ -3851,105 +4119,6 @@
     "courseRefs": [],
     "authors": [
       "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0305281feedc0d78daae",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-consecutive-bull-trend-bars/",
-    "sourceTitle": "Emini bulls want consecutive bull trend bars on daily chart",
-    "titleZh": "Brad 日內案例｜2022-04-20｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-149106"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-149106"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-149106",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "032172212d899b71f520",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-breakout-below-daily-moving-average/",
-    "sourceTitle": "E-mini Breakout Below Daily Moving Average",
-    "titleZh": "Brad 日內案例｜2025-11-06｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-253933"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-253933"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-253933",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0328bd8aa41e5941ff72",
-    "url": "https://www.youtube.com/watch?v=brL7mo9u4a0",
-    "sourceTitle": "Recap for 2010-10-21 part 1",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-brL7mo9u4a0"
-      }
-    ],
-    "resourceIds": [
-      "yt-brL7mo9u4a0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-brL7mo9u4a0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
     ]
   }
 ]

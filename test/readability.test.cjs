@@ -53,6 +53,26 @@ test('第一階段例題覆蓋與使用者已讀不同，不寫入筆記或偷�
 test('每個例題的圖與延伸入口都可追溯至現有文章或來源卡',()=>{
  const ids=new Set(articles.map(a=>a.id)),cards=new Set(JSON.parse(read('reading/community.json')).items.map(c=>c.id));for(const [id,g]of Object.entries(guides)){assert.ok(ids.has(id));for(const r of g.related||[])assert.ok(ids.has(r.id));for(const s of g.sourceCards||[])assert.ok(cards.has(s.id));if(g.figure)assert.ok(fs.existsSync(path.join(dist,g.figure.src)));}
 });
+test('教材來源連結對應已有閱讀紀錄的去重來源', () => {
+ const context = {};
+ vm.runInNewContext(read('chinese-data.js'), context);
+ const index = JSON.parse(read('translation/index.json'));
+ const byId = new Map(index.sources.map(source => [source.id, source]));
+ for (const [article, links] of Object.entries(context.AtlasArticleSourceLinks)) {
+  const original = JSON.parse(read('reading/articles/' + article + '.json')).sources;
+  for (const [slot, id] of Object.entries(links)) {
+   const source = byId.get(id);
+   assert.ok(source && !['pending', 'unavailable'].includes(source.status));
+   const detail = JSON.parse(read('translation/' + source.chunk)).find(item => item.id === id);
+   assert.ok(detail.locations.some(location => location.kind === 'article-source' && location.id === article && location.index === Number(slot)));
+   assert.ok(original[slot].url);
+  }
+ }
+ const links = context.AtlasArticleSourceLinks;
+ assert.equal(links['pa3-session-contract'][0], links['school-market-fit'][1]);
+ assert.equal(byId.get(links['pa3-winrate-uncertainty'][0]).status, 'body-summary');
+ assert.equal(byId.get(links['pa3-research-register'][0]).status, 'excerpt-summary');
+});
 test('收線和資料可用時點分開，候選帳本收合不藏掉延遲限制',()=>{
  const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');assert.ok(g.check.question.includes('09:30:01'));assert.ok(g.check.answer.includes('09:30:03'));assert.equal(g.advancedFrom,6);const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,1);assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));assert.ok(read(g.figure.src).includes('09:35 補傳'));
 });

@@ -1,0 +1,87 @@
+[
+  {
+    "resourceId": "source-b66-nist-wilson",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "sourceTitle": "7.2.4.1. Confidence intervals",
+    "sourceTitleZh": "NIST 比例信賴區間：Wilson 與二項分布精確區間",
+    "authorConfirmed": "NIST／SEMATECH",
+    "published": null,
+    "status": "body-summary",
+    "readScope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。",
+    "summaryZh": "本頁用二項比例說明 Wilson 信賴區間，再比較用二項分布求端點的精確方法。原頁標題沿用早期用語，文末明確區分 Wilson 與 Agresti–Coull 的 adjusted Wald 方法。",
+    "keyPointsZh": [
+      "先核對樣本數與事件數。原例為製程缺陷比例，本站以合成交易清單練習抄算區間。"
+    ],
+    "limitsZh": "二項抽樣的計算說明。存在相依性、期間改變或事後挑樣本時，涵蓋率需另行評估。區間描述比例估計的精度，不能直接換成下一筆勝率。",
+    "shortExcerpt": {
+      "en": "not symmetric about the observed proportion",
+      "zh": "不以觀察到的樣本比例為對稱中心。",
+      "scope": "原例在說明二項分布精確區間。"
+    },
+    "dateNoteZh": "頁面未列章節初版或更正日期。",
+    "checked": "2026-12-11",
+    "evidence": {
+      "urls": [
+        "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+      ],
+      "accessMethod": "原始網站公開正文",
+      "scope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b66-bailey-pbo",
+    "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+    "sourceTitle": "The Probability of Backtest Overfitting",
+    "sourceTitleZh": "回測過度配適機率：樣本內最佳者的樣本外排名",
+    "authorConfirmed": "David H. Bailey、Jonathan M. Borwein、Marcos López de Prado、Qiji Jim Zhu",
+    "published": "2017（期刊卷期）",
+    "status": "excerpt-summary",
+    "readScope": "實讀摘要、定義 2.1 與 2.2、§2.2 開頭及 §3.1 的估計說明。",
+    "summaryZh": "作者以樣本內最佳版本在對應樣本外的排名衡量選擇過度配適。其事件是樣本內最佳者的樣本外表現落在候選中位數下方，並提出組合對稱交叉驗證（CSCV）形成多組比較。",
+    "keyPointsZh": [
+      "分開記錄「曾試多少版本」與「採用何種方法估計排名事件」。單次保留期報酬與論文定義各回答不同問題。"
+    ],
+    "limitsZh": "這是方法選段摘要。沒有執行論文模型、重現圖例或替本站策略估計 PBO。",
+    "shortExcerpt": {
+      "en": "ranks below the median OOS",
+      "zh": "在樣本外的排名低於中位數。",
+      "scope": "前提為從同一組候選中選出樣本內最佳版本。"
+    },
+    "dateNoteZh": "期刊出版年份由大學典藏頁核對。作者自存 PDF 的檔案修訂日未核實。",
+    "checked": "2026-12-11",
+    "evidence": {
+      "urls": [
+        "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf"
+      ],
+      "accessMethod": "原始網站公開正文",
+      "scope": "實讀摘要、定義 2.1 與 2.2、§2.2 開頭及 §3.1 的估計說明。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b66-taifex-tmf-spec",
+    "url": "https://www.taifex.com.tw/enl/eng2/tMF?menuid1=12",
+    "sourceTitle": "Micro TAIEX Futures — Contract Specifications",
+    "sourceTitleZh": "臺灣期交所微型臺指期貨英文契約規格",
+    "authorConfirmed": "臺灣期貨交易所",
+    "published": null,
+    "status": "body-summary",
+    "readScope": "實讀英文契約表的商品代碼、交易時段、契約規模、交割月份、最小升降單位、最後交易日與結算欄。",
+    "summaryZh": "微型臺指期貨代碼為 TMF。契約規模為期貨價格乘以新臺幣 10 元，最小升降單位 1 點。一般日盤為台北時間 08:45–13:45，到期月份最後交易日的該契約日盤提早至 13:30，且沒有該最後交易日的夜盤。",
+    "keyPointsZh": [
+      "作時段或換月練習時，先核對實際契約月份與交易日。夜盤跨日的歸屬仍依所用資料供應商與研究切分規則記錄。"
+    ],
+    "limitsZh": "期交所英文產品規格。未把頁面查核當成某日行情、實際成交或個別券商可下單時段的驗證。",
+    "dateNoteZh": "公開產品表未列版本日期。以 2026-12-11 的查核紀錄為準。",
+    "checked": "2026-12-11",
+    "evidence": {
+      "urls": [
+        "https://www.taifex.com.tw/enl/eng2/tMF?menuid1=12"
+      ],
+      "accessMethod": "原始網站公開正文",
+      "scope": "實讀英文契約表的商品代碼、交易時段、契約規模、交割月份、最小升降單位、最後交易日與結算欄。"
+    },
+    "courseRefs": []
+  }
+]
