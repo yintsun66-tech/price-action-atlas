@@ -1,12 +1,10 @@
 # Price Action Atlas · 閱讀庫
 
-**目前版本：v1.7.0 · 2026-11-10**
-
-本版新增平均 K 與合成價格的繁中選讀及原創圖；訊號計算、圖上數值與模擬成交來源分開。保留最末棒設定、原文用語與本站算術校註的界線；範圍與驗證見 [本批紀錄](docs/content-batch32.md)。
+**目前版本與發布日期**見 [線上版本資料](https://yintsun66-tech.github.io/price-action-atlas/version.json)；尚在準備中的原始碼版本見 [VERSION](VERSION)。
 
 [公開學習網站](https://yintsun66-tech.github.io/price-action-atlas/) · [GitHub 原始檔](https://github.com/yintsun66-tech/price-action-atlas) · [版本與更新紀錄](https://github.com/yintsun66-tech/price-action-atlas/releases)
 
-完整網站、作者檔、來源紀錄、文件與既有 Git 歷史已搬至本儲存庫；GitHub Pages 由 dist 發布。保留 62 個閱讀單元、74 張原創圖、2110 筆資源索引、48 篇來源選讀及 16 筆影音。每次發布附 vX.Y.Z，細節見 [版本流程](docs/versioning.md) 與 [更新紀錄](CHANGELOG.md)。下方日期記錄保留歷史語境，舊文提及私人 Sites 為遷移前狀態。
+完整網站、作者檔、來源紀錄、文件與既有 Git 歷史均在本儲存庫。GitHub Pages 由 `dist` 發布。現行教材和圖解數量見 [閱讀庫](https://yintsun66-tech.github.io/price-action-atlas/#reading)，英文來源的實讀範圍見 [查核進度](https://yintsun66-tech.github.io/price-action-atlas/#translation)。每次發布附 vX.Y.Z，細節見 [版本流程](docs/versioning.md) 與 [更新紀錄](CHANGELOG.md)。下方為歷史紀錄，其中私人 Sites 是遷移前的發布方式。
 
 本專案使用 Node.js 22 以上、沒有外部套件依賴。執行 `npm run build` 重建現行內容與版本，`npm test` 驗證。Pages 的相對資產路徑適用 `/price-action-atlas/` 子路徑。個人筆記儲存在瀏覽器，請由舊站匯出再到新站匯入；備份不可上傳公開儲存庫。教材重用範圍見 [RIGHTS.md](RIGHTS.md)。
 

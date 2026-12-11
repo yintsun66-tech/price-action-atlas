@@ -2,6 +2,30 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch72-20261211",
+      "collected": "2026-12-11",
+      "updated": "2026-12-11",
+      "timezone": "Asia/Taipei",
+      "description": "校對條件比例、訂單流與官方訪談選段，補可檢查的反例及答案。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-bayes-evidence",
+        "flow-absorption",
+        "pa3-podcast-to-hypothesis"
+      ],
+      "sources": [
+        "https://www.3blue1brown.com/lessons/bayes-theorem/",
+        "https://web.stanford.edu/class/stats60/lectures/13-lecture-conditioning.html",
+        "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
+        "https://chatwithtraders.com/episode/332-steve-nison",
+        "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap",
+        "https://ilovefutures.tw/taiex-futures-bid-ask-time-sales-volume-by-price/"
+      ],
+      "notes": [
+        "採用及查核範圍見 docs/content-batch72.md。"
+      ]
+    },
+    {
       "id": "content-batch71-20261211",
       "collected": "2026-12-11",
       "updated": "2026-12-11",
