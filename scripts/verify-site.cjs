@@ -12,6 +12,10 @@ const figures=json('reading/figures.json');const checkPaths=(value)=>{if(typeof 
 for(const a of manifest.articles)assert.equal(a.figureCount,figures.figures.filter(f=>f.article===a.id).length,'圖解目錄數量不符：'+a.id);
 const index=json('translation/index.json'),rows=[...new Set(index.sources.map(s=>s.chunk))].flatMap(f=>json('translation/'+f));assert.equal(rows.length,index.totalSources);assert.equal(new Set(rows.map(s=>s.id)).size,rows.length);for(const s of index.sources)assert.ok(rows.some(r=>r.id===s.id));
 assert.equal(index.siteArticles,ids.size);for(const [status,n]of Object.entries(index.statusCounts))assert.equal(rows.filter(s=>s.status===status).length,n);
+const sourceDates = rows.flatMap(row => [row.checked, row.inventoried]).filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day ?? ''));
+assert.equal(index.updated, sourceDates.sort().at(-1), '英文來源索引日期須與逐筆紀錄一致');
+for (const file of ['translation/queue.json', 'translation/fulltext-progress.json']) assert.equal(json(file).updated, index.updated);
+assert.ok(html.includes('id="translation-updated" datetime="'+index.updated+'">'+index.updated+'</time>'));
 const context={window:{}};vm.runInNewContext(read('data/core.js'),context);const core=context.window.ATLAS_CORE_DATA;for(const f of core.archiveFiles)local(f,path.join(dist,'index.html'));
 const allResources=[...core.resources,...core.archiveFiles.flatMap(f=>{const data=json(f);return Array.isArray(data)?data:data.resources;})];assert.equal(allResources.length,index.resourceRecords);assert.equal(new Set(allResources.map(r=>r.id)).size,allResources.length);
 for(const f of ['atlas.js','reader.js'])assert.ok(read(f).includes(f==='atlas.js'?'price-action-atlas-v1':'price-action-atlas-reader-v1'));

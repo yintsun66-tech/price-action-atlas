@@ -36,7 +36,11 @@ html=html.replace(/(<script[^>]+(?:atlas|reader|media|community|reader-probabili
 html=html.replace(/((?:chinese-data|chinese|translation|reader-glossary)\.js|chinese\.css)\?v=[^"']+/g,'$1?v=20261102c25');
 if(!html.includes('translation.js'))html=html.replace('</body>','<script defer src="translation.js?v=20261102c25"></script>\n</body>');
 if(!html.includes('href="#translation"'))html=html.replace('<a href="#community">社群與新文</a>','<a href="#community">社群與新文</a><a href="#translation">翻譯進度</a>');
-const section=fs.readFileSync(path.join(__dirname,'translation-section.html'),'utf8').trimEnd();
+const sourceUpdated = JSON.parse(read('translation/index.json')).updated;
+assert.match(sourceUpdated, /^\d{4}-\d{2}-\d{2}$/);
+const section=fs.readFileSync(path.join(__dirname,'translation-section.html'),'utf8')
+  .replace('<!-- TRANSLATION_UPDATED -->', '<p>最近一筆來源收錄或查核日期 <time id="translation-updated" datetime="'+sourceUpdated+'">'+sourceUpdated+'</time>。個別來源的日期見摘要卡。</p>')
+  .trimEnd();
 if(html.includes('<!-- TRANSLATION_LEDGER_START -->'))html=html.replace(/<!-- TRANSLATION_LEDGER_START -->[\s\S]*?<!-- TRANSLATION_LEDGER_END -->\s*/,section+'\n');else html=html.replace('<!-- COMMUNITY_LIBRARY_START -->',section+'\n<!-- COMMUNITY_LIBRARY_START -->');
 // Existing source quotes become Chinese-first; English remains inside its own details.
 html=html.replace(/<details class="community-quote"><summary>英文短句、繁中翻譯與語境<\/summary><blockquote lang="en">([\s\S]*?)<\/blockquote><p lang="zh-Hant"><strong>([\s\S]*?)<\/strong><\/p><p>([\s\S]*?)<\/p><\/details>/g,'<div class="community-quote"><p lang="zh-Hant"><strong>$2</strong></p><p>$3</p><details class="zh-original"><summary>展開英文短句</summary><blockquote lang="en">$1</blockquote></details></div>');
