@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="306" viewBox="0 0 360 306" role="img" aria-labelledby="title desc">
+  <title id="title">同樣七成勝率，成本如何改變結果？</title>
+  <desc id="desc">毛期望 0.05R。來回成本 0.03R、0.05R 和 0.10R 時，淨期望為正 0.02R、0 和負 0.05R。本站自編教學數值。</desc>
+  <rect width="360" height="306" rx="16" fill="#f3f6f7"/>
+  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
+    <text x="18" y="34" font-size="20" font-weight="700">70% 勝率，成本扣多少？</text>
+    <text x="18" y="58" font-size="14" fill="#476269">毛期望每筆 0.05R · 合成例題</text>
+    <rect x="18" y="76" width="324" height="163" rx="10" fill="#fff" stroke="#ccd8da"/>
+    <g font-size="15">
+      <text x="33" y="105" font-weight="700">每筆來回成本</text>
+      <text x="325" y="105" text-anchor="end" font-weight="700">每筆淨期望</text>
+      <text x="33" y="146">0.03R</text><text x="325" y="146" text-anchor="end" fill="#155d50">＋0.02R</text>
+      <text x="33" y="181">0.05R</text><text x="325" y="181" text-anchor="end">0（打平）</text>
+      <text x="33" y="216">0.10R</text><text x="325" y="216" text-anchor="end" fill="#8b433b">−0.05R</text>
+    </g>
+    <path d="M 32 115 H 327 M 32 156 H 327 M 32 192 H 327" stroke="#dee7e8"/>
+    <rect x="18" y="254" width="324" height="34" rx="8" fill="#e0f0ea"/>
+    <text x="31" y="276" font-size="13">成本 0.10R 時，損益兩平勝率約 73.33%。</text>
+  </g>
+</svg>

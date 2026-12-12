@@ -1097,6 +1097,21 @@
       "mobileSrc": "images/study/same-chart-volume-available-at.svg",
       "mobileWidth": 360,
       "mobileHeight": 351
+    },
+    {
+      "id": "winrate-cost-sensitivity",
+      "article": "pa3-winrate-uncertainty",
+      "title": "同樣七成勝率，成本如何改變結果？",
+      "src": "images/study/winrate-cost-sensitivity.svg",
+      "mobileSrc": "images/study/winrate-cost-sensitivity.svg",
+      "width": 360,
+      "height": 306,
+      "mobileWidth": 360,
+      "mobileHeight": 306,
+      "afterSection": 5,
+      "synthetic": true,
+      "caption": "本站合成例。勝率 70%、平均贏 0.5R、平均輸 1R，毛期望為每筆 0.05R。此表成本為完整來回。",
+      "alt": "毛期望是每筆 0.05R。來回成本 0.03R、0.05R、0.10R 時，淨值分別是正 0.02R、0、負 0.05R。"
     }
   ]
 }
