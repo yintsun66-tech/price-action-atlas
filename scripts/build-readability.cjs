@@ -59,8 +59,26 @@ write('reading/editorial-progress.json',{updated:release.released,scope:'原創�
 const remainingReview = reviewed < total ? '其餘篇章逐批校讀。' : '';
 const coverage='<p id="readability-progress" class="readability-progress"><strong>'+reviewed+' / '+total+' 篇已補齊原創例題、反例與答案。</strong>十八篇主線已涵蓋 '+coreWorked+' / '+coreIds.length+' 篇。'+remainingReview+'這是教材編排進度，與你的已讀紀錄及外部來源翻譯完成度分開。</p>';
 if(html.includes('id="readability-progress"'))html=html.replace(/<p id="readability-progress"[\s\S]*?<\/p>/,coverage);else html=html.replace('<div class="reading-tools">',coverage+'\n<div class="reading-tools">');
-write('index.html',html);
 const log=json('reading/content-updates.json');
+const archiveSummary='<summary>教材更新紀錄與先前批次</summary>';
+const recentBatches=log.batches.filter(batch=>batch.updated&&batch.description)
+  .sort((a,b)=>b.updated.localeCompare(a.updated)).slice(0,6);
+const articleTitles=new Map(manifest.articles.map(article=>[article.id,article.title]));
+const escape=value=>String(value).replace(/[&<>"']/g,character=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
+const recentRows=recentBatches.map(batch=>{
+  const ids=[...new Set([...(batch.articles||[]),...(batch.referencedArticles||[])].filter(id=>articleTitles.has(id)))];
+  const links=ids.map(id=>'<a href="#read/'+escape(id)+'">'+escape(articleTitles.get(id))+'</a>').join(' · ');
+  return '<li><time datetime="'+escape(batch.updated)+'">'+escape(batch.updated)+'</time><div><strong>'+escape(batch.description)+'</strong>'+(links?'<p>'+links+'</p>':'')+'</div></li>';
+}).join('\n');
+const recentUpdates='<!-- ATLAS_RECENT_UPDATES_START --><ol class="atlas-recent-updates">'+recentRows+'</ol><p><a href="reading/content-updates.json">完整更新資料（JSON）</a></p><!-- ATLAS_RECENT_UPDATES_END -->';
+const recentPattern=/<!-- ATLAS_RECENT_UPDATES_START -->[\s\S]*?<!-- ATLAS_RECENT_UPDATES_END -->/;
+if(recentPattern.test(html)){
+  html=html.replace(recentPattern,()=>recentUpdates);
+}else{
+  html=html.replace(/(<details id="atlas-update-archive"[^>]+>)<summary>教材更新紀錄與先前批次<\/summary>([\s\S]*?)<\/details>(?=\s*<section id="reading")/,
+    (_,openArchive,historical)=>openArchive+archiveSummary+recentUpdates+'<details class="atlas-older-updates"><summary>早期教材入口</summary>'+historical+'</details>\n</details>');
+}
+write('index.html',html);
 const entry={id:'readability-20261110',collected:'2026-11-10',updated:'2026-11-10',timezone:'Asia/Taipei',description:'依全站審查重整閱讀層次、入口與三篇示範；修正多義詞替換與數字日期口徑。',articles:[],referencedArticles:Object.keys(guides),sources:[],notes:['62 篇共用問題、核心觀念與練習入口；三篇追加原創算例表與可展開答案。','Footprint 的第六節起、訊號跳空的平均 K 兩節改為可展開進階內容，保留原始文章、圖說、機率及所有來源。','本次為既有資料的編排與語境校正；未讀取新外部來源，不增加正文摘要或全文翻譯完成數。','主線十八篇、十二練習單元、四十八任務的關係明示；進階路線與全站入口按需展開。','原排程維持 Asia/Taipei 每天十點，先校讀、圖文對應與改善理解，再新增少量來源。']};
 // Historical revision records retain their actual scope and ordering.
 if(!log.batches.some(b=>b.id===entry.id)){entry.referencedArticles=['brooks-context-first','pp2-signal-gap','flow-footprint'];log.batches.unshift(entry);}write('reading/content-updates.json',log);

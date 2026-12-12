@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch84-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "更新紀錄改顯示近期教材。補二分類的一致差異與日誌三個時間的自測。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-label-consistency",
+        "practice-journal-before-after"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10243718/",
+        "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+        "https://www.sierrachart.com/index.php?page=doc/TradeActivityLog.php"
+      ],
+      "notes": [
+        "增加三筆英文選段摘要。保留九棒圖及原來的雙時點日誌圖。實讀與略過見 docs/content-batch84.md。"
+      ]
+    },
+    {
       "id": "content-batch83-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

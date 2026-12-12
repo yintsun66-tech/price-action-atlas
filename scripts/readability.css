@@ -34,3 +34,10 @@
 /* Use the compact drawing where supplied; older large diagrams retain their scrollable layout. */
 .atlas-figure-viewport[data-adaptive] a { min-width: 0; }
 .atlas-figure-viewport[data-adaptive] picture { display: block; }
+
+.atlas-recent-updates{padding:0;margin:20px 0;list-style:none}
+.atlas-recent-updates li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid #dde3e8}
+.atlas-recent-updates time{color:#525d6a;font-variant-numeric:tabular-nums}
+.atlas-recent-updates p{margin:4px 0 0}
+.atlas-older-updates>summary{cursor:pointer;font-weight:650;padding:12px 0}
+@media(max-width:600px){.atlas-recent-updates li{grid-template-columns:minmax(0,1fr);gap:4px}}

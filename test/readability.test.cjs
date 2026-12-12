@@ -118,3 +118,19 @@ test('Wilson同勝率區間用未取整數值計寬度，成本例不重複扣�
 test('至少一個誤報與PBO分開，改名不清除保留資料使用歷史',()=>{
  assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作PBO或CSCV'));assert.ok(g.check.answer.includes('污染的H'));
 });
+
+test('首頁近期教材與資料紀錄一致，舊入口可展開',()=>{
+ const html=read('index.html');
+ const block=html.match(/<!-- ATLAS_RECENT_UPDATES_START -->([\s\S]*?)<!-- ATLAS_RECENT_UPDATES_END -->/)[1];
+ const revisions=JSON.parse(read('reading/content-updates.json')).batches
+  .filter(batch=>batch.updated&&batch.description).sort((a,b)=>b.updated.localeCompare(a.updated)).slice(0,6);
+ assert.equal((block.match(/<li>/g)||[]).length,revisions.length);
+ let previous=-1;
+ for(const revision of revisions){
+  const next=block.indexOf(E(revision.description));
+  assert.ok(next>previous,revision.id);
+  assert.ok(block.slice(0,next).includes('datetime="'+revision.updated+'"'),revision.id);
+  previous=next;
+ }
+ assert.ok(html.includes('<details class="atlas-older-updates"><summary>早期教材入口</summary>'));
+});

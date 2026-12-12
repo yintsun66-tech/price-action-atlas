@@ -3005,6 +3005,77 @@
     "authorConfirmed": "芝商所集團（官方教育頁；正文未列個人署名）"
   },
   {
+    "id": "2793818d1d0193be64fb",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeActivityLog.php",
+    "sourceTitle": "Trade Activity Log",
+    "titleZh": "Sierra Chart｜交易活動日誌欄位的時間語意",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "日誌的 DateTime 定義分實際運作和回放情境。回放或回測時，文件說明使用當下的圖表時間。成交的 TransDateTime 欄可用來查看交易伺服器給的成交時間，可能來自交易所。文件也另說明顯示時間會依全域時區轉換。",
+    "readScope": "實讀交易活動日誌的 DateTime、TransDateTime 及全域時區段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-journal-before-after",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sc-trade-activity-times"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sc-trade-activity-times",
+        "url": "https://www.sierrachart.com/index.php?page=doc/TradeActivityLog.php",
+        "sourceTitle": "Trade Activity Log",
+        "sourceTitleZh": "Sierra Chart｜交易活動日誌欄位的時間語意",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "文件未見個別發布或修訂日期。",
+        "readScope": "實讀交易活動日誌的 DateTime、TransDateTime 及全域時區段落。",
+        "summaryZh": "日誌的 DateTime 定義分實際運作和回放情境。回放或回測時，文件說明使用當下的圖表時間。成交的 TransDateTime 欄可用來查看交易伺服器給的成交時間，可能來自交易所。文件也另說明顯示時間會依全域時區轉換。",
+        "keyPointsZh": [
+          "抄錄欄位名稱、回放／實際模式及時區，再判斷兩個時間能否放在同一欄比較。"
+        ],
+        "limitsZh": "只整理官方欄位定義，未在軟體內重播或查報表。個別交易服務的時間仍需依實際資料核對。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/TradeActivityLog.php"
+          ],
+          "accessMethod": "直接讀取公開官方文件",
+          "scope": "時間欄位、回放來源和時區段落。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "文件未見個別發布或修訂日期。",
+    "keyPointsZh": [
+      "抄錄欄位名稱、回放／實際模式及時區，再判斷兩個時間能否放在同一欄比較。"
+    ],
+    "limitsZh": "只整理官方欄位定義，未在軟體內重播或查報表。個別交易服務的時間仍需依實際資料核對。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/TradeActivityLog.php"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "時間欄位、回放來源和時區段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "2e6ca51e566ca9cb9f8f",
     "url": "https://chatwithtraders.com/episode/332-steve-nison",
     "sourceTitle": "332 · Steve Nison - The Man Who Introduced Candlestick Charting to the West",
@@ -3488,6 +3559,79 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Al Brooks"
+  },
+  {
+    "id": "3f63157c401a7e29a9ac",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10243718/",
+    "sourceTitle": "Determination of the number of observers needed to evaluate a subjective test and its application in two PD-L1 studies",
+    "titleZh": "Han 等｜兩位觀察者的整體一致與正類一致",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "附錄 A 把兩位評者的二分類配對列成四格。整體一致率把共同標正與共同標負都計入；對稱正類一致（APA）是兩人都標正的件數乘二，再除以兩人所有正類標記數的總和。",
+    "readScope": "實讀摘要的研究對象與附錄 A 二位評者列聯表、整體一致與對稱正類一致的定義。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-label-consistency",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "han-sim9282-rater-agreement"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "han-sim9282-rater-agreement",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10243718/",
+        "sourceTitle": "Determination of the number of observers needed to evaluate a subjective test and its application in two PD-L1 studies",
+        "sourceTitleZh": "Han 等｜兩位觀察者的整體一致與正類一致",
+        "authorConfirmed": "Gang Han、Michael J. Schell、Emily S. Reisenbichler、Bohong Guo、David L. Rimm",
+        "published": "2021-12-12",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "期刊最終版於 2021-12-12 先行公開、2022-04-15 出刊；PMC 作者稿於 2023-06-06 上架。",
+        "readScope": "實讀摘要的研究對象與附錄 A 二位評者列聯表、整體一致與對稱正類一致的定義。",
+        "summaryZh": "附錄 A 把兩位評者的二分類配對列成四格。整體一致率把共同標正與共同標負都計入；對稱正類一致（APA）是兩人都標正的件數乘二，再除以兩人所有正類標記數的總和。",
+        "keyPointsZh": [
+          "同時列出四格計數，讀者才能看出一致率有多少來自共同標正。"
+        ],
+        "limitsZh": "原研究的資料來自醫學判讀。本站只借用二分類算式，用自編標記示範；未使用原研究的醫學資料、模型或決策門檻。",
+        "evidence": {
+          "urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10243718/",
+            "https://doi.org/10.1002/sim.9282"
+          ],
+          "accessMethod": "直接讀取公開作者稿",
+          "scope": "摘要與附錄 A，未全文翻譯。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2021-12-12",
+    "dateNoteZh": "期刊最終版於 2021-12-12 先行公開、2022-04-15 出刊；PMC 作者稿於 2023-06-06 上架。",
+    "keyPointsZh": [
+      "同時列出四格計數，讀者才能看出一致率有多少來自共同標正。"
+    ],
+    "limitsZh": "原研究的資料來自醫學判讀。本站只借用二分類算式，用自編標記示範；未使用原研究的醫學資料、模型或決策門檻。",
+    "evidence": {
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10243718/",
+        "https://doi.org/10.1002/sim.9282"
+      ],
+      "accessMethod": "直接讀取公開作者稿",
+      "scope": "摘要與附錄 A，未全文翻譯。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Gang Han、Michael J. Schell、Emily S. Reisenbichler、Bohong Guo、David L. Rimm"
   },
   {
     "id": "43097f234075e7f06dd1",
@@ -6478,6 +6622,88 @@
     "authorConfirmed": "Al Brooks"
   },
   {
+    "id": "7adae090d59a65aee059",
+    "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+    "sourceTitle": "Logs Data Model",
+    "titleZh": "OpenTelemetry｜分開記事件時間與觀測時間",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "原始系統的事件時間記為 Timestamp；收集系統實際觀察事件的時間記為 ObservedTimestamp。若原始事件時間不詳，可以保留空值。兩個時間可以一致，也可以因資料來自外部而不同。",
+    "readScope": "實讀欄位表、Timestamp 及 ObservedTimestamp；對照專案的簡中日誌概念頁。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-journal-before-after",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "otel-log-time-fields"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "otel-log-time-fields",
+        "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+        "sourceTitle": "Logs Data Model",
+        "sourceTitleZh": "OpenTelemetry｜分開記事件時間與觀測時間",
+        "authorConfirmed": "OpenTelemetry 專案貢獻者",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "公開規格頁標為 Stable；未核實個別發布／修訂日期。",
+        "readScope": "實讀欄位表、Timestamp 及 ObservedTimestamp；對照專案的簡中日誌概念頁。",
+        "summaryZh": "原始系統的事件時間記為 Timestamp；收集系統實際觀察事件的時間記為 ObservedTimestamp。若原始事件時間不詳，可以保留空值。兩個時間可以一致，也可以因資料來自外部而不同。",
+        "keyPointsZh": [
+          "保留時間由哪一套時鐘記下。引入行情觀察時，事件何時發生與本機何時取得資料是兩個欄位。"
+        ],
+        "limitsZh": "這是日誌資料模型；本站另加日誌寫入時間。此教材未部署 OpenTelemetry，也未測量任何行情來源的延遲。",
+        "shortExcerpt": {
+          "en": "Time when the event was observed by the collection system.",
+          "zh": "收集系統觀察到事件的時間。",
+          "scope": "規格對 ObservedTimestamp 的定義。"
+        },
+        "evidence": {
+          "urls": [
+            "https://opentelemetry.io/docs/specs/otel/logs/data-model/#field-observedtimestamp",
+            "https://opentelemetry.io/zh/docs/concepts/signals/logs/"
+          ],
+          "accessMethod": "直接讀取公開英文規格及簡中對照",
+          "scope": "欄位定義，未搬用規格全文。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開規格頁標為 Stable；未核實個別發布／修訂日期。",
+    "keyPointsZh": [
+      "保留時間由哪一套時鐘記下。引入行情觀察時，事件何時發生與本機何時取得資料是兩個欄位。"
+    ],
+    "limitsZh": "這是日誌資料模型；本站另加日誌寫入時間。此教材未部署 OpenTelemetry，也未測量任何行情來源的延遲。",
+    "evidence": {
+      "urls": [
+        "https://opentelemetry.io/docs/specs/otel/logs/data-model/#field-observedtimestamp",
+        "https://opentelemetry.io/zh/docs/concepts/signals/logs/"
+      ],
+      "accessMethod": "直接讀取公開英文規格及簡中對照",
+      "scope": "欄位定義，未搬用規格全文。"
+    },
+    "shortExcerpt": {
+      "en": "Time when the event was observed by the collection system.",
+      "zh": "收集系統觀察到事件的時間。",
+      "scope": "規格對 ObservedTimestamp 的定義。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "OpenTelemetry 專案貢獻者"
+  },
+  {
     "id": "8079781d63397f66df43",
     "url": "https://www.marketlife.com/firststeps",
     "sourceTitle": "First Steps in Trading",
@@ -9201,234 +9427,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "9f8b1c7c3f305afb44f2",
-    "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
-    "sourceTitle": "Censoring",
-    "titleZh": "NIST／SEMATECH 統計手冊｜觀察截止與右設限",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "可靠度研究會記錄產品到觀察截止時是否已故障。有些產品在結束觀察時仍未故障，便只知道故障時間晚於該時點。用同樣的資料記錄觀念，可標示追蹤提早結束時尚未回補的 FVG。",
-    "readScope": "實讀第 8.1.3.1 節，以產品可靠度測試為例的右設限及不同觀察長度說明。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-event-rates",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "nist-handbook-right-censoring"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "nist-handbook-right-censoring",
-        "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
-        "sourceTitle": "Censoring",
-        "sourceTitleZh": "NIST／SEMATECH 統計手冊｜觀察截止與右設限",
-        "authorConfirmed": "NIST／SEMATECH",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "readScope": "實讀第 8.1.3.1 節，以產品可靠度測試為例的右設限及不同觀察長度說明。",
-        "summaryZh": "可靠度研究會記錄產品到觀察截止時是否已故障。有些產品在結束觀察時仍未故障，便只知道故障時間晚於該時點。用同樣的資料記錄觀念，可標示追蹤提早結束時尚未回補的 FVG。",
-        "keyPointsZh": [
-          "分開記錄已發生的事件、完整觀察期內未發生的事件，以及提早結束且仍未知的結果。"
-        ],
-        "limitsZh": "原手冊討論可靠度測試。本教材借用觀察截止的概念，兩端比例為本站合成例的計數，沒有套用存活模型或估計市場勝率。",
-        "dateNoteZh": "第 8.1.3.1 節未明示個別日期。NIST 的第八章出版頁記為 2003-06-01，2017-02-17 為該出版頁更新日。",
-        "evidence": {
-          "urls": [
-            "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
-            "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-8-reliability"
-          ],
-          "accessMethod": "直接讀取公開手冊及出版頁",
-          "scope": "右設限與觀察長度的原文，加上章級日期。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "第 8.1.3.1 節未明示個別日期。NIST 的第八章出版頁記為 2003-06-01，2017-02-17 為該出版頁更新日。",
-    "keyPointsZh": [
-      "分開記錄已發生的事件、完整觀察期內未發生的事件，以及提早結束且仍未知的結果。"
-    ],
-    "limitsZh": "原手冊討論可靠度測試。本教材借用觀察截止的概念，兩端比例為本站合成例的計數，沒有套用存活模型或估計市場勝率。",
-    "evidence": {
-      "urls": [
-        "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
-        "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-8-reliability"
-      ],
-      "accessMethod": "直接讀取公開手冊及出版頁",
-      "scope": "右設限與觀察長度的原文，加上章級日期。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "NIST／SEMATECH"
-  },
-  {
-    "id": "a12ab90adb13fe936c5a",
-    "url": "https://www.sierrachart.com/index.php?page=doc%2FGlobalTradeSettings.html",
-    "sourceTitle": "Global Trade Settings",
-    "titleZh": "近期成交量的保留時間與重置",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "近期成交欄位按價位及成交側累加。離開後返回時，保留時間和報價重置設定決定是否沿用先前的量。Current 欄位有自己的累計與清除條件。",
-    "readScope": "實讀 Recent／Current 成交欄定義、保留時間與報價變更重置的段落，未測軟體。",
-    "checked": "2026-11-29",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "source-b49-sierra-recent-volume"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b49-sierra-recent-volume",
-        "url": "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
-        "sourceTitle": "Global Trade Settings",
-        "sourceTitleZh": "近期成交量的保留時間與重置",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "dateNoteZh": "動態文件未核對發布或修訂確日。2026-11-28 初讀，2026-11-29 複核。",
-        "checked": "2026-11-29",
-        "status": "excerpt-summary",
-        "readScope": "實讀 Recent／Current 成交欄定義、保留時間與報價變更重置的段落，未測軟體。",
-        "summaryZh": "近期成交欄位按價位及成交側累加。離開後返回時，保留時間和報價重置設定決定是否沿用先前的量。Current 欄位有自己的累計與清除條件。",
-        "keyPointsZh": [
-          "先辨識欄位和統計起點，再比較相同價位的數值。"
-        ],
-        "shortExcerpt": {
-          "en": "continues to accumulate",
-          "zh": "繼續累計",
-          "scope": "指保留時間內返回時，近期成交欄可延續原本累計。"
-        },
-        "limitsZh": "指定平台的欄位定義，未測等於門檻時的行為。無獨立獲利證據或可比評分。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
-            "https://www.sierrachart.com/SupportBoard.php?PostID=446134"
-          ],
-          "accessMethod": "實讀官方指定段落與公開支援回覆",
-          "scope": "以官方文件的欄位與重置條件為主。支援回覆用於核對同一行為。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "動態文件未核對發布或修訂確日。2026-11-28 初讀，2026-11-29 複核。",
-    "keyPointsZh": [
-      "先辨識欄位和統計起點，再比較相同價位的數值。"
-    ],
-    "limitsZh": "指定平台的欄位定義，未測等於門檻時的行為。無獨立獲利證據或可比評分。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?page=doc/GlobalTradeSettings.html",
-        "https://www.sierrachart.com/SupportBoard.php?PostID=446134"
-      ],
-      "accessMethod": "實讀官方指定段落與公開支援回覆",
-      "scope": "以官方文件的欄位與重置條件為主。支援回覆用於核對同一行為。"
-    },
-    "shortExcerpt": {
-      "en": "continues to accumulate",
-      "zh": "繼續累計",
-      "scope": "指保留時間內返回時，近期成交欄可延續原本累計。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "a26e87f72d3717026338",
-    "url": "https://bettersystemtrader.com/188-why-trading-can-be-so-challenging-adam-grimes/",
-    "sourceTitle": "188 – “Why trading can be so challenging (and what to do about it)” – Adam Grimes",
-    "titleZh": "Better System Trader 第 188 集公開文字：單次結果與決策品質",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "節目頁指出，單筆交易的結果受到市場波動與運氣影響。短期獲利可能剛好遇到有利行情，幾筆虧損也可能落在正常波動內。可先檢查當時決策是否有依據，再用較多樣本研究規則。",
-    "readScope": "選讀節目頁文字中的隨機性、回饋品質及學習建議。未核對節目音訊或逐字稿。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pa3-anti-playbook",
-        "index": 1
-      },
-      {
-        "kind": "media-episode",
-        "id": "p02",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "source-b71-bst-feedback"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b71-bst-feedback",
-        "url": "https://bettersystemtrader.com/188-why-trading-can-be-so-challenging-adam-grimes/",
-        "sourceTitle": "188 – “Why trading can be so challenging (and what to do about it)” – Adam Grimes",
-        "sourceTitleZh": "Better System Trader 第 188 集公開文字：單次結果與決策品質",
-        "authorConfirmed": "Andrew Swanscott（文字頁）／Adam Grimes（來賓）",
-        "published": "2021-05-11",
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "選讀節目頁文字中的隨機性、回饋品質及學習建議。未核對節目音訊或逐字稿。",
-        "summaryZh": "節目頁指出，單筆交易的結果受到市場波動與運氣影響。短期獲利可能剛好遇到有利行情，幾筆虧損也可能落在正常波動內。可先檢查當時決策是否有依據，再用較多樣本研究規則。",
-        "keyPointsZh": [
-          "本站練習將結果揭露後才形成的理由，另記為下一輪待驗證假說。"
-        ],
-        "limitsZh": "採用頁面編輯文字，未以本文核實來賓的績效、發言時間或精確機率。重複測試仍須留意樣本選擇及成本。",
-        "dateNoteZh": "頁首署名旁標示 2021-05-11。文後日期屬延伸節目。",
-        "evidence": {
-          "urls": [
-            "https://bettersystemtrader.com/188-why-trading-can-be-so-challenging-adam-grimes/"
-          ],
-          "accessMethod": "公開節目頁文字",
-          "scope": "Randomness、Wicked Learning Environment、Practical Implications。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2021-05-11",
-    "dateNoteZh": "頁首署名旁標示 2021-05-11。文後日期屬延伸節目。",
-    "keyPointsZh": [
-      "本站練習將結果揭露後才形成的理由，另記為下一輪待驗證假說。"
-    ],
-    "limitsZh": "採用頁面編輯文字，未以本文核實來賓的績效、發言時間或精確機率。重複測試仍須留意樣本選擇及成本。",
-    "evidence": {
-      "urls": [
-        "https://bettersystemtrader.com/188-why-trading-can-be-so-challenging-adam-grimes/"
-      ],
-      "accessMethod": "公開節目頁文字",
-      "scope": "Randomness、Wicked Learning Environment、Practical Implications。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Andrew Swanscott（文字頁）／Adam Grimes（來賓）"
   }
 ]
