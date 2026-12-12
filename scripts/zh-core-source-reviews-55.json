@@ -1,0 +1,86 @@
+[
+  {
+    "resourceId": "tv-relative-volume-at-time-offset",
+    "url": "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/",
+    "sourceTitle": "Relative Volume at Time",
+    "sourceTitleZh": "TradingView｜成交量用相同時段做歷史比較",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "body-summary",
+    "dateNoteZh": "公開說明頁未見個別發布或修訂日。",
+    "readScope": "實讀定義、計算範例、未收線及缺少同一偏移棒的處理，以及三項設定。",
+    "summaryZh": "特定時間相對成交量以每期起點作基準，從歷史期間挑時間偏移相同的棒。當期量除以相應歷史量的平均值，可用單根量或從起點累積的量。當前棒未結束時讀值可能偏低；歷史期間缺了該偏移棒時，平台文件說明會取該期較早的最後一根可用棒。",
+    "keyPointsZh": [
+      "比較時一併記下期初基準、歷史期數和單棒或累積設定。",
+      "本站六根棒例題自行固定兩個完整窗口。缺資料時另列缺漏，未採用平台的回退規則。"
+    ],
+    "limitsZh": "官方說明是工具計算口徑。本輪未執行平台，也沒有把例題設定視為指標預設值或績效結論。",
+    "shortExcerpt": {
+      "en": "its average over similar historical time points",
+      "zh": "相近歷史時點的平均值",
+      "scope": "指標用距離各期起點的時間偏移，選擇相對應的歷史棒。"
+    },
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "正文定義、計算與設定，不包含圖片。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "stockcharts-wyckoff-high-volume-reversal",
+    "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-market-analysis",
+    "sourceTitle": "Wyckoff Market Analysis",
+    "sourceTitleZh": "StockCharts｜放量的下破後收回案例",
+    "authorConfirmed": "StockCharts ChartSchool 編輯團隊",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "頁面未見署名或發布、修訂確日。2011 年 10 月初為文中行情日期。",
+    "readScope": "實讀 Major Tops and Bottoms 的下破後收回案例及相鄰量能解讀，對照文章對大盤分析的背景。",
+    "summaryZh": "作者用 2011 年 10 月初的 S&P 500 描述一個放量案例。指數一度跌破支撐，當日收盤回到支撐上方。文章將該事件歸於大盤賣壓高潮及 Spring 類型。本教材以它對照較晚的回測時點，讓讀者先分辨在比較哪一段量。",
+    "keyPointsZh": [
+      "留存原始下破後回區間的量，也另記之後回測的量。引用一個放量事件不會提供通用的成功門檻。"
+    ],
+    "limitsZh": "這是編輯團隊的歷史個案解讀。未獨立重算當時的行情、成交量來源或後續績效。",
+    "evidence": {
+      "urls": [
+        "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-market-analysis#major_tops_and_bottoms"
+      ],
+      "accessMethod": "直接讀取公開原文",
+      "scope": "大盤的主要頂底及文中歷史案例。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "yekoi-wyckoff-testing-context",
+    "url": "https://wyckoffnotes.com/learn/events/test",
+    "sourceTitle": "Test",
+    "sourceTitleZh": "Yekoi｜威科夫回測先比對位置、成交量與後續走勢",
+    "authorConfirmed": "Yekoi",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "頁尾為 © 2026，未見這一課的發布或修訂確日。",
+    "readScope": "實讀原作者公開中英對照單元，摘要集中於位置、比較對象、離開及失效條件。",
+    "summaryZh": "作者把測試視為對關鍵位置的再次探訪。若較小的成交量和棒幅伴隨原方向進展減弱，可先保存為候選，再觀察價格有沒有離開。如果量變小，價格仍順測試方向推進，便要回頭檢查假說。",
+    "keyPointsZh": [
+      "回測紀錄先寫比較對象和失效條件，再記是否出現離開與新的跟進。"
+    ],
+    "limitsZh": "屬 Yekoi 自行編排的公開教學。沒有核實獨立績效評價，也未將作者所稱的買賣力量等同於實際主動方或交易者身分。",
+    "evidence": {
+      "urls": [
+        "https://wyckoffnotes.com/learn/events/test"
+      ],
+      "accessMethod": "直接讀取作者的公開雙語教材",
+      "scope": "候選、確認與失效三段的文字。"
+    },
+    "courseRefs": []
+  }
+]
