@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="333" viewBox="0 0 360 333" role="img" aria-labelledby="title desc">
+  <title id="title">兩根都是內包棒，收盤在上緣哪側？</title>
+  <desc id="desc">B1 高 25,042、低 24,988、收 25,036。兩根 B2 都高 25,040。B2 甲低 25,010、收 25,028；B2 乙低 24,995、收 24,998。上緣是 25,000。合成資料。</desc>
+  <rect width="360" height="333" rx="16" fill="#f3f6f7"/>
+  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
+    <text x="20" y="34" font-size="20" font-weight="700">兩根都內包，收在哪一側？</text>
+    <text x="20" y="59" font-size="14" fill="#476269">事前上緣 25,000 · 合成教學例</text>
+    <rect x="18" y="76" width="324" height="172" rx="10" fill="#fff" stroke="#ccd8da"/>
+    <path d="M 31 116 H 328 M 31 191 H 328" stroke="#d7e0e2"/>
+    <g text-anchor="middle" font-size="15">
+      <text x="112" y="104" font-weight="700">B1</text>
+      <text x="204" y="104" font-weight="700">B2 甲</text>
+      <text x="293" y="104" font-weight="700">B2 乙</text>
+      <text x="112" y="143">25,042</text><text x="204" y="143">25,040</text><text x="293" y="143">25,040</text>
+      <text x="112" y="178">24,988</text><text x="204" y="178">25,010</text><text x="293" y="178">24,995</text>
+      <text x="112" y="221">25,036</text><text x="204" y="221" fill="#155d50" font-weight="700">25,028</text>
+      <text x="293" y="221" fill="#8b433b" font-weight="700">24,998</text>
+    </g>
+    <g font-size="14">
+      <text x="32" y="143">最高</text>
+      <text x="32" y="178">最低</text>
+      <text x="32" y="221">收盤</text>
+    </g>
+    <rect x="18" y="263" width="324" height="51" rx="10" fill="#e0f0ea"/>
+    <text x="31" y="285" font-size="14" font-weight="700">甲仍在外側，乙已收回區間。</text>
+    <text x="31" y="304" font-size="13" fill="#476269">兩者都未收過 B1 的 25,036。</text>
+  </g>
+</svg>

@@ -26,7 +26,7 @@
     {
       "heading": "二、自編路徑 A：新價格被暫時接受",
       "paragraphs": [
-        "以下是自編十分鐘數字示例，沒有真實行情或績效。B0 高點為 25,000；B1 開 24,990、高 25,042、低 24,988、收 25,036，突破事前上緣。B2 低點 25,025、最高 25,056、收 25,050。B2 低點仍高於 B0 高點，兩棒之間留下可觀察的不重疊區。此刻可記『外側仍有人承接』，不能寫成『已證明會到目標』；B3 尚未出現，仍可能把缺口填回。"
+        "以下是自編十分鐘數字示例，沒有真實行情或績效。B0 高點為 25,000；B1 開 24,990、高 25,042、低 24,988、收 25,036，突破事前上緣。B2 低點 25,025、最高 25,056、收 25,050。B2 低點仍高於 B0 高點，兩棒之間留下可觀察的不重疊區。此刻可記『B2 的高低價皆在線外』，不能寫成『已證明會到目標』；B3 尚未出現，仍可能把缺口填回。"
       ]
     },
     {
@@ -59,6 +59,14 @@
         "沿用上緣 25,000 及圖上路徑 A 的 B2：高 25,056、低 25,025、收 25,050。若關心後續延續，可以先分欄記「收在線外」及「整棒留在線外」。路徑 A 的 B2 兩項都符合。",
         "反例｜保留 A 的最高及收盤，只把低點改成 24,998。收盤仍在上緣外 50 點，但盤中低點比線低 2 點，所以只能確認收在線外。低點與收盤可在同一張圖共存，仍看不出高點與低點先後。",
         "Brad 的兩份歷史報告把高低週期、接近的參考價和後續反應分開。一份討論日線前高與五分鐘的回撤，另一份在五分鐘急跌到前一日低點後，繼續觀察有沒有橫向發展。本站兩個可觀察欄位和價格皆為自編。研究前先寫清楚用哪個欄位判定，並保留兩者不同的紀錄。"
+      ]
+    },
+    {
+      "heading": "進階｜下一根是內包棒，突破還站得住嗎？",
+      "paragraphs": [
+        "沿用事前上緣 25,000 與共同的突破棒 B1。B1 最高 25,042、最低 24,988、收 25,036。本站另給兩個互斥的 B2。兩個版本的最高都是 25,040，低點也都高於 B1 的低點，因此高低價範圍都包在 B1 內。沒有給開盤價，不判定實體顏色。",
+        "甲低 25,010、收 25,028，整棒仍在線外，但收盤未超過 B1 的 25,036。乙低 24,995、收 24,998，已收回到線內。若研究要求突破後維持外側收盤，甲仍可留待追蹤；乙在收線後取消候選。兩者都沒有收盤續創高，不能只看內包形狀就給同一個結論。",
+        "Brad Wolff 的 2024-02-06 歷史報告把 E-mini 日線的內包形態與原有小回檔多頭背景分開。2023-03-22 的報告則把約 4,150 的等幅推估和當時仍需跟進的觀察分開。論壇會員也提到背景改變時，小內包棒仍可容許延續，這是個人的回覆。本文兩條分支是自編，不是三則來源裡的行情或取樣結果。"
       ]
     }
   ],
@@ -126,6 +134,42 @@
       "access": "直接讀取公開分析文字",
       "scope": "實讀日線及五分鐘段落，採用五分鐘下跌到前一日低點及後來橫向的觀察。",
       "license": "繁中選段摘要與英文原文連結。"
+    },
+    {
+      "title": "E-mini 歷史日報｜日線內包形態與小回檔多頭背景",
+      "originalTitle": "Emini Inside Bar below Support",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-below-support/",
+      "language": "英文",
+      "published": "2024-02-06",
+      "checked": "2026-12-13",
+      "access": "公開報告原文",
+      "scope": "實讀原節 Emini daily chart 及 5-minute chart and what to expect today 的公開文字。",
+      "license": "指定段落繁中摘要，附英文原文。"
+    },
+    {
+      "title": "E-mini 歷史日報｜4,150 是等幅推估，突破仍等跟進",
+      "originalTitle": "Emini Bulls Want Measured Move Up to 4,150",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-measured-move/",
+      "language": "英文",
+      "published": "2023-03-22",
+      "checked": "2026-12-13",
+      "access": "公開報告原文",
+      "scope": "實讀 Emini daily chart 及 5 分鐘盤前兩段公開文字。",
+      "license": "指定段落繁中摘要，附英文原文。"
+    },
+    {
+      "title": "Brooks 公開討論｜反色或內包棒是否結束突破？",
+      "originalTitle": "Breakout question from video 15A",
+      "author": "Abishek（提問）；Eric（會員回覆）",
+      "url": "https://www.brookstradingcourse.com/support-forum/15-breakouts/breakout-question-from-video-15a/",
+      "language": "英文",
+      "published": "2025-05-16",
+      "checked": "2026-12-13",
+      "access": "公開論壇原帖與回覆",
+      "scope": "實讀主帖及一則會員回覆，未觀看主帖所提付費片段。",
+      "license": "指定段落繁中摘要，附英文原文。"
     }
   ],
   "courseRefs": [
@@ -142,12 +186,19 @@
       "topic": "交易區間",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
       "relation": "相關主題補讀"
+    },
+    {
+      "version": "Main／Forex 共用基礎",
+      "unit": "18C",
+      "topic": "區間中的推進、趨勢延續與反轉",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18c-trading-ranges/",
+      "relation": "相關主題補讀"
     }
   ],
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "已閱讀官方公開講義相關文字；正文採網站自編價格與判讀練習，並非原講義節譯。Main 15B 的編號、主題與會員頁標題已由官方公開課綱核對；未觀看付費影片。",
-  "revision": "2026-12-12",
+  "revision": "2026-12-13",
   "caseQuiz": [
     {
       "question": "自編例中 B2 創高至 25,060，卻收在 24,995，哪項判讀較合適？",
@@ -188,6 +239,16 @@
       ],
       "answerIndex": 2,
       "explanation": "25,050 大於 25,000，收在線外。24,998 低於 25,000，表示盤中曾回到界線內側，整棒留在線外的條件未達。"
+    },
+    {
+      "question": "以 25,000 為上緣，B1 高 25,042、低 24,988、收 25,036。兩根假設的 B2 都是內包棒，甲收 25,028、乙收 24,998。依「繼續收在外側」的條件怎麼記？",
+      "choices": [
+        "兩者都是內包棒，因此都維持外側",
+        "只有乙留待觀察，因為它更接近突破線",
+        "甲留待觀察、乙取消外側候選；兩者都沒有收盤續創高"
+      ],
+      "answerIndex": 2,
+      "explanation": "甲收 25,028 高於 25,000，仍在線外；乙收 24,998 已跌回線內。兩個收盤都低於 B1 的 25,036。內包描述本棒和 B1 的高低相對位置，外側收盤則使用區間上緣。"
     }
   ],
   "chartCase": {
