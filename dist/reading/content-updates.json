@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch76-20261212",
+      "collected": "2026-12-12",
+      "updated": "2026-12-12",
+      "timezone": "Asia/Taipei",
+      "description": "補時段終點與圖表收線、收盤位移與單棒幅度的圖解和自測。",
+      "articles": [],
+      "referencedArticles": [
+        "ict-liquidity",
+        "wyckoff-effort"
+      ],
+      "sources": [
+        "https://www.tradingview.com/pine-script-docs/concepts/sessions/",
+        "https://www.nyse.com/trade/hours-calendars",
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
+        "https://tw.tradingview.com/support/solutions/43000765989/"
+      ],
+      "notes": [
+        "補讀段落、來源查核與未採原因見 docs/content-batch76.md。"
+      ]
+    },
+    {
       "id": "content-batch75-20261212",
       "collected": "2026-12-12",
       "updated": "2026-12-12",

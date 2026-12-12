@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="390" viewBox="0 0 320 390" role="img" aria-labelledby="title desc">
+  <title id="title">都收 101，高低幅度可以不同</title>
+  <desc id="desc">A 高 101、低 100。B 高 104、低 100。兩組都收 101，棒幅分別為 1 點和 4 點。</desc>
+  <rect width="320" height="390" rx="14" fill="#fff"/>
+  <g font-family="system-ui, 'Microsoft JhengHei', sans-serif" fill="#182536">
+    <text x="16" y="32" font-size="17" font-weight="700">原折線圖乙段第六棒｜合成例</text>
+    <text x="16" y="78" font-size="18" font-weight="700">情境 A｜棒幅 1 點</text>
+    <text x="16" y="105" font-size="16">低 100，高與收都是 101</text>
+    <path d="M42 135H98" stroke="#245f96" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="98" cy="135" r="6" fill="#267955"/>
+    <text x="42" y="161" text-anchor="middle" font-size="16">100</text>
+    <text x="98" y="161" text-anchor="middle" font-size="16">101</text>
+    <path d="M16 187H304" stroke="#dce5ee"/>
+    <text x="16" y="222" font-size="18" font-weight="700">情境 B｜棒幅 4 點</text>
+    <text x="16" y="249" font-size="16">低 100，高 104，收 101</text>
+    <path d="M42 279H266" stroke="#245f96" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="98" cy="279" r="6" fill="#267955"/>
+    <g text-anchor="middle" font-size="16">
+      <text x="42" y="305">100</text><text x="98" y="305">101</text><text x="266" y="305">104</text>
+    </g>
+    <text x="16" y="350" font-size="16" fill="#526479">藍線為高低範圍，綠點為收盤。</text>
+    <text x="16" y="373" font-size="16" fill="#526479">原折線沒有高低，這裡另設兩組。</text>
+  </g>
+</svg>

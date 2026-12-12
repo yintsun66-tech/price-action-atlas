@@ -962,6 +962,36 @@
       "caption": "本站合成資料。每單位的柱長相同，藍色是日盤量，橘色是額外納入的夜盤量。",
       "alt": "價位 100 的日盤量 8、夜盤量 2，合併為 10。價位 101 的日盤量 5、夜盤量 9，合併為 14。日盤 POC 在 100，合併後在 101。",
       "synthetic": true
+    },
+    {
+      "id": "ict-session-close-vs-chart-bar",
+      "title": "時段已結束，圖表棒還沒收",
+      "width": 760,
+      "height": 460,
+      "mobileHeight": 395,
+      "caption": "本站合成例。紐約 11:00 是時段終點，11:30 是圖表第二根結束時間。台北皆落在翌日。",
+      "alt": "腳本時段到 11:00；第二根小時棒從 10:30 到 11:30。對應台北翌日 00:00 與 00:30。",
+      "src": "images/study/ict-session-close-vs-chart-bar.svg",
+      "mobileSrc": "images/study/ict-session-close-vs-chart-bar-mobile.svg",
+      "mobileWidth": 320,
+      "article": "ict-liquidity",
+      "afterSection": 5,
+      "synthetic": true
+    },
+    {
+      "id": "wyckoff-close-vs-range",
+      "title": "都收 101，棒幅可以不同",
+      "width": 760,
+      "height": 430,
+      "mobileHeight": 390,
+      "caption": "本站合成的第六棒對照。兩種情境的收盤都在 101，新增的高低價只用於練習。",
+      "alt": "A 的高低為 101、100，棒幅 1 點。B 高低為 104、100，棒幅 4 點。兩者都收 101。",
+      "src": "images/study/wyckoff-close-vs-range.svg",
+      "mobileSrc": "images/study/wyckoff-close-vs-range-mobile.svg",
+      "mobileWidth": 320,
+      "article": "wyckoff-effort",
+      "afterSection": 5,
+      "synthetic": true
     }
   ]
 }

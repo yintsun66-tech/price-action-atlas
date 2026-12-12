@@ -7262,7 +7262,7 @@
       {
         "kind": "article-source",
         "id": "ict-liquidity",
-        "index": 6
+        "index": 9
       },
       {
         "kind": "review",
@@ -8652,6 +8652,77 @@
     "editorNotesZh": []
   },
   {
+    "id": "aa4f44d768b6d09267b7",
+    "url": "https://www.nyse.com/trade/hours-calendars",
+    "sourceTitle": "Holidays & Trading Hours",
+    "titleZh": "紐約證券交易所：股票核心時段與提早收盤",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
+    "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "source-b76-nyse-calendar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b76-nyse-calendar",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "sourceTitle": "Holidays & Trading Hours",
+        "sourceTitleZh": "紐約證券交易所：股票核心時段與提早收盤",
+        "authorConfirmed": "NYSE",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
+        "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
+        "keyPointsZh": [
+          "將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"
+        ],
+        "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
+        "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
+        "evidence": {
+          "urls": [
+            "https://www.nyse.com/trade/hours-calendars"
+          ],
+          "accessMethod": "NYSE 公開交易時段與假日行事曆",
+          "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
+    "keyPointsZh": [
+      "將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"
+    ],
+    "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
+    "evidence": {
+      "urls": [
+        "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "accessMethod": "NYSE 公開交易時段與假日行事曆",
+      "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "NYSE"
+  },
+  {
     "id": "ab0f0d3ebcea2a71dde9",
     "url": "https://www.quantsystems.ca/sa-overview",
     "sourceTitle": "Systems Academy Overview",
@@ -9291,84 +9362,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Matthew（提問）／Brian（回覆）"
-  },
-  {
-    "id": "b1e02a5b43e387a1075b",
-    "url": "https://www.sierrachart.com/index.php?ID=133&page=doc%2FStudiesReference.php",
-    "sourceTitle": "Zig Zag",
-    "titleZh": "收線計算處理哪一種重算差異？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "文件針對棒內形成順序造成的即時／重算差異提出收線計算設定；顯示的轉折價也不等於啟動反轉的觸發價。",
-    "readScope": "實讀計算說明、Zig Zag Reverses at Wrong Bar、輸入高低價、Calculate New Values on Bar Close 及 Display Reversal Price 指定段落；未逐項驗證全部功能或操作軟體。",
-    "checked": "2026-11-07",
-    "inventoried": "2026-11-07",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-structure",
-        "index": 4
-      },
-      {
-        "kind": "review",
-        "id": "source-b29-sierra-zigzag-close"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b29-sierra-zigzag-close",
-        "url": "https://www.sierrachart.com/index.php?ID=133&page=doc/StudiesReference.php",
-        "sourceTitle": "Zig Zag",
-        "sourceTitleZh": "收線計算處理哪一種重算差異？",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "dateNoteZh": "頁尾標示最後修改 2025-01-24；不當成初次發布日，實際查核日另列。",
-        "checked": "2026-11-07",
-        "status": "excerpt-summary",
-        "readScope": "實讀計算說明、Zig Zag Reverses at Wrong Bar、輸入高低價、Calculate New Values on Bar Close 及 Display Reversal Price 指定段落；未逐項驗證全部功能或操作軟體。",
-        "summaryZh": "文件針對棒內形成順序造成的即時／重算差異提出收線計算設定；顯示的轉折價也不等於啟動反轉的觸發價。",
-        "keyPointsZh": [
-          "把棒內資料順序、未確認轉折與圖上標記分欄，不把收線設定說成所有重繪問題的通用解。"
-        ],
-        "shortExcerpt": {
-          "en": "only perform calculations on the completed chart bars",
-          "zh": "僅對已完成的圖表 K 線進行計算。",
-          "scope": "收線時計算選項的說明；不是保證未來不再更新折線端點。"
-        },
-        "limitsZh": "指定段落摘要；沒有核驗完整算法、附件或軟體版本。平台規格不當作 ICT 或 Brooks 官方規則，也不直接套用微台或 BTC。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?ID=133&page=doc/StudiesReference.php"
-          ],
-          "accessMethod": "實讀官方公開指定段落與頁尾修改日",
-          "scope": "重算差異、收線計算、輸入價與顯示價的界線"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁尾標示最後修改 2025-01-24；不當成初次發布日，實際查核日另列。",
-    "keyPointsZh": [
-      "把棒內資料順序、未確認轉折與圖上標記分欄，不把收線設定說成所有重繪問題的通用解。"
-    ],
-    "limitsZh": "指定段落摘要；沒有核驗完整算法、附件或軟體版本。平台規格不當作 ICT 或 Brooks 官方規則，也不直接套用微台或 BTC。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?ID=133&page=doc/StudiesReference.php"
-      ],
-      "accessMethod": "實讀官方公開指定段落與頁尾修改日",
-      "scope": "重算差異、收線計算、輸入價與顯示價的界線"
-    },
-    "shortExcerpt": {
-      "en": "only perform calculations on the completed chart bars",
-      "zh": "僅對已完成的圖表 K 線進行計算。",
-      "scope": "收線時計算選項的說明；不是保證未來不再更新折線端點。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
   }
 ]

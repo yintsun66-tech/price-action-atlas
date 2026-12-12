@@ -1,0 +1,68 @@
+[
+  {
+    "resourceId": "source-b76-tv-pine-sessions",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/sessions/",
+    "sourceTitle": "Concepts / Sessions",
+    "sourceTitleZh": "Pine Script v6：時段函式與圖表 K 棒的結束時間",
+    "authorConfirmed": "TradingView Pine Script 文件團隊",
+    "published": null,
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "status": "excerpt-summary",
+    "readScope": "實讀時間式時段、時區預設、末棒時間的解說及對齊提醒。",
+    "summaryZh": "指定時段時，Pine 會依設定計算自己的棒起訖。時段末端若切進圖表最後一根棒，帶有時段參數的 time_close() 可能回傳時段內那段的結束時間。圖表上的完整棒仍照原本週期結束。",
+    "keyPointsZh": ["時段參數預設按商品交易所時區解讀。若希望自訂時段判定與圖表棒完全對齊，要同時核對切棒週期、開頭和結尾。"],
+    "limitsZh": "摘要只說明 v6 文件指定時段的語意。未執行示範程式，也未用函式回傳的時間推定實際收到收盤資料的時點。",
+    "dateNoteZh": "文件顯示 v6，未核實此頁首次發布或最近修訂日。",
+    "evidence": {
+      "urls": ["https://www.tradingview.com/pine-script-docs/concepts/sessions/"],
+      "accessMethod": "直接讀取官方公開文件",
+      "scope": "Using time-based sessions 中的時區預設、時段末棒與對齊說明。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b76-nyse-calendar",
+    "url": "https://www.nyse.com/trade/hours-calendars",
+    "sourceTitle": "Holidays & Trading Hours",
+    "sourceTitleZh": "紐約證券交易所：股票核心時段與提早收盤",
+    "authorConfirmed": "NYSE",
+    "published": null,
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "status": "excerpt-summary",
+    "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
+    "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
+    "keyPointsZh": ["將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"],
+    "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
+    "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
+    "evidence": {
+      "urls": ["https://www.nyse.com/trade/hours-calendars"],
+      "accessMethod": "NYSE 公開交易時段與假日行事曆",
+      "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "source-b76-fraser-wyckoff-laws",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
+    "sourceTitle": "The Laws of Wyckoff",
+    "sourceTitleZh": "Fraser 談威科夫法則：量、棒幅與收盤位置",
+    "authorConfirmed": "Bruce Fraser",
+    "published": "2015-12-04",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "status": "excerpt-summary",
+    "readScope": "實讀努力與結果段落、作者與來源註記，瀏覽其他兩項法則以確認上下文。",
+    "summaryZh": "Fraser 的股票例子除了量，也看價格棒高到低的範圍與收盤在棒中的位置。剛離開盤整時，他用放量、棒幅較寬及收近高點描述買方推進。若其後量更大，棒幅與上漲進展卻縮小，他會提高對趨勢可能減弱的警覺。",
+    "keyPointsZh": ["此處的 price spread 指一根價格棒的高低幅度。同期量、棒幅及收盤位置應用一致的尺度對照。"],
+    "limitsZh": "作者以股票走勢解釋威科夫判讀方式，並註明改編自 Hank Pruden。例子未提供可直接移用的期貨勝率或量價門檻。",
+    "dateNoteZh": "頁首列 2015-12-04，未核實後續修訂日期。",
+    "evidence": {
+      "urls": ["https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/"],
+      "accessMethod": "直接讀取作者公開文章",
+      "scope": "Effort and Result 小節及作者名與改編註記。"
+    },
+    "courseRefs": []
+  }
+]

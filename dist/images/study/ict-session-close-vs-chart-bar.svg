@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="title desc">
+  <title id="title">同一時段框，兩個結束時間</title>
+  <desc id="desc">紐約 09:30 起切一小時圖。09:30 到 11:00 的時段在 11:00 結束，第二根圖表棒從 10:30 到 11:30，完整棒要到 11:30 才結束。</desc>
+  <rect width="760" height="460" rx="22" fill="#fff"/>
+  <g font-family="system-ui, 'Microsoft JhengHei', sans-serif" fill="#182536">
+    <text x="38" y="48" font-size="31" font-weight="700">時段已結束，圖表棒還沒收</text>
+    <text x="38" y="83" font-size="21" fill="#526479">2026-12-02 紐約時間 · 本站合成示例</text>
+    <text x="38" y="137" font-size="24" font-weight="700">腳本時段 09:30–11:00</text>
+    <rect x="70" y="156" width="465" height="48" rx="10" fill="#cfebdf"/>
+    <text x="520" y="187" font-size="23" text-anchor="end" fill="#174b3b">11:00 結束</text>
+    <text x="38" y="268" font-size="24" font-weight="700">圖表切成一小時一根</text>
+    <rect x="70" y="286" width="310" height="48" rx="10" fill="#e7f0fb"/>
+    <rect x="380" y="286" width="310" height="48" rx="10" fill="#c7dcf4"/>
+    <text x="225" y="316" font-size="22" text-anchor="middle">第一根</text>
+    <text x="678" y="316" font-size="22" text-anchor="end">第二根到 11:30</text>
+    <path d="M535 204v82" stroke="#247759" stroke-width="3" stroke-dasharray="6 5"/>
+    <path d="M70 334v10m310-10v10m155-10v10m155-10v10" stroke="#526479" stroke-width="2"/>
+    <g font-size="21" text-anchor="middle">
+      <text x="70" y="373">09:30</text><text x="380" y="373">10:30</text>
+      <text x="535" y="373">11:00</text><text x="690" y="373">11:30</text>
+    </g>
+    <text x="38" y="426" font-size="21" fill="#526479">台北對應：時段 00:00 結束，圖表第二根 00:30 收線（翌日）</text>
+  </g>
+</svg>

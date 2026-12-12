@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="395" viewBox="0 0 320 395" role="img" aria-labelledby="title desc">
+  <title id="title">時段與收線差半小時</title>
+  <desc id="desc">從紐約 09:30 起切一小時圖。腳本時段到 11:00，第二根圖表棒到 11:30。轉台北是翌日 00:00 與 00:30。</desc>
+  <rect width="320" height="395" rx="14" fill="#fff"/>
+  <g font-family="system-ui, 'Microsoft JhengHei', sans-serif" fill="#182536">
+    <text x="16" y="32" font-size="17" font-weight="700">紐約 2026-12-02｜合成例</text>
+    <text x="16" y="76" font-size="18" font-weight="700">腳本時段</text>
+    <rect x="36" y="93" width="183" height="40" rx="8" fill="#cfebdf"/>
+    <text x="208" y="119" font-size="17" text-anchor="end" fill="#174b3b">11:00 結束</text>
+    <text x="16" y="178" font-size="18" font-weight="700">圖表小時棒</text>
+    <rect x="36" y="197" width="122" height="40" rx="8" fill="#e7f0fb"/>
+    <rect x="158" y="197" width="122" height="40" rx="8" fill="#c7dcf4"/>
+    <text x="97" y="223" font-size="16" text-anchor="middle">第一根</text>
+    <text x="220" y="223" font-size="16" text-anchor="middle">第二根</text>
+    <path d="M219 133v64" stroke="#247759" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M36 237v8m122-8v8m61-8v8m61-8v8" stroke="#526479" stroke-width="2"/>
+    <g font-size="15" text-anchor="middle">
+      <text x="36" y="268">09:30</text><text x="158" y="268">10:30</text>
+      <text x="219" y="268">11:00</text><text x="280" y="268">11:30</text>
+    </g>
+    <path d="M16 294H304" stroke="#dce5ee"/>
+    <text x="16" y="323" font-size="17" font-weight="700">台北時間 12-03</text>
+    <text x="16" y="351" font-size="16">00:00 時段結束</text>
+    <text x="16" y="376" font-size="16">00:30 第二根圖表棒收線</text>
+  </g>
+</svg>

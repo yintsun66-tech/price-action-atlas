@@ -1,5 +1,84 @@
 [
   {
+    "id": "b1e02a5b43e387a1075b",
+    "url": "https://www.sierrachart.com/index.php?ID=133&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Zig Zag",
+    "titleZh": "收線計算處理哪一種重算差異？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件針對棒內形成順序造成的即時／重算差異提出收線計算設定；顯示的轉折價也不等於啟動反轉的觸發價。",
+    "readScope": "實讀計算說明、Zig Zag Reverses at Wrong Bar、輸入高低價、Calculate New Values on Bar Close 及 Display Reversal Price 指定段落；未逐項驗證全部功能或操作軟體。",
+    "checked": "2026-11-07",
+    "inventoried": "2026-11-07",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-structure",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b29-sierra-zigzag-close"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b29-sierra-zigzag-close",
+        "url": "https://www.sierrachart.com/index.php?ID=133&page=doc/StudiesReference.php",
+        "sourceTitle": "Zig Zag",
+        "sourceTitleZh": "收線計算處理哪一種重算差異？",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "頁尾標示最後修改 2025-01-24；不當成初次發布日，實際查核日另列。",
+        "checked": "2026-11-07",
+        "status": "excerpt-summary",
+        "readScope": "實讀計算說明、Zig Zag Reverses at Wrong Bar、輸入高低價、Calculate New Values on Bar Close 及 Display Reversal Price 指定段落；未逐項驗證全部功能或操作軟體。",
+        "summaryZh": "文件針對棒內形成順序造成的即時／重算差異提出收線計算設定；顯示的轉折價也不等於啟動反轉的觸發價。",
+        "keyPointsZh": [
+          "把棒內資料順序、未確認轉折與圖上標記分欄，不把收線設定說成所有重繪問題的通用解。"
+        ],
+        "shortExcerpt": {
+          "en": "only perform calculations on the completed chart bars",
+          "zh": "僅對已完成的圖表 K 線進行計算。",
+          "scope": "收線時計算選項的說明；不是保證未來不再更新折線端點。"
+        },
+        "limitsZh": "指定段落摘要；沒有核驗完整算法、附件或軟體版本。平台規格不當作 ICT 或 Brooks 官方規則，也不直接套用微台或 BTC。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=133&page=doc/StudiesReference.php"
+          ],
+          "accessMethod": "實讀官方公開指定段落與頁尾修改日",
+          "scope": "重算差異、收線計算、輸入價與顯示價的界線"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示最後修改 2025-01-24；不當成初次發布日，實際查核日另列。",
+    "keyPointsZh": [
+      "把棒內資料順序、未確認轉折與圖上標記分欄，不把收線設定說成所有重繪問題的通用解。"
+    ],
+    "limitsZh": "指定段落摘要；沒有核驗完整算法、附件或軟體版本。平台規格不當作 ICT 或 Brooks 官方規則，也不直接套用微台或 BTC。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=133&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "實讀官方公開指定段落與頁尾修改日",
+      "scope": "重算差異、收線計算、輸入價與顯示價的界線"
+    },
+    "shortExcerpt": {
+      "en": "only perform calculations on the completed chart bars",
+      "zh": "僅對已完成的圖表 K 線進行計算。",
+      "scope": "收線時計算選項的說明；不是保證未來不再更新折線端點。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "b2f9888e592e3c904a46",
     "url": "https://www.reddit.com/r/FuturesTrading/comments/1ac86vv/order_types_in_footprint/",
     "sourceTitle": "Order Types in Footprint",
@@ -2181,7 +2260,7 @@
       {
         "kind": "article-source",
         "id": "ict-liquidity",
-        "index": 5
+        "index": 8
       },
       {
         "kind": "review",
@@ -3454,6 +3533,77 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "ecfdfcb575a2b377cafa",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/sessions/",
+    "sourceTitle": "Concepts / Sessions",
+    "titleZh": "Pine Script v6：時段函式與圖表 K 棒的結束時間",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "指定時段時，Pine 會依設定計算自己的棒起訖。時段末端若切進圖表最後一根棒，帶有時段參數的 time_close() 可能回傳時段內那段的結束時間。圖表上的完整棒仍照原本週期結束。",
+    "readScope": "實讀時間式時段、時區預設、末棒時間的解說及對齊提醒。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b76-tv-pine-sessions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b76-tv-pine-sessions",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/sessions/",
+        "sourceTitle": "Concepts / Sessions",
+        "sourceTitleZh": "Pine Script v6：時段函式與圖表 K 棒的結束時間",
+        "authorConfirmed": "TradingView Pine Script 文件團隊",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀時間式時段、時區預設、末棒時間的解說及對齊提醒。",
+        "summaryZh": "指定時段時，Pine 會依設定計算自己的棒起訖。時段末端若切進圖表最後一根棒，帶有時段參數的 time_close() 可能回傳時段內那段的結束時間。圖表上的完整棒仍照原本週期結束。",
+        "keyPointsZh": [
+          "時段參數預設按商品交易所時區解讀。若希望自訂時段判定與圖表棒完全對齊，要同時核對切棒週期、開頭和結尾。"
+        ],
+        "limitsZh": "摘要只說明 v6 文件指定時段的語意。未執行示範程式，也未用函式回傳的時間推定實際收到收盤資料的時點。",
+        "dateNoteZh": "文件顯示 v6，未核實此頁首次發布或最近修訂日。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/concepts/sessions/"
+          ],
+          "accessMethod": "直接讀取官方公開文件",
+          "scope": "Using time-based sessions 中的時區預設、時段末棒與對齊說明。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "文件顯示 v6，未核實此頁首次發布或最近修訂日。",
+    "keyPointsZh": [
+      "時段參數預設按商品交易所時區解讀。若希望自訂時段判定與圖表棒完全對齊，要同時核對切棒週期、開頭和結尾。"
+    ],
+    "limitsZh": "摘要只說明 v6 文件指定時段的語意。未執行示範程式，也未用函式回傳的時間推定實際收到收盤資料的時點。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/sessions/"
+      ],
+      "accessMethod": "直接讀取官方公開文件",
+      "scope": "Using time-based sessions 中的時區預設、時段末棒與對齊說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView Pine Script 文件團隊"
+  },
+  {
     "id": "f118085bf3707cefc21a",
     "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770",
     "sourceTitle": "My Dom shows not correct data",
@@ -3685,6 +3835,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Huy（提問）；ludopuig（論壇版主回覆，非 Al Brooks）"
+  },
+  {
+    "id": "f58a13640430982a34be",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
+    "sourceTitle": "The Laws of Wyckoff",
+    "titleZh": "Fraser 談威科夫法則：量、棒幅與收盤位置",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Fraser 的股票例子除了量，也看價格棒高到低的範圍與收盤在棒中的位置。剛離開盤整時，他用放量、棒幅較寬及收近高點描述買方推進。若其後量更大，棒幅與上漲進展卻縮小，他會提高對趨勢可能減弱的警覺。",
+    "readScope": "實讀努力與結果段落、作者與來源註記，瀏覽其他兩項法則以確認上下文。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b76-fraser-wyckoff-laws"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b76-fraser-wyckoff-laws",
+        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
+        "sourceTitle": "The Laws of Wyckoff",
+        "sourceTitleZh": "Fraser 談威科夫法則：量、棒幅與收盤位置",
+        "authorConfirmed": "Bruce Fraser",
+        "published": "2015-12-04",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀努力與結果段落、作者與來源註記，瀏覽其他兩項法則以確認上下文。",
+        "summaryZh": "Fraser 的股票例子除了量，也看價格棒高到低的範圍與收盤在棒中的位置。剛離開盤整時，他用放量、棒幅較寬及收近高點描述買方推進。若其後量更大，棒幅與上漲進展卻縮小，他會提高對趨勢可能減弱的警覺。",
+        "keyPointsZh": [
+          "此處的 price spread 指一根價格棒的高低幅度。同期量、棒幅及收盤位置應用一致的尺度對照。"
+        ],
+        "limitsZh": "作者以股票走勢解釋威科夫判讀方式，並註明改編自 Hank Pruden。例子未提供可直接移用的期貨勝率或量價門檻。",
+        "dateNoteZh": "頁首列 2015-12-04，未核實後續修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/"
+          ],
+          "accessMethod": "直接讀取作者公開文章",
+          "scope": "Effort and Result 小節及作者名與改編註記。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2015-12-04",
+    "dateNoteZh": "頁首列 2015-12-04，未核實後續修訂日期。",
+    "keyPointsZh": [
+      "此處的 price spread 指一根價格棒的高低幅度。同期量、棒幅及收盤位置應用一致的尺度對照。"
+    ],
+    "limitsZh": "作者以股票走勢解釋威科夫判讀方式，並註明改編自 Hank Pruden。例子未提供可直接移用的期貨勝率或量價門檻。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/"
+      ],
+      "accessMethod": "直接讀取作者公開文章",
+      "scope": "Effort and Result 小節及作者名與改編註記。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Bruce Fraser"
   },
   {
     "id": "f6acf17535c54cbaa0ad",
@@ -5790,108 +6011,6 @@
     "legacyObservations": [
       {
         "id": "yt-n_6Fzigd0Mw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "a3c99caa44df88fd6e35",
-    "url": "https://www.youtube.com/watch?v=gIj8pV_0lNw",
-    "sourceTitle": "Why Manual Backtesting Improves System Performance",
-    "titleZh": "為何手動回測能改善系統績效",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-gIj8pV_0lNw"
-      }
-    ],
-    "resourceIds": [
-      "yt-gIj8pV_0lNw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-gIj8pV_0lNw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "a9e35f1d4dd29926fa60",
-    "url": "https://www.youtube.com/watch?v=uKa3m3vEDJU",
-    "sourceTitle": "Market Energy",
-    "titleZh": "市場能量",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-uKa3m3vEDJU"
-      }
-    ],
-    "resourceIds": [
-      "yt-uKa3m3vEDJU"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-uKa3m3vEDJU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "afac9492aaf43422f2ba",
-    "url": "https://www.youtube.com/watch?v=PohrMfMo2T4",
-    "sourceTitle": "Tactical Entries",
-    "titleZh": "戰術性進場",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-PohrMfMo2T4"
-      }
-    ],
-    "resourceIds": [
-      "yt-PohrMfMo2T4"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-PohrMfMo2T4",
         "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
         "checked": "2026-10-22"
       }

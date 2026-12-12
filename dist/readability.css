@@ -30,3 +30,7 @@
 .reading-route-options>summary,.site-map-options>summary{cursor:pointer;font-size:20px;font-weight:700;padding:20px 0}
 .site-map-options{margin-bottom:20px}.atlas-learning-next{margin-top:24px}
 @media(max-width:760px){.atlas-entry-choices{grid-template-columns:1fr;gap:12px}.atlas-entry-choices a{padding:20px}.reader-top{padding:8px 16px}.atlas-map-reader-links{display:none}.reader-top #reader-position{font-size:12px}.reader-header{padding-top:20px}.reader-compass h2{font-size:25px}.reader-body{font-size:20px;line-height:1.85}.reader-lesson-table td,.reader-lesson-table th{padding:9px}.reader-selfcheck{padding:14px}.reader-lesson-table{min-width:0}.reader-lesson-table td{min-width:0}}
+
+/* Use the compact drawing where supplied; older large diagrams retain their scrollable layout. */
+.atlas-figure-viewport[data-adaptive] a { min-width: 0; }
+.atlas-figure-viewport[data-adaptive] picture { display: block; }
