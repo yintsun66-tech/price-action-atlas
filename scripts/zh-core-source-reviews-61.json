@@ -1,0 +1,54 @@
+[
+  {
+    "resourceId": "fraser-20150701-power-charting-review",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+    "sourceTitle": "Wyckoff Power Charting. Let's Review",
+    "sourceTitleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+    "authorConfirmed": "Bruce Fraser",
+    "published": "2015-07-01",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+    "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+    "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+    "keyPointsZh": ["較高低點出現時先保存觀察，再查離開區間與價量證據。"],
+    "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "https://www.wyckoffanalytics.com/wyckoff-method/"
+      ],
+      "accessMethod": "公開原作者文章與教材",
+      "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "tradingview-volume-missing-tick-updates",
+    "url": "https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/",
+    "sourceTitle": "The Volume indicator on my chart looks odd or displays zero (or n/a) values",
+    "sourceTitleZh": "TradingView｜先核對是成交量還是價格更新次數",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "body-summary",
+    "dateNoteZh": "支援文件未標個別發布或修訂日。",
+    "readScope": "實讀說明頁的三段正文，範圍是成交量可用性、缺值及報價跳動量。",
+    "summaryZh": "多數代號有資料商提供的實際成交量。有些代號或週期沒有該欄，畫面可能顯示不適用。部分缺成交量的代號仍會提供價格更新次數，英文稱 tick volume；其數字的計量對象是價格更新。",
+    "keyPointsZh": ["在同一張圖比較價量前，先確認代號、週期、提供者及欄位所計的單位。"],
+    "shortExcerpt": {
+      "en": "the amount of price updates",
+      "zh": "價格更新的次數",
+      "scope": "該支援文件對 tick volume 的簡述。"
+    },
+    "limitsZh": "此頁說明 TradingView 的顯示範圍。未實查特定商品行情、成交筆數或平台授權資料。",
+    "evidence": {
+      "urls": ["https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/"],
+      "accessMethod": "公開產品支援頁",
+      "scope": "三段文字正文；未重刊圖例。"
+    },
+    "courseRefs": []
+  }
+]

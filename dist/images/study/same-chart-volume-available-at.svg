@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="351" viewBox="0 0 360 351" role="img" aria-labelledby="title desc">
+  <title id="title">同一段早盤，何時收到哪種資料？</title>
+  <desc id="desc">08:55 只見第八個價位 104 和更新次數 120 到 180；14:05 追加早上成交量 600 口及盤後的未沖銷部位 5,000 口。本站合成時間與數字。</desc>
+  <rect width="360" height="351" rx="16" fill="#f3f6f7"/>
+  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
+    <text x="18" y="33" font-size="20" font-weight="700">資料何時可用？</text>
+    <text x="18" y="57" font-size="13" fill="#476269">事前區間 100–106 · 本站合成例</text>
+    <rect x="18" y="76" width="324" height="112" rx="9" fill="#e0f0ea"/>
+    <g font-size="14">
+      <text x="32" y="104" font-size="16" font-weight="700">08:55　當時收到</text>
+      <text x="32" y="129">價格由 99 回到 104</text>
+      <text x="32" y="152">價格更新：120 次 → 180 次（＋50%）</text>
+      <text x="32" y="173">成交量：當時未知</text>
+    </g>
+    <rect x="18" y="202" width="324" height="105" rx="9" fill="#fff" stroke="#ccd8da"/>
+    <g font-size="14">
+      <text x="32" y="229" font-size="16" font-weight="700">14:05　盤後追加</text>
+      <text x="32" y="255">早上窗口成交量：600 口</text>
+      <text x="32" y="281">當日盤後未沖銷部位：5,000 口</text>
+    </g>
+    <text x="18" y="331" font-size="13" fill="#476269">保留 08:55 的紀錄，另寫盤後到達的欄位。</text>
+  </g>
+</svg>

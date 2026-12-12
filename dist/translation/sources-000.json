@@ -4208,6 +4208,86 @@
     "authorConfirmed": "MoneybagZz；John - SC Support"
   },
   {
+    "id": "45fea138e3b91ac4496f",
+    "url": "https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/",
+    "sourceTitle": "The Volume indicator on my chart looks odd or displays zero (or n/a) values",
+    "titleZh": "TradingView｜先核對是成交量還是價格更新次數",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "多數代號有資料商提供的實際成交量。有些代號或週期沒有該欄，畫面可能顯示不適用。部分缺成交量的代號仍會提供價格更新次數，英文稱 tick volume；其數字的計量對象是價格更新。",
+    "readScope": "實讀說明頁的三段正文，範圍是成交量可用性、缺值及報價跳動量。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school-same-chart",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-volume-missing-tick-updates"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tradingview-volume-missing-tick-updates",
+        "url": "https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/",
+        "sourceTitle": "The Volume indicator on my chart looks odd or displays zero (or n/a) values",
+        "sourceTitleZh": "TradingView｜先核對是成交量還是價格更新次數",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "body-summary",
+        "dateNoteZh": "支援文件未標個別發布或修訂日。",
+        "readScope": "實讀說明頁的三段正文，範圍是成交量可用性、缺值及報價跳動量。",
+        "summaryZh": "多數代號有資料商提供的實際成交量。有些代號或週期沒有該欄，畫面可能顯示不適用。部分缺成交量的代號仍會提供價格更新次數，英文稱 tick volume；其數字的計量對象是價格更新。",
+        "keyPointsZh": [
+          "在同一張圖比較價量前，先確認代號、週期、提供者及欄位所計的單位。"
+        ],
+        "shortExcerpt": {
+          "en": "the amount of price updates",
+          "zh": "價格更新的次數",
+          "scope": "該支援文件對 tick volume 的簡述。"
+        },
+        "limitsZh": "此頁說明 TradingView 的顯示範圍。未實查特定商品行情、成交筆數或平台授權資料。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/"
+          ],
+          "accessMethod": "公開產品支援頁",
+          "scope": "三段文字正文；未重刊圖例。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "支援文件未標個別發布或修訂日。",
+    "keyPointsZh": [
+      "在同一張圖比較價量前，先確認代號、週期、提供者及欄位所計的單位。"
+    ],
+    "limitsZh": "此頁說明 TradingView 的顯示範圍。未實查特定商品行情、成交筆數或平台授權資料。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/"
+      ],
+      "accessMethod": "公開產品支援頁",
+      "scope": "三段文字正文；未重刊圖例。"
+    },
+    "shortExcerpt": {
+      "en": "the amount of price updates",
+      "zh": "價格更新的次數",
+      "scope": "該支援文件對 tick volume 的簡述。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "46e852045623a247eeea",
     "url": "https://www.tradingsetupsreview.com/uncover-price-action-trading-patterns-scratch/",
     "sourceTitle": "How To Uncover Price Action Trading Patterns From Scratch",
@@ -6153,6 +6233,79 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
+  },
+  {
+    "id": "695857265650c2858a61",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+    "sourceTitle": "Wyckoff Power Charting. Let's Review",
+    "titleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+    "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "fraser-20150701-power-charting-review"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "fraser-20150701-power-charting-review",
+        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "sourceTitle": "Wyckoff Power Charting. Let's Review",
+        "sourceTitleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+        "authorConfirmed": "Bruce Fraser",
+        "published": "2015-07-01",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+        "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+        "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+        "keyPointsZh": [
+          "較高低點出現時先保存觀察，再查離開區間與價量證據。"
+        ],
+        "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+        "evidence": {
+          "urls": [
+            "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+            "https://www.wyckoffanalytics.com/wyckoff-method/"
+          ],
+          "accessMethod": "公開原作者文章與教材",
+          "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2015-07-01",
+    "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+    "keyPointsZh": [
+      "較高低點出現時先保存觀察，再查離開區間與價量證據。"
+    ],
+    "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "https://www.wyckoffanalytics.com/wyckoff-method/"
+      ],
+      "accessMethod": "公開原作者文章與教材",
+      "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Bruce Fraser"
   },
   {
     "id": "69c23b9b5e0ff90fe537",
@@ -9209,170 +9362,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "99e2a151d66fd24d0a7d",
-    "url": "https://www.youtube.com/watch?v=iQB1QohZs6w",
-    "sourceTitle": "How to Practice to Develop Effective Trading Skills",
-    "titleZh": "如何練習以培養有效的交易技能（既有標題待影片頁重核）",
-    "titleCoverage": "reviewed-title",
-    "status": "unavailable",
-    "summaryZh": "本輪無法取得內容，尚未完成影片摘要。這裡只翻譯既有標題，不把同作者其他文章的訓練方法當成這支影片內容。",
-    "readScope": "本輪直接開啟影片頁失敗；以精確影片 ID 搜尋無結果。未取得影片說明、字幕或內容。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-iQB1QohZs6w"
-      },
-      {
-        "kind": "review",
-        "id": "yt-iQB1QohZs6w"
-      }
-    ],
-    "resourceIds": [
-      "yt-iQB1QohZs6w"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-iQB1QohZs6w",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "yt-iQB1QohZs6w",
-        "url": "https://www.youtube.com/watch?v=iQB1QohZs6w",
-        "sourceTitle": "How to Practice to Develop Effective Trading Skills",
-        "sourceTitleZh": "如何練習以培養有效的交易技能（既有標題待影片頁重核）",
-        "checked": "2026-10-29",
-        "status": "unavailable",
-        "readScope": "本輪直接開啟影片頁失敗；以精確影片 ID 搜尋無結果。未取得影片說明、字幕或內容。",
-        "summaryZh": "本輪無法取得內容，尚未完成影片摘要。這裡只翻譯既有標題，不把同作者其他文章的訓練方法當成這支影片內容。",
-        "keyPointsZh": [],
-        "limitsZh": "作者與原片的現行可用性仍待核對；沒有觀看或重建影片。",
-        "evidence": {
-          "urls": [
-            "https://www.youtube.com/watch?v=iQB1QohZs6w"
-          ],
-          "accessMethod": "web.open 失敗；精確 ID 搜尋無結果。",
-          "scope": "沒有新取得的影片內容；英文標題沿用既有索引，非本輪影片頁驗證。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "作者與原片的現行可用性仍待核對；沒有觀看或重建影片。",
-    "evidence": {
-      "urls": [
-        "https://www.youtube.com/watch?v=iQB1QohZs6w"
-      ],
-      "accessMethod": "web.open 失敗；精確 ID 搜尋無結果。",
-      "scope": "沒有新取得的影片內容；英文標題沿用既有索引，非本輪影片頁驗證。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "9baa86d20c1181ae37aa",
-    "url": "https://lineyourownpockets.com/episodes/your-backtest-looks-great-what-could-possibly-go-wrong/transcript",
-    "sourceTitle": "Your Backtest Looks Great - What Could Possibly Go Wrong?",
-    "titleZh": "回測很好，執行卻不同：逐筆核對漏單與成交落差",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "兩位主持人建議持續核對回測預期與實際紀錄，查出漏掉的大獲利交易、滑價、延遲及輸入錯誤。也可提高成本或隨機略過交易，檢查結果對理想執行的依賴。這些是實務建議，未提供獨立績效驗證。",
-    "readScope": "研究協作實讀完整官方文字逐字稿，00:00 開場至 52:46 最後發言；主編再次核對節目資料與 09:21 前後文字。未播放或收聽音訊。",
-    "checked": "2026-11-01",
-    "inventoried": "2026-11-01",
-    "locations": [
-      {
-        "kind": "media-access",
-        "id": "p07"
-      },
-      {
-        "kind": "community",
-        "id": "lyop48-execution-reconciliation"
-      },
-      {
-        "kind": "review",
-        "id": "source-b21-lyop48-execution-reconciliation"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b21-lyop48-execution-reconciliation",
-        "url": "https://lineyourownpockets.com/episodes/your-backtest-looks-great-what-could-possibly-go-wrong/transcript",
-        "sourceTitle": "Your Backtest Looks Great - What Could Possibly Go Wrong?",
-        "sourceTitleZh": "回測很好，執行卻不同：逐筆核對漏單與成交落差",
-        "authorConfirmed": "Dave Mabe、Michael Nauss",
-        "published": "2025-07-07",
-        "dateNoteZh": "E48，官方標示 52:52；新收錄歷史單集，非今日市場分析。",
-        "checked": "2026-11-01",
-        "status": "body-summary",
-        "readScope": "研究協作實讀完整官方文字逐字稿，00:00 開場至 52:46 最後發言；主編再次核對節目資料與 09:21 前後文字。未播放或收聽音訊。",
-        "summaryZh": "兩位主持人建議持續核對回測預期與實際紀錄，查出漏掉的大獲利交易、滑價、延遲及輸入錯誤。也可提高成本或隨機略過交易，檢查結果對理想執行的依賴。這些是實務建議，未提供獨立績效驗證。",
-        "keyPointsZh": [
-          "本站練習：建立預期交易、觀察到的成交、漏單與成本差異對照表；先診斷，再決定是否改規則。"
-        ],
-        "shortExcerpt": {
-          "en": "always be reconciling to the backtest",
-          "zh": "持續與回測逐筆核對。",
-          "scope": "09:21 為官方逐字稿的段落標記，未核對音軌時間；主持人建議核對個別進出場。"
-        },
-        "limitsZh": "以股票執行案例為主，不能直接套用微台／BTC；節目推廣回測郵件課與主持人的軟體／教育產品，逐字稿有辨識錯字。 未取得 E48 的獨立成效評分；節目層級聽眾好評不等於單集品質或獲利證明。",
-        "evidence": {
-          "urls": [
-            "https://lineyourownpockets.com/episodes/your-backtest-looks-great-what-could-possibly-go-wrong/transcript"
-          ],
-          "accessMethod": "實際讀取原作者／官方公開文字，依各筆範圍標示",
-          "scope": "研究協作實讀完整官方文字逐字稿，00:00 開場至 52:46 最後發言；主編再次核對節目資料與 09:21 前後文字。未播放或收聽音訊。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Dave Mabe、Michael Nauss"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "兩位主持人建議持續核對回測預期與實際紀錄，查出漏掉的大獲利交易、滑價、延遲及輸入錯誤。也可提高成本或隨機略過交易，檢查結果對理想執行的依賴。這些是實務建議，未提供獨立績效驗證。",
-      "readScope": "研究協作實讀完整官方文字逐字稿，00:00 開場至 52:46 最後發言；主編再次核對節目資料與 09:21 前後文字。未播放或收聽音訊。",
-      "checked": "2026-11-01",
-      "translationScope": "繁中短摘要與必要短句對照，不重刊整集逐字稿。",
-      "cardId": "lyop48-execution-reconciliation"
-    },
-    "published": "2025-07-07",
-    "dateNoteZh": "E48，官方標示 52:52；新收錄歷史單集，非今日市場分析。",
-    "keyPointsZh": [
-      "本站練習：建立預期交易、觀察到的成交、漏單與成本差異對照表；先診斷，再決定是否改規則。"
-    ],
-    "limitsZh": "以股票執行案例為主，不能直接套用微台／BTC；節目推廣回測郵件課與主持人的軟體／教育產品，逐字稿有辨識錯字。 未取得 E48 的獨立成效評分；節目層級聽眾好評不等於單集品質或獲利證明。",
-    "evidence": {
-      "urls": [
-        "https://lineyourownpockets.com/episodes/your-backtest-looks-great-what-could-possibly-go-wrong/transcript"
-      ],
-      "accessMethod": "實際讀取原作者／官方公開文字，依各筆範圍標示",
-      "scope": "研究協作實讀完整官方文字逐字稿，00:00 開場至 52:46 最後發言；主編再次核對節目資料與 09:21 前後文字。未播放或收聽音訊。"
-    },
-    "shortExcerpt": {
-      "en": "always be reconciling to the backtest",
-      "zh": "持續與回測逐筆核對。",
-      "scope": "09:21 為官方逐字稿的段落標記，未核對音軌時間；主持人建議核對個別進出場。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Dave Mabe、Michael Nauss"
   }
 ]

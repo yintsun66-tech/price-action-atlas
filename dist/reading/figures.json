@@ -1067,6 +1067,36 @@
       "synthetic": true,
       "caption": "本站另設的 B2 甲、乙均在 B1 高低範圍內。僅給高低收，不畫未提供的開盤或棒內路徑。",
       "alt": "上緣為 25,000。B1 高 25,042、低 24,988、收 25,036。B2 甲、乙皆高 25,040；甲低 25,010，收 25,028，乙低 24,995，收 24,998。"
+    },
+    {
+      "id": "wyckoff-higher-low-without-spring",
+      "title": "區間內回落後再向上越界",
+      "src": "images/study/wyckoff-higher-low-without-spring.svg",
+      "width": 360,
+      "height": 317,
+      "caption": "本站另設路徑丙。前綴最後一點是 103。圖已揭露第八點，作答時先遮住右側 112。",
+      "alt": "上緣 110，下緣 100。第五點 103、第六點 109、第七點 104、第八點 112；第八點才越過上緣。",
+      "article": "wyckoff-template-uncertainty",
+      "afterSection": 6,
+      "synthetic": true,
+      "mobileSrc": "images/study/wyckoff-higher-low-without-spring.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 317
+    },
+    {
+      "id": "same-chart-volume-available-at",
+      "title": "同一段早盤，何時收到哪種資料？",
+      "src": "images/study/same-chart-volume-available-at.svg",
+      "width": 360,
+      "height": 351,
+      "caption": "本站另設欄位及到達時間。08:55 只有 104 與更新次數，盤後的成交量和未沖銷部位仍分列。",
+      "alt": "08:55 看到 104，價格更新由 120 次增至 180 次。14:05 追加早上成交量 600 口，以及盤後未沖銷部位 5,000 口。",
+      "article": "school-same-chart",
+      "afterSection": 5,
+      "synthetic": true,
+      "mobileSrc": "images/study/same-chart-volume-available-at.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 351
     }
   ]
 }
