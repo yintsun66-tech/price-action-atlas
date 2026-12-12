@@ -1007,6 +1007,21 @@
       "caption": "同一時段的本站合成例。數量 8 拆為 3 與 5，原本的 99／1 往後成為第四筆。",
       "afterSection": 5,
       "synthetic": true
+    },
+    {
+      "id": "replay-fixed-target-order",
+      "src": "images/study/replay-fixed-target-order.svg",
+      "mobileSrc": "images/study/replay-fixed-target-order-mobile.svg",
+      "article": "louie-replay-audit",
+      "title": "同一段回放，兩個事前目標",
+      "width": 760,
+      "height": 410,
+      "mobileWidth": 320,
+      "mobileHeight": 382,
+      "alt": "102 進場後先到 104，接下來到 97，最後才到 107。兩個事前版本分別先停利 2 點與先停損 5 點。",
+      "caption": "自編先後次序，原圖只有 108 與 96 的高低價。此圖為揭露答案後的合成分支，並假設觸價以指定價格成交。",
+      "afterSection": 6,
+      "synthetic": true
     }
   ]
 }

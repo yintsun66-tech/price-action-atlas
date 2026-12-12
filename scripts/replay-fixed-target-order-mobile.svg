@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="382" viewBox="0 0 320 382" role="img" aria-labelledby="title desc">
+  <title id="title">先到 104，再到 97，之後到 107</title>
+  <desc id="desc">合成回放的依序價位為 102、104、97、107。兩個固定目標的模擬毛損益分別為加 2 或負 5 點。</desc>
+  <rect width="320" height="382" rx="14" fill="#fff"/>
+  <g font-family="system-ui,'Microsoft JhengHei',sans-serif" fill="#182536">
+    <text x="16" y="31" font-size="17" font-weight="700">本站合成回放｜先標順序</text>
+    <path d="M25 68V206" stroke="#dce5ee" stroke-width="3"/>
+    <circle cx="25" cy="69" r="5" fill="#245f96"/><circle cx="25" cy="114" r="5" fill="#267955"/>
+    <circle cx="25" cy="159" r="5" fill="#a3493a"/><circle cx="25" cy="205" r="5" fill="#526479"/>
+    <g font-size="18">
+      <text x="43" y="75">09:11　102 進場</text><text x="43" y="120">09:12　首及 104</text>
+      <text x="43" y="165">09:13　首及 97</text><text x="43" y="211">09:14　首及 107</text>
+    </g>
+    <rect x="13" y="239" width="294" height="42" rx="8" fill="#e0f0e7"/>
+    <rect x="13" y="290" width="294" height="42" rx="8" fill="#f7e8e2"/>
+    <text x="24" y="266" font-size="18" font-weight="700">目標 104｜先停利 ＋2 點</text>
+    <text x="24" y="317" font-size="18" font-weight="700">目標 107｜先停損 −5 點</text>
+    <text x="16" y="360" font-size="14" fill="#526479">假設觸價依原價成交，未扣成本。</text>
+  </g>
+</svg>

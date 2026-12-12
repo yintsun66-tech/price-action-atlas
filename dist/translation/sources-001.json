@@ -1,5 +1,155 @@
 [
   {
+    "id": "b10ac85beeea7332c1fa",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "sourceTitle": "7.2.4.1. Confidence intervals",
+    "titleZh": "NIST 比例信賴區間：Wilson 與二項分布精確區間",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "本頁用二項比例說明 Wilson 信賴區間，再比較用二項分布求端點的精確方法。原頁標題沿用早期用語，文末明確區分 Wilson 與 Agresti–Coull 的 adjusted Wald 方法。",
+    "readScope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b66-nist-wilson"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b66-nist-wilson",
+        "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+        "sourceTitle": "7.2.4.1. Confidence intervals",
+        "sourceTitleZh": "NIST 比例信賴區間：Wilson 與二項分布精確區間",
+        "authorConfirmed": "NIST／SEMATECH",
+        "published": null,
+        "status": "body-summary",
+        "readScope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。",
+        "summaryZh": "本頁用二項比例說明 Wilson 信賴區間，再比較用二項分布求端點的精確方法。原頁標題沿用早期用語，文末明確區分 Wilson 與 Agresti–Coull 的 adjusted Wald 方法。",
+        "keyPointsZh": [
+          "先核對樣本數與事件數。原例為製程缺陷比例，本站以合成交易清單練習抄算區間。"
+        ],
+        "limitsZh": "二項抽樣的計算說明。存在相依性、期間改變或事後挑樣本時，涵蓋率需另行評估。區間描述比例估計的精度，不能直接換成下一筆勝率。",
+        "shortExcerpt": {
+          "en": "not symmetric about the observed proportion",
+          "zh": "不以觀察到的樣本比例為對稱中心。",
+          "scope": "原例在說明二項分布精確區間。"
+        },
+        "dateNoteZh": "頁面未列章節初版或更正日期。",
+        "checked": "2026-12-11",
+        "evidence": {
+          "urls": [
+            "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          ],
+          "accessMethod": "原始網站公開正文",
+          "scope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面未列章節初版或更正日期。",
+    "keyPointsZh": [
+      "先核對樣本數與事件數。原例為製程缺陷比例，本站以合成交易清單練習抄算區間。"
+    ],
+    "limitsZh": "二項抽樣的計算說明。存在相依性、期間改變或事後挑樣本時，涵蓋率需另行評估。區間描述比例估計的精度，不能直接換成下一筆勝率。",
+    "evidence": {
+      "urls": [
+        "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+      ],
+      "accessMethod": "原始網站公開正文",
+      "scope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。"
+    },
+    "shortExcerpt": {
+      "en": "not symmetric about the observed proportion",
+      "zh": "不以觀察到的樣本比例為對稱中心。",
+      "scope": "原例在說明二項分布精確區間。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "NIST／SEMATECH"
+  },
+  {
+    "id": "b15616c1aa695f0b51fa",
+    "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
+    "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
+    "titleZh": "選擇權社群討論如何記錄略過的候選",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。",
+    "readScope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-discretion-audit",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b62-skipped-options"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b62-skipped-options",
+        "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
+        "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
+        "sourceTitleZh": "選擇權社群討論如何記錄略過的候選",
+        "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者",
+        "published": "2026-10-27",
+        "summaryZh": "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。",
+        "readScope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。",
+        "limitsZh": "公開社群經驗與提問。選擇權價差案例的成交細節不能直接套用到微台或 BTC，票數不作績效證據。",
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "dateNoteZh": "頁面未核實最後修訂日期。",
+        "keyPointsZh": [
+          "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/"
+          ],
+          "accessMethod": "讀取公開網頁正文",
+          "scope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-10-27",
+    "dateNoteZh": "頁面未核實最後修訂日期。",
+    "keyPointsZh": [
+      "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。"
+    ],
+    "limitsZh": "公開社群經驗與提問。選擇權價差案例的成交細節不能直接套用到微台或 BTC，票數不作績效證據。",
+    "evidence": {
+      "urls": [
+        "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/"
+      ],
+      "accessMethod": "讀取公開網頁正文",
+      "scope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者"
+  },
+  {
     "id": "b1b7b0189942077621e3",
     "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
     "sourceTitle": "Strategies",
@@ -4402,6 +4552,77 @@
     "authorConfirmed": "Al Brooks（公開頁由 BTC Admin 發布）"
   },
   {
+    "id": "f9fe789cb6bd00aa540e",
+    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/",
+    "sourceTitle": "CONTEXT — OPEN — CONFUSION",
+    "titleZh": "Brooks 公開論壇：開盤背景要回看幾根？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "讀者問開盤要回看多少根才夠。Zunquan 的做法是先問較早的走勢是否仍決定當前的區間、支撐壓力或比較基準，再看最近數根是否真的形成反轉的跡象。",
+    "readScope": "實讀提問及 Zunquan 的公開答覆，採用回看範圍與不同尺度的解釋。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-context-pairs",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b78-brooks-forum-context"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b78-brooks-forum-context",
+        "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/",
+        "sourceTitle": "CONTEXT — OPEN — CONFUSION",
+        "sourceTitleZh": "Brooks 公開論壇：開盤背景要回看幾根？",
+        "authorConfirmed": "Krzysztof（發問）、Zunquan（採用答覆）",
+        "published": "2026-06-20",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀提問及 Zunquan 的公開答覆，採用回看範圍與不同尺度的解釋。",
+        "summaryZh": "讀者問開盤要回看多少根才夠。Zunquan 的做法是先問較早的走勢是否仍決定當前的區間、支撐壓力或比較基準，再看最近數根是否真的形成反轉的跡象。",
+        "keyPointsZh": [
+          "把較長時間的價格位置與眼前的反轉證據分開記，可以看出兩個判斷各自基於什麼。"
+        ],
+        "limitsZh": "這是論壇成員的判讀方式，沒有給出適用所有市場的固定根數或成效。互動量未用於評估績效。",
+        "dateNoteZh": "頁面列問題於 2026-06-20，採用答覆為 2026-08-27；未核實修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/"
+          ],
+          "accessMethod": "公開支援論壇的提問與指定答覆",
+          "scope": "原始問題與 Zunquan 對歷史結構、近期反應的解釋。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-06-20",
+    "dateNoteZh": "頁面列問題於 2026-06-20，採用答覆為 2026-08-27；未核實修訂日期。",
+    "keyPointsZh": [
+      "把較長時間的價格位置與眼前的反轉證據分開記，可以看出兩個判斷各自基於什麼。"
+    ],
+    "limitsZh": "這是論壇成員的判讀方式，沒有給出適用所有市場的固定根數或成效。互動量未用於評估績效。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/"
+      ],
+      "accessMethod": "公開支援論壇的提問與指定答覆",
+      "scope": "原始問題與 Zunquan 對歷史結構、近期反應的解釋。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Krzysztof（發問）、Zunquan（採用答覆）"
+  },
+  {
     "id": "febf783068f48566709c",
     "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
     "sourceTitle": "Trader Training Call With Price Action Trader Al Brooks",
@@ -6054,108 +6275,6 @@
     "titleNote": "",
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "80a92c8e4e23e9adc99c",
-    "url": "https://www.youtube.com/watch?v=WaJ1OHhgfyI",
-    "sourceTitle": "The Three Possible Outcomes",
-    "titleZh": "三種可能的結果",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-WaJ1OHhgfyI"
-      }
-    ],
-    "resourceIds": [
-      "yt-WaJ1OHhgfyI"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-WaJ1OHhgfyI",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "85b56aa825ccfacfe85f",
-    "url": "https://www.youtube.com/watch?v=T7T3WYk1anQ",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - When to stop trading for the day?  #priceactiontrading",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——何時結束當天交易？ #價格行為交易",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-T7T3WYk1anQ"
-      }
-    ],
-    "resourceIds": [
-      "yt-T7T3WYk1anQ"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-T7T3WYk1anQ",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "8908eb0a363a68544dcb",
-    "url": "https://www.youtube.com/watch?v=uSDmjqq1HqY",
-    "sourceTitle": "Brad Wolff - Using Encyclopedia on the Open, Opening Range, and up to Midday.",
-    "titleZh": "Brad Wolff：在開盤、開盤區間至午盤期間使用百科全書",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-uSDmjqq1HqY"
-      }
-    ],
-    "resourceIds": [
-      "yt-uSDmjqq1HqY"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-uSDmjqq1HqY",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
     ]
   }
 ]

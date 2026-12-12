@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" role="img" aria-labelledby="title desc">
+  <title id="title">先到 104，再到 97，之後到 107</title>
+  <desc id="desc">單一合成回放。同一筆在 102 模擬進場，09:12 首及 104，09:13 首及 97，09:14 首及 107。假設觸價即依原價成交，目標 104 的計畫獲 2 點，目標 107 的計畫先停損 5 點。</desc>
+  <rect width="760" height="410" rx="18" fill="#fff"/>
+  <g font-family="system-ui,'Microsoft JhengHei',sans-serif" fill="#182536">
+    <text x="34" y="48" font-size="30" font-weight="700">同一段回放，目標要先寫好</text>
+    <text x="34" y="84" font-size="20" fill="#526479">本站合成路徑 · 假設觸價依原價模擬成交，未扣成本</text>
+    <path d="M87 198H667" stroke="#dce5ee" stroke-width="4"/>
+    <g font-size="21" text-anchor="middle" font-weight="650">
+      <text x="90" y="154">09:11</text><text x="280" y="154">09:12</text>
+      <text x="475" y="154">09:13</text><text x="665" y="154">09:14</text>
+    </g>
+    <circle cx="90" cy="198" r="8" fill="#245f96"/><circle cx="280" cy="198" r="8" fill="#267955"/>
+    <circle cx="475" cy="198" r="8" fill="#a3493a"/><circle cx="665" cy="198" r="8" fill="#526479"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="90" y="240">102 進場</text><text x="280" y="240">首及 104</text>
+      <text x="475" y="240">首及 97</text><text x="665" y="240">首及 107</text>
+    </g>
+    <rect x="34" y="290" width="328" height="75" rx="11" fill="#e0f0e7"/>
+    <rect x="395" y="290" width="330" height="75" rx="11" fill="#f7e8e2"/>
+    <text x="52" y="336" font-size="22" font-weight="700">目標 104｜先停利 ＋2 點</text>
+    <text x="414" y="336" font-size="22" font-weight="700">目標 107｜先停損 −5 點</text>
+  </g>
+</svg>

@@ -1,5 +1,38 @@
 [
   {
+    "id": "f281eba885fd4699f1f9",
+    "url": "https://www.youtube.com/watch?v=9eXGO91GCiM",
+    "sourceTitle": "Recap for 2010-12-02 part 1",
+    "titleZh": "Brooks 共享影片｜行情觀察與決策",
+    "titleCoverage": "existing-label",
+    "status": "pending",
+    "summaryZh": "",
+    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "yt-9eXGO91GCiM"
+      }
+    ],
+    "resourceIds": [
+      "yt-9eXGO91GCiM"
+    ],
+    "legacyObservations": [
+      {
+        "id": "yt-9eXGO91GCiM",
+        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Brooks 團隊（講者未逐支確認）"
+    ]
+  },
+  {
     "id": "f2a499839210f446e314",
     "url": "https://www.brookstradingcourse.com/trade-price-action/video-50a-scalping/",
     "sourceTitle": "短打",
@@ -2977,8 +3010,8 @@
   {
     "id": "fd1e52c8bbeca80e76ea",
     "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
-    "sourceTitle": "量度目標",
-    "titleZh": "量度目標",
+    "sourceTitle": "量度移動",
+    "titleZh": "量度移動",
     "titleCoverage": "existing-label",
     "status": "pending",
     "summaryZh": "",
@@ -2986,6 +3019,11 @@
     "checked": null,
     "inventoried": "2026-10-30",
     "locations": [
+      {
+        "kind": "course-reference",
+        "id": "louie-replay-audit",
+        "unit": "20A"
+      },
       {
         "kind": "course-index",
         "id": "量度目標"
@@ -3083,38 +3121,5 @@
     "legacyObservations": [],
     "reviews": [],
     "courseRefs": []
-  },
-  {
-    "id": "fd6f400d6b43e90c644c",
-    "url": "https://www.youtube.com/watch?v=_FxyQi7pJEk",
-    "sourceTitle": "Emini End of Day Review - Thursday June 22, 2023 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-_FxyQi7pJEk"
-      }
-    ],
-    "resourceIds": [
-      "yt-_FxyQi7pJEk"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-_FxyQi7pJEk",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
   }
 ]
