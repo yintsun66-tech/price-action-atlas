@@ -6,12 +6,12 @@
   "englishResourceRecords": 2056,
   "resourceRecords": 2110,
   "statusCounts": {
+    "excerpt-summary": 81,
     "body-summary": 70,
     "intro-only": 20,
-    "excerpt-summary": 78,
     "unavailable": 4,
     "licensed-excerpt": 2,
-    "pending": 2248
+    "pending": 2245
   },
   "siteArticles": 62,
   "articleAudit": "reading/text-audit.json",
@@ -25,6 +25,24 @@
   ],
   "sources": [
     {
+      "id": "0020411f12c8f23bd1f5",
+      "titleZh": "Brad Wolff｜二次進場候選在場，觸發仍待確認",
+      "sourceTitle": "Emini Likely to Continue Sideways into Year End",
+      "status": "excerpt-summary",
+      "resourceIds": [
+        "brad-post-167287"
+      ],
+      "chunk": "sources-000.json",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-to-continue-sideways/",
+      "titleCoverage": "reviewed-title",
+      "authors": [
+        "Brad Wolff"
+      ],
+      "articleIds": [
+        "bp2-second-entry"
+      ]
+    },
+    {
       "id": "0045cd3b8bb15b4f8ff1",
       "titleZh": "多方需要強進場棒：把盤前預期與盤後結果分開",
       "sourceTitle": "Emini Bulls Need Strong Entry Bar Today",
@@ -36,7 +54,26 @@
       "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-need-strong-entry-bar-2/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Brad（官方頁署名）",
         "Brad Wolff"
+      ]
+    },
+    {
+      "id": "00825f89f746dea2eadd",
+      "titleZh": "Brad Wolff｜日線突破與盤中回撤分開看",
+      "sourceTitle": "E-mini Bears Need More Selling Pressure",
+      "status": "excerpt-summary",
+      "resourceIds": [
+        "brad-post-259604"
+      ],
+      "chunk": "sources-000.json",
+      "url": "https://www.brookstradingcourse.com/analysis/e-mini-bears-need-more-selling-pressure/",
+      "titleCoverage": "reviewed-title",
+      "authors": [
+        "Brad Wolff"
+      ],
+      "articleIds": [
+        "bp2-breakout-followthrough"
       ]
     },
     {
@@ -51,7 +88,26 @@
       "url": "https://www.brookstradingcourse.com/analysis/emini-continued-tight-trading-range-behavior/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Brad（官方公開頁署名）",
         "Brad Wolff"
+      ]
+    },
+    {
+      "id": "0092addc24716665cda9",
+      "titleZh": "Brad Wolff｜五分鐘跌勢到了前低，觀察後續反應",
+      "sourceTitle": "E-mini Exhausted Bulls Pullback Likely to 7,000",
+      "status": "excerpt-summary",
+      "resourceIds": [
+        "brad-post-267925"
+      ],
+      "chunk": "sources-000.json",
+      "url": "https://www.brookstradingcourse.com/analysis/e-mini-exhausted-bulls-pullback-likely-to-7000/",
+      "titleCoverage": "reviewed-title",
+      "authors": [
+        "Brad Wolff"
+      ],
+      "articleIds": [
+        "bp2-breakout-followthrough"
       ]
     },
     {
@@ -66,8 +122,8 @@
       "url": "https://www.brookstradingcourse.com/analysis/emini-tight-trading-range-at-september-high/",
       "titleCoverage": "reviewed-title",
       "authors": [
-        "Brad Wolff",
-        "Brad（原頁署名）"
+        "Brad（原頁署名）",
+        "Brad Wolff"
       ]
     },
     {
@@ -82,6 +138,7 @@
       "url": "https://www.brookstradingcourse.com/analysis/emini-weak-buy-sigal-bar-in-tight-trading-ragne/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Brad（官方頁署名）",
         "Brad Wolff"
       ]
     },
@@ -97,6 +154,7 @@
       "url": "https://www.brookstradingcourse.com/analysis/e-weak-high-1-buy-signal-bar/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Brad（官方公開頁署名）",
         "Brad Wolff"
       ]
     },
@@ -112,6 +170,7 @@
       "url": "https://www.brookstradingcourse.com/analysis/emini-wedge-top-then-small-pullback-bear-trend/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Brad（頁面署名；並註明當日外出）",
         "Brad Wolff"
       ]
     },
@@ -143,6 +202,11 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Al Brooks"
+      ],
+      "articleIds": [
+        "pa3-label-consistency",
+        "bp2-second-entry",
+        "brooks-breakout-test"
       ]
     },
     {
@@ -156,6 +220,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "John - SC Support"
+      ],
+      "articleIds": [
+        "pa3-stop-execution"
       ]
     },
     {
@@ -169,6 +236,11 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Sierra Chart"
+      ],
+      "articleIds": [
+        "school4-comparison",
+        "school-same-chart",
+        "flow-footprint"
       ]
     },
     {
@@ -183,8 +255,8 @@
       "url": "https://www.brookstradingcourse.com/analysis/emini-surprise-bear-breakout-3/",
       "titleCoverage": "reviewed-title",
       "authors": [
-        "Brad Wolff",
-        "Brad（原頁署名）"
+        "Brad（原頁署名）",
+        "Brad Wolff"
       ]
     },
     {
@@ -196,7 +268,12 @@
       "chunk": "sources-000.json",
       "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "pa3-session-contract"
+      ]
     },
     {
       "id": "08c3bfce5c14eb665e72",
@@ -207,7 +284,12 @@
       "chunk": "sources-000.json",
       "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-illustrated-wyckoff/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Bruce Fraser"
+      ],
+      "articleIds": [
+        "wyckoff-effort"
+      ]
     },
     {
       "id": "0cc6c38481d15bbb7c50",
@@ -276,6 +358,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "StockCharts ChartSchool（頁面未列個人署名）"
+      ],
+      "articleIds": [
+        "wyckoff-cycle"
       ]
     },
     {
@@ -287,7 +372,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=104088",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "NeilPatel84 提問，John（SC Support）回覆"
+      ],
+      "articleIds": [
+        "practice-replay-evidence"
+      ]
     },
     {
       "id": "1c70c26fb3a9285a6097",
@@ -298,7 +388,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.tradingview.com/support/solutions/43000691889-learn-to-trade-on-historical-data/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView 支援中心"
+      ],
+      "articleIds": [
+        "practice-replay-evidence"
+      ]
     },
     {
       "id": "1e5a6240cc8e6a1a2802",
@@ -340,6 +435,7 @@
       "url": "https://tradertom.com/live-trading/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "TraderTom（官方第一人稱介紹，所讀頁面未列完整姓名）",
         "Tom Hougaard／TraderTom"
       ]
     },
@@ -354,6 +450,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "User370531、User566250；Sierra_Chart Engineering、John - SC Support"
+      ],
+      "articleIds": [
+        "flow-footprint"
       ]
     },
     {
@@ -367,6 +466,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "NinjaTrader"
+      ],
+      "articleIds": [
+        "pa3-stop-execution"
       ]
     },
     {
@@ -380,6 +482,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "TradingView"
+      ],
+      "articleIds": [
+        "ict-structure"
       ]
     },
     {
@@ -395,6 +500,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Al Brooks"
+      ],
+      "articleIds": [
+        "brooks-order-intent"
       ]
     },
     {
@@ -409,6 +517,7 @@
       "url": "https://www.tradingwithrayner.com/academy/price-action/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "TradingwithRayner（官方課程頁；所讀頁面未列個人署名）",
         "Rayner Teo／TradingwithRayner"
       ]
     },
@@ -421,7 +530,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "芝商所集團（官方教育頁；正文未列個人署名）"
+      ],
+      "articleIds": [
+        "pa3-stop-execution"
+      ]
     },
     {
       "id": "2e6ca51e566ca9cb9f8f",
@@ -432,7 +546,12 @@
       "chunk": "sources-000.json",
       "url": "https://chatwithtraders.com/episode/332-steve-nison",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Chat With Traders（節目）／Steve Nison（來賓）"
+      ],
+      "articleIds": [
+        "pa3-podcast-to-hypothesis"
+      ]
     },
     {
       "id": "30448c1eaa4bdc095d16",
@@ -473,7 +592,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "louie-replay-audit"
+      ]
     },
     {
       "id": "3889c07fadb42c09a7ce",
@@ -499,7 +623,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/how-to-trade-manual/trading-psychology/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks"
+      ],
+      "articleIds": [
+        "brooks-psychology-audit"
+      ]
     },
     {
       "id": "43097f234075e7f06dd1",
@@ -510,7 +639,12 @@
       "chunk": "sources-000.json",
       "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/market",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Binance Developer Docs"
+      ],
+      "articleIds": [
+        "flow-footprint"
+      ]
     },
     {
       "id": "43228229d352c1f51b1e",
@@ -523,6 +657,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Galen Woods"
+      ],
+      "articleIds": [
+        "pp2-signal-gap"
       ]
     },
     {
@@ -534,7 +671,10 @@
       "chunk": "sources-000.json",
       "url": "https://www.tradingsetupsreview.com/trading-records-discretionary-price-action-trader/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "practice-journal-before-after"
+      ]
     },
     {
       "id": "4507569fc04c9edf1790",
@@ -545,7 +685,12 @@
       "chunk": "sources-000.json",
       "url": "https://github.com/binance/binance-public-data",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Binance"
+      ],
+      "articleIds": [
+        "pa3-session-contract"
+      ]
     },
     {
       "id": "46e852045623a247eeea",
@@ -559,7 +704,11 @@
       "url": "https://www.tradingsetupsreview.com/uncover-price-action-trading-patterns-scratch/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Galen Woods",
         "Galen Woods／Trading Setups Review"
+      ],
+      "articleIds": [
+        "practice-pattern-laboratory"
       ]
     },
     {
@@ -586,6 +735,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Adam H. Grimes"
+      ],
+      "articleIds": [
+        "pp2-time-exit"
       ]
     },
     {
@@ -612,7 +764,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "National Institute of Standards and Technology (NIST)"
+      ],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "4e02c82c320ebfde37f1",
@@ -623,7 +780,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/ask-al/trading-range-days-price-action/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks（答覆）／BTC Admin（刊登）"
+      ],
+      "articleIds": [
+        "bp2-range-location"
+      ]
     },
     {
       "id": "4eba6ba22c59480e29b1",
@@ -634,7 +796,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/wp-content/uploads/2016/05/Al-Brooks-Webinar-Distinguishing-Strong-Legs-TR-vs-Trends-May-3-2016.pdf",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks"
+      ],
+      "articleIds": [
+        "bp2-trend-channel"
+      ]
     },
     {
       "id": "4ed4d94e8f3dbdf17a9e",
@@ -661,7 +828,11 @@
       "url": "https://www.smbtraining.com/blog/why-entry-prices-matter-to-make-quality-stock-trades-mrna",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "SMB Capital（發布）；Mike Bellafiore 與初階交易員（字幕作 Garrett）對談",
         "SMB Capital／SMB Training（Mike Bellafiore 等）"
+      ],
+      "articleIds": [
+        "pa3-anti-playbook"
       ]
     },
     {
@@ -675,6 +846,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Galen Woods"
+      ],
+      "articleIds": [
+        "pp2-closed-higher-frame"
       ]
     },
     {
@@ -690,6 +864,12 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Al Brooks"
+      ],
+      "articleIds": [
+        "school4-comparison",
+        "school-same-chart",
+        "school-market-fit",
+        "brooks-context-first"
       ]
     },
     {
@@ -703,6 +883,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "The Jamison Group, Inc.（頁面版權署名；個人作者未列）"
+      ],
+      "articleIds": [
+        "wyckoff-template-uncertainty"
       ]
     },
     {
@@ -727,7 +910,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "CME Group"
+      ],
+      "articleIds": [
+        "brooks-candle-evidence"
+      ]
     },
     {
       "id": "647defc649b6bcf80eff",
@@ -738,7 +926,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Sierra Chart"
+      ],
+      "articleIds": [
+        "practice-tick-time-transfer"
+      ]
     },
     {
       "id": "649917cbfea882c231d9",
@@ -749,7 +942,15 @@
       "chunk": "sources-000.json",
       "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/the-wyckoff-method-a-tutorial",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Roman Bogomazov、Michael Lipsett"
+      ],
+      "articleIds": [
+        "school4-comparison",
+        "school-same-chart",
+        "wyckoff-cycle",
+        "wyckoff-spring"
+      ]
     },
     {
       "id": "6577dcee167868bb196b",
@@ -760,7 +961,9 @@
       "chunk": "sources-000.json",
       "url": "https://podcasts.apple.com/us/podcast/line-your-own-pockets/id1762640188",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Apple Podcasts US（節目資料：Dave Mabe、Michael Nauss）"
+      ]
     },
     {
       "id": "66cbaa187e08a1dd329b",
@@ -771,7 +974,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "CME Group DataMine"
+      ],
+      "articleIds": [
+        "school4-comparison"
+      ]
     },
     {
       "id": "67d78cf8f30d370ca8f1",
@@ -782,7 +990,13 @@
       "chunk": "sources-000.json",
       "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Sierra Chart"
+      ],
+      "articleIds": [
+        "pa3-stop-execution",
+        "practice-replay-evidence"
+      ]
     },
     {
       "id": "69c23b9b5e0ff90fe537",
@@ -823,7 +1037,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "方方土／Louie Wong（BTC Admin 刊登）"
+      ],
+      "articleIds": [
+        "louie-replay-audit"
+      ]
     },
     {
       "id": "6e110cb7e6bff88e0603",
@@ -834,7 +1053,14 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/analysis/stock-market-in-china-and-hong-kong-on-fire/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "方方土／Louie Wong（BTC Admin 刊登）"
+      ],
+      "articleIds": [
+        "louie-chart-notes",
+        "louie-context-pairs",
+        "louie-wait-cancel"
+      ]
     },
     {
       "id": "6ece81e3873a1d178a0a",
@@ -848,6 +1074,7 @@
       "url": "https://www.learntotradethemarket.com/price-action-trading-forex",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Nial Fuller",
         "Nial Fuller／Learn To Trade The Market"
       ]
     },
@@ -892,6 +1119,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Brad Wolff"
+      ],
+      "articleIds": [
+        "bp2-failed-breakout"
       ]
     },
     {
@@ -903,7 +1133,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/how-to-trade-manual/candlestick-charts/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks"
+      ],
+      "articleIds": [
+        "brooks-candle-evidence"
+      ]
     },
     {
       "id": "8079781d63397f66df43",
@@ -917,7 +1152,11 @@
       "url": "https://www.marketlife.com/firststeps",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "MarketLife（官方課程介紹頁；未列單篇署名）",
         "Adam Grimes／MarketLife"
+      ],
+      "articleIds": [
+        "practice-risk-in-r"
       ]
     },
     {
@@ -933,6 +1172,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Al Brooks"
+      ],
+      "articleIds": [
+        "brooks-pullback-language"
       ]
     },
     {
@@ -944,7 +1186,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/how-to-trade-manual/day-trading-setup/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks"
+      ],
+      "articleIds": [
+        "brooks-workspace-routine"
+      ]
     },
     {
       "id": "81fd24b444fc733d8b1d",
@@ -972,7 +1219,12 @@
       "chunk": "sources-000.json",
       "url": "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Bookmap（產品商公開教材）"
+      ],
+      "articleIds": [
+        "flow-absorption"
+      ]
     },
     {
       "id": "89a80e33df33142c1ae8",
@@ -1001,7 +1253,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.wyckoffanalytics.com/accumulation-the-bigger-picture/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "John Colucci／Wyckoff Analytics"
+      ],
+      "articleIds": [
+        "wyckoff-cycle"
+      ]
     },
     {
       "id": "8d316736ef9aa21aba68",
@@ -1012,7 +1269,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.brookstradingcourse.com/wp-content/uploads/2018/08/2018-July-20-CME-Advanced-Gap-Techniques.pdf",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks"
+      ],
+      "articleIds": [
+        "bp2-breakout-followthrough"
+      ]
     },
     {
       "id": "8d59328af5cb3108bcfa",
@@ -1023,7 +1285,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.sierrachart.com/index.php?l=doc%2FReplayChart.html",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Sierra Chart"
+      ],
+      "articleIds": [
+        "louie-replay-audit"
+      ]
     },
     {
       "id": "8e9c0e792e0eb7573cd6",
@@ -1035,6 +1302,7 @@
       "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=24857",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "Sierra Chart Engineering、John - SC Support（官方回覆）；User610117 等（提問）",
         "User610117 等提問；Sierra Chart Engineering、John - SC Support 官方回覆"
       ]
     },
@@ -1047,7 +1315,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "David H. Bailey、Jonathan M. Borwein、Marcos López de Prado、Qiji Jim Zhu"
+      ],
+      "articleIds": [
+        "pa3-research-register"
+      ]
     },
     {
       "id": "92ad506a14adec2eb335",
@@ -1073,7 +1346,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "94c05e994c2a489ce5ce",
@@ -1086,6 +1364,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Al Brooks；BTC Admin 整理發布"
+      ],
+      "articleIds": [
+        "bp2-failed-breakout"
       ]
     },
     {
@@ -1211,6 +1492,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "TradingView"
+      ],
+      "articleIds": [
+        "flow-footprint"
       ]
     },
     {
@@ -1222,7 +1506,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.sierrachart.com/index.php?page=doc%2FGlobalTradeSettings.html",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Sierra Chart"
+      ],
+      "articleIds": [
+        "flow-depth"
+      ]
     },
     {
       "id": "a26e87f72d3717026338",
@@ -1233,7 +1522,12 @@
       "chunk": "sources-000.json",
       "url": "https://bettersystemtrader.com/188-why-trading-can-be-so-challenging-adam-grimes/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Andrew Swanscott（文字頁）／Adam Grimes（來賓）"
+      ],
+      "articleIds": [
+        "pa3-anti-playbook"
+      ]
     },
     {
       "id": "a38fbe527b13fd0335d4",
@@ -1259,7 +1553,12 @@
       "chunk": "sources-000.json",
       "url": "https://tw.tradingview.com/support/solutions/43000516459/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView 支援中心"
+      ],
+      "articleIds": [
+        "flow-depth"
+      ]
     },
     {
       "id": "a892a9caba03e37c3bd5",
@@ -1285,7 +1584,12 @@
       "chunk": "sources-000.json",
       "url": "https://www.nyse.com/trade/hours-calendars",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "NYSE"
+      ],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "ab0f0d3ebcea2a71dde9",
@@ -1308,7 +1612,7 @@
       "sourceTitle": "Secondary Test",
       "status": "body-summary",
       "resourceIds": [],
-      "chunk": "sources-000.json",
+      "chunk": "sources-001.json",
       "url": "https://tradingwyckoff.com/en/secondary-test/",
       "titleCoverage": "reviewed-title",
       "authors": [
@@ -1321,10 +1625,15 @@
       "sourceTitle": "Ask Al: Always In and Major Trend Reversal trading analysis",
       "status": "body-summary",
       "resourceIds": [],
-      "chunk": "sources-000.json",
+      "chunk": "sources-001.json",
       "url": "https://www.brookstradingcourse.com/ask-al/always-in-major-trend-reversal-analysis/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks（答覆）／BTC Admin（刊登）"
+      ],
+      "articleIds": [
+        "bp2-reversal-evidence"
+      ]
     },
     {
       "id": "b0cd97e10303c1f14b67",
@@ -1332,10 +1641,16 @@
       "sourceTitle": "Micro TAIEX Futures — Contract Specifications",
       "status": "body-summary",
       "resourceIds": [],
-      "chunk": "sources-000.json",
+      "chunk": "sources-001.json",
       "url": "https://www.taifex.com.tw/enl/eng2/tMF?menuid1=12",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "臺灣期貨交易所"
+      ],
+      "articleIds": [
+        "school-market-fit",
+        "pa3-session-contract"
+      ]
     },
     {
       "id": "b10ac85beeea7332c1fa",
@@ -1346,7 +1661,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "NIST／SEMATECH"
+      ],
+      "articleIds": [
+        "pa3-winrate-uncertainty"
+      ]
     },
     {
       "id": "b15616c1aa695f0b51fa",
@@ -1357,7 +1677,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者"
+      ],
+      "articleIds": [
+        "practice-discretion-audit"
+      ]
     },
     {
       "id": "b1b7b0189942077621e3",
@@ -1368,7 +1693,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "pp2-target-trailing"
+      ]
     },
     {
       "id": "b1d5eded254b7ade51d4",
@@ -1379,7 +1709,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Matthew（提問）／Brian（回覆）"
+      ],
+      "articleIds": [
+        "bp2-reversal-evidence"
+      ]
     },
     {
       "id": "b1e02a5b43e387a1075b",
@@ -1390,7 +1725,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.sierrachart.com/index.php?ID=133&page=doc%2FStudiesReference.php",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Sierra Chart"
+      ],
+      "articleIds": [
+        "ict-structure"
+      ]
     },
     {
       "id": "b2f9888e592e3c904a46",
@@ -1403,6 +1743,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "EntrepreneurLost8226；選讀 Leo_The_Tiger_NQ、giantstove 與 gtani 回覆"
+      ],
+      "articleIds": [
+        "flow-footprint"
       ]
     },
     {
@@ -1414,7 +1757,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.adamhgrimes.com/failure-test/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Adam H. Grimes"
+      ],
+      "articleIds": [
+        "bp2-failed-breakout"
+      ]
     },
     {
       "id": "b39df5897e4a91f01e8e",
@@ -1427,6 +1775,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "StockCharts ChartSchool（頁面未列個人署名）"
+      ],
+      "articleIds": [
+        "wyckoff-cycle"
       ]
     },
     {
@@ -1440,6 +1791,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "User575399、User907968 與 Sierra Chart Engineering"
+      ],
+      "articleIds": [
+        "ict-structure"
       ]
     },
     {
@@ -1466,7 +1820,12 @@
       "chunk": "sources-001.json",
       "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Chat With Traders（節目）／Adam Grimes（來賓）"
+      ],
+      "articleIds": [
+        "pa3-podcast-to-hypothesis"
+      ]
     },
     {
       "id": "c02ff74b0b9077c20021",
@@ -1480,6 +1839,7 @@
       "url": "https://www.marketlife.com/pullbacks",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "MarketLife（課程講師 Adam H. Grimes）",
         "Adam Grimes／MarketLife"
       ]
     },
@@ -1495,8 +1855,8 @@
       "url": "https://www.quantsystems.ca/article-overcoming-overwhelm",
       "titleCoverage": "reviewed-title",
       "authors": [
-        "Ali Moin-Afshari",
-        "Ankit Khound"
+        "Ankit Khound",
+        "Ali Moin-Afshari"
       ]
     },
     {
@@ -1511,7 +1871,11 @@
       "url": "https://priceactiontradingsystem.com/faqs/",
       "titleCoverage": "reviewed-title",
       "authors": [
+        "PATs（官方問答；所選正文未列個人署名）",
         "Mack／PATs（Price Action Trading System）"
+      ],
+      "articleIds": [
+        "practice-tick-time-transfer"
       ]
     },
     {
@@ -1538,7 +1902,9 @@
       "chunk": "sources-001.json",
       "url": "https://lineyourownpockets.com/episodes/your-backtest-looks-great-what-could-possibly-go-wrong",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Dave Mabe、Michael Nauss"
+      ]
     },
     {
       "id": "c3708000578f39a35fe0",
@@ -1575,7 +1941,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "John（SC Support）；提問者 User740709"
+      ],
+      "articleIds": [
+        "practice-tick-time-transfer"
+      ]
     },
     {
       "id": "ca30de3bd332ebb890a2",
@@ -1586,7 +1957,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView Help Center"
+      ],
+      "articleIds": [
+        "brooks-order-intent"
+      ]
     },
     {
       "id": "ce6836c73b86f121c656",
@@ -1597,7 +1973,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "wyckoff-cycle"
+      ]
     },
     {
       "id": "ce6e97964653ca3bc649",
@@ -1608,7 +1989,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Adam H. Grimes"
+      ],
+      "articleIds": [
+        "practice-discretion-audit"
+      ]
     },
     {
       "id": "cf6a5ca4b64a54c1df49",
@@ -1621,6 +2007,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Sierra Chart"
+      ],
+      "articleIds": [
+        "pp2-signal-gap"
       ]
     },
     {
@@ -1634,6 +2023,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Sierra Chart"
+      ],
+      "articleIds": [
+        "flow-footprint"
       ]
     },
     {
@@ -1660,7 +2052,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "National Institute of Standards and Technology (NIST)"
+      ],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "d61508d16a01e82fd3cc",
@@ -1686,6 +2083,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "User512353；John - SC Support"
+      ],
+      "articleIds": [
+        "pp2-signal-gap"
       ]
     },
     {
@@ -1697,7 +2097,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/support/solutions/43000474024-how-do-i-turn-bar-replay-on/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView 支援中心"
+      ],
+      "articleIds": [
+        "practice-replay-evidence"
+      ]
     },
     {
       "id": "d91695d26b55824a5afc",
@@ -1725,6 +2130,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "TradingView"
+      ],
+      "articleIds": [
+        "pp2-signal-gap"
       ]
     },
     {
@@ -1747,7 +2155,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "dc077a4c44eb66cbd5a4",
@@ -1771,7 +2184,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingsetupsreview.com/price-action-trading-strategies/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Galen Woods"
+      ],
+      "articleIds": [
+        "pp2-structural-stop"
+      ]
     },
     {
       "id": "dfafe0282e69d429a562",
@@ -1797,7 +2215,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "John（SC Support）；提問者 Nkrastins"
+      ],
+      "articleIds": [
+        "brooks-order-intent"
+      ]
     },
     {
       "id": "e1dc10ee3ff2f9ed3b10",
@@ -1808,7 +2231,13 @@
       "chunk": "sources-001.json",
       "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "CME Group"
+      ],
+      "articleIds": [
+        "ict-liquidity",
+        "flow-depth"
+      ]
     },
     {
       "id": "e2423aa28aeb8cf07ffe",
@@ -1819,7 +2248,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView（官方支援文件；正文未列個人署名）"
+      ],
+      "articleIds": [
+        "pp2-intrabar-path"
+      ]
     },
     {
       "id": "e303af06a8c92714c5ce",
@@ -1830,7 +2264,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Adam H. Grimes"
+      ],
+      "articleIds": [
+        "pp2-target-trailing"
+      ]
     },
     {
       "id": "e4efa020bcd54ddc697e",
@@ -1854,7 +2293,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Galen Woods"
+      ],
+      "articleIds": [
+        "brooks-pullback-language"
+      ]
     },
     {
       "id": "e66ee3c088e6f75e6790",
@@ -1867,6 +2311,9 @@
       "titleCoverage": "reviewed-title",
       "authors": [
         "Bruce Fraser"
+      ],
+      "articleIds": [
+        "wyckoff-template-uncertainty"
       ]
     },
     {
@@ -1878,7 +2325,12 @@
       "chunk": "sources-001.json",
       "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Binance Developer Docs"
+      ],
+      "articleIds": [
+        "flow-depth"
+      ]
     },
     {
       "id": "e90e84d20e47446c170a",
@@ -1889,7 +2341,12 @@
       "chunk": "sources-001.json",
       "url": "https://tw.tradingview.com/support/solutions/43000739323/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView 支援中心"
+      ],
+      "articleIds": [
+        "brooks-workspace-routine"
+      ]
     },
     {
       "id": "e9dd329a5e4d0f5e15a6",
@@ -1900,7 +2357,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.adamhgrimes.com/process-matters/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Adam H. Grimes"
+      ],
+      "articleIds": [
+        "practice-discretion-audit"
+      ]
     },
     {
       "id": "ea097b1f9392051cff5f",
@@ -1911,7 +2373,10 @@
       "chunk": "sources-001.json",
       "url": "https://www.wyckoffanalytics.com/wyckoff-reaccumulation-vs-distribution-how-to-tell-which-one-youre-in/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "wyckoff-spring"
+      ]
     },
     {
       "id": "ece9d9d496ebda3c7c40",
@@ -1922,7 +2387,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/support/solutions/43000745275-session-volume-profile-charts-explained/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView"
+      ],
+      "articleIds": [
+        "pa3-session-contract"
+      ]
     },
     {
       "id": "ecfdfcb575a2b377cafa",
@@ -1933,7 +2403,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.tradingview.com/pine-script-docs/concepts/sessions/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "TradingView Pine Script 文件團隊"
+      ],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "f118085bf3707cefc21a",
@@ -1944,7 +2419,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=94770",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "User761234 提問，John（SC Support）回覆"
+      ],
+      "articleIds": [
+        "school4-comparison"
+      ]
     },
     {
       "id": "f28f22fb3c90f3779e7f",
@@ -1955,7 +2435,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.3blue1brown.com/lessons/bayes-theorem/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Grant Sanderson（課程）／Josh Pullen（文字改編）"
+      ],
+      "articleIds": [
+        "pa3-bayes-evidence"
+      ]
     },
     {
       "id": "f4e7c31eba860a255974",
@@ -1979,7 +2464,12 @@
       "chunk": "sources-001.json",
       "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Bruce Fraser"
+      ],
+      "articleIds": [
+        "wyckoff-effort"
+      ]
     },
     {
       "id": "f6acf17535c54cbaa0ad",
@@ -1990,7 +2480,12 @@
       "chunk": "sources-001.json",
       "url": "https://web.stanford.edu/class/stats60/lectures/13-lecture-conditioning.html",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Tselil Schramm"
+      ],
+      "articleIds": [
+        "pa3-bayes-evidence"
+      ]
     },
     {
       "id": "f7418f4a22f45a98229f",
@@ -2001,7 +2496,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Interactive Brokers"
+      ],
+      "articleIds": [
+        "brooks-order-intent"
+      ]
     },
     {
       "id": "f9b20dd5e323fb0edbd1",
@@ -2012,7 +2512,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks（公開頁由 BTC Admin 發布）"
+      ],
+      "articleIds": [
+        "brooks-scalp-math"
+      ]
     },
     {
       "id": "f9fe789cb6bd00aa540e",
@@ -2023,7 +2528,12 @@
       "chunk": "sources-001.json",
       "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Krzysztof（發問）、Zunquan（採用答覆）"
+      ],
+      "articleIds": [
+        "louie-context-pairs"
+      ]
     },
     {
       "id": "febf783068f48566709c",
@@ -2034,7 +2544,9 @@
       "chunk": "sources-001.json",
       "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
       "titleCoverage": "reviewed-title",
-      "authors": []
+      "authors": [
+        "Al Brooks（依 Brooks 官網交叉連結）"
+      ]
     },
     {
       "id": "1d596485e1eff3e7a57f",
@@ -2047,6 +2559,9 @@
       "titleCoverage": "existing-label",
       "authors": [
         "TradingView"
+      ],
+      "articleIds": [
+        "ict-event-rates"
       ]
     },
     {
@@ -2060,6 +2575,9 @@
       "titleCoverage": "existing-label",
       "authors": [
         "Adam H. Grimes"
+      ],
+      "articleIds": [
+        "community-failed-followthrough"
       ]
     },
     {
@@ -2073,6 +2591,9 @@
       "titleCoverage": "existing-label",
       "authors": [
         "Galen Woods"
+      ],
+      "articleIds": [
+        "community-three-bar-notes"
       ]
     },
     {
@@ -2086,6 +2607,9 @@
       "titleCoverage": "existing-label",
       "authors": [
         "Stable_Logic"
+      ],
+      "articleIds": [
+        "ict-event-rates"
       ]
     },
     {
@@ -2110,7 +2634,10 @@
       "chunk": "sources-001.json",
       "url": "https://en.wikibooks.org/w/index.php?oldid=3562704&title=Technical_Analysis%2FBasis_of_Technical_Analysis",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "licensed-price-forecasting"
+      ]
     },
     {
       "id": "610f078cfecc628a0208",
@@ -2214,6 +2741,9 @@
       "titleCoverage": "existing-label",
       "authors": [
         "Hank Pruden、Max von Lichtenstein"
+      ],
+      "articleIds": [
+        "wyckoff-template-uncertainty"
       ]
     },
     {
@@ -2238,7 +2768,14 @@
       "chunk": "sources-001.json",
       "url": "https://en.wikibooks.org/w/index.php?oldid=4351762&title=Technical_Analysis%2FPatterns",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "licensed-measured-move",
+        "licensed-trends",
+        "licensed-range-consolidation",
+        "licensed-continuation-reversal",
+        "licensed-support-resistance"
+      ]
     },
     {
       "id": "00abbdd08b2ec448c201",
@@ -2593,7 +3130,7 @@
       "resourceIds": [
         "discovery-rayner-teo-3"
       ],
-      "chunk": "sources-001.json",
+      "chunk": "sources-002.json",
       "url": "https://www.tradingwithrayner.com/upat-home/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -2608,7 +3145,7 @@
       "resourceIds": [
         "yt-0cWzlanuaYc"
       ],
-      "chunk": "sources-001.json",
+      "chunk": "sources-002.json",
       "url": "https://www.youtube.com/watch?v=0cWzlanuaYc",
       "titleCoverage": "title-only",
       "authors": [
@@ -2623,7 +3160,7 @@
       "resourceIds": [
         "yt-n9psGn-iWtQ"
       ],
-      "chunk": "sources-001.json",
+      "chunk": "sources-002.json",
       "url": "https://www.youtube.com/watch?v=n9psGn-iWtQ",
       "titleCoverage": "title-only",
       "authors": [
@@ -2838,6 +3375,9 @@
       "titleCoverage": "existing-label",
       "authors": [
         "Thomas Wade／Wade Trading Academy"
+      ],
+      "articleIds": [
+        "practice-replay-evidence"
       ]
     },
     {
@@ -2991,21 +3531,6 @@
       ]
     },
     {
-      "id": "0020411f12c8f23bd1f5",
-      "titleZh": "Brad 日內案例｜2022-12-28｜行情觀察與決策",
-      "sourceTitle": "Emini Likely to Continue Sideways into Year End",
-      "status": "pending",
-      "resourceIds": [
-        "brad-post-167287"
-      ],
-      "chunk": "sources-002.json",
-      "url": "https://www.brookstradingcourse.com/analysis/emini-to-continue-sideways/",
-      "titleCoverage": "existing-label",
-      "authors": [
-        "Brad Wolff"
-      ]
-    },
-    {
       "id": "002cd98c385c1088d3d5",
       "titleZh": "Brad 公開影片｜練習與執行",
       "sourceTitle": "Emini End of Day Review - Friday, August 1, 2025 - Brad Wolff",
@@ -3036,21 +3561,6 @@
       ]
     },
     {
-      "id": "00825f89f746dea2eadd",
-      "titleZh": "Brad 日內案例｜2026-01-13｜行情觀察與決策",
-      "sourceTitle": "E-mini Bears Need More Selling Pressure",
-      "status": "pending",
-      "resourceIds": [
-        "brad-post-259604"
-      ],
-      "chunk": "sources-002.json",
-      "url": "https://www.brookstradingcourse.com/analysis/e-mini-bears-need-more-selling-pressure/",
-      "titleCoverage": "existing-label",
-      "authors": [
-        "Brad Wolff"
-      ]
-    },
-    {
       "id": "0089eddf1559db1279b2",
       "titleZh": "Trade With Me｜實作交易計畫介紹",
       "sourceTitle": "Trade With Me: Live Trading Program",
@@ -3063,21 +3573,6 @@
       "titleCoverage": "existing-label",
       "authors": [
         "Ali／Quant Systems 頻道"
-      ]
-    },
-    {
-      "id": "0092addc24716665cda9",
-      "titleZh": "Brad 日內案例｜2026-04-21｜回檔與第二段",
-      "sourceTitle": "E-mini Exhausted Bulls Pullback Likely to 7,000",
-      "status": "pending",
-      "resourceIds": [
-        "brad-post-267925"
-      ],
-      "chunk": "sources-002.json",
-      "url": "https://www.brookstradingcourse.com/analysis/e-mini-exhausted-bulls-pullback-likely-to-7000/",
-      "titleCoverage": "existing-label",
-      "authors": [
-        "Brad Wolff"
       ]
     },
     {
@@ -3497,14 +3992,18 @@
     },
     {
       "id": "03e42b399df5d3e9eab8",
-      "titleZh": "交易區間：定義與特徵",
-      "sourceTitle": "交易區間：定義與特徵",
+      "titleZh": "交易區間",
+      "sourceTitle": "交易區間",
       "status": "pending",
       "resourceIds": [],
       "chunk": "sources-002.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "bp2-breakout-followthrough",
+        "bp2-range-location"
+      ]
     },
     {
       "id": "03eea7722773d0f600db",
@@ -5730,7 +6229,11 @@
       "chunk": "sources-004.json",
       "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "school-market-fit",
+        "flow-depth"
+      ]
     },
     {
       "id": "1641b7ae829d187c0aa1",
@@ -5928,7 +6431,14 @@
       "chunk": "sources-004.json",
       "url": "https://en.wikibooks.org/w/index.php?oldid=4622060&title=Wikibooks%3ACopyrights",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "licensed-measured-move",
+        "licensed-trends",
+        "licensed-range-consolidation",
+        "licensed-continuation-reversal",
+        "licensed-price-forecasting"
+      ]
     },
     {
       "id": "1887d93f95d16bc3613b",
@@ -7028,7 +7538,10 @@
       "chunk": "sources-005.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-22a-major-trend-reversals/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "bp2-reversal-evidence"
+      ]
     },
     {
       "id": "214af4491557b6423d64",
@@ -7736,7 +8249,10 @@
       "chunk": "sources-005.json",
       "url": "https://www.youtube.com/watch?v=nQfHZ2DEJ8c",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "ict-structure"
+      ]
     },
     {
       "id": "26e3345d5ed48905f31e",
@@ -7814,7 +8330,14 @@
       "chunk": "sources-005.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "school4-comparison",
+        "school-same-chart",
+        "school-market-fit",
+        "pa3-bayes-evidence",
+        "brooks-breakout-test"
+      ]
     },
     {
       "id": "280988bf9e57b75d5a5e",
@@ -9829,7 +10352,10 @@
       "chunk": "sources-006.json",
       "url": "https://en.wikibooks.org/wiki/Wikibooks:Copyrights",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "licensed-support-resistance"
+      ]
     },
     {
       "id": "37c1f10b8f06c138acc1",
@@ -12260,7 +12786,10 @@
       "chunk": "sources-008.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "bp2-trend-channel"
+      ]
     },
     {
       "id": "4bcb30c32cc8005f38fa",
@@ -12773,7 +13302,11 @@
       "chunk": "sources-008.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "pa3-label-consistency",
+        "bp2-second-entry"
+      ]
     },
     {
       "id": "4ef3fb8ce371aaaf16d0",
@@ -13117,7 +13650,10 @@
       "chunk": "sources-009.json",
       "url": "https://www.youtube.com/watch?v=PIYh0CxoY9c",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "50f74d404c8b8bcbbd7e",
@@ -16227,7 +16763,15 @@
       "chunk": "sources-011.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "school4-comparison",
+        "school-same-chart",
+        "school-market-fit",
+        "brooks-context-first",
+        "brooks-pullback-language",
+        "louie-context-pairs"
+      ]
     },
     {
       "id": "6a21166211f176ec870b",
@@ -18654,7 +19198,13 @@
       "chunk": "sources-013.json",
       "url": "https://www.youtube.com/watch?v=Bkt8B3kLATQ",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "school4-comparison",
+        "school-same-chart",
+        "ict-fvg",
+        "ict-structure"
+      ]
     },
     {
       "id": "7b087d1b6e950886d12f",
@@ -19290,7 +19840,10 @@
       "chunk": "sources-013.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-31a-swing-trading-scalping/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "brooks-scalp-math"
+      ]
     },
     {
       "id": "81d16d6243eeba9166b2",
@@ -25390,14 +25943,17 @@
     },
     {
       "id": "b2451e7d3f9bd5c56c7d",
-      "titleZh": "突破：後續延續",
-      "sourceTitle": "突破：後續延續",
+      "titleZh": "突破與後續延續",
+      "sourceTitle": "突破與後續延續",
       "status": "pending",
       "resourceIds": [],
       "chunk": "sources-017.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "bp2-breakout-followthrough"
+      ]
     },
     {
       "id": "b262519554c2d693fc50",
@@ -27580,7 +28136,12 @@
       "chunk": "sources-019.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "brooks-order-intent",
+        "brooks-scalp-math",
+        "brooks-psychology-audit"
+      ]
     },
     {
       "id": "c2d4458de384fb10b605",
@@ -27980,7 +28541,10 @@
       "chunk": "sources-019.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15f-breakouts/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "bp2-failed-breakout"
+      ]
     },
     {
       "id": "c57debf5679d68aae84a",
@@ -30596,7 +31160,10 @@
       "chunk": "sources-021.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "brooks-scalp-math"
+      ]
     },
     {
       "id": "db01395c13d1ed2214ec",
@@ -30877,7 +31444,10 @@
       "chunk": "sources-021.json",
       "url": "https://www.theinnercircletrader.com/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "ict-liquidity"
+      ]
     },
     {
       "id": "dd9605b32c4bdffc049b",
@@ -31644,7 +32214,10 @@
       "chunk": "sources-021.json",
       "url": "https://www.youtube.com/watch?v=FgacYSN9QEo",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "ict-fvg"
+      ]
     },
     {
       "id": "e473137dd92a9ca84308",
@@ -34623,7 +35196,10 @@
       "chunk": "sources-023.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
       "titleCoverage": "existing-label",
-      "authors": []
+      "authors": [],
+      "articleIds": [
+        "louie-replay-audit"
+      ]
     },
     {
       "id": "fd35f18efb341ab3f1e6",
@@ -34981,6 +35557,70 @@
       "authors": []
     }
   ],
+  "articleTitles": {
+    "licensed-measured-move": "量度漲跌幅目標：英文選段與繁中逐段對照",
+    "wyckoff-template-uncertainty": "威科夫圖式與未決：相似的區間，不必有相同結局",
+    "ict-event-rates": "FVG 回補率不是交易勝率：先把分母寫清楚",
+    "community-failed-followthrough": "突破失敗卻沒有續跌：讓預期有期限",
+    "community-three-bar-notes": "三根棒的預期筆記：先寫答案，再看第三根",
+    "licensed-trends": "趨勢的三種方向：英文原文與繁中逐段對照",
+    "licensed-range-consolidation": "區間、推動與整理：保留歷史背景的完整節譯",
+    "licensed-continuation-reversal": "延續與反轉型態：逐句翻譯 suggest 的原意",
+    "school4-comparison": "四種讀圖方式：先比較問題，再比較答案",
+    "school-same-chart": "同一段行情，四種解讀：把共同事實留在最前面",
+    "school-market-fit": "微台與 BTC 的適用情境：先選資料層，再選工具",
+    "wyckoff-cycle": "威科夫循環：先記錄區間，再判斷累積或派發",
+    "wyckoff-spring": "Spring 與 UTAD：先辨識返回區間，再等待後續證據",
+    "wyckoff-effort": "努力與結果：大量卻少有進展，先提出問題再下結論",
+    "ict-fvg": "FVG 三棒失衡：先畫對區間，再問交易是否成立",
+    "ict-structure": "MSS、位移與高低點：把結構故事拆成可核對事件",
+    "ict-liquidity": "ICT 流動性敘事與訂單流資料：哪些看得見，哪些只是推論",
+    "flow-footprint": "Footprint 與 Delta：先分清主動成交與買賣雙方",
+    "flow-absorption": "吸收是待驗證的解讀：正 Delta 為何未必推動價格",
+    "flow-depth": "DOM 與熱力圖：可見掛單、撤單及資料來源的邊界",
+    "pa3-bayes-evidence": "一根強棒如何改變看法：先看基礎機率，再更新證據",
+    "pa3-winrate-uncertainty": "十四勝六敗代表什麼：勝率、樣本數與不確定性",
+    "pa3-research-register": "留下失敗版本：避免把回測挑冠軍當成發現優勢",
+    "pa3-stop-execution": "停損觸發之後：價格保護與未成交風險如何取捨",
+    "pa3-session-contract": "十分鐘不是同一張圖：切棒、日盤與契約月份",
+    "pa3-podcast-to-hypothesis": "把名師訪談變成研究筆記：故事、方法與證據分開",
+    "pa3-label-consistency": "第二次進場標記不一致：先修定義，再談自動化",
+    "pa3-anti-playbook": "從虧損案例建立拒絕清單：不要把篩選變成挑結果",
+    "bp2-breakout-followthrough": "突破後的兩根棒：確認延續，還是看見拒絕？",
+    "bp2-trend-channel": "同樣創新高：緊通道與寬通道為何要分開讀？",
+    "bp2-range-location": "區間的邊緣與中段：相同訊號，空間完全不同",
+    "bp2-failed-breakout": "突破失敗的三個層次：退回、反向推進、再突破",
+    "bp2-second-entry": "第二次進場怎麼數：訊號棒、觸發棒與背景分開",
+    "bp2-reversal-evidence": "獲利了結還是趨勢反轉：看價格證據，不猜下單者",
+    "pp2-structural-stop": "停損位置先由結構決定，再檢查一口是否負擔得起",
+    "pp2-target-trailing": "固定目標與追蹤停損：同一個好進場，會長成不同策略",
+    "pp2-closed-higher-frame": "較高週期看背景，十分鐘看觸發：先解決兩個時鐘",
+    "pp2-signal-gap": "強勢訊號棒不等於好成交：把跳空後的計畫重算",
+    "pp2-time-exit": "突破後遲遲不走：新資訊、時間退出與認錯",
+    "pp2-intrabar-path": "同一根棒碰到停利又碰到停損：OHLC 沒說的事",
+    "licensed-support-resistance": "支撐與壓力：保留「被認為」的完整小節翻譯",
+    "brooks-context-first": "先讀背景，再讀訊號：建立你的盤面地圖",
+    "louie-chart-notes": "看圖筆記：把已知事實與交易推論分開",
+    "practice-risk-in-r": "先把風險變成同一把尺：R 與部位大小",
+    "brooks-candle-evidence": "K 棒是證據：避免只看顏色與形態名字",
+    "brooks-breakout-test": "突破之後怎麼讀：先區分事件與假說",
+    "brooks-pullback-language": "回檔、反轉與第二次嘗試：先統一用語",
+    "brooks-order-intent": "訊號不等於成交：把進場意圖寫完整",
+    "brooks-scalp-math": "小賺多次就夠嗎：把成本與大虧放進算式",
+    "brooks-workspace-routine": "建立簡潔看盤工作區：讓資料與流程先到位",
+    "brooks-psychology-audit": "把交易心理寫成行為紀錄：從壓力回到可核對流程",
+    "louie-context-pairs": "同形異境：相似 K 棒為何要分開比較",
+    "louie-wait-cancel": "等待與取消：把交易想法寫成有期限的計畫",
+    "louie-replay-audit": "遮住未來複盤：把好決策與好結果分開",
+    "practice-discretion-audit": "直覺怎麼接受檢查：把人為判斷留下證據",
+    "practice-pattern-laboratory": "從看見圖形到提出假說：建立自己的型態實驗簿",
+    "practice-journal-before-after": "一張圖要留兩次：盤中預期與盤後結果分開寫",
+    "practice-tick-time-transfer": "ES 的 tick 圖，為什麼不能直接搬成微台十分鐘規則",
+    "practice-replay-evidence": "看盤中影片時，先檢查你究竟看見了什麼",
+    "practice-context-hypothesis": "先讀背景，再讀訊號：不要讓一根強棒決定整天",
+    "practice-plan-not-stop-only": "交易計畫不只是一個停損價：把取消條件寫完",
+    "licensed-price-forecasting": "價格預測與技術分析基礎：本章正文中英對照"
+  },
   "fullTextProgress": {
     "completeSources": 1,
     "excerptSources": 1,

@@ -36,7 +36,23 @@ for(const a of articles.filter(a=>a.mode==='licensed-section')){const s=add(a.li
 for(const r of reviews){const s=add(r.url,{kind:'review',id:r.resourceId},{title:r.sourceTitleZh,original:r.sourceTitle});if(!s)throw Error('Invalid review URL: '+r.url);if(s.status==='body-summary'&&r.status!=='body-summary')throw Error('A partial read cannot silently replace a body summary: '+r.url);if(r.inventoried)s.inventoried=r.inventoried;s.reviews.push(r);s.courseRefs.push(...(r.courseRefs||[]));s.status=r.status;s.summaryZh=r.summaryZh;s.readScope=r.readScope;s.checked=r.checked;s.published=r.published??null;s.dateNoteZh=r.dateNoteZh||'';s.sourceTitle=r.sourceTitle||s.sourceTitle;s.titleZh=r.sourceTitleZh||s.titleZh;s.titleCoverage='reviewed-title';s.keyPointsZh=r.keyPointsZh;s.limitsZh=r.limitsZh;s.evidence=r.evidence;s.shortExcerpt=r.shortExcerpt||null;s.termNotes=r.termNotes||[];s.editorNotesZh=r.editorNotesZh||[];if(r.authorCorrected)s.authorCorrected=r.authorCorrected;if(r.authorConfirmed)s.authorConfirmed=r.authorConfirmed;if(r.attributionNoteZh)s.attributionNoteZh=r.attributionNoteZh;}
 const sorted=[...sources.values()].sort((a,b)=>{const priority=s=>s.reviews.length?0:s.status!=='pending'?1:s.resourceIds.some(id=>core.resources.some(r=>r.id===id))?2:3;return priority(a)-priority(b)||a.id.localeCompare(b.id);});
 const counts=sorted.reduce((a,s)=>(a[s.status]=(a[s.status]||0)+1,a),{}),index=[];
-for(let offset=0;offset<sorted.length;offset+=100){const chunk='sources-'+String(offset/100).padStart(3,'0')+'.json',rows=sorted.slice(offset,offset+100);write('translation/'+chunk,rows);for(const s of rows)index.push({id:s.id,titleZh:s.titleZh,sourceTitle:s.sourceTitle,status:s.status,resourceIds:s.resourceIds,chunk,url:s.url,titleCoverage:s.titleCoverage,authors:[...(s.authors||[]),...(s.authorCorrected?[s.authorCorrected]:[])]});}
+const linkKinds = new Set(['article-source', 'course-reference', 'licensed-excerpt']);
+for (let offset = 0; offset < sorted.length; offset += 100) {
+  const chunk = 'sources-' + String(offset / 100).padStart(3, '0') + '.json';
+  const rows = sorted.slice(offset, offset + 100);
+  write('translation/' + chunk, rows);
+  for (const source of rows) {
+    const articleIds = [...new Set(source.locations
+      .filter(location => linkKinds.has(location.kind)).map(location => location.id))];
+    const authors = [...new Set([source.authorCorrected || source.authorConfirmed, ...(source.authors || [])].filter(Boolean))];
+    index.push({
+      id: source.id, titleZh: source.titleZh, sourceTitle: source.sourceTitle,
+      status: source.status, resourceIds: source.resourceIds, chunk, url: source.url,
+      titleCoverage: source.titleCoverage, authors,
+      ...(articleIds.length ? { articleIds } : {}),
+    });
+  }
+}
 const updated = sorted.reduce((latest, source) => {
   for (const day of [source.checked, source.inventoried]) {
     if (/^\d{4}-\d{2}-\d{2}$/.test(day ?? '') && day > latest) latest = day;
@@ -44,6 +60,7 @@ const updated = sorted.reduce((latest, source) => {
   return latest;
 }, date);
 const coverage={version:1,updated,scope:'站內所有英文文字與所有英文來源；中文優先，英文可展開。',totalSources:sorted.length,englishResourceRecords:english.length,resourceRecords:resources.length,statusCounts:counts,siteArticles:articles.length,articleAudit:'reading/text-audit.json',titleRecordsReviewed:Object.keys(titles).length,titleOnlyCount:Object.values(titles).filter(t=>!t.basis?.includes('未推測')).length,policy:['正文摘要、介紹摘要、選段翻譯與待處理分開計數。','僅標題翻譯不增加正文摘要完成數。','無法取得不是已完成；保留失敗與實際讀取範圍。','相同網址去重不代表不同影片或付費課程已讀。'],sources:index};
+coverage.articleTitles = Object.fromEntries(manifest.articles.map(article => [article.id, article.title]));
 coverage.fullTextProgress=require('./build-fulltext-progress.cjs')({sources:sorted,articles,date:updated});
 const auditedSourceIds=new Set(read('scripts/fulltext-source-audits.json').filter(a=>a.complete).map(a=>a.sourceId));
 write('translation/index.json',coverage);write('translation/queue.json',{updated,items:sorted.filter(s=>s.status!=='body-summary').map(s=>({id:s.id,url:s.url,resourceIds:s.resourceIds,status:s.status,nextAction:auditedSourceIds.has(s.id)?'本章教學正文中英對照已核對；圖片、導覽與外鏈不在完成範圍。':s.status==='intro-only'?'取得實際教材或字幕後才能補內容摘要':s.status==='unavailable'?'日後重試合法公開入口，保留本次失敗':s.status==='excerpt-summary'||s.status==='licensed-excerpt'?'僅完成指定選段；核對其餘範圍的可取得性與授權後繼續':'讀取原始內容並撰寫忠實摘要'}))});
