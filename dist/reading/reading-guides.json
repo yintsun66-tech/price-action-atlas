@@ -1166,11 +1166,15 @@
       {
         "id": "flow-absorption",
         "label": "再看成交與價格的反應"
+      },
+      {
+        "id": "ict-liquidity",
+        "label": "前高穿越與停損來源如何分辨？"
       }
     ],
-    "editorialUpdated": "2026-12-11",
+    "editorialUpdated": "2026-12-13",
     "advancedFrom": 5,
-    "advancedLabel": "進階延伸：成交欄重置與委託簿序號"
+    "advancedLabel": "進階｜成交欄、序號與掛量回升"
   },
   "flow-absorption": {
     "question": "阻力 100 下方出現正 Delta，這個觀察支持什麼？",
@@ -1792,9 +1796,9 @@
     "editorialUpdated": "2026-12-03"
   },
   "ict-liquidity": {
-    "question": "同樣是紐約 09:30，為什麼台北圖表有時標 21:30，有時標 22:30？",
-    "takeaway": "先把日期和紐約當地時區一起寫下，再轉成台北時間。換算正確後，還要確認圖表的交易時段和 K 棒標的是起點還是終點。",
-    "example": "以紐約當地 09:30 為本站練習錨點。下表用兩個日期對照正文第三節及原圖，並重算錯設固定 UTC−4 時會選到的台北時間。",
+    "question": "讀「流動性掃過前高」前，時間和行情各能確定什麼？",
+    "takeaway": "先對齊觀察時段，再記價格有沒有穿越和收回。停損觸發或交易者意圖需要另找委託證據。",
+    "example": "先練時間：以紐約當地 09:30 為錨點，對照正文及原圖的兩個日期，再比較錯設固定 UTC−4 的結果。本文進階例題再分辨前高穿越與停損來源。",
     "table": {
       "caption": "同一個紐約鐘面時間，在兩個日期換算",
       "headers": [
@@ -1832,11 +1836,15 @@
       {
         "id": "pp2-closed-higher-frame",
         "label": "再分清 K 棒收線與資料可用時間"
+      },
+      {
+        "id": "flow-depth",
+        "label": "可見量回升時，逐單資料多告訴我們什麼？"
       }
     ],
-    "editorialUpdated": "2026-12-12",
+    "editorialUpdated": "2026-12-13",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜時段邊界與圖表收線"
+    "advancedLabel": "進階｜時段邊界與前高穿越"
   },
   "ict-structure": {
     "question": "第三根創高 105，回放時要等到哪一根收線才能確認它是擺動高點？",

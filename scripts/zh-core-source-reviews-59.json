@@ -1,0 +1,55 @@
+[
+  {
+    "resourceId": "cme-globex-displayed-quantity",
+    "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+    "sourceTitle": "CME Globex Reference Guide",
+    "sourceTitleZh": "CME Globex｜只揭示部分委託量",
+    "authorConfirmed": "CME Group",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
+    "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
+    "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
+    "keyPointsZh": ["只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"],
+    "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
+      ],
+      "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
+      "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "sierra-support-iceberg-stop-studies-102038",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=102038",
+    "sourceTitle": "Adding icebergs and stops like bookmap",
+    "sourceTitleZh": "Sierra Chart 支援串｜冰山與停損驅動成交能直接辨識嗎？",
+    "authorConfirmed": "MoneybagZz；John - SC Support",
+    "published": "2025-09-22",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "原帖於 2025-09-22 發布並有同日編輯標記；採用的客服答覆日期為 2025-09-24。",
+    "readScope": "實讀一頁五則公開貼文，採第 3 則提問及第 4 則客服答覆。",
+    "summaryZh": "提問者尋找可辨識隱藏補量和停損驅動活動的研究工具。客服表示當時平台沒有這類內建研究工具，沒有核實外部工具的供應或能力。",
+    "keyPointsZh": ["社群來源指出使用者的資料需求，客服只回答當時平台的內建功能。"],
+    "limitsZh": "歷史客服答覆。未實機測試現版、未查其他工具實作，沒有成效或交易績效證據。",
+    "shortExcerpt": {
+      "en": "We do not have any native studies that do this.",
+      "zh": "我們沒有能做這件事的內建研究工具。",
+      "scope": "John - SC Support 第 4 則答覆，指前一則所問的兩類活動。"
+    },
+    "evidence": {
+      "urls": ["https://www.sierrachart.com/SupportBoard.php?ThreadID=102038"],
+      "accessMethod": "直接讀取 Sierra Chart 公開支援討論串",
+      "scope": "五則可見貼文；摘要限第 3、4 則。"
+    },
+    "courseRefs": []
+  }
+]

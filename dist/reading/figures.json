@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-01",
+  "checked": "2026-12-13",
   "original": true,
   "figures": [
     {
@@ -975,7 +975,7 @@
       "mobileSrc": "images/study/ict-session-close-vs-chart-bar-mobile.svg",
       "mobileWidth": 320,
       "article": "ict-liquidity",
-      "afterSection": 5,
+      "afterSection": 6,
       "synthetic": true
     },
     {
@@ -1022,6 +1022,36 @@
       "caption": "自編先後次序，原圖只有 108 與 96 的高低價。此圖為揭露答案後的合成分支，並假設觸價以指定價格成交。",
       "afterSection": 6,
       "synthetic": true
+    },
+    {
+      "id": "flow-depth-replenishment",
+      "title": "同樣增加 20，逐單識別碼可能不同",
+      "src": "images/study/flow-depth-replenishment.svg",
+      "width": 360,
+      "height": 393,
+      "caption": "本站合成資料。在同一價格呈現 100、80、100、40 兩條完全相同的可見量路徑，逐單資訊另列。",
+      "alt": "起始掛量 100，成交 20 後為 80，增加 20 後回到 100，再成交 60 剩 40。兩筆共成交 80。甲給定 R17 原單補量，乙由 R24 新單加入。",
+      "article": "flow-depth",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/flow-depth-replenishment.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 393
+    },
+    {
+      "id": "ict-prior-high-evidence",
+      "title": "前高穿越可確認，停損來源待查",
+      "src": "images/study/ict-prior-high-evidence.svg",
+      "width": 360,
+      "height": 360,
+      "caption": "本站合成單棒與額外成交分類，無真實交易紀錄。101 的 80 單位無委託來源標記。",
+      "alt": "前高 100。事件棒開 100、最高 102、最低 98、收盤 99。在 101 的主動買量為 80，停損來源未知。",
+      "article": "ict-liquidity",
+      "afterSection": 6,
+      "synthetic": true,
+      "mobileSrc": "images/study/ict-prior-high-evidence.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 360
     }
   ]
 }

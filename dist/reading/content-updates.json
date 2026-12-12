@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch86-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補掛量回升與前高穿越兩篇圖解，分清逐單證據和停損推論。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-depth",
+        "ict-liquidity"
+      ],
+      "sources": [
+        "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=102038",
+        "https://www.taifex.com.tw/cht/9/tradersQATrading"
+      ],
+      "notes": [
+        "新增兩幅本站合成圖及兩筆英文指定段落摘要，複讀 CME 逐單與期交所問答。詳見 docs/content-batch86.md。"
+      ]
+    },
+    {
       "id": "content-batch85-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",
