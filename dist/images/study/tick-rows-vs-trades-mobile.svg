@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="365" viewBox="0 0 320 365" role="img" aria-labelledby="title desc">
+  <title id="title">第三列和第三筆可以不同</title>
+  <desc id="desc">101 的量 8 可來自兩筆 3 和 5。前三顯示列收 99、合計 10，前三筆成交通常需依底層資料重新計數，本例收 101、合計 9。</desc>
+  <rect width="320" height="365" rx="14" fill="#fff"/>
+  <g font-family="system-ui,'Microsoft JhengHei',sans-serif" fill="#182536">
+    <text x="16" y="32" font-size="16" font-weight="700">價格／數量｜本站合成例</text>
+    <rect x="14" y="53" width="292" height="109" rx="10" fill="#e7f0fb"/>
+    <text x="27" y="79" font-size="17" font-weight="700">看前三列</text>
+    <text x="27" y="110" font-size="16">100／1　101／8　99／1</text>
+    <text x="27" y="142" font-size="19" font-weight="700">收 99，合計 10</text>
+    <rect x="14" y="176" width="292" height="109" rx="10" fill="#dcefe7"/>
+    <text x="27" y="202" font-size="17" font-weight="700">看前三筆個別成交</text>
+    <text x="27" y="233" font-size="16">100／1　101／3　101／5</text>
+    <text x="27" y="265" font-size="19" font-weight="700">收 101，合計 9</text>
+    <text x="16" y="317" font-size="16">101 的量 8 分成兩筆 3 和 5。</text>
+    <text x="16" y="343" font-size="16">拆開後，99／1 是第 4 筆。</text>
+  </g>
+</svg>

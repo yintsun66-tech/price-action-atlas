@@ -1,5 +1,177 @@
 [
   {
+    "id": "b1b7b0189942077621e3",
+    "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
+    "sourceTitle": "Strategies",
+    "titleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
+    "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-target-trailing",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b71-pine-trailing-faq"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b71-pine-trailing-faq",
+        "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
+        "sourceTitle": "Strategies",
+        "sourceTitleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
+        "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
+        "keyPointsZh": [
+          "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
+        ],
+        "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
+        "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
+    "keyPointsZh": [
+      "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
+    ],
+    "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "b1d5eded254b7ade51d4",
+    "url": "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/",
+    "sourceTitle": "Video 37A - How To Trade - Slide 9 - 2 Questions",
+    "titleZh": "Brooks 公開論壇：強空棒後，怎麼等到下一個判斷？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Matthew 問區間裡出現一根強空棒時是否該離開原多單。Brian 的解讀是把平掉舊單和建立新單分開。後續幾棒沒有維持空方推進，若再交易，應以新出現的支撐或延續證據重新評估。",
+    "readScope": "實讀 Matthew 兩個問題及 Brian 公開回覆的文字。未觀看文中課程或重建配圖。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-reversal-evidence",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b73-brooks-forum-37a"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b73-brooks-forum-37a",
+        "url": "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/",
+        "sourceTitle": "Video 37A - How To Trade - Slide 9 - 2 Questions",
+        "sourceTitleZh": "Brooks 公開論壇：強空棒後，怎麼等到下一個判斷？",
+        "authorConfirmed": "Matthew（提問）／Brian（回覆）",
+        "published": "2026-10-02",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Matthew 兩個問題及 Brian 公開回覆的文字。未觀看文中課程或重建配圖。",
+        "summaryZh": "Matthew 問區間裡出現一根強空棒時是否該離開原多單。Brian 的解讀是把平掉舊單和建立新單分開。後續幾棒沒有維持空方推進，若再交易，應以新出現的支撐或延續證據重新評估。",
+        "keyPointsZh": [
+          "論壇回覆提供讀圖思路，日期與說法分別保留；未據此建立成功率或課程原文。"
+        ],
+        "limitsZh": "這是論壇成員對案例的解讀。37A 為串名所指、並經課綱核對的相關單元。付費投影片及視頻均未取得。",
+        "dateNoteZh": "主帖 2026-10-02；Brian 的回覆 2026-10-30。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/"
+          ],
+          "accessMethod": "公開論壇文字",
+          "scope": "可見原帖與回覆；依兩套官方索引確認 37A。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main",
+            "unit": "37A",
+            "topic": "如何交易：市場可能的走法與交易概覽",
+            "url": "https://www.brookstradingcourse.com/trade-price-action/video-37a-how-to-trade/",
+            "relation": "相關主題補讀"
+          },
+          {
+            "version": "Forex",
+            "unit": "37A",
+            "topic": "如何交易：市場可能的走法與交易概覽",
+            "url": "https://www.brookstradingcourse.com/trade-forex-price-action/video-37a-how-to-trade/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main",
+        "unit": "37A",
+        "topic": "如何交易：市場可能的走法與交易概覽",
+        "url": "https://www.brookstradingcourse.com/trade-price-action/video-37a-how-to-trade/",
+        "relation": "相關主題補讀"
+      },
+      {
+        "version": "Forex",
+        "unit": "37A",
+        "topic": "如何交易：市場可能的走法與交易概覽",
+        "url": "https://www.brookstradingcourse.com/trade-forex-price-action/video-37a-how-to-trade/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2026-10-02",
+    "dateNoteZh": "主帖 2026-10-02；Brian 的回覆 2026-10-30。",
+    "keyPointsZh": [
+      "論壇回覆提供讀圖思路，日期與說法分別保留；未據此建立成功率或課程原文。"
+    ],
+    "limitsZh": "這是論壇成員對案例的解讀。37A 為串名所指、並經課綱核對的相關單元。付費投影片及視頻均未取得。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/"
+      ],
+      "accessMethod": "公開論壇文字",
+      "scope": "可見原帖與回覆；依兩套官方索引確認 37A。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Matthew（提問）／Brian（回覆）"
+  },
+  {
     "id": "b1e02a5b43e387a1075b",
     "url": "https://www.sierrachart.com/index.php?ID=133&page=doc%2FStudiesReference.php",
     "sourceTitle": "Zig Zag",
@@ -1176,6 +1348,77 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "c914f16c46f34b2a58ea",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
+    "sourceTitle": "Inconsistent volumes",
+    "titleZh": "Sierra Chart 支援答覆：彙總成交時間可能改變棒內歸屬",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "支援人員指出，個別成交依自己的時間歸棒，彙總後則依彙總記錄採用的時間歸棒，所以可能移到相鄰一棒。比較逐筆視窗與圖表時，須確認兩邊的合併設定一致。",
+    "readScope": "實讀首帖與第 2、4 則支援答覆。公開文字足以核對切棒歸屬及對照設定，未取得私有附件。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b77-sierra-68724"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b77-sierra-68724",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
+        "sourceTitle": "Inconsistent volumes",
+        "sourceTitleZh": "Sierra Chart 支援答覆：彙總成交時間可能改變棒內歸屬",
+        "authorConfirmed": "John（SC Support）；提問者 User740709",
+        "published": "2021-11-15",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀首帖與第 2、4 則支援答覆。公開文字足以核對切棒歸屬及對照設定，未取得私有附件。",
+        "summaryZh": "支援人員指出，個別成交依自己的時間歸棒，彙總後則依彙總記錄採用的時間歸棒，所以可能移到相鄰一棒。比較逐筆視窗與圖表時，須確認兩邊的合併設定一致。",
+        "keyPointsZh": [
+          "若仍有不一致，應回查那筆成交與圖表設定。原討論以歷史支援答覆提供排查方向。"
+        ],
+        "limitsZh": "不據此推定現行版本有故障，也不把貼文中的截圖或回報視為可重現的市場樣本。",
+        "dateNoteZh": "首帖及採用答覆為 2021-11-15。最後修訂日期未核實。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724"
+          ],
+          "accessMethod": "公開支援論壇",
+          "scope": "第 1 則提問與第 2、4 則公開答覆。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2021-11-15",
+    "dateNoteZh": "首帖及採用答覆為 2021-11-15。最後修訂日期未核實。",
+    "keyPointsZh": [
+      "若仍有不一致，應回查那筆成交與圖表設定。原討論以歷史支援答覆提供排查方向。"
+    ],
+    "limitsZh": "不據此推定現行版本有故障，也不把貼文中的截圖或回報視為可重現的市場樣本。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724"
+      ],
+      "accessMethod": "公開支援論壇",
+      "scope": "第 1 則提問與第 2、4 則公開答覆。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "John（SC Support）；提問者 User740709"
   },
   {
     "id": "ca30de3bd332ebb890a2",
@@ -5913,113 +6156,6 @@
     "titleNote": "",
     "authors": [
       "Brad Wolff"
-    ]
-  },
-  {
-    "id": "8b99fe61e021c512efaf",
-    "url": "https://www.youtube.com/watch?v=2UZVe8F2qWc",
-    "sourceTitle": "Emini End of Day Review - Monday May 15, 2023 - Brad Wolff",
-    "titleZh": "E-mini 盤後檢視：2023 年 5 月 15 日星期一，Brad Wolff",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-2UZVe8F2qWc"
-      }
-    ],
-    "resourceIds": [
-      "yt-2UZVe8F2qWc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-2UZVe8F2qWc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "90a1fc3b9fa7e6591c8f",
-    "url": "https://www.youtube.com/watch?v=I2KzKTh9VtM",
-    "sourceTitle": "Price Action Trading Strategy - LIVE TRADING SESSION（2021-01-21）",
-    "titleZh": "價格行為交易策略：現場交易錄影（2021-01-21）",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-2",
-        "scope": "免費 YouTube；作者為 Thomas Wade。 公開影片，官方標題與描述稱 live trading session 並解說思路；現為錄影回放。 僅核對標題、作者、日期與描述；沒有確認全交易日、無剪輯、真實帳戶或成交驗證。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
-    ]
-  },
-  {
-    "id": "925a0dcc8a0c20d23fd1",
-    "url": "https://www.youtube.com/watch?v=n_6Fzigd0Mw",
-    "sourceTitle": "A Trend Filter Concept",
-    "titleZh": "一種趨勢濾網的概念",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n_6Fzigd0Mw"
-      }
-    ],
-    "resourceIds": [
-      "yt-n_6Fzigd0Mw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n_6Fzigd0Mw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
     ]
   }
 ]

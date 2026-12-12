@@ -2,6 +2,28 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch77-20261212",
+      "collected": "2026-12-12",
+      "updated": "2026-12-12",
+      "timezone": "Asia/Taipei",
+      "description": "補方向未知量及合併成交列的反例，新增英文與繁中資料規格選讀。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-footprint",
+        "practice-tick-time-transfer"
+      ],
+      "sources": [
+        "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/market",
+        "https://xshelp.xq.com.tw/XSHelp/?HelpName=%E5%85%A7%E5%A4%96%E7%9B%A4&group=TPRICE",
+        "https://xshelp.xq.com.tw/XSHelp/?HelpName=ReadTicks&group=PRICERELFUNC"
+      ],
+      "notes": [
+        "查核欄位、略過紀錄與取得限制見 docs/content-batch77.md。"
+      ]
+    },
+    {
       "id": "content-batch76-20261212",
       "collected": "2026-12-12",
       "updated": "2026-12-12",

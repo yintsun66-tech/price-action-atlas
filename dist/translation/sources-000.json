@@ -3203,6 +3203,77 @@
     "authorConfirmed": "Al Brooks"
   },
   {
+    "id": "43097f234075e7f06dd1",
+    "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/market",
+    "sourceTitle": "Market - Futures (USDⓈ-M) WebSocket Market Streams",
+    "titleZh": "Binance 期貨彙總成交：先讀買方是否為掛單方",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "aggTrade 可聚合同一價格與同一主動方向的成交。m 回答的是買方是否提供流動性。為 true 時，買方是掛單方，主動方是賣方；為 false 時，主動方是買方。",
+    "readScope": "實讀 Aggregate Trade Streams 條件及 m、q、nq 回應欄位，未連線執行。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "source-b77-binance-aggtrade"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b77-binance-aggtrade",
+        "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/market",
+        "sourceTitle": "Market - Futures (USDⓈ-M) WebSocket Market Streams",
+        "sourceTitleZh": "Binance 期貨彙總成交：先讀買方是否為掛單方",
+        "authorConfirmed": "Binance Developer Docs",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Aggregate Trade Streams 條件及 m、q、nq 回應欄位，未連線執行。",
+        "summaryZh": "aggTrade 可聚合同一價格與同一主動方向的成交。m 回答的是買方是否提供流動性。為 true 時，買方是掛單方，主動方是賣方；為 false 時，主動方是買方。",
+        "keyPointsZh": [
+          "q 與 nq 的成交納入範圍不同。nq 排除涉及零售價格改善（RPI）的成交，兩者不能直接混用。"
+        ],
+        "limitsZh": "只對照指定彙總成交資料流，未據此推定每一筆原始成交的大小、主動方身分或其他交易所的欄位語意。",
+        "dateNoteZh": "官方目錄未核實首發或修訂日期。舊路徑導向通用入口，本次改從現行目錄實讀。",
+        "evidence": {
+          "urls": [
+            "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/market"
+          ],
+          "accessMethod": "直接讀取官方公開 API 目錄",
+          "scope": "Aggregate Trade Streams 簡介及 response 中的 m、q、nq。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "官方目錄未核實首發或修訂日期。舊路徑導向通用入口，本次改從現行目錄實讀。",
+    "keyPointsZh": [
+      "q 與 nq 的成交納入範圍不同。nq 排除涉及零售價格改善（RPI）的成交，兩者不能直接混用。"
+    ],
+    "limitsZh": "只對照指定彙總成交資料流，未據此推定每一筆原始成交的大小、主動方身分或其他交易所的欄位語意。",
+    "evidence": {
+      "urls": [
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/market"
+      ],
+      "accessMethod": "直接讀取官方公開 API 目錄",
+      "scope": "Aggregate Trade Streams 簡介及 response 中的 m、q、nq。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Binance Developer Docs"
+  },
+  {
     "id": "43228229d352c1f51b1e",
     "url": "https://www.tradingsetupsreview.com/manage-gap-risk-swing-trading/",
     "sourceTitle": "How to Manage Gap Risk in Swing Trading",
@@ -4728,6 +4799,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "CME Group"
+  },
+  {
+    "id": "647defc649b6bcf80eff",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
+    "sourceTitle": "Time and Sales Window",
+    "titleZh": "Sierra Chart 成交明細：顯示列、成交筆數與回放",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "成交明細的一列可能是數筆合併後的顯示。特定報價更新列仍會帶最近一次成交的價格、量，所以讀到這些數字不等於多了一筆成交。回放若取自較粗的歷史記錄，畫面也可能列出由歷史高、低、最後價和總量推得的項目。",
+    "readScope": "實讀 Num Trades、紀錄種類、回放資料來源及成交明細和圖表的比較限制。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b77-sierra-time-sales"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b77-sierra-time-sales",
+        "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
+        "sourceTitle": "Time and Sales Window",
+        "sourceTitleZh": "Sierra Chart 成交明細：顯示列、成交筆數與回放",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Num Trades、紀錄種類、回放資料來源及成交明細和圖表的比較限制。",
+        "summaryZh": "成交明細的一列可能是數筆合併後的顯示。特定報價更新列仍會帶最近一次成交的價格、量，所以讀到這些數字不等於多了一筆成交。回放若取自較粗的歷史記錄，畫面也可能列出由歷史高、低、最後價和總量推得的項目。",
+        "keyPointsZh": [
+          "對照圖表時，記下是否合併、是否過濾成交量以及歷史資料是否逐筆。回放的 Num Trades 有文件所述的例外。"
+        ],
+        "limitsZh": "這是該產品的顯示與回放規格。未實測任何資料商、帳戶或券商，亦未將回放推得的項目當真實逐筆。",
+        "dateNoteZh": "頁尾標示最後修訂 2026-11-26，首次發布日未核實。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html"
+          ],
+          "accessMethod": "直接讀取官方公開說明",
+          "scope": "Columns、Accuracy of Time and Sales Data、Comparisons of Time and Sales Data to Chart Bars。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示最後修訂 2026-11-26，首次發布日未核實。",
+    "keyPointsZh": [
+      "對照圖表時，記下是否合併、是否過濾成交量以及歷史資料是否逐筆。回放的 Num Trades 有文件所述的例外。"
+    ],
+    "limitsZh": "這是該產品的顯示與回放規格。未實測任何資料商、帳戶或券商，亦未將回放推得的項目當真實逐筆。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html"
+      ],
+      "accessMethod": "直接讀取官方公開說明",
+      "scope": "Columns、Accuracy of Time and Sales Data、Comparisons of Time and Sales Data to Chart Bars。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
   },
   {
     "id": "649917cbfea882c231d9",
@@ -9190,177 +9332,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者"
-  },
-  {
-    "id": "b1b7b0189942077621e3",
-    "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
-    "sourceTitle": "Strategies",
-    "titleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
-    "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-target-trailing",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "source-b71-pine-trailing-faq"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b71-pine-trailing-faq",
-        "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
-        "sourceTitle": "Strategies",
-        "sourceTitleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "checked": "2026-12-11",
-        "inventoried": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
-        "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
-        "keyPointsZh": [
-          "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
-        ],
-        "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
-        "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
-    "keyPointsZh": [
-      "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
-    ],
-    "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "b1d5eded254b7ade51d4",
-    "url": "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/",
-    "sourceTitle": "Video 37A - How To Trade - Slide 9 - 2 Questions",
-    "titleZh": "Brooks 公開論壇：強空棒後，怎麼等到下一個判斷？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Matthew 問區間裡出現一根強空棒時是否該離開原多單。Brian 的解讀是把平掉舊單和建立新單分開。後續幾棒沒有維持空方推進，若再交易，應以新出現的支撐或延續證據重新評估。",
-    "readScope": "實讀 Matthew 兩個問題及 Brian 公開回覆的文字。未觀看文中課程或重建配圖。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "bp2-reversal-evidence",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "source-b73-brooks-forum-37a"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b73-brooks-forum-37a",
-        "url": "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/",
-        "sourceTitle": "Video 37A - How To Trade - Slide 9 - 2 Questions",
-        "sourceTitleZh": "Brooks 公開論壇：強空棒後，怎麼等到下一個判斷？",
-        "authorConfirmed": "Matthew（提問）／Brian（回覆）",
-        "published": "2026-10-02",
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀 Matthew 兩個問題及 Brian 公開回覆的文字。未觀看文中課程或重建配圖。",
-        "summaryZh": "Matthew 問區間裡出現一根強空棒時是否該離開原多單。Brian 的解讀是把平掉舊單和建立新單分開。後續幾棒沒有維持空方推進，若再交易，應以新出現的支撐或延續證據重新評估。",
-        "keyPointsZh": [
-          "論壇回覆提供讀圖思路，日期與說法分別保留；未據此建立成功率或課程原文。"
-        ],
-        "limitsZh": "這是論壇成員對案例的解讀。37A 為串名所指、並經課綱核對的相關單元。付費投影片及視頻均未取得。",
-        "dateNoteZh": "主帖 2026-10-02；Brian 的回覆 2026-10-30。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/"
-          ],
-          "accessMethod": "公開論壇文字",
-          "scope": "可見原帖與回覆；依兩套官方索引確認 37A。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main",
-            "unit": "37A",
-            "topic": "如何交易：市場可能的走法與交易概覽",
-            "url": "https://www.brookstradingcourse.com/trade-price-action/video-37a-how-to-trade/",
-            "relation": "相關主題補讀"
-          },
-          {
-            "version": "Forex",
-            "unit": "37A",
-            "topic": "如何交易：市場可能的走法與交易概覽",
-            "url": "https://www.brookstradingcourse.com/trade-forex-price-action/video-37a-how-to-trade/",
-            "relation": "相關主題補讀"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main",
-        "unit": "37A",
-        "topic": "如何交易：市場可能的走法與交易概覽",
-        "url": "https://www.brookstradingcourse.com/trade-price-action/video-37a-how-to-trade/",
-        "relation": "相關主題補讀"
-      },
-      {
-        "version": "Forex",
-        "unit": "37A",
-        "topic": "如何交易：市場可能的走法與交易概覽",
-        "url": "https://www.brookstradingcourse.com/trade-forex-price-action/video-37a-how-to-trade/",
-        "relation": "相關主題補讀"
-      }
-    ],
-    "published": "2026-10-02",
-    "dateNoteZh": "主帖 2026-10-02；Brian 的回覆 2026-10-30。",
-    "keyPointsZh": [
-      "論壇回覆提供讀圖思路，日期與說法分別保留；未據此建立成功率或課程原文。"
-    ],
-    "limitsZh": "這是論壇成員對案例的解讀。37A 為串名所指、並經課綱核對的相關單元。付費投影片及視頻均未取得。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/"
-      ],
-      "accessMethod": "公開論壇文字",
-      "scope": "可見原帖與回覆；依兩套官方索引確認 37A。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Matthew（提問）／Brian（回覆）"
   }
 ]

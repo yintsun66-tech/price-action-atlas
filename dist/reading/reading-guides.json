@@ -214,13 +214,14 @@
       "answer": "不能。還缺主動方向分類：120／180 與 200／100 的總量同為 300，但 Delta 分別為 +60 與 −100。只有總量不能唯一還原方向差。"
     },
     "advancedFrom": 5,
-    "advancedLabel": "進階延伸：重置、窗口與對角比較",
+    "advancedLabel": "進階｜重置、價位比較與方向未知量",
     "related": [
       {
         "id": "flow-depth",
         "label": "成交量與掛單有什麼不同？"
       }
-    ]
+    ],
+    "editorialUpdated": "2026-12-12"
   },
   "brooks-candle-evidence": {
     "question": "一根收高的 K 棒，哪些能算出來，哪些仍不知道？",
@@ -884,7 +885,9 @@
         "label": "換切法後，計數仍要重新定義"
       }
     ],
-    "editorialUpdated": "2026-11-13"
+    "editorialUpdated": "2026-12-12",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜合併列與逐筆切棒"
   },
   "school-market-fit": {
     "question": "只有十分鐘 OHLC，四種流派各能研究到哪裡？",

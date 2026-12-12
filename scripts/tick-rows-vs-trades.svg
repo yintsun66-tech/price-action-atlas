@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+  <title id="title">成交總量相同，第三列與第三筆不同</title>
+  <desc id="desc">原先前三列價格為 100、101、99，數量為 1、8、1。若 101 的量 8 包含兩筆量 3 和 5，則前 3 筆的價格是 100、101、101，合計 9。原前三列仍合計 10。</desc>
+  <rect width="760" height="440" rx="18" fill="#fff"/>
+  <g font-family="system-ui,'Microsoft JhengHei',sans-serif" fill="#182536">
+    <text x="36" y="50" font-size="30" font-weight="700">第三列和第三筆可以不同</text>
+    <text x="36" y="85" font-size="20" fill="#526479">沿用原圖 08:45 開頭，假設 101／8 由兩筆合併而成</text>
+    <rect x="34" y="114" width="330" height="250" rx="14" fill="#e7f0fb"/>
+    <rect x="396" y="114" width="330" height="250" rx="14" fill="#dcefe7"/>
+    <g font-size="22" font-weight="700">
+      <text x="54" y="155">看顯示列</text>
+      <text x="416" y="155">按個別成交計數</text>
+    </g>
+    <g font-size="21">
+      <text x="54" y="195">第 1 列　100／1</text>
+      <text x="54" y="228">第 2 列　101／8</text>
+      <text x="54" y="261">第 3 列　99／1</text>
+      <text x="416" y="195">第 1 筆　100／1</text>
+      <text x="416" y="228">第 2 筆　101／3</text>
+      <text x="416" y="261">第 3 筆　101／5</text>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="54" y="329">收 99，合計 10</text>
+      <text x="416" y="329">收 101，合計 9</text>
+    </g>
+    <text x="36" y="410" font-size="20" fill="#526479">拆開後，99／1 是第 4 筆。兩張表的欄位均為價格／數量。</text>
+  </g>
+</svg>

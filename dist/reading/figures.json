@@ -992,6 +992,21 @@
       "article": "wyckoff-effort",
       "afterSection": 5,
       "synthetic": true
+    },
+    {
+      "id": "tick-rows-vs-trades",
+      "src": "images/study/tick-rows-vs-trades.svg",
+      "mobileSrc": "images/study/tick-rows-vs-trades-mobile.svg",
+      "article": "practice-tick-time-transfer",
+      "title": "第三列和第三筆可以不同",
+      "width": 760,
+      "height": 440,
+      "mobileWidth": 320,
+      "mobileHeight": 365,
+      "alt": "前三列收在 99、量 10。把 101／8 拆成兩筆 101／3 與 101／5 後，前三筆收在 101、量 9。",
+      "caption": "同一時段的本站合成例。數量 8 拆為 3 與 5，原本的 99／1 往後成為第四筆。",
+      "afterSection": 5,
+      "synthetic": true
     }
   ]
 }
