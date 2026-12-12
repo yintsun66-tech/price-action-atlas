@@ -49,6 +49,14 @@
         "收盤後比較計畫價與人工填入的實際成交，分別標記行情延遲、操作延遲、改單與資料不確定。只寫『今天沒紀律』無法改善流程；若問題是訊號已過期卻仍顯示可用，就應修正介面與到期規則，而不只是要求更專心。",
         "這個單元的完成條件是一張完整且可追溯的模擬訂單卡，不是一筆獲利交易。若尚未確認策略優勢，卡片仍可用於練習與持倉核對，但不因此獲得實盤進場許可。教材、訊號、訂單與成交，應始終保持清楚的邊界。"
       ]
+    },
+    {
+      "heading": "進階｜同樣看到 101，限價回測為何不同？",
+      "paragraphs": [
+        "回到原圖的 09:12。原帳本用買進停止單，觸發價 101，實際回報 102 一口。以下改做獨立的限價回測情境。假設一張 101 的買進限價單已在送出後生效，後續最低成交價是 101，最小跳動為 1 點。",
+        "同一段成交價，在 TradingView 歷史策略模擬的限價驗價設為 0 時，已達驗價門檻。若設為 1 跳，就需要到 100 或更低。只有最低成交價 101 時，這套較嚴的模型仍在等待。",
+        "反例｜101 是圖上的最後成交價（Last）。若當時最佳賣價（Ask）仍在 102，在 Sierra Chart 文件所述的基本買進限價模擬中，以賣價核對的買單仍未達 101 的成交條件。商品、資料欄位與模擬模式要一起記下。實際成交須查委託及成交紀錄。"
+      ]
     }
   ],
   "glossary": [
@@ -94,6 +102,30 @@
       "license": "未確認全文翻譯與重刊授權"
     },
     {
+      "title": "TradingView 策略屬性：歷史限價成交的驗價設定",
+      "originalTitle": "Strategy properties",
+      "url": "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/",
+      "author": "TradingView Help Center",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-12",
+      "access": "官方公開說明正文",
+      "scope": "實讀策略屬性中手續費、限價驗價與滑價小節。",
+      "license": "繁中摘要與原文連結。"
+    },
+    {
+      "title": "Sierra Chart 支援答覆：回放觸價與排隊估計",
+      "originalTitle": "SIM Bar by Bar backtest / Replay Trade Through the Level",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
+      "author": "John（SC Support）；提問者 Nkrastins",
+      "language": "英文",
+      "published": "2026-11-30",
+      "checked": "2026-12-12",
+      "access": "公開支援論壇與官方文件",
+      "scope": "實讀第 1 至 4 則貼文，採用第 2 則的支援答覆，並對照產品文件的回放與限價小節。",
+      "license": "繁中摘要與原文連結。"
+    },
+    {
       "title": "Interactive Brokers 的停止單觸發方法",
       "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
       "author": "Interactive Brokers",
@@ -126,5 +158,17 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "官方公開文章作有限主題摘要，實作練習為本專案原創。Main 33A 是保護停損的相關補讀，並非上述平台操作或模擬成交設計的課程出處；未觀看會員影片。",
-  "revision": "2026-12-11"
+  "revision": "2026-12-12",
+  "caseQuiz": [
+    {
+      "question": "101 的買進限價單已生效。一跳為 1 點，之後最低成交價只有 101。若歷史回測要求往有利方向多一跳，最低價要到多少才通過？",
+      "choices": [
+        "100 或更低",
+        "101，因為碰到限價便通過",
+        "102 或更高"
+      ],
+      "answerIndex": 0,
+      "explanation": "買進要往更低的方向驗價，所以 101 − 1＝100。這只是指定歷史模擬的門檻，仍須分開保存委託與成交回報。"
+    }
+  ]
 }

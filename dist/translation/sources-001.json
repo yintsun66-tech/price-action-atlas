@@ -1099,6 +1099,77 @@
     "editorNotesZh": []
   },
   {
+    "id": "ca30de3bd332ebb890a2",
+    "url": "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/",
+    "sourceTitle": "Strategy properties",
+    "titleZh": "TradingView 策略屬性：歷史限價成交的驗價設定",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在 TradingView 的歷史策略模擬中，限價驗價設為 0，價格到達限價便可模擬成交。設定為正值時，價格須朝有利於委託的一側再跨越指定的最小跳動數，才符合模擬驗價門檻。",
+    "readScope": "實讀策略屬性中手續費、限價驗價與滑價小節。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b75-tv-strategy-properties"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b75-tv-strategy-properties",
+        "url": "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/",
+        "sourceTitle": "Strategy properties",
+        "sourceTitleZh": "TradingView 策略屬性：歷史限價成交的驗價設定",
+        "authorConfirmed": "TradingView Help Center",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀策略屬性中手續費、限價驗價與滑價小節。",
+        "summaryZh": "在 TradingView 的歷史策略模擬中，限價驗價設為 0，價格到達限價便可模擬成交。設定為正值時，價格須朝有利於委託的一側再跨越指定的最小跳動數，才符合模擬驗價門檻。",
+        "keyPointsZh": [
+          "買進限價看價格往下越過多少，賣出限價看往上。這裡的 tick 指最小跳動單位。手續費與市價單、停止單的滑價另有設定。"
+        ],
+        "limitsZh": "文件說明 Pine 歷史策略模擬器的設定。把驗價變嚴只是更改模擬假設，仍不能還原實際排隊順位、券商回報或模擬下單服務的個案。",
+        "dateNoteZh": "未核實文件的刊登及修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/"
+          ],
+          "accessMethod": "官方公開說明正文",
+          "scope": "Commission、Verify Price For Limit Orders、Slippage。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "未核實文件的刊登及修訂日期。",
+    "keyPointsZh": [
+      "買進限價看價格往下越過多少，賣出限價看往上。這裡的 tick 指最小跳動單位。手續費與市價單、停止單的滑價另有設定。"
+    ],
+    "limitsZh": "文件說明 Pine 歷史策略模擬器的設定。把驗價變嚴只是更改模擬假設，仍不能還原實際排隊順位、券商回報或模擬下單服務的個案。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/"
+      ],
+      "accessMethod": "官方公開說明正文",
+      "scope": "Commission、Verify Price For Limit Orders、Slippage。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView Help Center"
+  },
+  {
     "id": "ce6836c73b86f121c656",
     "url": "https://www.tradingview.com/support/solutions/43000502338-relative-strength-index-rsi/",
     "sourceTitle": "Relative Strength Index (RSI)",
@@ -2424,6 +2495,79 @@
     "editorNotesZh": []
   },
   {
+    "id": "e0033164317708b28e96",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
+    "sourceTitle": "SIM Bar by Bar backtest / Replay Trade Through the Level",
+    "titleZh": "Sierra Chart 支援答覆：回放觸價與排隊估計",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "使用者發現，逐棒模擬與自行要求穿過限價的版本，得到不同結果。官方支援在該回放問題中說明，內建模擬的成交依適用的最佳買價或賣價判定，這類回放不套用排隊位置估計。文件也把內建回放和伺服器模擬服務分開。",
+    "readScope": "實讀第 1 至 4 則貼文，採用第 2 則的支援答覆，並對照產品文件的回放與限價小節。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b75-sierra-108175"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b75-sierra-108175",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
+        "sourceTitle": "SIM Bar by Bar backtest / Replay Trade Through the Level",
+        "sourceTitleZh": "Sierra Chart 支援答覆：回放觸價與排隊估計",
+        "authorConfirmed": "John（SC Support）；提問者 Nkrastins",
+        "published": "2026-11-30",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀第 1 至 4 則貼文，採用第 2 則的支援答覆，並對照產品文件的回放與限價小節。",
+        "summaryZh": "使用者發現，逐棒模擬與自行要求穿過限價的版本，得到不同結果。官方支援在該回放問題中說明，內建模擬的成交依適用的最佳買價或賣價判定，這類回放不套用排隊位置估計。文件也把內建回放和伺服器模擬服務分開。",
+        "keyPointsZh": [
+          "比較模擬結果前，記錄是逐棒、回放或伺服器模擬，再核對限價採用的報價及排隊假設。"
+        ],
+        "limitsZh": "限於該平台的指定回放及文件條件。未採用發帖者自述績效、互動數或對交易所所有委託單種的概括。",
+        "dateNoteZh": "論壇列首帖及第 2 則回覆為 2026-11-30，第 3、4 則為 2026-12-03。日期沿用原站顯示。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
+            "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php"
+          ],
+          "accessMethod": "公開支援論壇與官方文件",
+          "scope": "第 2 則支援答覆及《Trade Simulation》的 Using Trade Simulation During Replays、Limit Orders。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-11-30",
+    "dateNoteZh": "論壇列首帖及第 2 則回覆為 2026-11-30，第 3、4 則為 2026-12-03。日期沿用原站顯示。",
+    "keyPointsZh": [
+      "比較模擬結果前，記錄是逐棒、回放或伺服器模擬，再核對限價採用的報價及排隊假設。"
+    ],
+    "limitsZh": "限於該平台的指定回放及文件條件。未採用發帖者自述績效、互動數或對交易所所有委託單種的概括。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
+        "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php"
+      ],
+      "accessMethod": "公開支援論壇與官方文件",
+      "scope": "第 2 則支援答覆及《Trade Simulation》的 Using Trade Simulation During Replays、Limit Orders。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "John（SC Support）；提問者 Nkrastins"
+  },
+  {
     "id": "e1dc10ee3ff2f9ed3b10",
     "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
     "sourceTitle": "Market by Order (MBO)",
@@ -3628,7 +3772,7 @@
       {
         "kind": "article-source",
         "id": "brooks-order-intent",
-        "index": 1
+        "index": 3
       },
       {
         "kind": "review",
@@ -3692,6 +3836,106 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Interactive Brokers"
+  },
+  {
+    "id": "f9b20dd5e323fb0edbd1",
+    "url": "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/",
+    "sourceTitle": "Scalping series: #01 Rules for scalping",
+    "titleZh": "Brooks 剝頭皮系列第一集：小利、虧損與交易者方程式",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Brooks 用勝率與平均獲利相乘，再與虧損機率乘以平均虧損比較，說明頻繁的小利可能被一筆大虧抵銷。他也提醒，靜止的 K 棒圖看不到收線前最後幾秒的變化，事後認得出的訊號，未必能按同樣價格即時處理。",
+    "readScope": "選讀公開逐字稿中的交易者方程式、即時看盤與虧損加碼示例。未觀看影片。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-scalp-math",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b75-brooks-scalping-rules"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b75-brooks-scalping-rules",
+        "url": "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/",
+        "sourceTitle": "Scalping series: #01 Rules for scalping",
+        "sourceTitleZh": "Brooks 剝頭皮系列第一集：小利、虧損與交易者方程式",
+        "authorConfirmed": "Al Brooks（公開頁由 BTC Admin 發布）",
+        "published": "2021-02-21",
+        "checked": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "選讀公開逐字稿中的交易者方程式、即時看盤與虧損加碼示例。未觀看影片。",
+        "summaryZh": "Brooks 用勝率與平均獲利相乘，再與虧損機率乘以平均虧損比較，說明頻繁的小利可能被一筆大虧抵銷。他也提醒，靜止的 K 棒圖看不到收線前最後幾秒的變化，事後認得出的訊號，未必能按同樣價格即時處理。",
+        "keyPointsZh": [
+          "加碼與放寬停損會增加原部位承擔的風險。若有多次成交，須合看整筆持倉的結果。"
+        ],
+        "limitsZh": "逐字稿中的機率與圖表例子屬作者教學估計與示範。本站沒有把它們當成微台、BTC 或其他市場的實測績效。30A 與 31A 是付費課綱相關補讀。",
+        "dateNoteZh": "公開頁刊登 2021-02-21，頁面中繼資料標示 2024-09-10 修訂。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/"
+          ],
+          "accessMethod": "直接讀取官方公開逐字稿",
+          "scope": "選讀 Most traders should swing trade、靜態圖與即時判斷，以及連續小利與單筆大虧的文字。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "30A",
+            "topic": "交易者方程式與機率",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+            "relation": "相關主題補讀"
+          },
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "31A",
+            "topic": "波段交易與剝頭皮：定義及適用環境",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-31a-swing-trading-scalping/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "30A",
+        "topic": "交易者方程式與機率",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+        "relation": "相關主題補讀"
+      },
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "31A",
+        "topic": "波段交易與剝頭皮：定義及適用環境",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-31a-swing-trading-scalping/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2021-02-21",
+    "dateNoteZh": "公開頁刊登 2021-02-21，頁面中繼資料標示 2024-09-10 修訂。",
+    "keyPointsZh": [
+      "加碼與放寬停損會增加原部位承擔的風險。若有多次成交，須合看整筆持倉的結果。"
+    ],
+    "limitsZh": "逐字稿中的機率與圖表例子屬作者教學估計與示範。本站沒有把它們當成微台、BTC 或其他市場的實測績效。30A 與 31A 是付費課綱相關補讀。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/"
+      ],
+      "accessMethod": "直接讀取官方公開逐字稿",
+      "scope": "選讀 Most traders should swing trade、靜態圖與即時判斷，以及連續小利與單筆大虧的文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Al Brooks（公開頁由 BTC Admin 發布）"
   },
   {
     "id": "febf783068f48566709c",
@@ -5657,118 +5901,6 @@
     "titleNote": "",
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "b9125e6fcdb4401b0472",
-    "url": "https://www.youtube.com/watch?v=Z6lKUPUEYJQ",
-    "sourceTitle": "Price Action Trading For Beginners (The Ultimate Guide)（2021-04-08）",
-    "titleZh": "初學者價格行為交易：完整指南（2021-04-08）",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-rayner-teo-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "rayner-teo",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-rayner-teo-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-rayner-teo-2",
-        "scope": "免費 YouTube；作者 Rayner Teo。 價格行為、進出場與圖表範例的預錄課程；非交易直播。 只核對作者、標題、日期與描述，不採影片標題中的效果宣稱為證據。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Rayner Teo／TradingwithRayner"
-    ]
-  },
-  {
-    "id": "be36eb1f53e0d4927f8d",
-    "url": "https://www.youtube.com/watch?v=j6I4BF-xOm0",
-    "sourceTitle": "Context Filters for System Development",
-    "titleZh": "用於系統開發的行情背景濾網",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-j6I4BF-xOm0"
-      }
-    ],
-    "resourceIds": [
-      "yt-j6I4BF-xOm0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-j6I4BF-xOm0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "c1e4e3a383b2fc520122",
-    "url": "https://www.youtube.com/playlist?list=PLjbvx7ZHf-czwdnkUgteDUJFhPp5QiZix",
-    "sourceTitle": "Trading Tutorial For Beginners：免費播放清單",
-    "titleZh": "初學者交易教學：免費播放清單",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-1",
-        "scope": "免費 YouTube。 預錄主題教學播放清單，不是連續交易日直播。 已取回 YouTube 清單頁；Reddit 直接相關討論亦連到同一清單。未逐部觀看。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
     ]
   }
 ]
