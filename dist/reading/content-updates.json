@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch85-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補停損觸發價格與分批成交對帳兩題，釐清來回費用與成交偏差。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-stop-execution",
+        "pp2-structural-stop"
+      ],
+      "sources": [
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/trade",
+        "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+        "https://www.taifex.com.tw/cht/9/tradersQATrading"
+      ],
+      "notes": [
+        "兩筆新英文選段及期交所繁中複讀。原圖和原例題價位保留，詳見 docs/content-batch85.md。"
+      ]
+    },
+    {
       "id": "content-batch84-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

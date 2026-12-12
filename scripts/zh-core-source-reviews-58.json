@@ -1,0 +1,61 @@
+[
+  {
+    "resourceId": "binance-usdm-algo-trigger-price-source",
+    "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/trade",
+    "sourceTitle": "Trade - Futures (USDⓈ-M) REST API",
+    "sourceTitleZh": "Binance USDⓈ-M｜條件單的觸發價格來源",
+    "authorConfirmed": "Binance Developer Docs",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "交易 API 是動態手冊。採用 New Algo Order 的指定段落，未見該節個別發布、修訂日。",
+    "readScope": "實讀 New Algo Order 的 workingType、觸發方向及價格保護條件；核對 Binance 自有說明對標記價格、最新成交價的區別。",
+    "summaryZh": "條件單可按標記價格或合約成交價格判定。就停止類賣單而言，指定價格來源到達或低於觸發價才符合價格條件。若開啟適用的價格保護，兩種價格的差異還要在所屬商品門檻內。這些欄位描述觸發，成交須另查回報。",
+    "keyPointsZh": [
+      "將觸發價與其依據的價格序列一併保存；用哪種價格畫出的 K 棒也要記。"
+    ],
+    "limitsZh": "只查核指定 API 文件。未將其預設值套用至網頁或 App，未送單、比對帳戶或測量成交結果。",
+    "evidence": {
+      "urls": [
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/trade",
+        "https://www.binance.com/en-IN/blog/futures/2094497753519691034"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "New Algo Order 的設定與觸發條件。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "ibkr-tws-execution-per-fill",
+    "url": "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+    "sourceTitle": "Execution",
+    "sourceTitleZh": "IBKR TWS｜部分成交、成交價和手續費如何對帳",
+    "authorConfirmed": "Interactive Brokers",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "公開欄位參考；未核實發布或修訂日期。",
+    "readScope": "實讀 Execution 的 execId、shares、price、cumQty 與 CommissionAndFeesReport 的關聯欄位。",
+    "summaryZh": "IBKR 的每次部分成交有各自的成交識別碼。單次數量與累計成交量是不同欄位；成交價格欄不含佣金，費用回報用成交識別碼與該筆成交連結。特定後綴不同也可能屬於更正，不能只見到新字串就一律當新成交。",
+    "keyPointsZh": [
+      "對帳以成交數量、成交價和相應費用為主，區分重複訊息、更正與另一筆成交。"
+    ],
+    "limitsZh": "資料字典的人工作業補讀。本次未連接 IBKR 或檢驗回報順序，也沒有套用至其他服務。",
+    "shortExcerpt": {
+      "en": "Each partial fill has a separate ExecId.",
+      "zh": "每次部分成交有各自的成交識別碼。",
+      "scope": "指 IBKR TWS 的 Execution 欄位。"
+    },
+    "evidence": {
+      "urls": [
+        "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+        "https://www.interactivebrokers.com/docs/tws-api/ref/commission-and-fees-report"
+      ],
+      "accessMethod": "直接讀取兩頁公開官方欄位說明",
+      "scope": "成交數量、價格、成交識別碼與費用欄位。"
+    },
+    "courseRefs": []
+  }
+]

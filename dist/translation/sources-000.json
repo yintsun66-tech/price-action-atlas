@@ -3151,6 +3151,88 @@
     "authorConfirmed": "Chat With Traders（節目）／Steve Nison（來賓）"
   },
   {
+    "id": "2f07a3e1d87d725816ca",
+    "url": "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+    "sourceTitle": "Execution",
+    "titleZh": "IBKR TWS｜部分成交、成交價和手續費如何對帳",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "IBKR 的每次部分成交有各自的成交識別碼。單次數量與累計成交量是不同欄位；成交價格欄不含佣金，費用回報用成交識別碼與該筆成交連結。特定後綴不同也可能屬於更正，不能只見到新字串就一律當新成交。",
+    "readScope": "實讀 Execution 的 execId、shares、price、cumQty 與 CommissionAndFeesReport 的關聯欄位。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-structural-stop",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "ibkr-tws-execution-per-fill"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "ibkr-tws-execution-per-fill",
+        "url": "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+        "sourceTitle": "Execution",
+        "sourceTitleZh": "IBKR TWS｜部分成交、成交價和手續費如何對帳",
+        "authorConfirmed": "Interactive Brokers",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "公開欄位參考；未核實發布或修訂日期。",
+        "readScope": "實讀 Execution 的 execId、shares、price、cumQty 與 CommissionAndFeesReport 的關聯欄位。",
+        "summaryZh": "IBKR 的每次部分成交有各自的成交識別碼。單次數量與累計成交量是不同欄位；成交價格欄不含佣金，費用回報用成交識別碼與該筆成交連結。特定後綴不同也可能屬於更正，不能只見到新字串就一律當新成交。",
+        "keyPointsZh": [
+          "對帳以成交數量、成交價和相應費用為主，區分重複訊息、更正與另一筆成交。"
+        ],
+        "limitsZh": "資料字典的人工作業補讀。本次未連接 IBKR 或檢驗回報順序，也沒有套用至其他服務。",
+        "shortExcerpt": {
+          "en": "Each partial fill has a separate ExecId.",
+          "zh": "每次部分成交有各自的成交識別碼。",
+          "scope": "指 IBKR TWS 的 Execution 欄位。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+            "https://www.interactivebrokers.com/docs/tws-api/ref/commission-and-fees-report"
+          ],
+          "accessMethod": "直接讀取兩頁公開官方欄位說明",
+          "scope": "成交數量、價格、成交識別碼與費用欄位。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開欄位參考；未核實發布或修訂日期。",
+    "keyPointsZh": [
+      "對帳以成交數量、成交價和相應費用為主，區分重複訊息、更正與另一筆成交。"
+    ],
+    "limitsZh": "資料字典的人工作業補讀。本次未連接 IBKR 或檢驗回報順序，也沒有套用至其他服務。",
+    "evidence": {
+      "urls": [
+        "https://www.interactivebrokers.com/docs/tws-api/ref/execution",
+        "https://www.interactivebrokers.com/docs/tws-api/ref/commission-and-fees-report"
+      ],
+      "accessMethod": "直接讀取兩頁公開官方欄位說明",
+      "scope": "成交數量、價格、成交識別碼與費用欄位。"
+    },
+    "shortExcerpt": {
+      "en": "Each partial fill has a separate ExecId.",
+      "zh": "每次部分成交有各自的成交識別碼。",
+      "scope": "指 IBKR TWS 的 Execution 欄位。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Interactive Brokers"
+  },
+  {
     "id": "30448c1eaa4bdc095d16",
     "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-superiority-of-standard-error-bands/",
     "sourceTitle": "Why Band Trading Works: Part 3 — Superiority of Standard Error Bands",
@@ -9292,140 +9374,5 @@
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari",
     "attributionNoteZh": "Ali 客座系列的結篇，不是 Brooks 原課或本站研究策略的規則。"
-  },
-  {
-    "id": "9e54c5d176d13d6421cb",
-    "url": "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
-    "sourceTitle": "Volume footprint charts: a complete guide",
-    "titleZh": "TradingView｜足跡圖如何區分原生方向與報價推定",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "逐筆足跡先用來源提供的主動方向。方向缺漏而可依買賣報價分類時，價差內的成交按距離較近的一側歸類。正好居中或報價無效時，回退到逐筆漲跌法；差價合約略過買賣報價法。預設圖仍使用低週期價格方向彙總。圖表逐筆選項也不會把 Pine 的 request.footprint() 或成交量分布改為逐筆算法。",
-    "readScope": "實讀預設彙總、逐筆回退、資料涵蓋、失衡公式與最小量設定；未執行平台或比對商品行情。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-11-04",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-footprint",
-        "index": 3
-      },
-      {
-        "kind": "article-source",
-        "id": "flow-absorption",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "tv-footprint-data-method"
-      },
-      {
-        "kind": "review",
-        "id": "source-b26-tv-footprint-data-method"
-      },
-      {
-        "kind": "review",
-        "id": "source-b26-tv-footprint-data-method"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b26-tv-footprint-data-method",
-        "url": "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
-        "sourceTitle": "Volume footprint charts: a complete guide",
-        "sourceTitleZh": "足跡圖的買賣量，先核對平台怎麼分類",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "dateNoteZh": "官方動態說明，發布與修訂確日未確認。2026-11-04 初讀，2026-11-25 複核逐筆模式。",
-        "checked": "2026-11-25",
-        "status": "excerpt-summary",
-        "readScope": "複核官方說明的彙總、成交量分類、逐筆計算與資料涵蓋段落，並閱讀功能公告；未實機比對圖表或商品行情。",
-        "summaryZh": "TradingView 預設依棒內價格方向分類成交量。啟用逐筆模式後，優先使用資料提供的主動成交方向，缺少時依報價或逐筆價格變動推定。圖表狀態列顯示使用的方法。",
-        "keyPointsZh": [
-          "比較圖表前記下狀態列的分類方法與資料涵蓋區間。"
-        ],
-        "shortExcerpt": {
-          "en": "based on the direction of intrabar price movements",
-          "zh": "依據棒內價格移動的方向。",
-          "scope": "這句描述預設彙總模式。逐筆模式的優先順序與回退條件見同一官方文件。"
-        },
-        "limitsZh": "尚未實際重現平台；功能規格不是微台或 BTC 獲利證據。 沒有獨立評分或可比熱門數據。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
-            "https://www.tradingview.com/blog/en/tick-based-calculations-footprint-volume-delta-cvd-62523/"
-          ],
-          "accessMethod": "實讀官方文件指定段落",
-          "scope": "複核官方說明的彙總、成交量分類、逐筆計算與資料涵蓋段落，並閱讀功能公告；未實機比對圖表或商品行情。"
-        },
-        "courseRefs": []
-      },
-      {
-        "resourceId": "source-b26-tv-footprint-data-method",
-        "url": "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
-        "sourceTitle": "Volume footprint charts: a complete guide",
-        "sourceTitleZh": "TradingView｜足跡圖如何區分原生方向與報價推定",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "官方動態說明，發布與修訂確日未確認。2026-11-04 初讀、2026-11-25 複核，2026-12-13 再讀價差內成交及失衡門檻段落。",
-        "readScope": "實讀預設彙總、逐筆回退、資料涵蓋、失衡公式與最小量設定；未執行平台或比對商品行情。",
-        "summaryZh": "逐筆足跡先用來源提供的主動方向。方向缺漏而可依買賣報價分類時，價差內的成交按距離較近的一側歸類。正好居中或報價無效時，回退到逐筆漲跌法；差價合約略過買賣報價法。預設圖仍使用低週期價格方向彙總。圖表逐筆選項也不會把 Pine 的 request.footprint() 或成交量分布改為逐筆算法。",
-        "keyPointsZh": [
-          "狀態列可確認採用的方法。若期內逐筆資料不全，資料起點可能晚於開盤。",
-          "官方失衡公式使用嚴格大於；最低量條件也檢查較大一側。本站三倍整的自編練習另有自己的規則。"
-        ],
-        "limitsZh": "僅查核文件所載版本。未驗證實際訊息的逐筆來源、方案、商品或任何交易績效。",
-        "shortExcerpt": {
-          "en": "A trade between the bid and the ask goes to the side it is closer to",
-          "zh": "成交價在買賣報價之間時，歸入距離較近的一側。",
-          "scope": "適用於逐筆足跡回退到有效買賣報價分類時；若已有原生主動方向，優先使用原生資料。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/"
-          ],
-          "accessMethod": "直接讀取公開官方文件",
-          "scope": "計算方式、逐筆回退、資料涵蓋及失衡設定。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "TradingView"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "TradingView 預設依棒內價格方向分類成交量。啟用逐筆模式後，優先使用資料提供的主動成交方向，缺少時依報價或逐筆價格變動推定。圖表狀態列顯示使用的方法。",
-      "readScope": "複核官方說明的彙總、成交量分類、逐筆計算與資料涵蓋段落，並閱讀功能公告；未實機比對圖表或商品行情。",
-      "checked": "2026-11-25",
-      "translationScope": "指定段落精簡繁中摘要與八詞短句；不重刊全文、規則清單或原圖。",
-      "cardId": "tv-footprint-data-method"
-    },
-    "published": null,
-    "dateNoteZh": "官方動態說明，發布與修訂確日未確認。2026-11-04 初讀、2026-11-25 複核，2026-12-13 再讀價差內成交及失衡門檻段落。",
-    "keyPointsZh": [
-      "狀態列可確認採用的方法。若期內逐筆資料不全，資料起點可能晚於開盤。",
-      "官方失衡公式使用嚴格大於；最低量條件也檢查較大一側。本站三倍整的自編練習另有自己的規則。"
-    ],
-    "limitsZh": "僅查核文件所載版本。未驗證實際訊息的逐筆來源、方案、商品或任何交易績效。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/"
-      ],
-      "accessMethod": "直接讀取公開官方文件",
-      "scope": "計算方式、逐筆回退、資料涵蓋及失衡設定。"
-    },
-    "shortExcerpt": {
-      "en": "A trade between the bid and the ask goes to the side it is closer to",
-      "zh": "成交價在買賣報價之間時，歸入距離較近的一側。",
-      "scope": "適用於逐筆足跡回退到有效買賣報價分類時；若已有原生主動方向，優先使用原生資料。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
   }
 ]
