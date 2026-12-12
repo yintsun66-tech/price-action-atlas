@@ -6996,6 +6996,86 @@
     "editorNotesZh": []
   },
   {
+    "id": "80d8c01a766ff9d6acf5",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/bar-states/",
+    "sourceTitle": "Bar states",
+    "titleZh": "TradingView Pine Script｜確認的是哪一根 K 棒？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在 Pine Script 中，barstate.isconfirmed 在歷史棒及即時棒最後一次收線更新為真。官方提醒，不能在 request.security() 呼叫內用這個變數判定請求的棒是否已收線。",
+    "readScope": "實讀 Pine Script v6 官方文件的執行更新、收線狀態及跨資料請求限制。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "tv-pine-bar-confirmation"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-pine-bar-confirmation",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/bar-states/",
+        "sourceTitle": "Bar states",
+        "sourceTitleZh": "TradingView Pine Script｜確認的是哪一根 K 棒？",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Pine Script v6 官方文件的執行更新、收線狀態及跨資料請求限制。",
+        "summaryZh": "在 Pine Script 中，barstate.isconfirmed 在歷史棒及即時棒最後一次收線更新為真。官方提醒，不能在 request.security() 呼叫內用這個變數判定請求的棒是否已收線。",
+        "keyPointsZh": [
+          "先寫清楚要確認哪個週期的棒。圖表上的低週期棒已收線時，被請求的高週期棒可能仍在形成。"
+        ],
+        "limitsZh": "這是 Pine Script 的語意說明。教材未執行腳本，也未驗證特定跨週期實作或提醒設定。",
+        "dateNoteZh": "文件標示 Pine Script v6；該頁未見個別發布或修訂日期。",
+        "shortExcerpt": {
+          "en": "the last (closing) update of a realtime bar",
+          "zh": "即時 K 棒最後一次更新，也就是收線更新",
+          "scope": "說明目前即時棒何時被確認，適用範圍見同節的跨資料請求限制。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/concepts/bar-states/#barstateisconfirmed"
+          ],
+          "accessMethod": "直接讀取公開官方文件",
+          "scope": "收線狀態小節及其跨資料請求限制。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "文件標示 Pine Script v6；該頁未見個別發布或修訂日期。",
+    "keyPointsZh": [
+      "先寫清楚要確認哪個週期的棒。圖表上的低週期棒已收線時，被請求的高週期棒可能仍在形成。"
+    ],
+    "limitsZh": "這是 Pine Script 的語意說明。教材未執行腳本，也未驗證特定跨週期實作或提醒設定。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/bar-states/#barstateisconfirmed"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "收線狀態小節及其跨資料請求限制。"
+    },
+    "shortExcerpt": {
+      "en": "the last (closing) update of a realtime bar",
+      "zh": "即時 K 棒最後一次更新，也就是收線更新",
+      "scope": "說明目前即時棒何時被確認，適用範圍見同節的跨資料請求限制。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "81acb52ccb9c72c3f2c0",
     "url": "https://www.brookstradingcourse.com/how-to-trade-manual/day-trading-setup/",
     "sourceTitle": "My day trading setup",
@@ -8856,6 +8936,79 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "9f8b1c7c3f305afb44f2",
+    "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
+    "sourceTitle": "Censoring",
+    "titleZh": "NIST／SEMATECH 統計手冊｜觀察截止與右設限",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "可靠度研究會記錄產品到觀察截止時是否已故障。有些產品在結束觀察時仍未故障，便只知道故障時間晚於該時點。用同樣的資料記錄觀念，可標示追蹤提早結束時尚未回補的 FVG。",
+    "readScope": "實讀第 8.1.3.1 節，以產品可靠度測試為例的右設限及不同觀察長度說明。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "nist-handbook-right-censoring"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "nist-handbook-right-censoring",
+        "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
+        "sourceTitle": "Censoring",
+        "sourceTitleZh": "NIST／SEMATECH 統計手冊｜觀察截止與右設限",
+        "authorConfirmed": "NIST／SEMATECH",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀第 8.1.3.1 節，以產品可靠度測試為例的右設限及不同觀察長度說明。",
+        "summaryZh": "可靠度研究會記錄產品到觀察截止時是否已故障。有些產品在結束觀察時仍未故障，便只知道故障時間晚於該時點。用同樣的資料記錄觀念，可標示追蹤提早結束時尚未回補的 FVG。",
+        "keyPointsZh": [
+          "分開記錄已發生的事件、完整觀察期內未發生的事件，以及提早結束且仍未知的結果。"
+        ],
+        "limitsZh": "原手冊討論可靠度測試。本教材借用觀察截止的概念，兩端比例為本站合成例的計數，沒有套用存活模型或估計市場勝率。",
+        "dateNoteZh": "第 8.1.3.1 節未明示個別日期。NIST 的第八章出版頁記為 2003-06-01，2017-02-17 為該出版頁更新日。",
+        "evidence": {
+          "urls": [
+            "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
+            "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-8-reliability"
+          ],
+          "accessMethod": "直接讀取公開手冊及出版頁",
+          "scope": "右設限與觀察長度的原文，加上章級日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "第 8.1.3.1 節未明示個別日期。NIST 的第八章出版頁記為 2003-06-01，2017-02-17 為該出版頁更新日。",
+    "keyPointsZh": [
+      "分開記錄已發生的事件、完整觀察期內未發生的事件，以及提早結束且仍未知的結果。"
+    ],
+    "limitsZh": "原手冊討論可靠度測試。本教材借用觀察截止的概念，兩端比例為本站合成例的計數，沒有套用存活模型或估計市場勝率。",
+    "evidence": {
+      "urls": [
+        "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
+        "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-8-reliability"
+      ],
+      "accessMethod": "直接讀取公開手冊及出版頁",
+      "scope": "右設限與觀察長度的原文，加上章級日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "NIST／SEMATECH"
+  },
+  {
     "id": "a12ab90adb13fe936c5a",
     "url": "https://www.sierrachart.com/index.php?page=doc%2FGlobalTradeSettings.html",
     "sourceTitle": "Global Trade Settings",
@@ -9257,161 +9410,6 @@
       ],
       "accessMethod": "實際讀取英文官方正文",
       "scope": "公開正文至結語；課程僅作相關補讀。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "aa4f44d768b6d09267b7",
-    "url": "https://www.nyse.com/trade/hours-calendars",
-    "sourceTitle": "Holidays & Trading Hours",
-    "titleZh": "紐約證券交易所：股票核心時段與提早收盤",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
-    "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "source-b76-nyse-calendar"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b76-nyse-calendar",
-        "url": "https://www.nyse.com/trade/hours-calendars",
-        "sourceTitle": "Holidays & Trading Hours",
-        "sourceTitleZh": "紐約證券交易所：股票核心時段與提早收盤",
-        "authorConfirmed": "NYSE",
-        "published": null,
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
-        "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
-        "keyPointsZh": [
-          "將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"
-        ],
-        "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
-        "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
-        "evidence": {
-          "urls": [
-            "https://www.nyse.com/trade/hours-calendars"
-          ],
-          "accessMethod": "NYSE 公開交易時段與假日行事曆",
-          "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
-    "keyPointsZh": [
-      "將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"
-    ],
-    "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
-    "evidence": {
-      "urls": [
-        "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "accessMethod": "NYSE 公開交易時段與假日行事曆",
-      "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "NYSE"
-  },
-  {
-    "id": "ab0f0d3ebcea2a71dde9",
-    "url": "https://www.quantsystems.ca/sa-overview",
-    "sourceTitle": "Systems Academy Overview",
-    "titleZh": "系統交易學院：公開課程概述選讀",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "公開概述把系統交易拆為策略開發、風險管理、部位規模及整體交易事業的安排，課程結合教學、團體輔導與開發專案。招生公告說明團隊正投入另一教材開發；頁內同時可見開放與關閉招生字樣，現況需由提供者另行確認。",
-    "readScope": "已讀頁首 overview、2026 招生公告、included、Ali 簡介及 Introduction；未逐項讀完其餘長篇課綱或觀看七十二分鐘影片。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "ali-sa"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "quant",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "ali-sa"
-      }
-    ],
-    "resourceIds": [
-      "ali-sa"
-    ],
-    "legacyObservations": [
-      {
-        "id": "ali-sa",
-        "scope": "公開方案與課綱已核對；會員課程未取得",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "ali-sa",
-        "url": "https://www.quantsystems.ca/sa-overview",
-        "sourceTitle": "Systems Academy Overview",
-        "sourceTitleZh": "系統交易學院：公開課程概述選讀",
-        "checked": "2026-10-29",
-        "published": null,
-        "dateNoteZh": "本次讀到 Enrollment Notice 更新日為 2026-03-03；不等於頁面所有段落均同日更新。",
-        "status": "intro-only",
-        "readScope": "已讀頁首 overview、2026 招生公告、included、Ali 簡介及 Introduction；未逐項讀完其餘長篇課綱或觀看七十二分鐘影片。",
-        "summaryZh": "公開概述把系統交易拆為策略開發、風險管理、部位規模及整體交易事業的安排，課程結合教學、團體輔導與開發專案。招生公告說明團隊正投入另一教材開發；頁內同時可見開放與關閉招生字樣，現況需由提供者另行確認。",
-        "keyPointsZh": [
-          "降低破產風險及達成財務目標等語句是提供者的課程主張，未取得可審計成果。"
-        ],
-        "limitsZh": "只整理本次實讀的介紹部分；不以機構級等宣傳措辭代表獨立品質評分或課程成效。",
-        "evidence": {
-          "urls": [
-            "https://www.quantsystems.ca/sa-overview"
-          ],
-          "accessMethod": "實際讀取英文官方頁面指定部分",
-          "scope": "頁首至 Introduction 及招生狀態文字；未讀其餘全部課綱。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": null,
-    "dateNoteZh": "本次讀到 Enrollment Notice 更新日為 2026-03-03；不等於頁面所有段落均同日更新。",
-    "keyPointsZh": [
-      "降低破產風險及達成財務目標等語句是提供者的課程主張，未取得可審計成果。"
-    ],
-    "limitsZh": "只整理本次實讀的介紹部分；不以機構級等宣傳措辭代表獨立品質評分或課程成效。",
-    "evidence": {
-      "urls": [
-        "https://www.quantsystems.ca/sa-overview"
-      ],
-      "accessMethod": "實際讀取英文官方頁面指定部分",
-      "scope": "頁首至 Introduction 及招生狀態文字；未讀其餘全部課綱。"
     },
     "shortExcerpt": null,
     "termNotes": [],

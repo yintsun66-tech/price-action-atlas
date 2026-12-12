@@ -1,5 +1,160 @@
 [
   {
+    "id": "aa4f44d768b6d09267b7",
+    "url": "https://www.nyse.com/trade/hours-calendars",
+    "sourceTitle": "Holidays & Trading Hours",
+    "titleZh": "紐約證券交易所：股票核心時段與提早收盤",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
+    "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "source-b76-nyse-calendar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b76-nyse-calendar",
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "sourceTitle": "Holidays & Trading Hours",
+        "sourceTitleZh": "紐約證券交易所：股票核心時段與提早收盤",
+        "authorConfirmed": "NYSE",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "核對 NYSE 股票核心時段及 2026-11-27 感恩節翌日提早收盤附註。",
+        "summaryZh": "NYSE 股票核心時段通常從美東時間 09:30 到 16:00。官方行事曆列出 2026 年感恩節翌日於 13:00 提早結束的安排。固定寫成每天 16:00 會多算三小時。",
+        "keyPointsZh": [
+          "將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"
+        ],
+        "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
+        "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
+        "evidence": {
+          "urls": [
+            "https://www.nyse.com/trade/hours-calendars"
+          ],
+          "accessMethod": "NYSE 公開交易時段與假日行事曆",
+          "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "文件維護日期未核實。2026-11-27 是行事曆事件日期。",
+    "keyPointsZh": [
+      "將紐約時間轉為台北時間時，日期也要一併換算。2026-11-27 美東 13:00 在台北是 11-28 02:00。"
+    ],
+    "limitsZh": "這個查核限於 NYSE 股票核心交易時段。選擇權、延長交易時段、期貨及其他市場各有規範。",
+    "evidence": {
+      "urls": [
+        "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "accessMethod": "NYSE 公開交易時段與假日行事曆",
+      "scope": "2026 年假日表附註及 NYSE Tape A Core Trading Session。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "NYSE"
+  },
+  {
+    "id": "ab0f0d3ebcea2a71dde9",
+    "url": "https://www.quantsystems.ca/sa-overview",
+    "sourceTitle": "Systems Academy Overview",
+    "titleZh": "系統交易學院：公開課程概述選讀",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "公開概述把系統交易拆為策略開發、風險管理、部位規模及整體交易事業的安排，課程結合教學、團體輔導與開發專案。招生公告說明團隊正投入另一教材開發；頁內同時可見開放與關閉招生字樣，現況需由提供者另行確認。",
+    "readScope": "已讀頁首 overview、2026 招生公告、included、Ali 簡介及 Introduction；未逐項讀完其餘長篇課綱或觀看七十二分鐘影片。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-sa"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "quant",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "ali-sa"
+      }
+    ],
+    "resourceIds": [
+      "ali-sa"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-sa",
+        "scope": "公開方案與課綱已核對；會員課程未取得",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "ali-sa",
+        "url": "https://www.quantsystems.ca/sa-overview",
+        "sourceTitle": "Systems Academy Overview",
+        "sourceTitleZh": "系統交易學院：公開課程概述選讀",
+        "checked": "2026-10-29",
+        "published": null,
+        "dateNoteZh": "本次讀到 Enrollment Notice 更新日為 2026-03-03；不等於頁面所有段落均同日更新。",
+        "status": "intro-only",
+        "readScope": "已讀頁首 overview、2026 招生公告、included、Ali 簡介及 Introduction；未逐項讀完其餘長篇課綱或觀看七十二分鐘影片。",
+        "summaryZh": "公開概述把系統交易拆為策略開發、風險管理、部位規模及整體交易事業的安排，課程結合教學、團體輔導與開發專案。招生公告說明團隊正投入另一教材開發；頁內同時可見開放與關閉招生字樣，現況需由提供者另行確認。",
+        "keyPointsZh": [
+          "降低破產風險及達成財務目標等語句是提供者的課程主張，未取得可審計成果。"
+        ],
+        "limitsZh": "只整理本次實讀的介紹部分；不以機構級等宣傳措辭代表獨立品質評分或課程成效。",
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/sa-overview"
+          ],
+          "accessMethod": "實際讀取英文官方頁面指定部分",
+          "scope": "頁首至 Introduction 及招生狀態文字；未讀其餘全部課綱。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "published": null,
+    "dateNoteZh": "本次讀到 Enrollment Notice 更新日為 2026-03-03；不等於頁面所有段落均同日更新。",
+    "keyPointsZh": [
+      "降低破產風險及達成財務目標等語句是提供者的課程主張，未取得可審計成果。"
+    ],
+    "limitsZh": "只整理本次實讀的介紹部分；不以機構級等宣傳措辭代表獨立品質評分或課程成效。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/sa-overview"
+      ],
+      "accessMethod": "實際讀取英文官方頁面指定部分",
+      "scope": "頁首至 Introduction 及招生狀態文字；未讀其餘全部課綱。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
     "id": "b03916999b1ca2ea4a2b",
     "url": "https://tradingwyckoff.com/en/secondary-test/",
     "sourceTitle": "Secondary Test",
@@ -1338,6 +1493,77 @@
     "editorNotesZh": [],
     "authorCorrected": "Ankit Khound",
     "attributionNoteZh": "原頁作者為 Ankit Khound，文中轉述 Ali 的建議；舊索引將作者歸為 Ali，本版已在閱讀呈現層更正。"
+  },
+  {
+    "id": "c0f01e186e5e7b3dd016",
+    "url": "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/",
+    "sourceTitle": "Fair Value Gap [LuxAlgo]",
+    "titleZh": "LuxAlgo｜同叫 FVG，指標還會檢查中間棒與寬度",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在多頭範例中，作者的指標除了比較第一棒最高與第三棒最低，也要求第二棒收在第一棒最高之上，且缺口相對高度超過設定的門檻。指標另可顯示回補統計與平均所需棒數。",
+    "readScope": "實讀作者頁的 FVG 定義、寬度設定、回補顯示，以及頁面發布與改版標示。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "tv-luxalgo-fvg-definition"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-luxalgo-fvg-definition",
+        "url": "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/",
+        "sourceTitle": "Fair Value Gap [LuxAlgo]",
+        "sourceTitleZh": "LuxAlgo｜同叫 FVG，指標還會檢查中間棒與寬度",
+        "authorConfirmed": "LuxAlgo",
+        "published": "2022-08-22",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀作者頁的 FVG 定義、寬度設定、回補顯示，以及頁面發布與改版標示。",
+        "summaryZh": "在多頭範例中，作者的指標除了比較第一棒最高與第三棒最低，也要求第二棒收在第一棒最高之上，且缺口相對高度超過設定的門檻。指標另可顯示回補統計與平均所需棒數。",
+        "keyPointsZh": [
+          "比較兩份 FVG 統計前，先對齊形態入選條件，再對齊回補的價格欄位與期限。"
+        ],
+        "limitsZh": "這是作者在 TradingView 的獨立腳本說明。僅查核作者列出的文字條件，未審計原始碼、計算回補統計或驗證績效。頁面人氣不代表樣本外表現。",
+        "dateNoteZh": "原頁標示 2022-08-22；採用截至頁上 2023-07-28 可見的版本說明。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/"
+          ],
+          "accessMethod": "直接讀取作者公開的腳本說明",
+          "scope": "讀取正文定義與設定；未重刊程式或畫面。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2022-08-22",
+    "dateNoteZh": "原頁標示 2022-08-22；採用截至頁上 2023-07-28 可見的版本說明。",
+    "keyPointsZh": [
+      "比較兩份 FVG 統計前，先對齊形態入選條件，再對齊回補的價格欄位與期限。"
+    ],
+    "limitsZh": "這是作者在 TradingView 的獨立腳本說明。僅查核作者列出的文字條件，未審計原始碼、計算回補統計或驗證績效。頁面人氣不代表樣本外表現。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/"
+      ],
+      "accessMethod": "直接讀取作者公開的腳本說明",
+      "scope": "讀取正文定義與設定；未重刊程式或畫面。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "LuxAlgo"
   },
   {
     "id": "c22b982fb6bff453eec9",
@@ -6291,118 +6517,6 @@
     "titleNote": "",
     "authors": [
       "Brad Wolff"
-    ]
-  },
-  {
-    "id": "6b9c99dbc6a101290d72",
-    "url": "https://www.youtube.com/watch?v=n3eYTnlPBRA",
-    "sourceTitle": "Signal Bars and Entry Sequence",
-    "titleZh": "訊號棒與進場順序",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n3eYTnlPBRA"
-      }
-    ],
-    "resourceIds": [
-      "yt-n3eYTnlPBRA"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n3eYTnlPBRA",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "6c6190f9befc27aa8040",
-    "url": "https://support.smbtraining.com/support/solutions/articles/44002792399-does-smb-training-offer-any-free-content-",
-    "sourceTitle": "SMB 官方免費資源說明",
-    "titleZh": "SMB 官方免費資源說明",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-smb-capital-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "smb-capital",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-smb-capital-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-smb-capital-1",
-        "scope": "免費 YouTube、每日短片與文章；部分電子郵件內容需註冊。 預錄策略／市場分析、real trade reviews 與每週交易計畫；未承諾免費完整交易日直播。 官方直接指向 youtube.com/smbcapital；不能把每一部公開影片都稱完整回放。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "SMB Capital／SMB Training（Mike Bellafiore 等）"
-    ]
-  },
-  {
-    "id": "6fd5a89c4e5f2bdf7123",
-    "url": "https://priceactiontradingsystem.com/",
-    "sourceTitle": "Mack 官方教材入口",
-    "titleZh": "Mack 官方教材入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-mack-pats-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "mack-pats",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-mack-pats-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-mack-pats-1",
-        "scope": "公開教材概覽；manual、premium membership、部分工具付費。 教材銷售與概念介紹；首頁單筆 Live ES Trade 不能代表完整交易日。 官方明列 second entries 與 two-legged pullbacks；首頁的通用性或獲利行銷措辭不作實證背書。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Mack／PATs（Price Action Trading System）"
     ]
   }
 ]

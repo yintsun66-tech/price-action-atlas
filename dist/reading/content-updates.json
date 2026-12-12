@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch80-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補 FVG 跨週期收線與回補觀察未完成的算例，附三筆實讀英文選段及可核對來源。",
+      "articles": [],
+      "referencedArticles": [
+        "ict-fvg",
+        "ict-event-rates"
+      ],
+      "sources": [
+        "https://www.tradingview.com/pine-script-docs/concepts/bar-states/",
+        "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/",
+        "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm"
+      ],
+      "notes": [
+        "兩篇沿用原圖與數字，增加進階反例和自測。實讀範圍、略過與日期查核見 docs/content-batch80.md。"
+      ]
+    },
+    {
       "id": "content-batch79-20261212",
       "collected": "2026-12-12",
       "updated": "2026-12-12",

@@ -1,0 +1,86 @@
+[
+  {
+    "resourceId": "tv-pine-bar-confirmation",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/bar-states/",
+    "sourceTitle": "Bar states",
+    "sourceTitleZh": "TradingView Pine Script｜確認的是哪一根 K 棒？",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "readScope": "實讀 Pine Script v6 官方文件的執行更新、收線狀態及跨資料請求限制。",
+    "summaryZh": "在 Pine Script 中，barstate.isconfirmed 在歷史棒及即時棒最後一次收線更新為真。官方提醒，不能在 request.security() 呼叫內用這個變數判定請求的棒是否已收線。",
+    "keyPointsZh": [
+      "先寫清楚要確認哪個週期的棒。圖表上的低週期棒已收線時，被請求的高週期棒可能仍在形成。"
+    ],
+    "limitsZh": "這是 Pine Script 的語意說明。教材未執行腳本，也未驗證特定跨週期實作或提醒設定。",
+    "dateNoteZh": "文件標示 Pine Script v6；該頁未見個別發布或修訂日期。",
+    "shortExcerpt": {
+      "en": "the last (closing) update of a realtime bar",
+      "zh": "即時 K 棒最後一次更新，也就是收線更新",
+      "scope": "說明目前即時棒何時被確認，適用範圍見同節的跨資料請求限制。"
+    },
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/bar-states/#barstateisconfirmed"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "收線狀態小節及其跨資料請求限制。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "tv-luxalgo-fvg-definition",
+    "url": "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/",
+    "sourceTitle": "Fair Value Gap [LuxAlgo]",
+    "sourceTitleZh": "LuxAlgo｜同叫 FVG，指標還會檢查中間棒與寬度",
+    "authorConfirmed": "LuxAlgo",
+    "published": "2022-08-22",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "readScope": "實讀作者頁的 FVG 定義、寬度設定、回補顯示，以及頁面發布與改版標示。",
+    "summaryZh": "在多頭範例中，作者的指標除了比較第一棒最高與第三棒最低，也要求第二棒收在第一棒最高之上，且缺口相對高度超過設定的門檻。指標另可顯示回補統計與平均所需棒數。",
+    "keyPointsZh": [
+      "比較兩份 FVG 統計前，先對齊形態入選條件，再對齊回補的價格欄位與期限。"
+    ],
+    "limitsZh": "這是作者在 TradingView 的獨立腳本說明。僅查核作者列出的文字條件，未審計原始碼、計算回補統計或驗證績效。頁面人氣不代表樣本外表現。",
+    "dateNoteZh": "原頁標示 2022-08-22；採用截至頁上 2023-07-28 可見的版本說明。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/"
+      ],
+      "accessMethod": "直接讀取作者公開的腳本說明",
+      "scope": "讀取正文定義與設定；未重刊程式或畫面。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "nist-handbook-right-censoring",
+    "url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
+    "sourceTitle": "Censoring",
+    "sourceTitleZh": "NIST／SEMATECH 統計手冊｜觀察截止與右設限",
+    "authorConfirmed": "NIST／SEMATECH",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "readScope": "實讀第 8.1.3.1 節，以產品可靠度測試為例的右設限及不同觀察長度說明。",
+    "summaryZh": "可靠度研究會記錄產品到觀察截止時是否已故障。有些產品在結束觀察時仍未故障，便只知道故障時間晚於該時點。用同樣的資料記錄觀念，可標示追蹤提早結束時尚未回補的 FVG。",
+    "keyPointsZh": [
+      "分開記錄已發生的事件、完整觀察期內未發生的事件，以及提早結束且仍未知的結果。"
+    ],
+    "limitsZh": "原手冊討論可靠度測試。本教材借用觀察截止的概念，兩端比例為本站合成例的計數，沒有套用存活模型或估計市場勝率。",
+    "dateNoteZh": "第 8.1.3.1 節未明示個別日期。NIST 的第八章出版頁記為 2003-06-01，2017-02-17 為該出版頁更新日。",
+    "evidence": {
+      "urls": [
+        "https://www.itl.nist.gov/div898/handbook/apr/section1/apr131.htm",
+        "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-8-reliability"
+      ],
+      "accessMethod": "直接讀取公開手冊及出版頁",
+      "scope": "右設限與觀察長度的原文，加上章級日期。"
+    },
+    "courseRefs": []
+  }
+]
