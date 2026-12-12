@@ -4929,6 +4929,77 @@
     "authorConfirmed": "The Jamison Group, Inc.（頁面版權署名；個人作者未列）"
   },
   {
+    "id": "6173b98eef2d24a0d3e6",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=95269",
+    "sourceTitle": "ver. 2686 NUMBERS BAR (diagonal comparison up not functional)",
+    "titleZh": "Sierra Chart 支援串｜對角標色消失先查版本及設定",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "一位使用者回報 Numbers Bars 的買方對角標色消失。客服說明當時拆分了對角比較的控制項，使用者後來說自己更正欄位標色設定後可顯示。先查版本和顯示設定，有助於判斷缺的是標記還是成交欄。",
+    "readScope": "實讀 v2686 公開支援串的原帖、第 3 則客服回覆與第 4 則使用者自述。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 8
+      },
+      {
+        "kind": "review",
+        "id": "sc-forum-95269-diagonal-settings"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sc-forum-95269-diagonal-settings",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=95269",
+        "sourceTitle": "ver. 2686 NUMBERS BAR (diagonal comparison up not functional)",
+        "sourceTitleZh": "Sierra Chart 支援串｜對角標色消失先查版本及設定",
+        "authorConfirmed": "blt；John - SC Support",
+        "published": "2024-10-03",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "首帖及採用的回覆均標 2024-10-03；以貼文本身時間為準。",
+        "readScope": "實讀 v2686 公開支援串的原帖、第 3 則客服回覆與第 4 則使用者自述。",
+        "summaryZh": "一位使用者回報 Numbers Bars 的買方對角標色消失。客服說明當時拆分了對角比較的控制項，使用者後來說自己更正欄位標色設定後可顯示。先查版本和顯示設定，有助於判斷缺的是標記還是成交欄。",
+        "keyPointsZh": [
+          "對角標色是顯示層。先抄錄對應價位的分子與分母，再看比較設定。"
+        ],
+        "limitsZh": "客服說明及使用者自述屬 2024 年指定版本個案。未在現行版本重現，也未把討論熱度當成指標驗證。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=95269"
+          ],
+          "accessMethod": "直接讀取公開論壇",
+          "scope": "選讀第 1、3、4 則；未將其他版本的介面問題當成同一原因。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2024-10-03",
+    "dateNoteZh": "首帖及採用的回覆均標 2024-10-03；以貼文本身時間為準。",
+    "keyPointsZh": [
+      "對角標色是顯示層。先抄錄對應價位的分子與分母，再看比較設定。"
+    ],
+    "limitsZh": "客服說明及使用者自述屬 2024 年指定版本個案。未在現行版本重現，也未把討論熱度當成指標驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=95269"
+      ],
+      "accessMethod": "直接讀取公開論壇",
+      "scope": "選讀第 1、3、4 則；未將其他版本的介面問題當成同一原因。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "blt；John - SC Support"
+  },
+  {
     "id": "61c3ca0e2d29daf77195",
     "url": "https://www.sierrachart.com/index.php?page=doc%2FOrderTypes.html",
     "sourceTitle": "Order Types — Sierra Chart Management of Trailing Stop and Chase Orders; Fully Client Side Managed Orders",
@@ -7268,6 +7339,91 @@
     "editorNotesZh": []
   },
   {
+    "id": "85a044f888653481b535",
+    "url": "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm",
+    "sourceTitle": "Order Flow Volumetric Bars",
+    "titleZh": "NinjaTrader｜價差內成交沿用前一筆方向",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Volumetric Bars 的 Bid Ask 模式把在賣價或更高的量歸買方、在買價或更低的量歸賣方。成交價在兩個報價之間時，沿用上一筆成交在這個模式中的方向。Up Down Tick 按成交價格相對上一筆的升降分方向，同價延續上一筆。",
+    "readScope": "實讀官方說明的資料需求、Delta 類型（Bid Ask／Up Down Tick）及棒統計欄位。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 7
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-absorption",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "ninjatrader-volumetric-delta-types"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "ninjatrader-volumetric-delta-types",
+        "url": "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm",
+        "sourceTitle": "Order Flow Volumetric Bars",
+        "sourceTitleZh": "NinjaTrader｜價差內成交沿用前一筆方向",
+        "authorConfirmed": "NinjaTrader",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "NinjaTrader 8 說明頁未標該文發布或修訂日期。",
+        "readScope": "實讀官方說明的資料需求、Delta 類型（Bid Ask／Up Down Tick）及棒統計欄位。",
+        "summaryZh": "Volumetric Bars 的 Bid Ask 模式把在賣價或更高的量歸買方、在買價或更低的量歸賣方。成交價在兩個報價之間時，沿用上一筆成交在這個模式中的方向。Up Down Tick 按成交價格相對上一筆的升降分方向，同價延續上一筆。",
+        "keyPointsZh": [
+          "歷史 Bid Ask 模式要有歷史買賣報價資料。只取得歷史成交價時，文件列出 Up Down Tick 作為另一種分類模式。"
+        ],
+        "limitsZh": "文件描述的是 Volumetric Bars 的 Delta 設定。未實機重播，未驗證任何特定商品資料或交易結果。",
+        "shortExcerpt": {
+          "en": "the same pressure as the previous tick",
+          "zh": "沿用前一筆的買賣方向分類。",
+          "scope": "價差內成交座落在兩邊報價之間，且使用 Volumetric Bars 的 Bid Ask 模式時。"
+        },
+        "evidence": {
+          "urls": [
+            "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm"
+          ],
+          "accessMethod": "直接讀取公開官方文件",
+          "scope": "資料供應條件與 Delta type 設定。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "NinjaTrader 8 說明頁未標該文發布或修訂日期。",
+    "keyPointsZh": [
+      "歷史 Bid Ask 模式要有歷史買賣報價資料。只取得歷史成交價時，文件列出 Up Down Tick 作為另一種分類模式。"
+    ],
+    "limitsZh": "文件描述的是 Volumetric Bars 的 Delta 設定。未實機重播，未驗證任何特定商品資料或交易結果。",
+    "evidence": {
+      "urls": [
+        "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "資料供應條件與 Delta type 設定。"
+    },
+    "shortExcerpt": {
+      "en": "the same pressure as the previous tick",
+      "zh": "沿用前一筆的買賣方向分類。",
+      "scope": "價差內成交座落在兩邊報價之間，且使用 Volumetric Bars 的 Bid Ask 模式時。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "NinjaTrader"
+  },
+  {
     "id": "86760c5ac4dea630be42",
     "url": "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap",
     "sourceTitle": "Identifying True Liquidity With Bookmap",
@@ -8844,12 +9000,12 @@
     "id": "9e54c5d176d13d6421cb",
     "url": "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
     "sourceTitle": "Volume footprint charts: a complete guide",
-    "titleZh": "足跡圖的買賣量，先核對平台怎麼分類",
+    "titleZh": "TradingView｜足跡圖如何區分原生方向與報價推定",
     "titleCoverage": "reviewed-title",
     "status": "excerpt-summary",
-    "summaryZh": "TradingView 預設依棒內價格方向分類成交量。啟用逐筆模式後，優先使用資料提供的主動成交方向，缺少時依報價或逐筆價格變動推定。圖表狀態列顯示使用的方法。",
-    "readScope": "複核官方說明的彙總、成交量分類、逐筆計算與資料涵蓋段落，並閱讀功能公告；未實機比對圖表或商品行情。",
-    "checked": "2026-11-25",
+    "summaryZh": "逐筆足跡先用來源提供的主動方向。方向缺漏而可依買賣報價分類時，價差內的成交按距離較近的一側歸類。正好居中或報價無效時，回退到逐筆漲跌法；差價合約略過買賣報價法。預設圖仍使用低週期價格方向彙總。圖表逐筆選項也不會把 Pine 的 request.footprint() 或成交量分布改為逐筆算法。",
+    "readScope": "實讀預設彙總、逐筆回退、資料涵蓋、失衡公式與最小量設定；未執行平台或比對商品行情。",
+    "checked": "2026-12-13",
     "inventoried": "2026-11-04",
     "locations": [
       {
@@ -8858,8 +9014,17 @@
         "index": 3
       },
       {
+        "kind": "article-source",
+        "id": "flow-absorption",
+        "index": 1
+      },
+      {
         "kind": "community",
         "id": "tv-footprint-data-method"
+      },
+      {
+        "kind": "review",
+        "id": "source-b26-tv-footprint-data-method"
       },
       {
         "kind": "review",
@@ -8899,6 +9064,37 @@
           "scope": "複核官方說明的彙總、成交量分類、逐筆計算與資料涵蓋段落，並閱讀功能公告；未實機比對圖表或商品行情。"
         },
         "courseRefs": []
+      },
+      {
+        "resourceId": "source-b26-tv-footprint-data-method",
+        "url": "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
+        "sourceTitle": "Volume footprint charts: a complete guide",
+        "sourceTitleZh": "TradingView｜足跡圖如何區分原生方向與報價推定",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "官方動態說明，發布與修訂確日未確認。2026-11-04 初讀、2026-11-25 複核，2026-12-13 再讀價差內成交及失衡門檻段落。",
+        "readScope": "實讀預設彙總、逐筆回退、資料涵蓋、失衡公式與最小量設定；未執行平台或比對商品行情。",
+        "summaryZh": "逐筆足跡先用來源提供的主動方向。方向缺漏而可依買賣報價分類時，價差內的成交按距離較近的一側歸類。正好居中或報價無效時，回退到逐筆漲跌法；差價合約略過買賣報價法。預設圖仍使用低週期價格方向彙總。圖表逐筆選項也不會把 Pine 的 request.footprint() 或成交量分布改為逐筆算法。",
+        "keyPointsZh": [
+          "狀態列可確認採用的方法。若期內逐筆資料不全，資料起點可能晚於開盤。",
+          "官方失衡公式使用嚴格大於；最低量條件也檢查較大一側。本站三倍整的自編練習另有自己的規則。"
+        ],
+        "limitsZh": "僅查核文件所載版本。未驗證實際訊息的逐筆來源、方案、商品或任何交易績效。",
+        "shortExcerpt": {
+          "en": "A trade between the bid and the ask goes to the side it is closer to",
+          "zh": "成交價在買賣報價之間時，歸入距離較近的一側。",
+          "scope": "適用於逐筆足跡回退到有效買賣報價分類時；若已有原生主動方向，優先使用原生資料。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/"
+          ],
+          "accessMethod": "直接讀取公開官方文件",
+          "scope": "計算方式、逐筆回退、資料涵蓋及失衡設定。"
+        },
+        "courseRefs": []
       }
     ],
     "courseRefs": [],
@@ -8913,23 +9109,23 @@
       "cardId": "tv-footprint-data-method"
     },
     "published": null,
-    "dateNoteZh": "官方動態說明，發布與修訂確日未確認。2026-11-04 初讀，2026-11-25 複核逐筆模式。",
+    "dateNoteZh": "官方動態說明，發布與修訂確日未確認。2026-11-04 初讀、2026-11-25 複核，2026-12-13 再讀價差內成交及失衡門檻段落。",
     "keyPointsZh": [
-      "比較圖表前記下狀態列的分類方法與資料涵蓋區間。"
+      "狀態列可確認採用的方法。若期內逐筆資料不全，資料起點可能晚於開盤。",
+      "官方失衡公式使用嚴格大於；最低量條件也檢查較大一側。本站三倍整的自編練習另有自己的規則。"
     ],
-    "limitsZh": "尚未實際重現平台；功能規格不是微台或 BTC 獲利證據。 沒有獨立評分或可比熱門數據。",
+    "limitsZh": "僅查核文件所載版本。未驗證實際訊息的逐筆來源、方案、商品或任何交易績效。",
     "evidence": {
       "urls": [
-        "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
-        "https://www.tradingview.com/blog/en/tick-based-calculations-footprint-volume-delta-cvd-62523/"
+        "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/"
       ],
-      "accessMethod": "實讀官方文件指定段落",
-      "scope": "複核官方說明的彙總、成交量分類、逐筆計算與資料涵蓋段落，並閱讀功能公告；未實機比對圖表或商品行情。"
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "計算方式、逐筆回退、資料涵蓋及失衡設定。"
     },
     "shortExcerpt": {
-      "en": "based on the direction of intrabar price movements",
-      "zh": "依據棒內價格移動的方向。",
-      "scope": "這句描述預設彙總模式。逐筆模式的優先順序與回退條件見同一官方文件。"
+      "en": "A trade between the bid and the ask goes to the side it is closer to",
+      "zh": "成交價在買賣報價之間時，歸入距離較近的一側。",
+      "scope": "適用於逐筆足跡回退到有效買賣報價分類時；若已有原生主動方向，優先使用原生資料。"
     },
     "termNotes": [],
     "editorNotesZh": [],
@@ -9247,172 +9443,5 @@
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari",
     "attributionNoteZh": "原頁署名 Ali，與既有索引的 Ali Moin-Afshari 歸屬一致；本文是客座文章，螺旋學習模型與練習建議不標成 Brooks 親筆教材。"
-  },
-  {
-    "id": "a5494bc19eba3fb1e875",
-    "url": "https://tw.tradingview.com/support/solutions/43000516459/",
-    "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
-    "titleZh": "TradingView 市場深度：買賣掛量與報價來源",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
-    "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "source-b68-tradingview-dom"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b68-tradingview-dom",
-        "url": "https://tw.tradingview.com/support/solutions/43000516459/",
-        "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
-        "sourceTitleZh": "TradingView 市場深度：買賣掛量與報價來源",
-        "authorConfirmed": "TradingView 支援中心",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
-        "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
-        "keyPointsZh": [
-          "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
-        ],
-        "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
-        "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
-        "evidence": {
-          "urls": [
-            "https://tw.tradingview.com/support/solutions/43000516459/"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
-        },
-        "courseRefs": [],
-        "inventoried": "2026-12-11"
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
-    "keyPointsZh": [
-      "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
-    ],
-    "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
-    "evidence": {
-      "urls": [
-        "https://tw.tradingview.com/support/solutions/43000516459/"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView 支援中心"
-  },
-  {
-    "id": "a892a9caba03e37c3bd5",
-    "url": "https://www.brookstradingcourse.com/how-to-trade-manual/perfect-trade-setup/",
-    "sourceTitle": "Is there a perfect trade setup when trading online?",
-    "titleZh": "線上交易有完美的交易設定嗎？",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Brooks 反對靠秘密型態或短期背誦尋找完美交易的想法。他把差異放在選擇交易方向、經驗與持倉管理，並提醒每筆交易都有承擔另一側風險的參與者；高機率、大報酬與低風險不能視為理所當然的組合。",
-    "readScope": "已讀公開文字正文至結語；沒有重製來源圖或推論講師完整交易紀錄。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "b-perfect"
-      },
-      {
-        "kind": "review",
-        "id": "b-perfect"
-      }
-    ],
-    "resourceIds": [
-      "b-perfect"
-    ],
-    "legacyObservations": [
-      {
-        "id": "b-perfect",
-        "scope": "公開文章已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "b-perfect",
-        "url": "https://www.brookstradingcourse.com/how-to-trade-manual/perfect-trade-setup/",
-        "sourceTitle": "Is there a perfect trade setup when trading online?",
-        "sourceTitleZh": "線上交易有完美的交易設定嗎？",
-        "checked": "2026-10-29",
-        "published": "2020-11-15",
-        "status": "body-summary",
-        "readScope": "已讀公開文字正文至結語；沒有重製來源圖或推論講師完整交易紀錄。",
-        "summaryZh": "Brooks 反對靠秘密型態或短期背誦尋找完美交易的想法。他把差異放在選擇交易方向、經驗與持倉管理，並提醒每筆交易都有承擔另一側風險的參與者；高機率、大報酬與低風險不能視為理所當然的組合。",
-        "keyPointsZh": [
-          "學到型態不等於已具備持續正確執行的能力。",
-          "文中的市場公平與機構行為論述屬作者觀點，和實證結果分開。"
-        ],
-        "limitsZh": "本摘要保留作者論點，沒有把市場效率或獲利能力當成已驗證事實，也沒有形成微台進場指令。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/how-to-trade-manual/perfect-trade-setup/"
-          ],
-          "accessMethod": "實際讀取英文官方正文",
-          "scope": "公開正文至結語；課程僅作相關補讀。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main（主課程）／共用價格行為基礎",
-            "unit": "30A",
-            "topic": "交易方程式與機率",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
-            "relation": "相關主題補讀；不是本文的確定付費課程出處。"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main（主課程）／共用價格行為基礎",
-        "unit": "30A",
-        "topic": "交易方程式與機率",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
-        "relation": "相關主題補讀；不是本文的確定付費課程出處。"
-      }
-    ],
-    "titleNote": "",
-    "authors": [
-      "Al Brooks"
-    ],
-    "published": "2020-11-15",
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "學到型態不等於已具備持續正確執行的能力。",
-      "文中的市場公平與機構行為論述屬作者觀點，和實證結果分開。"
-    ],
-    "limitsZh": "本摘要保留作者論點，沒有把市場效率或獲利能力當成已驗證事實，也沒有形成微台進場指令。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/how-to-trade-manual/perfect-trade-setup/"
-      ],
-      "accessMethod": "實際讀取英文官方正文",
-      "scope": "公開正文至結語；課程僅作相關補讀。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
   }
 ]

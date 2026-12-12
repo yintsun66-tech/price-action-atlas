@@ -14,7 +14,10 @@
    for(let i=g.advancedFrom;i<a.sections.length;i++){
     const start='<section id="reader-section-'+i+'">', next=i+1<a.sections.length?'<section id="reader-section-'+(i+1)+'">':'<p class="reader-study-note">';
     const p=html.indexOf(start),end=html.indexOf(next,p);
-    if(p>=0&&end>p)html=html.slice(0,p)+'<details class="reader-advanced"><summary>'+E(g.advancedLabel)+' · '+(i-g.advancedFrom+1)+'</summary>'+html.slice(p,end)+'</details>'+html.slice(end);
+    if(p>=0&&end>p){
+     const topic=a.sections[i].heading.replace(/^(?:進階[｜：]|[一二三四五六七八九十]+、)(?:原創練習：|進階練習：)?\s*/, '');
+     html=html.slice(0,p)+'<details class="reader-advanced"><summary>'+E(topic||g.advancedLabel)+'</summary>'+html.slice(p,end)+'</details>'+html.slice(end);
+    }
    }
   }
   // Keep all original wording and attribution available without repeating it before the lesson.

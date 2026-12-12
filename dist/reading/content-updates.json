@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch81-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "用同一組 300 單位比較足跡圖分類，校正吸收教材的末價與失衡門檻說明。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-footprint",
+        "flow-absorption"
+      ],
+      "sources": [
+        "https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/",
+        "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=95269",
+        "https://xshelp.xq.com.tw/XSHelp/?HelpName=%E5%85%A7%E5%A4%96%E7%9B%A4&group=QPRICE"
+      ],
+      "notes": [
+        "兩筆新英文選段及一筆既有來源複核。XQ 繁中欄位說明保留於教材。原圖與自測校讀見 docs/content-batch81.md。"
+      ]
+    },
+    {
       "id": "content-batch80-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",
