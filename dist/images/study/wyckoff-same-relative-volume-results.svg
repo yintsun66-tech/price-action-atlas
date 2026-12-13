@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="306" viewBox="0 0 360 306" role="img" aria-labelledby="title desc">
+  <title id="title">相對量一樣，收盤位於上緣兩側</title>
+  <desc id="desc">成交量都是 900、同時段平均 600，相對量都是 1.50 倍。甲振幅 31 點、收在 25000 上方 50 點；乙振幅 78 點、收在 25000 下方 5 點。</desc>
+  <rect width="360" height="306" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">同樣放量，價格結果怎麼比？</text>
+    <text x="18" y="55" font-size="13" fill="#40636b">區間上緣 25,000 · 本站合成例</text>
+    <rect x="18" y="71" width="324" height="43" rx="8" fill="#dceee7"/>
+    <text x="32" y="98" font-size="15" font-weight="700" fill="#155d50">相對量皆為 900 ÷ 600＝1.50 倍</text>
+    <rect x="18" y="128" width="324" height="133" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <path d="M30 163H330 M30 211H330" fill="none" stroke="#d9e4e7"/>
+    <text x="32" y="151" font-size="14">替代路徑</text>
+    <text x="115" y="151" font-size="14">棒幅</text>
+    <text x="200" y="151" font-size="14">相對上緣的收盤</text>
+    <g font-size="16" font-weight="700">
+      <text x="32" y="190">甲</text><text x="115" y="190">31 點</text>
+      <text x="200" y="186" fill="#155d50">外側 50 點</text>
+      <text x="32" y="239">乙</text><text x="115" y="239">78 點</text>
+      <text x="200" y="235" fill="#7b432e">內側 5 點</text>
+    </g>
+    <g font-size="13" fill="#40636b">
+      <text x="200" y="203">收 25,050</text>
+      <text x="200" y="252">收 24,995</text>
+      <text x="20" y="284">棒幅用最高減最低；收盤另與上緣比較。</text>
+    </g>
+  </g>
+</svg>

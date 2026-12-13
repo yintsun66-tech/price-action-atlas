@@ -990,7 +990,7 @@
       "mobileSrc": "images/study/wyckoff-close-vs-range-mobile.svg",
       "mobileWidth": 320,
       "article": "wyckoff-effort",
-      "afterSection": 5,
+      "afterSection": 6,
       "synthetic": true
     },
     {
@@ -1063,7 +1063,7 @@
       "height": 333,
       "mobileWidth": 360,
       "mobileHeight": 333,
-      "afterSection": 7,
+      "afterSection": 8,
       "synthetic": true,
       "caption": "本站另設的 B2 甲、乙均在 B1 高低範圍內。僅給高低收，不畫未提供的開盤或棒內路徑。",
       "alt": "上緣為 25,000。B1 高 25,042、低 24,988、收 25,036。B2 甲、乙皆高 25,040；甲低 25,010，收 25,028，乙低 24,995，收 24,998。"
@@ -1172,6 +1172,36 @@
       "mobileSrc": "images/study/depth-small-orders-filter.svg",
       "mobileWidth": 360,
       "mobileHeight": 301
+    },
+    {
+      "id": "wyckoff-same-relative-volume-results",
+      "title": "相對量一樣，收盤位於上緣兩側",
+      "src": "images/study/wyckoff-same-relative-volume-results.svg",
+      "width": 360,
+      "height": 306,
+      "caption": "本站合成例。甲、乙同為 1.50 倍；甲收在線外 50 點，乙收在線內 5 點。",
+      "alt": "上緣 25,000；甲價幅 31 點、收 25,050，乙價幅 78 點、收 24,995。兩者相對量同為 900 除以 600。",
+      "article": "wyckoff-effort",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/wyckoff-same-relative-volume-results.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 306
+    },
+    {
+      "id": "breakout-same-volume-close-side",
+      "title": "用收盤欄檢查下一棒留在哪一側",
+      "src": "images/study/breakout-same-volume-close-side.svg",
+      "width": 360,
+      "height": 310,
+      "caption": "本站合成例。兩條後續路徑都成交 900；甲保留外側收盤，乙盤中創更高卻收回區間。",
+      "alt": "上緣 25,000。共同突破棒收 25,036。下一棒甲高 25,056 收 25,050，乙高 25,060 收 24,995。兩條路徑互斥。",
+      "article": "bp2-breakout-followthrough",
+      "afterSection": 8,
+      "synthetic": true,
+      "mobileSrc": "images/study/breakout-same-volume-close-side.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 310
     }
   ]
 }

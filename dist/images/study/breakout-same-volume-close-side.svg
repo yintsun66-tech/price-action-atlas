@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="310" viewBox="0 0 360 310" role="img" aria-labelledby="title desc">
+  <title id="title">用收盤欄檢查下一棒留在哪一側</title>
+  <desc id="desc">共同突破棒的高低範圍跨過區間上緣，收在 25036。下一棒有兩條替代路徑。甲收在 25050，乙雖然最高達 25060，卻收在 24995。</desc>
+  <rect width="360" height="310" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">下一棒收在哪一側？</text>
+    <text x="18" y="55" font-size="13" fill="#40636b">直線為高低範圍，圓點為收盤 · 本站合成例</text>
+    <rect x="18" y="70" width="324" height="121" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <path d="M29 150H330" stroke="#647a82" stroke-dasharray="5 4"/>
+    <text x="29" y="143" font-size="12" fill="#40636b">上緣 25,000</text>
+    <path d="M123 112.2V160.8" stroke="#416777" stroke-width="3"/>
+    <path d="M217 99.6V127.5" stroke="#155d50" stroke-width="3"/>
+    <path d="M289 96V166.2" stroke="#8a5039" stroke-width="3"/>
+    <circle cx="123" cy="117.6" r="4.5" fill="#416777"/>
+    <circle cx="217" cy="105" r="4.5" fill="#155d50"/>
+    <circle cx="289" cy="154.5" r="4.5" fill="#8a5039"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="123" y="181">共同突破棒</text><text x="217" y="181">甲</text><text x="289" y="181">乙</text>
+    </g>
+    <text x="22" y="213" font-size="14">共同收 25,036；甲、乙各成交 900</text>
+    <text x="22" y="239" font-size="14" font-weight="700" fill="#155d50">甲：高 25,056，收 25,050（外側）</text>
+    <text x="22" y="265" font-size="14" font-weight="700" fill="#7b432e">乙：高 25,060，收 24,995（內側）</text>
+    <text x="22" y="290" font-size="13" fill="#40636b">甲、乙是同一根後續棒的兩種可能走法。</text>
+  </g>
+</svg>

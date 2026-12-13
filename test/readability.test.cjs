@@ -159,3 +159,20 @@ test('跨 CVD 重置使用同棒開收，逐單篩選仍保留按價總量', () 
   assert.match(depth.explanation, /2＋2＋2＋2＝8/);
   assert.match(read('images/study/depth-small-orders-filter.svg'), /3 ＋ 2 ＋ 2 ＋ 1/);
 });
+
+test('威科夫量價和突破跟進共用價量，棒幅與外側收盤分開', () => {
+  const boundary = 25000;
+  const firstClose = 25036;
+  const paths = [{ high:25056, low:25025, close:25050 }, { high:25060, low:24982, close:24995 }];
+  assert.deepEqual(paths.map(path => path.high - path.low), [31, 78]);
+  assert.deepEqual(paths.map(path => path.close - boundary), [50, -5]);
+  assert.equal(paths[0].close - firstClose, 14);
+  assert.equal(900 / 600, 1.5);
+  const effort = articles.find(article => article.id === 'wyckoff-effort');
+  const breakout = articles.find(article => article.id === 'bp2-breakout-followthrough');
+  assert.equal(effort.sections.at(-1).paragraphs[0], breakout.sections.at(-1).paragraphs[0]);
+  assert.match(effort.caseQuiz.at(-1).explanation, /78 點.*低 5 點/);
+  assert.match(breakout.caseQuiz.at(-1).explanation, /25,050.*24,995/);
+  assert.match(read('images/study/wyckoff-same-relative-volume-results.svg'), /900 ÷ 600＝1\.50 倍/);
+  assert.match(read('images/study/breakout-same-volume-close-side.svg'), /25,060，收 24,995/);
+});
