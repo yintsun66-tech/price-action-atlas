@@ -101,6 +101,10 @@
       {
         "id": "pp2-signal-gap",
         "label": "實際進場變貴後，再重算一次"
+      },
+      {
+        "id": "pp2-structural-stop",
+        "label": "回到保護價取整和整數口數"
       }
     ],
     "sourceCards": [
@@ -109,7 +113,9 @@
         "label": "客服指定答覆：每 tick 金額與委託數量"
       }
     ],
-    "editorialUpdated": "2026-11-11"
+    "editorialUpdated": "2026-12-13",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜模擬成交後的風險對帳"
   },
   "brooks-context-first": {
     "question": "看到一根強勢 K 棒時，怎麼避免太早下結論？",
@@ -697,12 +703,12 @@
     },
     "related": [
       {
-        "id": "practice-risk-in-r",
-        "label": "初始 R 的分母先固定"
-      },
-      {
         "id": "pa3-stop-execution",
         "label": "觸發停損之後，還有成交與保護限制"
+      },
+      {
+        "id": "practice-risk-in-r",
+        "label": "用退出回報重算毛損與淨損"
       }
     ],
     "editorialUpdated": "2026-12-13",

@@ -258,3 +258,21 @@ test('逐步回放的題目不提前揭露，收盤資料不補造開高低',()=
  assert.match(context.AtlasReadingGuide.compose(original(candles),candles),/data-open-replay/);
  assert.doesNotMatch(context.AtlasReadingGuide.compose(original(articles.find(a=>a.id==='flow-depth')),articles.find(a=>a.id==='flow-depth')),/data-open-replay/);
 });
+
+test('共用的停損逐步例保留原計畫，退出回報到時才揭露',()=>{
+ const structure=articles.find(a=>a.id==='pp2-structural-stop');
+ const risk=articles.find(a=>a.id==='practice-risk-in-r');
+ assert.deepEqual(structure.chartCase.bars,risk.chartCase.bars);
+ assert.deepEqual(structure.chartCase.levels,risk.chartCase.levels);
+ const entry=1002,protect=960,exit=954; // Prices in tenths, one synthetic unit of cash per tenth.
+ const plan=entry-protect+20,actual=entry-exit+20;
+ assert.equal(plan,62);
+ assert.equal(actual,68);
+ assert.equal(Math.floor(120/plan),1);
+ const sandbox={};
+ vm.runInNewContext(read('reader-practice.js'),sandbox);
+ const replay=sandbox.AtlasPractice.render(risk);
+ assert.doesNotMatch(replay,/95\.4|淨損 68 元/);
+ assert.match(sandbox.AtlasPractice.chartHTML(risk.chartCase,4),/模擬退出回報：整口成交 95\.4/);
+ assert.match(sandbox.AtlasPractice.quizHTML(risk,{visible:4,answers:{1:1}}),/原計畫維持 62 元，偏差 6 元/);
+});

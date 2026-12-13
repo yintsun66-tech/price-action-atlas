@@ -1,0 +1,80 @@
+[
+  {
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "published": "",
+    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "cme-proper-position-size",
+    "url": "https://www.cmegroup.com/education/courses/trade-and-risk-management/proper-position-size",
+    "sourceTitle": "Proper Position Size",
+    "sourceTitleZh": "CME Group｜停損距離、每跳金額與部位",
+    "authorConfirmed": "CME Group",
+    "readScope": "實讀部位大小、停損位置及用跳數換算單口價格風險的段落。",
+    "summaryZh": "教材先找出對應交易判斷錯誤的停損位置，再配合可承擔的金額。每跳金額不同時，即使停損跳數相同，每口風險及可容許的口數也不同。",
+    "keyPointsZh": [
+      "先分清價格距離、每跳金額與總風險。"
+    ],
+    "limitsZh": "原例為交易所教學。未將文中的資金比例視為本網站規則，亦未從價格風險推定最大實際虧損。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/education/courses/trade-and-risk-management/proper-position-size"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀部位大小、停損位置及用跳數換算單口價格風險的段落。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "published": "",
+    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "tradingview-drawing-position-size-risk-vs-leverage",
+    "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
+    "sourceTitle": "How to use long and short position drawing tools",
+    "sourceTitleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
+    "authorConfirmed": "TradingView",
+    "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
+    "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
+    "keyPointsZh": [
+      "工具估算、實際保證金與成交要分開核對。"
+    ],
+    "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "published": "",
+    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "van-tharp-short-lesson-initial-risk",
+    "url": "https://vantharp.com/wp-content/uploads/2018/06/A_Short_Lesson_on_R_and_R-multiple.pdf",
+    "sourceTitle": "A Short Lesson on R and R-Multiples",
+    "sourceTitleZh": "Van Tharp｜以初始風險為分母的 R 倍數",
+    "authorConfirmed": "Van K. Tharp／Van Tharp Institute",
+    "readScope": "只實讀原發布者公開 PDF 的 R-Multiples 定義與損益例題的說明，未重畫圖。",
+    "summaryZh": "Tharp 用已出場的損益除以初始風險來標準化結果。分子與分母可使用相同口徑的點數或現金。本站另定義含成本的計畫風險，使用時明列分母和費用。",
+    "keyPointsZh": [
+      "損失可寫成負的 R 倍數，分母仍是初始風險。"
+    ],
+    "limitsZh": "對原發布者公開教材提供指定選段摘要。本站的 4.2 點、62 元與 68 元均為自編，未以原文推定戰略效果。",
+    "evidence": {
+      "urls": [
+        "https://vantharp.com/wp-content/uploads/2018/06/A_Short_Lesson_on_R_and_R-multiple.pdf"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "只實讀原發布者公開 PDF 的 R-Multiples 定義與損益例題的說明，未重畫圖。"
+    }
+  }
+]

@@ -857,7 +857,7 @@
         "計畫風險與實際損失分列，跳空與滑價可以使損失超標。"
       ],
       "hasCases": true,
-      "hasChart": false,
+      "hasChart": true,
       "figureCount": 1
     },
     {
@@ -1070,7 +1070,9 @@
       ],
       "batch": 1,
       "topic": "進出場",
-      "figureCount": 1
+      "figureCount": 1,
+      "hasChart": true,
+      "hasCases": true
     },
     {
       "id": "brooks-candle-evidence",

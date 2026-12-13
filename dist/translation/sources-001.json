@@ -1,5 +1,173 @@
 [
   {
+    "id": "731eefb1aaf98bad230f",
+    "url": "https://www.brookstradingcourse.com/how-to-trade-manual/trading-position-size/",
+    "sourceTitle": "What should my trading position size be?",
+    "titleZh": "交易部位應該多大？",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Brooks 建議先採不致因損失焦慮而破壞管理的部位，並依保護停損距離調整數量。他把能否按計畫管理放在快速致富之前；停損變遠時，原口數的風險也會增加。",
+    "readScope": "已讀公開文章正文的部位壓力、執行及停損距離例子；未觀看付費課程。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "b-size"
+      },
+      {
+        "kind": "review",
+        "id": "b-size"
+      }
+    ],
+    "resourceIds": [
+      "b-size"
+    ],
+    "legacyObservations": [
+      {
+        "id": "b-size",
+        "scope": "公開文章已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "b-size",
+        "url": "https://www.brookstradingcourse.com/how-to-trade-manual/trading-position-size/",
+        "sourceTitle": "What should my trading position size be?",
+        "sourceTitleZh": "交易部位應該多大？",
+        "checked": "2026-10-29",
+        "status": "body-summary",
+        "readScope": "已讀公開文章正文的部位壓力、執行及停損距離例子；未觀看付費課程。",
+        "summaryZh": "Brooks 建議先採不致因損失焦慮而破壞管理的部位，並依保護停損距離調整數量。他把能否按計畫管理放在快速致富之前；停損變遠時，原口數的風險也會增加。",
+        "keyPointsZh": [
+          "原文建議比自己估計的可不在意部位再減少 50–75%，不是減至原部位的 50–75%。",
+          "在文中其他條件相同的例子，停損距離由 20 個外匯報價點變成 40 個，部位減半；原文單位為 pip。",
+          "作者也用持倉後的現價至停損距離討論減倉，不能只看原始進場成本。"
+        ],
+        "limitsZh": "減倉比例是作者建議與例題，不是本系統的風險參數；未計入本站微台或 BTC 的成本、最小數量及保證金限制。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/how-to-trade-manual/trading-position-size/"
+          ],
+          "accessMethod": "web.open 公開原作者文章。",
+          "scope": "公開正文第 60–76 行；發布日 2020-04-24。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "33A",
+            "topic": "保護停損",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
+            "relation": "相關主題補讀；不是文章取自此單元的證明，未觀看付費影片。"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "33A",
+        "topic": "保護停損",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
+        "relation": "相關主題補讀；不是文章取自此單元的證明，未觀看付費影片。"
+      }
+    ],
+    "titleNote": "",
+    "authors": [
+      "Al Brooks"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "原文建議比自己估計的可不在意部位再減少 50–75%，不是減至原部位的 50–75%。",
+      "在文中其他條件相同的例子，停損距離由 20 個外匯報價點變成 40 個，部位減半；原文單位為 pip。",
+      "作者也用持倉後的現價至停損距離討論減倉，不能只看原始進場成本。"
+    ],
+    "limitsZh": "減倉比例是作者建議與例題，不是本系統的風險參數；未計入本站微台或 BTC 的成本、最小數量及保證金限制。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/how-to-trade-manual/trading-position-size/"
+      ],
+      "accessMethod": "web.open 公開原作者文章。",
+      "scope": "公開正文第 60–76 行；發布日 2020-04-24。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "75a6c46e58b0f7155a96",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FMarketByOrder.php",
+    "sourceTitle": "Market By Order Data",
+    "titleZh": "Sierra Chart｜逐單欄的最小委託量與相對隊列",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "此文件所述 Sierra Chart 逐單資料服務最低傳送量為 3；可按商品調高。欄位只顯示符合條件的委託，從可見大單的位置只能判讀相對順序，無法直接取得絕對隊列位置。",
+    "readScope": "實讀導言、相對隊列位置及最小委託量章節。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "sierra-market-by-order-minimum-display"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-market-by-order-minimum-display",
+        "url": "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php",
+        "sourceTitle": "Market By Order Data",
+        "sourceTitleZh": "Sierra Chart｜逐單欄的最小委託量與相對隊列",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "頁尾明列 2026-05-08 為最後修改日；發布日未列。",
+        "readScope": "實讀導言、相對隊列位置及最小委託量章節。",
+        "summaryZh": "此文件所述 Sierra Chart 逐單資料服務最低傳送量為 3；可按商品調高。欄位只顯示符合條件的委託，從可見大單的位置只能判讀相對順序，無法直接取得絕對隊列位置。",
+        "keyPointsZh": [
+          "同價位按價彙總量與逐單欄需要核對是否都涵蓋同一委託集合。"
+        ],
+        "limitsZh": "限定本文描述的資料服務及設定，未驗證微台、其他供應商或實盤排隊。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php"
+          ],
+          "accessMethod": "實讀官方英文技術文件",
+          "scope": "介紹、相對隊列與最低委託量。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾明列 2026-05-08 為最後修改日；發布日未列。",
+    "keyPointsZh": [
+      "同價位按價彙總量與逐單欄需要核對是否都涵蓋同一委託集合。"
+    ],
+    "limitsZh": "限定本文描述的資料服務及設定，未驗證微台、其他供應商或實盤排隊。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php"
+      ],
+      "accessMethod": "實讀官方英文技術文件",
+      "scope": "介紹、相對隊列與最低委託量。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "79747b6d32b01656ad27",
     "url": "https://www.brookstradingcourse.com/analysis/e-mini-likely-to-get-pullback-after-failed-breakout-of-6700/",
     "sourceTitle": "E-Mini Likely to Get Pullback After Failed Breakout of 6,700",
@@ -251,6 +419,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "OpenTelemetry 專案貢獻者"
+  },
+  {
+    "id": "7cf4cdb3ddfd7bf75f82",
+    "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
+    "sourceTitle": "How to use long and short position drawing tools",
+    "titleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
+    "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-structural-stop",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-drawing-position-size-risk-vs-leverage"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "published": "",
+        "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "tradingview-drawing-position-size-risk-vs-leverage",
+        "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
+        "sourceTitle": "How to use long and short position drawing tools",
+        "sourceTitleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
+        "authorConfirmed": "TradingView",
+        "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
+        "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
+        "keyPointsZh": [
+          "工具估算、實際保證金與成交要分開核對。"
+        ],
+        "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
+          ],
+          "accessMethod": "公開英文原文",
+          "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+    "keyPointsZh": [
+      "工具估算、實際保證金與成交要分開核對。"
+    ],
+    "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
   },
   {
     "id": "8079781d63397f66df43",
@@ -8580,266 +8819,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Adam H. Grimes"
-  },
-  {
-    "id": "e4efa020bcd54ddc697e",
-    "url": "https://www.adamhgrimes.com/fundamental-trading-patterns/",
-    "sourceTitle": "Fundamental Trading Patterns",
-    "titleZh": "五類型態，先看結構：回檔、失敗測試與突破",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Grimes 區分簡單與複雜回檔、越過舊轉折後快速返回的失敗測試、趨勢改變後的第一次回檔，以及突破。分類以結構為主；複雜回檔可能先使順勢交易停損，突破則要求迅速且有紀律的決策。",
-    "readScope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。",
-    "checked": "2026-11-01",
-    "inventoried": "2026-11-01",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "grimes-pattern-families"
-      },
-      {
-        "kind": "review",
-        "id": "source-b21-grimes-pattern-families"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b21-grimes-pattern-families",
-        "url": "https://www.adamhgrimes.com/fundamental-trading-patterns/",
-        "sourceTitle": "Fundamental Trading Patterns",
-        "sourceTitleZh": "五類型態，先看結構：回檔、失敗測試與突破",
-        "authorConfirmed": "Adam H. Grimes",
-        "published": null,
-        "dateNoteZh": "本次公開正文未列可核對確日；不以搜尋年齡或改版時間補填，屬新收錄的既有教材。",
-        "checked": "2026-11-01",
-        "status": "body-summary",
-        "readScope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。",
-        "summaryZh": "Grimes 區分簡單與複雜回檔、越過舊轉折後快速返回的失敗測試、趨勢改變後的第一次回檔，以及突破。分類以結構為主；複雜回檔可能先使順勢交易停損，突破則要求迅速且有紀律的決策。",
-        "keyPointsZh": [
-          "先把型態拆成事前可見的結構，再保存未成功及未決例子。"
-        ],
-        "shortExcerpt": {
-          "en": "first pullback following a trend change",
-          "zh": "趨勢改變後的第一次回檔。",
-          "scope": "原文對 Anti 的結構描述；作者說可能是新趨勢的首次回檔，沒有保證新趨勢已成立。"
-        },
-        "limitsZh": "作者網站連向其教育產品；本篇沒有微台／BTC 的樣本外績效或可直接照用的量化參數。並列 spring 等名稱不代表各流派定義完全相同。 未取得可比較互動數或獨立評分，不自造熱門順位。",
-        "evidence": {
-          "urls": [
-            "https://www.adamhgrimes.com/fundamental-trading-patterns/"
-          ],
-          "accessMethod": "實際讀取原作者／官方公開文字，依各筆範圍標示",
-          "scope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Adam H. Grimes"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Grimes 區分簡單與複雜回檔、越過舊轉折後快速返回的失敗測試、趨勢改變後的第一次回檔，以及突破。分類以結構為主；複雜回檔可能先使順勢交易停損，突破則要求迅速且有紀律的決策。",
-      "readScope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。",
-      "checked": "2026-11-01",
-      "translationScope": "繁中短摘要與必要短句，非全文翻譯。",
-      "cardId": "grimes-pattern-families"
-    },
-    "published": null,
-    "dateNoteZh": "本次公開正文未列可核對確日；不以搜尋年齡或改版時間補填，屬新收錄的既有教材。",
-    "keyPointsZh": [
-      "先把型態拆成事前可見的結構，再保存未成功及未決例子。"
-    ],
-    "limitsZh": "作者網站連向其教育產品；本篇沒有微台／BTC 的樣本外績效或可直接照用的量化參數。並列 spring 等名稱不代表各流派定義完全相同。 未取得可比較互動數或獨立評分，不自造熱門順位。",
-    "evidence": {
-      "urls": [
-        "https://www.adamhgrimes.com/fundamental-trading-patterns/"
-      ],
-      "accessMethod": "實際讀取原作者／官方公開文字，依各筆範圍標示",
-      "scope": "已讀五個型態分類的完整公開文字正文；未核驗五張來源圖或讀取付費教材。"
-    },
-    "shortExcerpt": {
-      "en": "first pullback following a trend change",
-      "zh": "趨勢改變後的第一次回檔。",
-      "scope": "原文對 Anti 的結構描述；作者說可能是新趨勢的首次回檔，沒有保證新趨勢已成立。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Adam H. Grimes"
-  },
-  {
-    "id": "e660ff49b31aff005195",
-    "url": "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/",
-    "sourceTitle": "Trading Pullbacks Using Trend Lines and Price Channels",
-    "titleZh": "Galen Woods 用趨勢線與通道觀察回檔",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Galen Woods 先用趨勢線界定大方向，再觀察反向回檔通道。他的例子會等趨勢線和回檔通道的邊界共同受到測試，再評估價格反應。兩條線的用途不同，必須先交代畫線資料與時間。",
-    "readScope": "實讀畫線、通道、回檔策略的多空條件及案例文字。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "brooks-pullback-language",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "source-b64-woods-trend-lines-pullbacks"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b64-woods-trend-lines-pullbacks",
-        "url": "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/",
-        "sourceTitle": "Trading Pullbacks Using Trend Lines and Price Channels",
-        "sourceTitleZh": "Galen Woods 用趨勢線與通道觀察回檔",
-        "authorConfirmed": "Galen Woods",
-        "published": null,
-        "checked": "2026-12-11",
-        "inventoried": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀畫線、通道、回檔策略的多空條件及案例文字。",
-        "summaryZh": "Galen Woods 先用趨勢線界定大方向，再觀察反向回檔通道。他的例子會等趨勢線和回檔通道的邊界共同受到測試，再評估價格反應。兩條線的用途不同，必須先交代畫線資料與時間。",
-        "keyPointsZh": [
-          "分別記錄主方向與反向回檔的範圍。先有背景，再討論是否恢復原方向。"
-        ],
-        "shortExcerpt": {
-          "en": "one for marking the pullback against the trend",
-          "zh": "一條用來標示逆著趨勢的回檔。",
-          "scope": "原作者對兩條趨勢線分工的說明。"
-        },
-        "limitsZh": "作者的圖例與自述方法。所讀範圍未提供完整樣本、費用或獨立績效驗證。本站固定門檻的作業另自編。",
-        "dateNoteZh": "公開正文未核實發布及修訂確日。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/"
-          ],
-          "accessMethod": "公開文章文字",
-          "scope": "畫線工具、回檔條件及案例段落。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "公開正文未核實發布及修訂確日。",
-    "keyPointsZh": [
-      "分別記錄主方向與反向回檔的範圍。先有背景，再討論是否恢復原方向。"
-    ],
-    "limitsZh": "作者的圖例與自述方法。所讀範圍未提供完整樣本、費用或獨立績效驗證。本站固定門檻的作業另自編。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/"
-      ],
-      "accessMethod": "公開文章文字",
-      "scope": "畫線工具、回檔條件及案例段落。"
-    },
-    "shortExcerpt": {
-      "en": "one for marking the pullback against the trend",
-      "zh": "一條用來標示逆著趨勢的回檔。",
-      "scope": "原作者對兩條趨勢線分工的說明。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Galen Woods"
-  },
-  {
-    "id": "e66ee3c088e6f75e6790",
-    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
-    "sourceTitle": "Secrets of Point and Figure Distribution",
-    "titleZh": "點數圖目標到了，也可能只是趨勢中的停頓",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
-    "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
-    "checked": "2026-11-09",
-    "inventoried": "2026-11-09",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "fraser-pnf-objective-window"
-      },
-      {
-        "kind": "review",
-        "id": "source-b31-fraser-pnf-objective-window"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b31-fraser-pnf-objective-window",
-        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/",
-        "sourceTitle": "Secrets of Point and Figure Distribution",
-        "sourceTitleZh": "點數圖目標到了，也可能只是趨勢中的停頓",
-        "authorConfirmed": "Bruce Fraser",
-        "published": "2016-01-16",
-        "dateNoteZh": "原頁列 January 16, 2016 at 03:08 PM；時區未標。舊網址重新導向至目前文章頁。",
-        "checked": "2026-11-09",
-        "status": "body-summary",
-        "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
-        "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
-        "keyPointsZh": [
-          "將目標區與後續價格反應分開；作者提出以保守目標評估至少三比一的報酬風險準則。"
-        ],
-        "shortExcerpt": {
-          "en": "Reaching a price objective can result in an extended pause",
-          "zh": "到達價格目標可能只帶來較長的停頓。",
-          "scope": "原句後續指出趨勢仍可能延續；不是到價立刻反向進場的指令。"
-        },
-        "limitsZh": "三比一是本文交易篩選準則，並非命中率、所有威科夫版本的必要條件，亦非微台或 BTC 實測門檻。 未取得可比獨立教學評分或帳戶對帳；平台作者介紹不作獲利證明。",
-        "evidence": {
-          "urls": [
-            "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/"
-          ],
-          "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
-          "scope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Bruce Fraser"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Fraser 以點數圖估計派發後的目標區；到價後仍須觀察停止行為，也可能整理後續跌。價格投射不等於反轉保證。",
-      "readScope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。",
-      "checked": "2026-11-09",
-      "translationScope": "精簡繁中摘要與必要短句，原文入口保留；不是全文翻譯或原圖重刊。",
-      "cardId": "fraser-pnf-objective-window"
-    },
-    "published": "2016-01-16",
-    "dateNoteZh": "原頁列 January 16, 2016 at 03:08 PM；時區未標。舊網址重新導向至目前文章頁。",
-    "keyPointsZh": [
-      "將目標區與後續價格反應分開；作者提出以保守目標評估至少三比一的報酬風險準則。"
-    ],
-    "limitsZh": "三比一是本文交易篩選準則，並非命中率、所有威科夫版本的必要條件，亦非微台或 BTC 實測門檻。 未取得可比獨立教學評分或帳戶對帳；平台作者介紹不作獲利證明。",
-    "evidence": {
-      "urls": [
-        "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-secrets-of-point-and-figure-distribution/"
-      ],
-      "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
-      "scope": "實讀完整公開文章文字，含計數、目標區、保守報酬風險與到價後行為；未核驗原圖、重建歷史行情或檢驗績效。"
-    },
-    "shortExcerpt": {
-      "en": "Reaching a price objective can result in an extended pause",
-      "zh": "到達價格目標可能只帶來較長的停頓。",
-      "scope": "原句後續指出趨勢仍可能延續；不是到價立刻反向進場的指令。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Bruce Fraser"
   }
 ]
