@@ -138,3 +138,24 @@ test('首頁近期教材與資料紀錄一致，舊入口可展開',()=>{
  }
  assert.ok(html.includes('<details class="atlas-older-updates"><summary>早期教材入口</summary>'));
 });
+
+test('跨 CVD 重置使用同棒開收，逐單篩選仍保留按價總量', () => {
+  const opens = [0, 0, -20];
+  const closes = [60, -20, -10];
+  assert.deepEqual(closes.map((close, i) => close - opens[i]), [60, -20, 10]);
+  assert.equal(closes[1] - closes[0], -80);
+
+  const orders = [[2, 2, 2, 2], [3, 2, 2, 1]];
+  assert.deepEqual(orders.map(sizes => sizes.reduce((sum, size) => sum + size, 0)), [8, 8]);
+  assert.deepEqual(orders.map(sizes => sizes.filter(size => size >= 3)), [[], [3]]);
+
+  const footprint = articles.find(article => article.id === 'flow-footprint').caseQuiz.at(-1);
+  assert.match(footprint.choices[footprint.answerIndex], /−20.*同一棒開值/);
+  assert.match(footprint.explanation, /−80/);
+  assert.match(read('images/study/cvd-reset-open-close.svg'), /−20 − 0＝−20/);
+
+  const depth = articles.find(article => article.id === 'flow-depth').caseQuiz.at(-1);
+  assert.match(depth.choices[depth.answerIndex], /逐單欄空白.*8 口/);
+  assert.match(depth.explanation, /2＋2＋2＋2＝8/);
+  assert.match(read('images/study/depth-small-orders-filter.svg'), /3 ＋ 2 ＋ 2 ＋ 1/);
+});

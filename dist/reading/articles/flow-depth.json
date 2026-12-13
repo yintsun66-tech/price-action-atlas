@@ -70,6 +70,14 @@
         "情境甲給定這 20 是交易所代管的冰山單（native iceberg）補量。假設被成交的是原先顯示 20 的委託，更新仍使用原匿名識別碼 R17。情境乙給定這 20 是後來新增、識別碼為 R24 的委託。R24 與前一筆的關係未知，也可能來自同一個外部策略。",
         "CME 的逐單資料（Market by Order，MBO）問答說明，原生冰山的顯示量更新時保留原 OrderID；外部系統管理的冰山，重新送出的顯示量在交易所是新單。若只有加總量與成交，先記「成交後可見量回升」。即使有相符的匿名識別碼，也不能從畫面直接量出未顯示的餘量、確認交易者身分或推定下一棒方向。"
       ]
+    },
+    {
+      "heading": "進階｜逐單欄空白時，還能有 8 口掛單嗎？",
+      "paragraphs": [
+        "先確認兩個欄位的覆蓋範圍。本題假定同一商品、時間與價位的按價彙總欄涵蓋所有示例委託，顯示 8 口、4 筆。逐筆委託（Market by Order，MBO）欄另設每筆至少 3 口才顯示。這是本站靜態合成快照。",
+        "情境甲的四筆分量為 2、2、2、2 口，逐單欄空白；情境乙為 3、2、2、1 口，逐單欄顯示 1 筆 3 口。按價彙總仍是 8 口、4 筆。若逐單欄空白就把量寫成 0，甲的 8 口小單就會被漏記。若兩欄不同步或涵蓋的委託集合未確認，連兩欄差值也先保留為待核對。",
+        "Sierra Chart 的逐單文件說明，其所述服務不傳送小於 3 的委託，且可按商品調高下限；畫面只提供可見委託之間的相對位置。相關公開問答對照過 ES 的欄位範圍，使用者的抽樣比例屬自述。這個門檻只適用所述服務與設定，沒有套用到微台或其他資料源。"
+      ]
     }
   ],
   "glossary": [
@@ -188,6 +196,30 @@
       "license": "指定段落繁中摘要，附英文原文。"
     },
     {
+      "title": "Sierra Chart｜逐單欄的最小委託量與相對隊列",
+      "originalTitle": "Market By Order Data",
+      "url": "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php",
+      "author": "Sierra Chart",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-13",
+      "access": "實讀官方英文技術文件",
+      "scope": "實讀導言、相對隊列位置及最小委託量章節。頁尾明列 2026-05-08 為最後修改日；發布日未列。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Sierra Chart 公開討論｜逐單欄與按價委託筆數怎麼比？",
+      "originalTitle": "Market by Order data on ESZ26: any filtering besides the 3-contract minimum?",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108127",
+      "author": "User758074（提問）；Sierra_Chart Engineering（回覆）",
+      "language": "英文",
+      "published": "2026-11-24",
+      "checked": "2026-12-13",
+      "access": "實讀公開支援討論",
+      "scope": "實讀提問與工程回覆兩則公開貼文，僅採用 ES 逐單篩選與按價對照部分。原帖 2026-11-24，工程回覆及當日修改為 2026-11-26，依頁面日期。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
       "title": "TradingView 市場深度：買賣掛量與報價來源",
       "originalTitle": "Depth of market (DOM): what it is and how traders can use it",
       "url": "https://tw.tradingview.com/support/solutions/43000516459/",
@@ -244,6 +276,16 @@
       ],
       "answerIndex": 1,
       "explanation": "100 − 20 ＋ 20 − 60＝40，合計成交 80。原單補量與另一筆新單都符合彙總紀錄，R17 和 R24 的差異只在另給的逐單情境中可見。兩種識別碼也無法直接確認身分。"
+    },
+    {
+      "question": "按價欄顯示 8 口、4 筆，逐單欄最少顯示 3 口的委託。2、2、2、2 口這組在逐單欄會顯示什麼？",
+      "choices": [
+        "逐單欄空白，按價彙總仍有 8 口",
+        "逐單欄出現一筆 8 口",
+        "逐單欄空白，所以該價位掛量為 0"
+      ],
+      "answerIndex": 0,
+      "explanation": "門檻逐筆檢查，每筆 2 口都小於 3。逐單欄因此不顯示，彙總仍是 2＋2＋2＋2＝8 口。即使另一組能看到一筆 3 口，欄位也只揭露所顯示的相對隊列。"
     }
   ]
 }

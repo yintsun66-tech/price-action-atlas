@@ -1,0 +1,81 @@
+[
+  {
+    "resourceId": "tradingview-cvd-open-close-delta",
+    "url": "https://www.tradingview.com/support/solutions/43000725058-cumulative-volume-delta/",
+    "sourceTitle": "Cumulative Volume Delta",
+    "sourceTitleZh": "TradingView｜累積成交量差的開收、重置與逐筆設定",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "動態支援文件，頁面未標可辨識的發布／修訂日期。",
+    "readScope": "實讀 CVD 棒的開收定義、計算週期重置、逐筆模式與涵蓋不足段落。",
+    "summaryZh": "新累積週期的第一棒從零開始，取同一根 CVD 棒的收值減開值可得到該棒量差。逐筆模式下，足跡圖與 CVD 的單棒變化可按對齊口徑核對，但各圖的逐筆開關獨立。",
+    "keyPointsZh": [
+      "跨重置時，前一棒的累積收值不能當成這棒的累積開值。",
+      "若 CVD 無足夠逐筆資料覆蓋累積週期，文件說明會顯示錯誤。"
+    ],
+    "limitsZh": "只涵蓋所讀官方指定段落，未觀看影片、未實機比對商品或做績效檢驗。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000725058-cumulative-volume-delta/"
+      ],
+      "accessMethod": "實讀官方英文支援文件",
+      "scope": "CVD 棒定義、逐筆計算與累積週期。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "sierra-market-by-order-minimum-display",
+    "url": "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php",
+    "sourceTitle": "Market By Order Data",
+    "sourceTitleZh": "Sierra Chart｜逐單欄的最小委託量與相對隊列",
+    "authorConfirmed": "Sierra Chart",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "頁尾明列 2026-05-08 為最後修改日；發布日未列。",
+    "readScope": "實讀導言、相對隊列位置及最小委託量章節。",
+    "summaryZh": "此文件所述 Sierra Chart 逐單資料服務最低傳送量為 3；可按商品調高。欄位只顯示符合條件的委託，從可見大單的位置只能判讀相對順序，無法直接取得絕對隊列位置。",
+    "keyPointsZh": [
+      "同價位按價彙總量與逐單欄需要核對是否都涵蓋同一委託集合。"
+    ],
+    "limitsZh": "限定本文描述的資料服務及設定，未驗證微台、其他供應商或實盤排隊。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php"
+      ],
+      "accessMethod": "實讀官方英文技術文件",
+      "scope": "介紹、相對隊列與最低委託量。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "sierra-mbo-quantity-filter-thread-108127",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108127",
+    "sourceTitle": "Market by Order data on ESZ26: any filtering besides the 3-contract minimum?",
+    "sourceTitleZh": "Sierra Chart 公開討論｜逐單欄與按價委託筆數怎麼比？",
+    "authorConfirmed": "User758074（提問）；Sierra_Chart Engineering（回覆）",
+    "published": "2026-11-24",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "原帖 2026-11-24，工程回覆及當日修改為 2026-11-26，依頁面日期。",
+    "readScope": "實讀提問與工程回覆兩則公開貼文，僅採用 ES 逐單篩選與按價對照部分。",
+    "summaryZh": "提問者對照 ES 合約逐單樣本與按價委託筆數，檢查小單過濾能否解釋欄位差異。工程回覆對該問的額外篩選答否；提問者的樣本比例屬其自述。",
+    "keyPointsZh": [
+      "比較兩來源前先核對商品、時點與納入的訂單範圍。"
+    ],
+    "limitsZh": "論壇問答限定所討論的服務與商品，未重跑抽樣、不引用自述比率推論其他市場或交易績效。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=108127"
+      ],
+      "accessMethod": "實讀公開支援討論",
+      "scope": "兩則貼文中的 ES 篩選與覆蓋差異。"
+    },
+    "courseRefs": []
+  }
+]

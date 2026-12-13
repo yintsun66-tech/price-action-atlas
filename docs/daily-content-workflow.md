@@ -51,7 +51,7 @@
 
 ## 研究與去重
 
-1. 先讀 workspace `AGENTS.md`、Sites skill、本站 README，以及 `reading/index.json`、`reading/articles/*.json`、`reading/community.json`、`reading/content-updates.json`、media 目錄。搜尋 canonical URL 及標題去重。
+1. 先讀 workspace 與本站的 `AGENTS.md`、`docs/readability-editorial.md`、`docs/versioning.md` 和本站 README。同步 GitHub main 後核對 `reading/index.json`、`reading/articles/*.json`、`reading/community.json`、`reading/content-updates.json`、media 目錄。搜尋 canonical URL 及標題去重。
 2. 優先英文原作者、公開課綱、交易所與研究；另蒐集 Reddit、TradingView、Brooks 公開討論區、PTT、Sierra Chart 等原帖，作為學習需求與假說來源。不要擅自加入私人社群、發帖、留言或聯絡他人。
 3. 每次先看最後成功紀錄，再適度重疊搜尋範圍。新收錄可以是有新增價值的舊文，必須列發布日，不能稱全部最新。只見相對日期時保留確日未核對。
 4. 實際讀到什麼就記什麼。只有標題、摘要、影片簡介或索引時，不能聲稱已讀全文或看過影片；取得失敗列失敗，不記成無更新。
@@ -67,14 +67,11 @@
 
 ## 編輯、驗證與發布
 
-1. Existing Site 依 Sites skill 取得狀態與短期 source credential，用 source helper open，同步後才修改。token 僅記憶體與 stdin，不寫入文件、指令列或輸出。
-2. 來源卡位於 `dist/reading/community.json`；目前以 `scripts/build-content-batch7.cjs` 重建最新批次，來源卡共用 `scripts/render-community.cjs`。第六批作者檔為 `scripts/community-articles.cjs`，第七批為 `scripts/batch7-articles.cjs` 及 `scripts/batch7-sources.json`。新批次不要覆寫歷史作者檔；新增批次後更新通用目錄及 HTML 區塊。來源發布、收錄及查核日期分列，舊卡保留原日期。若變更生成器，驗證重跑不重複插入或回退內容。
-3. 新閱讀文章保持 schema、收藏與筆記相容，附原創整理圖；在 `scripts/build-study-figures.cjs` 加入對應圖，避免無圖或錯配。合成資料與原作者圖、歷史行情分開標示。圖片不能暗示未提供的資料或把原案例當績效。
-4. 同步 `reading/index.json`、閱讀路線、必要的批次與主題選項、`school-titles.js`、圖解索引，以及首頁的實際文章／授權／圖／題數。不要盲目重跑寫死舊批次總數的歷史生成器。
-5. 每批保留更新前文章雜湊。最新整合測試為 `tools/check_content_batch7.cjs` 與 `tools/check_content_batch7_sources.cjs`（相對 workspace）；新增文章後按真實目錄擴充驗收，不能刪減既有斷言來掩蓋錯誤。測試重點為舊文章及筆記保留、來源與授權、短句長度、篩選、深連結、圖像與測驗、轉義、未取得資料的標示。確認產出可重現。
-6. 按 Sites preview 參考檢查本機網頁；保留可見頁面與互動驗證。本輪 HTTP 檢查入口為 `tools/check_content_batch7_http.cjs`，使用實際 owned preview URL，不猜固定埠。
-7. 每批更新 `reading/content-updates.json`，保留來源、採用／略過／失敗。通過後用 source helper 打包及推送精確 commit，以原有 owner-private 發布。成功 native 結果與 URL 才算已部署；失敗不要假稱網站更新。
-8. 工作區 `artifacts/` 保存該批檢查、commit、部署結果及必要畫面，不把敏感資料寫入站內。發布後檢查關鍵內容並保留交付頁，關閉 owned preview 與臨時分頁。
+1. 確認工作目錄及 GitHub main 為最新。核對 [最新發布版本](https://yintsun66-tech.github.io/price-action-atlas/version.json)，查 CHANGELOG.md、release.json 與最近的教材紀錄。不依歷史段落中的「最新」字樣決定重建入口。
+2. 先選既有文章校讀。新增數字算例時，用同一組資料同步正文、圖、表及答案。圖解標明合成資料；保留既有文章 ID、來源日期、筆記格式及原文。新增或續讀英文來源時，詳列實讀範圍及授權，更新來源清冊。
+3. 每批更新 `reading/content-updates.json` 並保留採用、略過、取得失敗紀錄。同步必要的閱讀目錄及圖解索引。最新教材生成器以 release.json 的 contentBuild 為準；翻譯、中文優先與閱讀版面由 `scripts/build-current.cjs` 接續生成。
+4. 依 [版本規則](versioning.md) 升版，完成 npm run build、npm test、重建穩定、子路徑資產與桌面／窄版閱讀器檢查。備份、筆記及帳戶憑證不得上傳 GitHub。
+5. 推送 main 通過 GitHub Actions 後，推送不可覆寫的版本標籤。確認標籤的建置、GitHub Pages 線上版號、修改的教材與同版本 GitHub Release 均成功。歷史 Sites 流程保留於遷移前紀錄。
 
 ## 全站繁中工作銜接（2026-10-29）
 

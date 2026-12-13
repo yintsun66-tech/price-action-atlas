@@ -1032,7 +1032,7 @@
       "caption": "本站合成資料。在同一價格呈現 100、80、100、40 兩條完全相同的可見量路徑，逐單資訊另列。",
       "alt": "起始掛量 100，成交 20 後為 80，增加 20 後回到 100，再成交 60 剩 40。兩筆共成交 80。甲給定 R17 原單補量，乙由 R24 新單加入。",
       "article": "flow-depth",
-      "afterSection": 7,
+      "afterSection": 8,
       "synthetic": true,
       "mobileSrc": "images/study/flow-depth-replenishment.svg",
       "mobileWidth": 360,
@@ -1142,6 +1142,36 @@
       "mobileSrc": "images/study/fvg-align-both-confirmed-bars.svg",
       "mobileWidth": 360,
       "mobileHeight": 319
+    },
+    {
+      "id": "cvd-reset-open-close",
+      "title": "用同一根 CVD 棒的開收值對帳",
+      "src": "images/study/cvd-reset-open-close.svg",
+      "width": 360,
+      "height": 312,
+      "caption": "本站合成例。第二棒重置後開 0、收 −20。跨棒得到 −80，同棒得到 −20。",
+      "alt": "三棒的開值、收值、成交量差：0、正 60、正 60；0、負 20、負 20；負 20、負 10、正 10。第二棒開始新週期。",
+      "article": "flow-footprint",
+      "afterSection": 10,
+      "synthetic": true,
+      "mobileSrc": "images/study/cvd-reset-open-close.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 312
+    },
+    {
+      "id": "depth-small-orders-filter",
+      "title": "同樣 8 口、4 筆，逐單欄可以不同",
+      "src": "images/study/depth-small-orders-filter.svg",
+      "width": 360,
+      "height": 301,
+      "caption": "本站合成例。每筆至少 3 口才顯示。甲的 4 筆都低於 3 口，乙有 1 筆正好 3 口。",
+      "alt": "甲四筆各 2 口，逐單欄空白。乙四筆為 3、2、2、1 口，逐單欄顯示一筆 3 口。兩組按價彙總均為 8 口、4 筆。",
+      "article": "flow-depth",
+      "afterSection": 8,
+      "synthetic": true,
+      "mobileSrc": "images/study/depth-small-orders-filter.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 301
     }
   ]
 }

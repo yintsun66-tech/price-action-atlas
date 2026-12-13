@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 312" width="360" height="312" role="img" aria-labelledby="title desc">
+  <title id="title">用同一根 CVD 棒的開收值對帳</title>
+  <desc id="desc">第二棒進入新週期。開值 0，收值負 20。以同棒開收相減得到負 20，跨兩棒收值相減得到負 80。</desc>
+  <rect width="360" height="312" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">第二棒歸零，量差怎麼算？</text>
+    <text x="18" y="55" font-size="13" fill="#40636b">累積成交量差 CVD · 本站合成例</text>
+    <rect x="18" y="75" width="324" height="148" rx="12" fill="#fff" stroke="#c6d7db"/>
+    <rect x="24" y="144" width="312" height="39" rx="6" fill="#dceee7"/>
+    <g font-size="14" text-anchor="middle">
+      <text x="52" y="100">棒次</text>
+      <text x="145" y="100">開值</text>
+      <text x="218" y="100">收值</text>
+      <text x="294" y="100">同棒量差</text>
+      <text x="52" y="129">第一棒</text><text x="145" y="129">0</text><text x="218" y="129">＋60</text><text x="294" y="129">＋60</text>
+      <g font-weight="700" fill="#155d50">
+        <text x="63" y="168">第二棒重置</text><text x="145" y="168">0</text><text x="218" y="168">−20</text><text x="294" y="168">−20</text>
+      </g>
+      <text x="52" y="207">第三棒</text><text x="145" y="207">−20</text><text x="218" y="207">−10</text><text x="294" y="207">＋10</text>
+    </g>
+    <text x="20" y="252" font-size="16" font-weight="700" fill="#155d50">第二棒收 − 開　　−20 − 0＝−20</text>
+    <text x="20" y="280" font-size="15" fill="#7b432e">跨重置比兩收值　−20 − 60＝−80</text>
+  </g>
+</svg>

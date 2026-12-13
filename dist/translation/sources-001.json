@@ -1,5 +1,281 @@
 [
   {
+    "id": "949b132716a1cefc0af6",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
+    "sourceTitle": "Time",
+    "titleZh": "Pine Script 時間：圖表顯示、交易所時區與腳本條件",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "圖表的顯示時區只改變畫面上的鐘面時間，Pine 腳本無法讀取這項設定。使用時段條件的 time() 或 time_close() 時，timezone 決定如何解讀時段的起訖，未指定時使用交易所時區。已取得的 UNIX 時間戳始終指向同一瞬間。",
+    "readScope": "實讀 Pine Script v6 時間章的 Introduction、UNIX timestamps、Time zones 與 Testing for sessions 相關段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 11
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-pine-time"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-pine-time",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
+        "sourceTitle": "Time",
+        "sourceTitleZh": "Pine Script 時間：圖表顯示、交易所時區與腳本條件",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Pine Script v6 時間章的 Introduction、UNIX timestamps、Time zones 與 Testing for sessions 相關段落。",
+        "summaryZh": "圖表的顯示時區只改變畫面上的鐘面時間，Pine 腳本無法讀取這項設定。使用時段條件的 time() 或 time_close() 時，timezone 決定如何解讀時段的起訖，未指定時使用交易所時區。已取得的 UNIX 時間戳始終指向同一瞬間。",
+        "keyPointsZh": [
+          "若時段定義採紐約地方時間，在腳本的時段條件填 America/New_York。單改圖表顯示為台北，原本條件仍會選到相同的 K 棒。",
+          "在有時區的時段條件中，改 timezone 可能會改選中的 K 棒。格式化同一筆時間戳則只改顯示方式。"
+        ],
+        "limitsZh": "選段適用 Pine Script v6 文件中的時段寫法。文章未驗證其他腳本，也未聲稱時段條件可帶來正報酬。",
+        "dateNoteZh": "頁面版本為 v6，未列可核對的章節發布或修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/concepts/time/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "時間基礎、時區、time()／time_close() 中 timezone 與 session 的定義及時段範例。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面版本為 v6，未列可核對的章節發布或修訂日期。",
+    "keyPointsZh": [
+      "若時段定義採紐約地方時間，在腳本的時段條件填 America/New_York。單改圖表顯示為台北，原本條件仍會選到相同的 K 棒。",
+      "在有時區的時段條件中，改 timezone 可能會改選中的 K 棒。格式化同一筆時間戳則只改顯示方式。"
+    ],
+    "limitsZh": "選段適用 Pine Script v6 文件中的時段寫法。文章未驗證其他腳本，也未聲稱時段條件可帶來正報酬。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/time/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "時間基礎、時區、time()／time_close() 中 timezone 與 session 的定義及時段範例。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "94c05e994c2a489ce5ce",
+    "url": "https://www.brookstradingcourse.com/ask-al/trading-range-breakout-failures/",
+    "sourceTitle": "Ask Al: Trading range breakout failures",
+    "titleZh": "區間裡的強突破：看後續延續，也看自己的部位限制",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Brooks 在區間背景下留意強突破能否續行；沒有立即延續時，他會快速退出。他也談部分部位短打，但這段問答沒有數字勝率或可直接照用的等待棒數。",
+    "readScope": "實讀完整公開問答文字及一則可見讀者留言。頁面列音訊長 3 分 54 秒，但未收聽音訊、重建原圖或觀看付費課。",
+    "checked": "2026-11-02",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-failed-breakout",
+        "index": 0
+      },
+      {
+        "kind": "community",
+        "id": "brooks-range-followthrough"
+      },
+      {
+        "kind": "review",
+        "id": "source-b25-brooks-range-followthrough"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b25-brooks-range-followthrough",
+        "url": "https://www.brookstradingcourse.com/ask-al/trading-range-breakout-failures/",
+        "sourceTitle": "Ask Al: Trading range breakout failures",
+        "sourceTitleZh": "區間裡的強突破：看後續延續，也看自己的部位限制",
+        "authorConfirmed": "Al Brooks；BTC Admin 整理發布",
+        "published": "2015-12-27",
+        "dateNoteZh": "官網文章發布 2015-12-27；問答事件為 2015-09-22 交易室，不是今日行情。",
+        "checked": "2026-11-02",
+        "status": "body-summary",
+        "readScope": "實讀完整公開問答文字及一則可見讀者留言。頁面列音訊長 3 分 54 秒，但未收聽音訊、重建原圖或觀看付費課。",
+        "summaryZh": "Brooks 在區間背景下留意強突破能否續行；沒有立即延續時，他會快速退出。他也談部分部位短打，但這段問答沒有數字勝率或可直接照用的等待棒數。",
+        "keyPointsZh": [
+          "將區間背景、後續延續和自己的部位限制分開記錄。"
+        ],
+        "shortExcerpt": {
+          "en": "if the breakout bar does not give me immediate follow through",
+          "zh": "如果突破棒沒有立即的後續延續。",
+          "scope": "原文是 Brooks 描述自己在區間日如何管理交易的條件句，後文接快速退出；不是任何突破一律下一棒離場的量化規則。"
+        },
+        "limitsZh": "沒有數字機率、樣本數或微台／BTC 績效；部分出場的個人管理方式不能直接套到單口持倉。 沒有可比評分或當前收聽數，不將留言當作獲利證明。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/ask-al/trading-range-breakout-failures/"
+          ],
+          "accessMethod": "實際讀取原作者或官方公開文字",
+          "scope": "實讀完整公開問答文字及一則可見讀者留言。頁面列音訊長 3 分 54 秒，但未收聽音訊、重建原圖或觀看付費課。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（共用基礎；Forex 亦可觀看）",
+            "unit": "15F",
+            "topic": "突破：突破失敗、趨勢恢復或反轉",
+            "relation": "相關主題補讀；原問答出自 2015-09-22 交易室，不是本單元逐字稿。已核對公開課綱與會員頁標題，未觀看付費影片。",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15f-breakouts/"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（共用基礎；Forex 亦可觀看）",
+        "unit": "15F",
+        "topic": "突破：突破失敗、趨勢恢復或反轉",
+        "relation": "相關主題補讀；原問答出自 2015-09-22 交易室，不是本單元逐字稿。已核對公開課綱與會員頁標題，未觀看付費影片。",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15f-breakouts/"
+      }
+    ],
+    "authors": [
+      "Al Brooks；BTC Admin 整理發布"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "Brooks 在區間背景下留意強突破能否續行；沒有立即延續時，他會快速退出。他也談部分部位短打，但這段問答沒有數字勝率或可直接照用的等待棒數。",
+      "readScope": "實讀完整公開問答文字及一則可見讀者留言。頁面列音訊長 3 分 54 秒，但未收聽音訊、重建原圖或觀看付費課。",
+      "checked": "2026-11-02",
+      "translationScope": "繁中精簡摘要與必要短句；非完整問答或音訊翻譯。",
+      "cardId": "brooks-range-followthrough"
+    },
+    "published": "2015-12-27",
+    "dateNoteZh": "官網文章發布 2015-12-27；問答事件為 2015-09-22 交易室，不是今日行情。",
+    "keyPointsZh": [
+      "將區間背景、後續延續和自己的部位限制分開記錄。"
+    ],
+    "limitsZh": "沒有數字機率、樣本數或微台／BTC 績效；部分出場的個人管理方式不能直接套到單口持倉。 沒有可比評分或當前收聽數，不將留言當作獲利證明。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/ask-al/trading-range-breakout-failures/"
+      ],
+      "accessMethod": "實際讀取原作者或官方公開文字",
+      "scope": "實讀完整公開問答文字及一則可見讀者留言。頁面列音訊長 3 分 54 秒，但未收聽音訊、重建原圖或觀看付費課。"
+    },
+    "shortExcerpt": {
+      "en": "if the breakout bar does not give me immediate follow through",
+      "zh": "如果突破棒沒有立即的後續延續。",
+      "scope": "原文是 Brooks 描述自己在區間日如何管理交易的條件句，後文接快速退出；不是任何突破一律下一棒離場的量化規則。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Al Brooks；BTC Admin 整理發布"
+  },
+  {
+    "id": "9590534c51e47b546623",
+    "url": "https://www.brookstradingcourse.com/how-to-trade-price-action-manual/",
+    "sourceTitle": "How to trade price action manual",
+    "titleZh": "價格行為交易手冊：公開導言與章節入口",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "這個入口以市場背景、機率與風險報酬、委託、持倉管理及心理說明 Brooks 的交易框架，並連向手冊章節。他重視持倉後的管理，也區分順勢突破與交易區間中的操作；本頁的市場機率是教學估計，不能直接移作特定商品的勝率。",
+    "readScope": "已讀本頁導言、手冊目錄與交易管理等概述；本頁不是各章全文，未讀取全部連結章節或付費手冊。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "b-manual"
+      },
+      {
+        "kind": "review",
+        "id": "b-manual"
+      }
+    ],
+    "resourceIds": [
+      "b-manual"
+    ],
+    "legacyObservations": [
+      {
+        "id": "b-manual",
+        "scope": "公開文章已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "b-manual",
+        "url": "https://www.brookstradingcourse.com/how-to-trade-price-action-manual/",
+        "sourceTitle": "How to trade price action manual",
+        "sourceTitleZh": "價格行為交易手冊：公開導言與章節入口",
+        "checked": "2026-10-29",
+        "published": null,
+        "status": "intro-only",
+        "readScope": "已讀本頁導言、手冊目錄與交易管理等概述；本頁不是各章全文，未讀取全部連結章節或付費手冊。",
+        "summaryZh": "這個入口以市場背景、機率與風險報酬、委託、持倉管理及心理說明 Brooks 的交易框架，並連向手冊章節。他重視持倉後的管理，也區分順勢突破與交易區間中的操作；本頁的市場機率是教學估計，不能直接移作特定商品的勝率。",
+        "keyPointsZh": [
+          "每一章仍須分別讀取與記錄；讀完目錄不等於讀完手冊。"
+        ],
+        "limitsZh": "僅公開導言與目錄摘要，沒有重製手冊或把示範收益當成可達成目標。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/how-to-trade-price-action-manual/"
+          ],
+          "accessMethod": "實際讀取英文官方入口頁",
+          "scope": "本頁公開導言與目錄；連結章節及付費內容另計。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）",
+            "unit": "30A",
+            "topic": "交易方程式與機率",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+            "relation": "相關主題補讀；只核對公開課綱，不宣稱本文取自該付費影片。"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）",
+        "unit": "30A",
+        "topic": "交易方程式與機率",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+        "relation": "相關主題補讀；只核對公開課綱，不宣稱本文取自該付費影片。"
+      }
+    ],
+    "titleNote": "",
+    "authors": [
+      "Al Brooks"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "每一章仍須分別讀取與記錄；讀完目錄不等於讀完手冊。"
+    ],
+    "limitsZh": "僅公開導言與目錄摘要，沒有重製手冊或把示範收益當成可達成目標。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/how-to-trade-price-action-manual/"
+      ],
+      "accessMethod": "實際讀取英文官方入口頁",
+      "scope": "本頁公開導言與目錄；連結章節及付費內容另計。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
     "id": "984d1f1de29b4c6ca9fb",
     "url": "https://www.brookstradingcourse.com/disclaimer-and-agreement/",
     "sourceTitle": "Disclaimer and Agreements",
@@ -1088,7 +1364,7 @@
       {
         "kind": "article-source",
         "id": "flow-depth",
-        "index": 7
+        "index": 9
       },
       {
         "kind": "review",
@@ -7681,107 +7957,5 @@
     },
     "published": null,
     "dateNoteZh": "頁面顯示 4 月 6 日、更新 6 月 13 日；年份未可靠核對，不補造完整日期。"
-  },
-  {
-    "id": "7c42076ddc983d88797a",
-    "url": "https://www.reddit.com/r/Daytrading/comments/1osewll/price_action_al_brooks_high_win_rate/",
-    "sourceTitle": "社群自報 68% 勝率：先讀適用範圍與缺項",
-    "titleZh": "社群自報 68% 勝率：先讀適用範圍與缺項",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "留言者自報當年自訂 Brooks 風格系統勝率 68%，僅交易 MES，並有風險篩選、限價未成交及保本退出；未提供本站可對帳的完整紀錄。",
-    "readScope": "已讀提問、該留言的限制及後續回覆；未取得原始交易資料。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "reddit-winrate"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "r/Daytrading；重點留言 T3RCX"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "留言者自報當年自訂 Brooks 風格系統勝率 68%，僅交易 MES，並有風險篩選、限價未成交及保本退出；未提供本站可對帳的完整紀錄。",
-      "readScope": "已讀提問、該留言的限制及後續回覆；未取得原始交易資料。",
-      "checked": "2026-10-28",
-      "translationScope": "短句對照與繁中摘要；不整篇搬運討論串。",
-      "cardId": "reddit-winrate"
-    },
-    "published": null,
-    "dateNoteZh": "正文僅顯示相對日期；精確發帖日期未核對。"
-  },
-  {
-    "id": "7dadb93f6cae6c0032f1",
-    "url": "https://bookmap.com/learning-center/en/order-flow-phenomena/order-flow-education/amzn-absorption-and-exhaustion",
-    "sourceTitle": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
-    "titleZh": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
-    "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "bookmap-absorption-faq"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Bookmap（公開課程頁）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
-      "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
-      "checked": "2026-10-29",
-      "translationScope": "公開短答翻譯與摘要；不是五分鐘影片的完整翻譯。",
-      "cardId": "bookmap-absorption-faq"
-    },
-    "published": null,
-    "dateNoteZh": "原頁未列可核對的發布日；AMZN 是案例商品，沒有視為當日行情。"
-  },
-  {
-    "id": "91c65725042121b361d3",
-    "url": "https://www.sierrachart.com/SupportBoard.php?PostID=222357",
-    "sourceTitle": "吸收怎麼寫成條件：大 Delta 與價格進展",
-    "titleZh": "吸收怎麼寫成條件：大 Delta 與價格進展",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "留言者以較大 Delta 卻沒有相應價格進展討論吸收，並建議把價位成交量與價格條件一起用於提醒。",
-    "readScope": "已讀指定貼文文字，沒有重製其他回覆或原圖。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "sierra-absorption"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "binaryduke（自述為工具開發者與訂單流講師）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "留言者以較大 Delta 卻沒有相應價格進展討論吸收，並建議把價位成交量與價格條件一起用於提醒。",
-      "readScope": "已讀指定貼文文字，沒有重製其他回覆或原圖。",
-      "checked": "2026-10-28",
-      "translationScope": "短句翻譯與摘要；留言不等於 Sierra 官方定義。",
-      "cardId": "sierra-absorption"
-    },
-    "published": "2020-06-07",
-    "dateNoteZh": "貼文時間 2020-06-07 14:12:25；原頁未明確標示該貼文時區。"
   }
 ]

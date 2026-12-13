@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch91-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補足跡圖與 CVD 的重置對帳，以及逐單欄小額過濾的反例。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-footprint",
+        "flow-depth"
+      ],
+      "sources": [
+        "https://www.tradingview.com/support/solutions/43000725058-cumulative-volume-delta/",
+        "https://www.sierrachart.com/index.php?page=doc/MarketByOrder.php",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=108127"
+      ],
+      "notes": [
+        "兩張合成圖、三筆英文選段。來源採用、略過及取得情況見 docs/content-batch91.md。"
+      ]
+    },
+    {
       "id": "content-batch90-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

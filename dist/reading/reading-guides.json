@@ -220,11 +220,11 @@
       "answer": "不能。還缺主動方向分類：120／180 與 200／100 的總量同為 300，但 Delta 分別為 +60 與 −100。只有總量不能唯一還原方向差。"
     },
     "advancedFrom": 5,
-    "advancedLabel": "進階｜重置、對角比較與成交分類",
+    "advancedLabel": "進階｜累積重置、成交分類與足跡對帳",
     "related": [
       {
         "id": "flow-depth",
-        "label": "成交量與掛單有什麼不同？"
+        "label": "對照逐單欄，看看哪些待成交委託會被省略"
       },
       {
         "id": "flow-absorption",
@@ -1171,7 +1171,7 @@
     "related": [
       {
         "id": "flow-footprint",
-        "label": "成交量差與成交分類"
+        "label": "對照足跡圖，分清成交量差與累積量差"
       },
       {
         "id": "flow-absorption",
@@ -1184,7 +1184,7 @@
     ],
     "editorialUpdated": "2026-12-13",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜成交欄、序號與掛量回升"
+    "advancedLabel": "進階｜成交欄、更新序號與逐單涵蓋"
   },
   "flow-absorption": {
     "question": "阻力 100 下方出現正 Delta，這個觀察支持什麼？",
