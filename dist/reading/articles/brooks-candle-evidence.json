@@ -57,6 +57,15 @@
         "反例｜另假設前一棒收 111。收盤線會從 111 連到 108，往下 3 點。這根 K 棒依然收高於開盤。前一棒收盤 111 是附加的合成資料，原圖只畫本棒。",
         "讀圖時先寫出比較的兩個價格。若只有收盤線，還需取得同一週期的開、高、低，才能重畫這根 K 棒。"
       ]
+    },
+    {
+      "heading": "進階｜畫面都寫 110，真的一樣高嗎？",
+      "paragraphs": [
+        "沿用本篇原圖的開 100、高 110.00、低 98、收 108，並把它設為第 3 棒。另設兩種已收線的第 4 棒，兩者都是開 108、低 102、收 106.50。只有最高價不同：甲是 110.00，乙是 110.25。為了示範看圖可能遺失的精度，假設合成價格每跳（tick）0.25 點，某個附加標籤只顯示整數。在該標籤上兩案都寫 110。",
+        "按 Brooks 的公開詞表，內包棒（inside bar）的最高價可以等於前棒最高價，最低價也可以等於前棒最低價。按原始值，甲等高且低點 102 高於 98，所以符合。乙實際多 0.25 點，超出前棒上緣，不符合。反例｜把附加標籤的兩個 110 當成兩筆原始資料，就會把乙也判成內包。如果你的研究規則要求兩端嚴格縮進，兩案都不符合，應另記規則版本。",
+        "兩案的第 4 棒都收 106.50，低於開盤 108，所以是陰線，但仍高於各自全棒的中點。Brad Wolff 的 2025-01-30 日報也把陰線內包與收在中點之上分開寫。2024-10-29 則把內包收在低點與所在的窄幅區間分開觀察。這些是原作者對各自行情的解讀，沒有提供判定等高的取值方式。",
+        "TradingView 文件分開說明顯示小數位與取整後可能出現的讀值差異。此處的附加整數標籤是本站假設，0.25 點是一個合成商品的跳動。若只拿到截圖且原值未知，應寫「畫面顯示等高，原值待查」。"
+      ]
     }
   ],
   "glossary": [
@@ -102,6 +111,53 @@
       "license": "未確認全文翻譯與重刊授權"
     },
     {
+      "title": "TradingView｜繪圖的顯示格式與小數位",
+      "originalTitle": "Declaration statements",
+      "url": "https://www.tradingview.com/pine-script-docs/language/declaration-statements/",
+      "author": "TradingView",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-13",
+      "access": "公開英文原文",
+      "scope": "實讀 format 與 precision 說明和格式範例。原頁未見明確的發布或修訂年月日。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Brad Wolff｜窄區間內收在低點的內包棒",
+      "originalTitle": "Emini Inside Bar in Tight Trading Range",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2024-10-29",
+      "checked": "2026-12-13",
+      "access": "公開英文原文",
+      "scope": "實讀盤前日線段及五分鐘開頭的週期對照。原頁署名日期為 2024-10-29。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Brad Wolff｜陰線內包的中點收盤與反方預期",
+      "originalTitle": "Emini Sellers above Yesterday’s Inside Bar",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-yesterdays-inside-bar/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2025-01-30",
+      "checked": "2026-12-13",
+      "access": "公開英文原文",
+      "scope": "實讀盤前 E-mini 日線段的陰線內包和多空情境。原頁署名日期為 2025-01-30。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Al Brooks 公開詞表｜內包棒",
+      "originalTitle": "Glossary of terms for price action trading",
+      "url": "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+      "author": "Al Brooks／Brooks Trading Course",
+      "language": "英文",
+      "checked": "2026-12-13",
+      "access": "閱讀官方公開詞表的 inside bar 詞條",
+      "scope": "核對高點與低點均容許同價。此頁已有索引，本次只重讀指定詞條，原頁沒有可核對的該詞條個別修訂日。",
+      "license": "本站摘要與英文原文連結。"
+    },
+    {
       "title": "CME Group：K 線、條形圖與收盤線各顯示什麼？",
       "originalTitle": "Chart Types: candlestick, line, bar",
       "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
@@ -123,11 +179,19 @@
       "license": "重點整理與原文連結。"
     }
   ],
-  "courseRefs": [],
+  "courseRefs": [
+    {
+      "version": "Main／Forex 共用",
+      "unit": "08B",
+      "topic": "K 棒、交易設定與訊號棒：內包棒與外包棒",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08b-candles-setups-signal-bars/",
+      "relation": "相關主題補讀。內包定義的直接文字出處是官方公開詞表。"
+    }
+  ],
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "根據官方公開英文文章提供有限主題摘要；正文為本專案的觀察與資料素養練習，未搬用課程圖像或付費內容。",
-  "revision": "2026-12-12",
+  "revision": "2026-12-13",
   "caseQuiz": [
     {
       "question": "本棒開 100、收 108，前一棒收 111。用開盤及前一棒收盤作基準，各變動幾點？",
@@ -138,6 +202,16 @@
       ],
       "answerIndex": 1,
       "explanation": "108 − 100＝＋8，108 − 111＝−3。兩個問題的基準不同，任何配色都不改變結果。"
+    },
+    {
+      "question": "第 3 棒高 110.00、低 98。第 4 棒低 102，最高原值 110.25，但標籤只寫 110。按 Brooks 公開詞表，如何分類？",
+      "choices": [
+        "符合內包，因為兩個標籤都寫 110",
+        "不符合內包，原始高點多 0.25 點",
+        "符合外包，因為原始高點超過前棒"
+      ],
+      "answerIndex": 1,
+      "explanation": "110.25 高於 110.00 一跳，已不符合內包上緣。第 4 棒低點仍高於前棒低點，也不能只憑上緣越價叫它外包。"
     }
   ]
 }

@@ -1,0 +1,104 @@
+[
+  {
+    "checked": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "tradingview-pine-plot-display-precision",
+    "url": "https://www.tradingview.com/pine-script-docs/language/declaration-statements/",
+    "sourceTitle": "Declaration statements",
+    "sourceTitleZh": "TradingView｜繪圖的顯示格式與小數位",
+    "authorConfirmed": "TradingView",
+    "published": "",
+    "inventoried": "2026-12-13",
+    "dateNoteZh": "原頁未見明確的發布或修訂年月日。",
+    "readScope": "實讀 format 與 precision 說明和格式範例。",
+    "summaryZh": "腳本的預設繪圖格式與小數位設定會影響狀態列、刻度和資料視窗中數字的樣子。個別繪圖呼叫可用自己的格式和精度。",
+    "keyPointsZh": [
+      "顯示幾位小數是格式設定；研究資料是否經過取整要另作紀錄。"
+    ],
+    "limitsZh": "僅核對官方說明，未在平台執行 Pine Script 或核驗特定商品讀值。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/language/declaration-statements/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀 format 與 precision 說明和格式範例。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "tradingview-pine-ohlc-value-vs-chart",
+    "url": "https://www.tradingview.com/pine-script-docs/faq/variables-and-operators/",
+    "sourceTitle": "Variables and operators",
+    "sourceTitleZh": "TradingView｜OHLC 內建值與圖面讀值",
+    "authorConfirmed": "TradingView",
+    "published": "",
+    "inventoried": "2026-12-13",
+    "dateNoteZh": "原頁未見明確的發布或修訂年月日。",
+    "readScope": "實讀 OHLC 畫面與內建值差異小節及原頁示例文字。",
+    "summaryZh": "資料提供的價格可能比商品標示的最小跳動更精細。該文件說明，圖上的價格可能經過取整，而開高低收內建變數仍保留原值。遇到嚴格越價或等高判斷時，結果可因比較口徑而不同。",
+    "keyPointsZh": [
+      "保留原始值、顯示值與研究的取整規則。"
+    ],
+    "limitsZh": "這是 TradingView 的產品文件。本站把已符合合成價格跳動格的數值另外格式化成整數作教學，與文件中輸入精度超過最小跳動的例子不同。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/faq/variables-and-operators/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀 OHLC 畫面與內建值差異小節及原頁示例文字。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "brad-post-221576",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/",
+    "sourceTitle": "Emini Inside Bar in Tight Trading Range",
+    "sourceTitleZh": "Brad Wolff｜窄區間內收在低點的內包棒",
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+    "published": "2024-10-29",
+    "dateNoteZh": "原頁署名日期為 2024-10-29。",
+    "readScope": "實讀盤前日線段及五分鐘開頭的週期對照。",
+    "summaryZh": "作者把收在低點解讀為賣壓增加，同時指出賣方位置在日線窄幅區間中段，仍要看均線下方的突破與跟進。文中也指出日線內包在較小週期可呈三角形。",
+    "keyPointsZh": [
+      "位置、低點收盤及較小週期結構應分欄。"
+    ],
+    "limitsZh": "未觀看日終影音、重畫真實行情或推定後續績效。未據日報推導詞表的等高條件。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀盤前日線段及五分鐘開頭的週期對照。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "brad-post-228753",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-yesterdays-inside-bar/",
+    "sourceTitle": "Emini Sellers above Yesterday’s Inside Bar",
+    "sourceTitleZh": "Brad Wolff｜陰線內包的中點收盤與反方預期",
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+    "published": "2025-01-30",
+    "dateNoteZh": "原頁署名日期為 2025-01-30。",
+    "readScope": "實讀盤前 E-mini 日線段的陰線內包和多空情境。",
+    "summaryZh": "原文描述前一日陰線內包，收盤高於自身中點。先前兩棒上漲支持多方另有一段的情境，同時作者也預期內包上方可能遇到賣方，後續進場棒能否走強仍待觀察。",
+    "keyPointsZh": [
+      "收盤相對開盤與收盤相對全棒中點可以給出不同描述。"
+    ],
+    "limitsZh": "歷史評論，沒有驗證原圖後續、成交、個人帳戶或到價機率。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-sellers-above-yesterdays-inside-bar/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀盤前 E-mini 日線段的陰線內包和多空情境。"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="298" viewBox="0 0 360 298" role="img" aria-labelledby="title desc">
+  <title id="title">同樣顯示 110，最高價相差一跳</title>
+  <desc id="desc">前棒高 110.00，低 98。甲高 110.00、乙高 110.25。兩案低 102，整數標籤均為 110，只有甲符合原值內包規則。</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
+    .title { font-size: 18px; font-weight: 750; }
+    .key { font-weight: 700; }
+    .small { font-size: 13px; fill: #354e5f; }
+    .accent { fill: #8d4425; }
+  </style>
+  <rect x="1" y="1" width="358" height="296" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
+  <text x="20" y="32" class="title">同樣顯示 110，最高價相差一跳</text>
+  <text x="20" y="56" class="small">合成例｜每跳 0.25 點</text>
+  <rect x="20" y="71" width="320" height="45" rx="9" fill="#fff" stroke="#cedbe3"/>
+  <text x="32" y="99" class="key">第 3 棒　高 110.00，低 98</text>
+  <rect x="20" y="127" width="320" height="54" rx="9" fill="#e9f4ee" stroke="#afd2c0"/>
+  <text x="32" y="149" class="key">甲　原始高點 110.00</text>
+  <text x="32" y="170" class="small">低 102｜標籤 110</text>
+  <text x="246" y="150" class="key">符合內包</text>
+  <rect x="20" y="193" width="320" height="54" rx="9" fill="#fcf1e9" stroke="#e0c4af"/>
+  <text x="32" y="215" class="key">乙　原始高點 110.25</text>
+  <text x="32" y="236" class="small">低 102｜標籤 110</text>
+  <text x="246" y="216" class="key accent">不符合</text>
+  <text x="20" y="275" class="small">判定採 Brooks 公開詞表，允許真正等高</text>
+</svg>

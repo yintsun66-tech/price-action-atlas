@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="309" viewBox="0 0 360 309" role="img" aria-labelledby="title desc">
+  <title id="title">第 3 棒是不是局部高點？</title>
+  <desc id="desc">五棒最高價。甲為 104、107、110.00、110.00、108。乙第四棒為 110.25。嚴格口徑均不確認，右側允許等高的口徑讓甲在第五棒確認。</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
+    .title { font-size: 18px; font-weight: 750; }
+    .key { font-weight: 700; }
+    .small { font-size: 13px; fill: #354e5f; }
+    .accent { fill: #8d4425; }
+  </style>
+  <rect x="1" y="1" width="358" height="307" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
+  <text x="20" y="32" class="title">第 3 棒是不是局部高點？</text>
+  <text x="20" y="55" class="small">同一組合成 K 棒｜只列已收線最高價</text>
+  <rect x="20" y="68" width="320" height="110" rx="9" fill="#fff" stroke="#c6d9e5"/>
+  <rect x="225" y="78" width="57" height="87" rx="6" fill="#eef4f8"/>
+  <g text-anchor="middle">
+    <text x="88" y="94">1</text><text x="142" y="94">2</text><text x="196" y="94">3</text><text x="253" y="94" class="key">4</text><text x="307" y="94">5</text>
+    <text x="88" y="126">104</text><text x="142" y="126">107</text><text x="196" y="126">110.00</text><text x="253" y="126" class="key">110.00</text><text x="307" y="126">108</text>
+    <text x="88" y="154">104</text><text x="142" y="154">107</text><text x="196" y="154">110.00</text><text x="253" y="154" class="key accent">110.25</text><text x="307" y="154">108</text>
+  </g>
+  <text x="32" y="126" class="key">甲</text>
+  <text x="32" y="154" class="key">乙</text>
+  <text x="20" y="203" class="key">兩側都嚴格比較</text>
+  <text x="20" y="225" class="small">甲、乙都不確認第 3 棒</text>
+  <text x="20" y="253" class="key">允許右側等高</text>
+  <text x="20" y="275" class="small">甲等到第 5 棒才通過；乙已越價，不成立</text>
+</svg>

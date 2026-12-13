@@ -1352,6 +1352,36 @@
       "mobileSrc": "images/study/pnf-seven-columns-then-break.svg",
       "mobileWidth": 360,
       "mobileHeight": 313
+    },
+    {
+      "id": "candle-equal-display-raw-high",
+      "title": "同樣顯示 110，最高價相差一跳",
+      "src": "images/study/candle-equal-display-raw-high.svg",
+      "width": 360,
+      "height": 298,
+      "caption": "合成行情。第 3 棒高 110.00、低 98。兩個第 4 棒低點皆為 102，只有乙的原始高點多 0.25。",
+      "alt": "第 4 棒甲真等高 110.00，符合 Brooks 詞表的內包條件。乙顯示 110，但原始高 110.25，不符合。",
+      "article": "brooks-candle-evidence",
+      "afterSection": 6,
+      "synthetic": true,
+      "mobileSrc": "images/study/candle-equal-display-raw-high.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 298
+    },
+    {
+      "id": "pivot-real-vs-display-tie",
+      "title": "第三棒能否成為局部高點？",
+      "src": "images/study/pivot-real-vs-display-tie.svg",
+      "width": 360,
+      "height": 309,
+      "caption": "合成高價序列。甲的第 4 棒實際等高，右側允許等高時要等第 5 棒。乙第 4 棒真實越價。",
+      "alt": "甲高價為 104、107、110.00、110.00、108；乙將第四棒改為 110.25。嚴格定義兩案均不成立；右側可等高則甲於第五棒通過、乙不成立。",
+      "article": "ict-structure",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/pivot-real-vs-display-tie.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 309
     }
   ]
 }
