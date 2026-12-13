@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="290" viewBox="0 0 360 290" role="img" aria-labelledby="title desc">
+  <title id="title">同一批事件，延長期限後的累計</title>
+  <desc id="desc">十個完整事件中，五根內失敗四個，十根內六個，二十根內八個。這是固定分母的本站算例。</desc>
+  <rect width="360" height="290" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">同一批事件，怎麼加總？</text>
+    <text x="18" y="56" font-size="13" fill="#40636b">本站合成 · 10 個事件皆觀察滿 20 根</text>
+    <rect x="18" y="76" width="324" height="129" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <g font-size="14">
+      <text x="33" y="103">5 根內</text><text x="33" y="144">10 根內</text><text x="33" y="185">20 根內</text>
+      <text x="315" y="103" text-anchor="end">4 ／ 10</text>
+      <text x="315" y="144" text-anchor="end">6 ／ 10</text>
+      <text x="315" y="185" text-anchor="end">8 ／ 10</text>
+    </g>
+    <g fill="#e8eff0">
+      <rect x="104" y="91" width="145" height="13" rx="5"/><rect x="104" y="132" width="145" height="13" rx="5"/><rect x="104" y="173" width="145" height="13" rx="5"/>
+    </g>
+    <g fill="#2c7769">
+      <rect x="104" y="91" width="58" height="13" rx="5"/><rect x="104" y="132" width="87" height="13" rx="5"/><rect x="104" y="173" width="116" height="13" rx="5"/>
+    </g>
+    <rect x="18" y="221" width="324" height="39" rx="8" fill="#dceee7"/>
+    <text x="30" y="245" font-size="14" font-weight="700" fill="#155d50">第 6–10 根首次失敗：6 − 4＝2 個。</text>
+  </g>
+</svg>

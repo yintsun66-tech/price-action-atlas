@@ -1108,7 +1108,7 @@
       "height": 306,
       "mobileWidth": 360,
       "mobileHeight": 306,
-      "afterSection": 5,
+      "afterSection": 6,
       "synthetic": true,
       "caption": "本站合成例。勝率 70%、平均贏 0.5R、平均輸 1R，毛期望為每筆 0.05R。此表成本為完整來回。",
       "alt": "毛期望是每筆 0.05R。來回成本 0.03R、0.05R、0.10R 時，淨值分別是正 0.02R、0、負 0.05R。"
@@ -1262,6 +1262,36 @@
       "mobileSrc": "images/study/new-york-spring-gap-utc.svg",
       "mobileWidth": 360,
       "mobileHeight": 293
+    },
+    {
+      "id": "probability-brad-two-events",
+      "title": "同一篇日報，先分開兩個事件",
+      "src": "images/study/probability-brad-two-events.svg",
+      "width": 360,
+      "height": 300,
+      "synthetic": false,
+      "caption": "本站整理 Brad Wolff 2023-12-19 公開日報文字。圖上是原作者兩種情境的內容摘記，未重畫原行情圖。",
+      "alt": "日線預期一兩天回測 4,779.25，未標百分比。五分鐘的 20% 是開盤起形成趨勢的作者估計。",
+      "article": "pa3-bayes-evidence",
+      "afterSection": 6,
+      "mobileSrc": "images/study/probability-brad-two-events.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 300
+    },
+    {
+      "id": "failure-window-same-cohort",
+      "title": "同一批 10 個事件，延長期限才可累加",
+      "src": "images/study/failure-window-same-cohort.svg",
+      "width": 360,
+      "height": 290,
+      "caption": "本站合成例。累計 4、6、8 個，三次分母均為 10。文章的外部報告另有自己的事件分母。",
+      "alt": "相同十個事件均可看滿二十根。五根內首次失敗累計四個，十根六個，二十根八個。",
+      "article": "pa3-winrate-uncertainty",
+      "afterSection": 6,
+      "synthetic": true,
+      "mobileSrc": "images/study/failure-window-same-cohort.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 290
     }
   ]
 }

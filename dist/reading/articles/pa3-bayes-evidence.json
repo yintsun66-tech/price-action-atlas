@@ -54,6 +54,14 @@
         "反例｜另造一組 100 個候選。只把原有續行數改為 15，未續行變為 85，暫時保留兩組出現 E 的比例。15 個續行者有 9 個出現 E，85 個未續行者有 17 個出現 E。有 E 後續行變成 9／26，約 34.6%。描述 E 的方式相同，但候選群不同，所以須重算。",
         "這是假設兩組出現 E 的比例不隨背景變動的算術練習。若用在不同商品、時段或行情類型，也要重新查核 60% 與 20% 是否適用。"
       ]
+    },
+    {
+      "heading": "進階｜同一篇日報出現 20%，數字修飾哪個事件？",
+      "paragraphs": [
+        "Brad Wolff 在 2023-12-19 的 E-mini 日報，日線段提出未來一兩天可能回測前一週五的內包棒高點 4,779.25，沒有為該回測報出機率。五分鐘段落另以 20% 說明他對自開盤起形成趨勢的估計。原文未附這個百分比的統計分母，也沒給出「從開盤起的趨勢」必須維持多久的可重現規則。",
+        "反例｜把 20% 填給日線回測，會改變事件與觀察時間。同一篇日報還提到日線離均線多根後回測均線的可能性增加；Jayjay Feng 在當天留言指出用字方向，Brad 回覆已修正。要保存的是現行原文方向、原發布日及作者更正紀錄。",
+        "再比較 Brad 2023-05-22 的報告：他基於先前兩根突破棒偏向第二段上漲，同時寫出會令盤整預期提高的條件。這則用了 odds favor，意思是當時較偏向該情境，原段未標百分比。盤中更新的區間判讀要另記時間，不回填為盤前判斷。"
+      ]
     }
   ],
   "glossary": [
@@ -99,6 +107,30 @@
       "license": "未確認全文重刊與完整翻譯授權；本頁僅作短摘要與原創教學"
     },
     {
+      "title": "Brad Wolff｜日線偏向第二段上攻，日內另外評估",
+      "originalTitle": "Emini Odds Favor 2nd Leg Up to February High",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-odds-favor-2nd-leg-up/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2023-05-22",
+      "checked": "2026-12-13",
+      "access": "實讀公開英文報告指定正文",
+      "scope": "實讀 E-mini 日線及五分鐘盤前、盤中更新的指定段落，未看原圖、EUR/USD 或盤後影片。原頁標示 2023-05-22；本文分開讀取盤前分析與明列時刻的盤中更新。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Brad Wolff｜回測內包棒高點與開盤趨勢的兩個事件",
+      "originalTitle": "Emini Likely to Test Friday’s Inside Bar High",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-likely-to-test-inside-bar-high/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2023-12-19",
+      "checked": "2026-12-13",
+      "access": "實讀公開英文報告及更正留言",
+      "scope": "實讀 E-mini 日線、五分鐘指定段落及 Jayjay Feng 與 Brad 的更正留言。未解析圖表或延伸影音。發布日為 2023-12-19；同日留言有作者確認更正文句。原段未提供更早的版本檔。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
       "title": "Stanford STATS60 第 13 講：條件事件與基準比例",
       "originalTitle": "Lecture 13: Conditional Probability",
       "author": "Tselil Schramm",
@@ -122,7 +154,7 @@
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；來源僅短摘要，不提供未授權完整譯文",
   "provenance": "英文來源用於核對概念與使用界線。以下數字、案例、研究流程與測驗由本網站自編，未取得或宣稱觀看付費課程；與現有 PA_BREAKOUT_V1 引擎及績效驗收分開，不因學完本篇產生實盤資格。",
-  "revision": "2026-12-11",
+  "revision": "2026-12-13",
   "caseQuiz": [
     {
       "question": "自編表中有 E 的續行 18 個、未續行 14 個；有 E 後續行的比例為何？",
@@ -163,6 +195,16 @@
       ],
       "answerIndex": 2,
       "explanation": "15 × 60%＝9，85 × 20%＝17。條件是看到 E，分母合計 9＋17＝26，因此 9／26 約為 34.6%。"
+    },
+    {
+      "question": "同一篇 2023-12-19 日報提到 4,779.25 與 20%。應如何記錄兩者？",
+      "choices": [
+        "回測 4,779.25 的機率為 20%",
+        "4,779.25 是日線回測價位；20% 對應自開盤起形成趨勢的估計",
+        "回測 4,779.25 後的交易成本為 20%"
+      ],
+      "answerIndex": 1,
+      "explanation": "日線回測有價位和一兩天的時間，但未標百分比。20% 屬五分鐘開盤情境，對象是自開盤起形成趨勢，原文未交代統計分母。"
     }
   ]
 }

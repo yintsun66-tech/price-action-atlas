@@ -211,3 +211,25 @@ test('紐約折返用 UTC 分出兩次 01:30，跳時不會增加切棒長度', 
   assert.match(read('images/study/new-york-fall-back-twice.svg'), /05:30.*13:30/);
   assert.match(read('images/study/new-york-spring-gap-utc.svg'), /06:50 → 07:00/);
 });
+
+test('日報估計與外部樣本各自顯示來源、時間與分母', () => {
+  const document = { querySelector: () => null };
+  const context = { document, URL };
+  vm.runInNewContext(read('reading/probabilities.js'), context);
+  vm.runInNewContext(read('reader-probabilities.js'), context);
+  const data = context.AtlasProbabilityData;
+  const notes = new Map(data.entries.map(entry => [entry.id,entry]));
+  assert.equal(notes.get('brad-dec-inside-high').estimate, '回測預期；未列百分比');
+  assert.match(notes.get('brad-dec-opening-trend').estimate, /^20%/);
+  assert.match(notes.get('quantdata-breakout-window').horizon, /事件數會隨觀察期而變/);
+  assert.equal(notes.get('range80').checked ?? data.checked, '2026-10-28');
+  assert.equal(notes.get('brad-dec-opening-trend').checked, '2026-12-13');
+  const event = articles.find(article => article.id === 'pa3-bayes-evidence');
+  const sample = articles.find(article => article.id === 'pa3-winrate-uncertainty');
+  assert.match(context.AtlasProbabilities.inline(event, event.sections.length - 1), /歷史日報.*20%/);
+  assert.match(context.AtlasProbabilities.inline(sample, sample.sections.length - 1), /第三方歷史樣本/);
+  assert.match(context.AtlasProbabilities.render(event), /核對 2026-12-13/);
+  const figures = JSON.parse(read('reading/figures.json')).figures;
+  assert.equal(figures.find(figure => figure.id === 'probability-brad-two-events').synthetic,false);
+  assert.equal(figures.find(figure => figure.id === 'failure-window-same-cohort').synthetic,true);
+});

@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch95-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補機率語境、觀察期限及兩種來源篩選。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-bayes-evidence",
+        "pa3-winrate-uncertainty"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/analysis/emini-odds-favor-2nd-leg-up/",
+        "https://www.brookstradingcourse.com/analysis/emini-likely-to-test-inside-bar-high/",
+        "https://quantdata.uk/research/al-brooks-price-action-tested"
+      ],
+      "notes": [
+        "兩篇待整理日報轉選段摘要，新增第三方研究說明的閱讀入口。查核範圍與略過見 docs/content-batch95.md。"
+      ]
+    },
+    {
       "id": "content-batch94-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

@@ -1,12 +1,12 @@
 {
-  "version": "1.60.0",
+  "version": "1.61.0",
   "released": "2026-12-13",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261213c94",
-  "contentBuild": "scripts/build-content-batch94.cjs",
+  "contentEdition": "20261213c95",
+  "contentBuild": "scripts/build-content-batch95.cjs",
   "notes": [
-    "補紐約夏令時間折返、跳時與 BTC 的 UTC 切棒圖解"
+    "新增歷史日報與第三方樣本的機率篩選，補事件及分母圖解"
   ]
 }
