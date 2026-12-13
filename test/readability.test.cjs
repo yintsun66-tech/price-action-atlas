@@ -276,3 +276,30 @@ test('共用的停損逐步例保留原計畫，退出回報到時才揭露',()=
  assert.match(sandbox.AtlasPractice.chartHTML(risk.chartCase,4),/模擬退出回報：整口成交 95\.4/);
  assert.match(sandbox.AtlasPractice.quizHTML(risk,{visible:4,answers:{1:1}}),/原計畫維持 62 元，偏差 6 元/);
 });
+
+test('同時間戳的兩組事件產生同一 OHLC，逐步回放仍依給定列序',()=>{
+ const alpha=articles.find(a=>a.id==='pp2-intrabar-path');
+ const beta=articles.find(a=>a.id==='practice-replay-evidence');
+ const chartA=alpha.chartCase,chartB=beta.chartCase;
+ const ohlc=({events})=>{
+  const values=events.map(event=>event.price);
+  return [values[0],Math.max(...values),Math.min(...values),values.at(-1)];
+ };
+ assert.deepEqual(ohlc(chartA),[100,106,94,102]);
+ assert.deepEqual(ohlc(chartA),ohlc(chartB));
+ assert.equal(chartA.events[1].time,chartA.events[2].time);
+ assert.deepEqual(chartA.events.slice(1,3),chartB.events.slice(1,3).reverse());
+ const sandbox={};
+ vm.runInNewContext(read('reader-practice.js'),sandbox);
+ const practice=sandbox.AtlasPractice;
+ const initial=practice.render(beta);
+ assert.match(initial,/已揭露 1 \/ 4 筆/);
+ assert.doesNotMatch(initial,/94\.5|data-visible-bar="2"|<th scope="col">收/);
+ const second=practice.chartHTML(chartA,2);
+ assert.match(second,/10:03:00／價格 106/);
+ assert.match(second,/列序/);
+ assert.doesNotMatch(second,/data-visible-bar="3"|<rect/);
+ assert.match(practice.chartHTML(chartB,2),/10:03:00／價格 94/);
+ assert.doesNotMatch(practice.quizHTML(beta,{visible:3,answers:{}}),/94\.5/);
+ assert.match(practice.quizHTML(beta,{visible:4,answers:{1:1}}),/模擬成交回報/);
+});

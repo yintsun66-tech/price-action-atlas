@@ -1,5 +1,248 @@
 [
   {
+    "id": "e2423aa28aeb8cf07ffe",
+    "url": "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/",
+    "sourceTitle": "What is bar magnifier backtesting mode",
+    "titleZh": "棒內放大回測：較小週期資料如何改變進出場順序",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "棒內放大功能讓模擬器使用較小週期資料。官方例子中，進出場價不變，較小週期資料卻顯示同一根主圖 K 棒內先進場、再觸發停損。對照表目前列十分鐘圖使用一分鐘資料；較小週期最多請求二十萬根，較早交易可能未受此功能影響。",
+    "readScope": "已讀官方文字正文、週期對照表、開關功能的案例與二十萬根資料限制；未執行示例程式、未核驗原圖或付費功能。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-intrabar-path",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-tv-bar-magnifier"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-tv-bar-magnifier",
+        "url": "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/",
+        "sourceTitle": "What is bar magnifier backtesting mode",
+        "sourceTitleZh": "棒內放大回測：較小週期資料如何改變進出場順序",
+        "authorConfirmed": "TradingView（官方支援文件；正文未列個人署名）",
+        "published": null,
+        "checked": "2026-10-30",
+        "status": "body-summary",
+        "readScope": "已讀官方文字正文、週期對照表、開關功能的案例與二十萬根資料限制；未執行示例程式、未核驗原圖或付費功能。",
+        "summaryZh": "棒內放大功能讓模擬器使用較小週期資料。官方例子中，進出場價不變，較小週期資料卻顯示同一根主圖 K 棒內先進場、再觸發停損。對照表目前列十分鐘圖使用一分鐘資料；較小週期最多請求二十萬根，較早交易可能未受此功能影響。",
+        "keyPointsZh": [
+          "相同主圖開高低收，仍可能因棒內先後順序而改變持有時間及出場。",
+          "二十萬根是較小週期資料的請求上限，不是每一張圖都保證涵蓋相同天數。",
+          "官方估算覆蓋區間的方式只是近似；每根主圖對應的小棒數可能不同。"
+        ],
+        "shortExcerpt": {
+          "en": "more similar to what would happen during forward testing",
+          "zh": "更接近同期間向前測試可能發生的情形。",
+          "scope": "原文使用比較語氣；沒有保證與真實成交完全一致。"
+        },
+        "termNotes": [
+          {
+            "en": "intrabar timeframe",
+            "zh": "棒內資料週期",
+            "note": "相對主圖更細的週期；不是逐筆成交資料的同義詞。"
+          }
+        ],
+        "editorNotesZh": [
+          "本站校註：一分鐘棒仍無法確定該分鐘內停利與停損誰先發生。雙觸價時，研究引擎仍需事前定義處理規則，或取得更細資料；這不是原文件宣稱的自動解決方案。"
+        ],
+        "limitsZh": "發布日未確認；為功能提供者的第一手規格說明，沒有獨立效能評分。資料週期、覆蓋與功能可用性會變動，實際研究需保存當時設定；未取得全文翻譯授權，未重刊程式碼及圖片。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/"
+          ],
+          "accessMethod": "實際讀取英文官方支援文件正文",
+          "scope": "功能文字、週期對照、同棒進出例、覆蓋上限及近似公式；未執行策略或購買服務。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "相同主圖開高低收，仍可能因棒內先後順序而改變持有時間及出場。",
+      "二十萬根是較小週期資料的請求上限，不是每一張圖都保證涵蓋相同天數。",
+      "官方估算覆蓋區間的方式只是近似；每根主圖對應的小棒數可能不同。"
+    ],
+    "limitsZh": "發布日未確認；為功能提供者的第一手規格說明，沒有獨立效能評分。資料週期、覆蓋與功能可用性會變動，實際研究需保存當時設定；未取得全文翻譯授權，未重刊程式碼及圖片。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000669285-what-is-bar-magnifier-backtesting-mode/"
+      ],
+      "accessMethod": "實際讀取英文官方支援文件正文",
+      "scope": "功能文字、週期對照、同棒進出例、覆蓋上限及近似公式；未執行策略或購買服務。"
+    },
+    "shortExcerpt": {
+      "en": "more similar to what would happen during forward testing",
+      "zh": "更接近同期間向前測試可能發生的情形。",
+      "scope": "原文使用比較語氣；沒有保證與真實成交完全一致。"
+    },
+    "termNotes": [
+      {
+        "en": "intrabar timeframe",
+        "zh": "棒內資料週期",
+        "note": "相對主圖更細的週期；不是逐筆成交資料的同義詞。"
+      }
+    ],
+    "editorNotesZh": [
+      "本站校註：一分鐘棒仍無法確定該分鐘內停利與停損誰先發生。雙觸價時，研究引擎仍需事前定義處理規則，或取得更細資料；這不是原文件宣稱的自動解決方案。"
+    ],
+    "authorConfirmed": "TradingView（官方支援文件；正文未列個人署名）"
+  },
+  {
+    "id": "e2839d5012adb02c9b69",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+    "sourceTitle": "Other timeframes and data",
+    "titleZh": "Pine Script v6｜讀上一根已確認的高週期資料",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "若只開啟向前取值而沒有將高週期表達式回移，歷史圖可能提前取得該週期的最終值。官方示例把高週期表達式回移一根，搭配向前對齊，在新高週期區間使用上一根已確認的資料。範例的取值時點和外部行情收齊的實際時刻是不同問題。",
+    "readScope": "實讀 Lookahead 和 Avoiding repainting 的高週期段落及程式說明。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-v6-higher-timeframe-request-offset"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tradingview-v6-higher-timeframe-request-offset",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+        "sourceTitle": "Other timeframes and data",
+        "sourceTitleZh": "Pine Script v6｜讀上一根已確認的高週期資料",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "動態手冊。未見指定段落個別發布或修訂日。",
+        "readScope": "實讀 Lookahead 和 Avoiding repainting 的高週期段落及程式說明。",
+        "summaryZh": "若只開啟向前取值而沒有將高週期表達式回移，歷史圖可能提前取得該週期的最終值。官方示例把高週期表達式回移一根，搭配向前對齊，在新高週期區間使用上一根已確認的資料。範例的取值時點和外部行情收齊的實際時刻是不同問題。",
+        "keyPointsZh": [
+          "本篇把做比較的兩個價格用同一參考時點配對，再檢查是否偷看之後資料。"
+        ],
+        "limitsZh": "僅摘要明確請求更高週期的段落。未執行 Pine、未建立快訊，也未將範例延伸至相同或更低週期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/"
+          ],
+          "accessMethod": "實讀公開 Pine Script v6 文件",
+          "scope": "向前取值與避免高週期重繪。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "動態手冊。未見指定段落個別發布或修訂日。",
+    "keyPointsZh": [
+      "本篇把做比較的兩個價格用同一參考時點配對，再檢查是否偷看之後資料。"
+    ],
+    "limitsZh": "僅摘要明確請求更高週期的段落。未執行 Pine、未建立快訊，也未將範例延伸至相同或更低週期。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/"
+      ],
+      "accessMethod": "實讀公開 Pine Script v6 文件",
+      "scope": "向前取值與避免高週期重繪。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "e303af06a8c92714c5ce",
+    "url": "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/",
+    "sourceTitle": "Trailing stops: 9 ideas you can use today",
+    "titleZh": "追蹤停損的九種思路",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者建議先把出場寫進交易計畫，再選用適合持有時間與市場背景的追蹤方法。文中用既有轉折、近期高低與指標舉例，也討論價格長時間停在進場附近時縮緊停損。",
+    "readScope": "實讀公開正文、九項做法及文首日期。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-target-trailing",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b71-grimes-trailing"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b71-grimes-trailing",
+        "url": "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/",
+        "sourceTitle": "Trailing stops: 9 ideas you can use today",
+        "sourceTitleZh": "追蹤停損的九種思路",
+        "authorConfirmed": "Adam H. Grimes",
+        "published": "2018-09-25",
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開正文、九項做法及文首日期。",
+        "summaryZh": "作者建議先把出場寫進交易計畫，再選用適合持有時間與市場背景的追蹤方法。文中用既有轉折、近期高低與指標舉例，也討論價格長時間停在進場附近時縮緊停損。",
+        "keyPointsZh": [
+          "若遇有利方向的大幅單棒，作者舉的是下一棒再調整的例子。",
+          "以近期幾日最低價追蹤的短期做法，作者明列強趨勢條件。"
+        ],
+        "limitsZh": "這是選擇及設計停損規則的思路。站內自編的十分鐘參數與數字獨立於本文。",
+        "dateNoteZh": "文首標示 2018-09-25，未核對後續修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "前言與九項做法。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2018-09-25",
+    "dateNoteZh": "文首標示 2018-09-25，未核對後續修訂日期。",
+    "keyPointsZh": [
+      "若遇有利方向的大幅單棒，作者舉的是下一棒再調整的例子。",
+      "以近期幾日最低價追蹤的短期做法，作者明列強趨勢條件。"
+    ],
+    "limitsZh": "這是選擇及設計停損規則的思路。站內自編的十分鐘參數與數字獨立於本文。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/trailing-stops-9-ideas-you-can-use-today/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "前言與九項做法。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Adam H. Grimes"
+  },
+  {
     "id": "e4efa020bcd54ddc697e",
     "url": "https://www.adamhgrimes.com/fundamental-trading-patterns/",
     "sourceTitle": "Fundamental Trading Patterns",
@@ -4563,106 +4806,6 @@
     "legacyObservations": [
       {
         "id": "brad-post-153807",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01872109ae1934f5e4fb",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-daily-downside-risk-is-limited/",
-    "sourceTitle": "E-mini Daily Downside Risk is Limited",
-    "titleZh": "E-mini 日線的下跌風險有限",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-273835"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-273835"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-273835",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "「風險有限」是歷史文章的原題判斷，不是目前行情或風控保證。",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01897d64c13f72b819af",
-    "url": "https://www.quantsystems.ca/course/ptm-202409",
-    "sourceTitle": "QuantSystem's Pro Trader Mentoring",
-    "titleZh": "PTM 月課綱｜2024/09",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-ptm-202409"
-      }
-    ],
-    "resourceIds": [
-      "qs-ptm-202409"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-ptm-202409",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
-    ]
-  },
-  {
-    "id": "018df77cc2514691faa5",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-disappointment-after-last-weeks-outside-up-bar/",
-    "sourceTitle": "Emini Disappointment after Last Week’s Outside Up Bar",
-    "titleZh": "Brad 日內案例｜2025-04-30｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-235746"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-235746"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-235746",
         "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
         "checked": "2026-10-22"
       }

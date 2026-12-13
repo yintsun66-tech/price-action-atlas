@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch101-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "同一組開高低收展示兩種同時間戳列序，再另查成交回報。",
+      "articles": [],
+      "referencedArticles": [
+        "pp2-intrabar-path",
+        "practice-replay-evidence"
+      ],
+      "sources": [
+        "https://databento.com/docs/schemas/trades",
+        "https://databento.com/docs/conventions/common-fields-enums-types",
+        "https://www.tradingview.com/pine-script-docs/concepts/strategies/"
+      ],
+      "notes": [
+        "增補三筆英文原始文件選段摘要，重讀 Sierra Chart 的兩份既有文件。查核與略過見 docs/content-batch101.md。"
+      ]
+    },
+    {
       "id": "content-batch100-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

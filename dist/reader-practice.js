@@ -4,7 +4,8 @@
  const sessions=new Map();
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
- const countOf=c=>c?.closes?.length ?? c?.bars?.length ?? 0;
+ const countOf=c=>c?.events?.length ?? c?.closes?.length ?? c?.bars?.length ?? 0;
+ const unitOf=c=>c?.events?"筆":c?.closes?"點":"根";
  const visibleAt=(question,count)=>(question.afterBar ?? 0)<=count;
  function session(a){
   if(!sessions.has(a.id))sessions.set(a.id,{visible:Math.min(a.chartCase?.startAt??4,countOf(a.chartCase)),answers:{}});
@@ -12,11 +13,12 @@
  }
  function visibleBars(c,count){
   const end=clamp(Math.trunc(count)||1,1,countOf(c));
+  if(c.events)return c.events.slice(0,end).map(({price,time})=>({c:price,time}));
   return c.closes?c.closes.slice(0,end).map(price=>({c:price})):c.bars.slice(0,end);
  }
  function chartHTML(c,count){
   const bars=visibleBars(c,count),n=bars.length,total=countOf(c),[min,max]=c.yDomain;
-  const closeOnly=Boolean(c.closes),unit=closeOnly?"點":"根";
+  const isEvent=Boolean(c.events),closeOnly=Boolean(c.closes),pointsOnly=isEvent||closeOnly,unit=unitOf(c);
   const staged=Number.isInteger(c.startAt);
   const W=staged?480:680,H=staged?265:300,left=62,right=20,top=28,bottom=44,axisFont=staged?16:13;
   const dx=(W-left-right)/total;
@@ -25,19 +27,19 @@
   const levels=(c.levels||[]).filter(l=>(l.afterBar||0)<=n).map(l=>'<line x1="'+left+'" x2="'+(W-right)+'" y1="'+y(l.price)+'" y2="'+y(l.price)+'" stroke="#c18124" stroke-dasharray="5 5"/><text x="'+(W-right-2)+'" y="'+(y(l.price)-6)+'" text-anchor="end" fill="#865416" font-size="'+axisFont+'">'+esc(l.label)+'</text>').join("");
   const ink=bars.map((b,i)=>{
    const axis='<text x="'+x(i)+'" y="'+(H-18)+'" text-anchor="middle" fill="#687080" font-size="'+axisFont+'">'+(i+1)+'</text>';
-   if(closeOnly)return '<g data-visible-bar="'+(i+1)+'"><circle cx="'+x(i)+'" cy="'+y(b.c)+'" r="5" fill="#176bb9"/>'+axis+'</g>';
+   if(pointsOnly)return '<g data-visible-bar="'+(i+1)+'"><circle cx="'+x(i)+'" cy="'+y(b.c)+'" r="5" fill="#176bb9"/>'+axis+'</g>';
    const up=b.c>=b.o,color=up?"#176bb9":"#626b78",height=Math.max(2,Math.abs(y(b.o)-y(b.c))),width=Math.min(26,dx*.56);
    return '<g data-visible-bar="'+(i+1)+'"><line x1="'+x(i)+'" x2="'+x(i)+'" y1="'+y(b.h)+'" y2="'+y(b.l)+'" stroke="'+color+'" stroke-width="2"/><rect x="'+(x(i)-width/2)+'" y="'+Math.min(y(b.o),y(b.c))+'" width="'+width+'" height="'+height+'" fill="'+(up?"#e3f0ff":color)+'" stroke="'+color+'" stroke-width="2"/>'+axis+'</g>';
   }).join("");
-  const line=closeOnly?'<polyline points="'+bars.map((b,i)=>x(i)+','+y(b.c)).join(' ')+'" fill="none" stroke="#176bb9" stroke-width="2"/>':"";
+  const line=pointsOnly?'<polyline points="'+bars.map((b,i)=>x(i)+','+y(b.c)).join(' ')+'" fill="none" stroke="#176bb9" stroke-width="2"/>':"";
   const last=bars.at(-1),note=c.notes?.[n-1]||"只根據已揭露的價格寫下觀察。";
   const progress='已揭露 '+n+' / '+total+' '+unit;
-  const latest=closeOnly?'本點收盤 '+last.c:'本根：開 '+last.o+'／高 '+last.h+'／低 '+last.l+'／收 '+last.c;
-  const columns=closeOnly?['點序','收']:['棒序','開','高','低','收'];
-  const rows=bars.map((b,i)=>(closeOnly?[i+1,b.c]:[i+1,b.o,b.h,b.l,b.c]));
-  const data='<details class="pa-data"><summary>查看已揭露的 '+(closeOnly?'收盤價':'OHLC 數字')+'</summary><div class="reader-table-wrap"><table><thead><tr>'+columns.map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></details>';
-  const chartLabel=closeOnly?"合成收盤價折線，"+progress:"假想價格圖，"+progress+"，藍色收高、灰色收低";
-  const scope=closeOnly?"每點只給一筆合成收盤價，橫軸為觀察順序。折線不表示棒內路徑或成交。":"本網站自編假想資料，每根視為一個已完成的十分鐘區間。座標範圍事前固定，參考線只在相應棒已揭露後顯示。藍色收高、灰色收低。這是學習圖例，沒有模擬成交或績效。";
+  const latest=isEvent?"第 "+n+" 筆："+esc(last.time)+"／價格 "+last.c:closeOnly?'本點收盤 '+last.c:'本根：開 '+last.o+'／高 '+last.h+'／低 '+last.l+'／收 '+last.c;
+  const columns=isEvent?["列序","時間","價格"]:closeOnly?['點序','收']:['棒序','開','高','低','收'];
+  const rows=bars.map((b,i)=>(isEvent?[i+1,b.time,b.c]:closeOnly?[i+1,b.c]:[i+1,b.o,b.h,b.l,b.c]));
+  const data='<details class="pa-data"><summary>查看已揭露的 '+(isEvent?'事件明細':closeOnly?'收盤價':'OHLC 數字')+'</summary><div class="reader-table-wrap"><table><thead><tr>'+columns.map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></details>';
+  const chartLabel=isEvent?"合成事件價位折線，"+progress:closeOnly?"合成收盤價折線，"+progress:"假想價格圖，"+progress+"，藍色收高、灰色收低";
+  const scope=isEvent?"橫軸是給定列序。間距不代表時間長度，連線也不表示中間有成交。委託與成交回報另外核對。":closeOnly?"每點只給一筆合成收盤價，橫軸為觀察順序。折線不表示棒內路徑或成交。":"本網站自編假想資料，每根視為一個已完成的十分鐘區間。座標範圍事前固定，參考線只在相應棒已揭露後顯示。藍色收高、灰色收低。這是學習圖例，沒有模擬成交或績效。";
   return '<section class="pa-replay" aria-label="自編逐步圖例"><h2 id="reader-chart" tabindex="-1">'+esc(c.title)+'</h2><p>'+esc(c.context)+'</p>'+
    '<div class="pa-chart"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+chartLabel+'">'+grid+levels+line+ink+'</svg></div>'+
    '<div class="pa-replay-controls"><button type="button" class="btn secondary small" data-replay="previous" '+(n<=1?"disabled":"")+'>← 前一'+unit+'</button>'+
@@ -53,7 +55,7 @@
  function quizHTML(a,s){
   const rows=(a.caseQuiz||[]).map((q,i)=>({q,i}));
   const staged=rows.filter(({q})=>q.afterBar!=null), independent=rows.filter(({q})=>q.afterBar==null);
-  const unit=a.chartCase?.closes?"點":"根";
+  const unit=unitOf(a.chartCase);
   const visible=staged.filter(({q})=>visibleAt(q,s.visible));
   const next=staged.find(({q})=>!visibleAt(q,s.visible));
   const checkpoint=staged.length?'<section class="pa-quiz pa-checkpoints"><h2 id="reader-checkpoints">逐步自測</h2>'+

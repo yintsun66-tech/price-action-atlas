@@ -1,0 +1,80 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "databento-trades-sequence-and-event-time",
+    "url": "https://databento.com/docs/schemas/trades",
+    "sourceTitle": "Trades",
+    "sourceTitleZh": "Databento｜逐筆成交的事件時間與訊息序號",
+    "authorConfirmed": "Databento",
+    "readScope": "實讀 Trades 結構與欄位定義，包含 publisher_id、instrument_id、ts_event、ts_recv 和 sequence。",
+    "summaryZh": "這個成交資料結構把事件時間、資料商接收時間和原交易場所分配的訊息序號分開。來源與商品也有各自識別碼。資料清理應先核對欄位意義，再決定同時間記錄怎麼排序。",
+    "limitsZh": "僅核對公開資料規格。沒有擷取行情，未驗證個別交易所的序號重置、通道範圍或訂單回報。",
+    "keyPointsZh": [
+      "採用欄位與資料限制的原文說明。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/schemas/trades"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 Trades 結構與欄位定義，包含 publisher_id、instrument_id、ts_event、ts_recv 和 sequence。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "databento-common-event-clock-conventions",
+    "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+    "sourceTitle": "Common fields, enums, and types",
+    "sourceTitleZh": "Databento｜事件時間與接收時間的差異",
+    "authorConfirmed": "Databento",
+    "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
+    "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
+    "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
+    "keyPointsZh": [
+      "採用欄位與資料限制的原文說明。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/conventions/common-fields-enums-types"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "tradingview-strategies-intrabar-assumptions",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/strategies/",
+    "sourceTitle": "Strategies",
+    "sourceTitleZh": "TradingView｜歷史棒內路徑是模擬假設",
+    "authorConfirmed": "TradingView",
+    "readScope": "實讀 Broker emulator 與 Bar Magnifier 的原文，包含預設路徑推定與改用較低週期資料的例題。",
+    "summaryZh": "歷史策略模擬器在僅有圖表價格時，會依既定方式推定棒內順序。允許使用較細的週期時，另取該週期開高低收以改善模擬細節。這是平台的成交推定，與自行取得可查證的逐筆和帳戶回報不同。",
+    "limitsZh": "未執行策略，未針對本例開盤距高低一樣遠時宣稱模擬器先走哪邊。",
+    "keyPointsZh": [
+      "採用欄位與資料限制的原文說明。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/strategies/"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 Broker emulator 與 Bar Magnifier 的原文，包含預設路徑推定與改用較低週期資料的例題。"
+    }
+  }
+]

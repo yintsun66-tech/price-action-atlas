@@ -972,7 +972,7 @@
         "更細資料減少歧義，仍不能直接視為真實成交。"
       ],
       "hasCases": true,
-      "hasChart": false,
+      "hasChart": true,
       "figureCount": 1
     },
     {
@@ -1408,7 +1408,9 @@
       ],
       "batch": 1,
       "topic": "基礎",
-      "figureCount": 1
+      "figureCount": 1,
+      "hasChart": true,
+      "hasCases": true
     },
     {
       "id": "practice-context-hypothesis",

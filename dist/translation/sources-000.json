@@ -2243,6 +2243,82 @@
     "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   },
   {
+    "id": "0c44eaab99fc4c3cc4a3",
+    "url": "https://databento.com/docs/schemas/trades",
+    "sourceTitle": "Trades",
+    "titleZh": "Databento｜逐筆成交的事件時間與訊息序號",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "這個成交資料結構把事件時間、資料商接收時間和原交易場所分配的訊息序號分開。來源與商品也有各自識別碼。資料清理應先核對欄位意義，再決定同時間記錄怎麼排序。",
+    "readScope": "實讀 Trades 結構與欄位定義，包含 publisher_id、instrument_id、ts_event、ts_recv 和 sequence。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-intrabar-path",
+        "index": 1
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "databento-trades-sequence-and-event-time"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "published": "",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "databento-trades-sequence-and-event-time",
+        "url": "https://databento.com/docs/schemas/trades",
+        "sourceTitle": "Trades",
+        "sourceTitleZh": "Databento｜逐筆成交的事件時間與訊息序號",
+        "authorConfirmed": "Databento",
+        "readScope": "實讀 Trades 結構與欄位定義，包含 publisher_id、instrument_id、ts_event、ts_recv 和 sequence。",
+        "summaryZh": "這個成交資料結構把事件時間、資料商接收時間和原交易場所分配的訊息序號分開。來源與商品也有各自識別碼。資料清理應先核對欄位意義，再決定同時間記錄怎麼排序。",
+        "limitsZh": "僅核對公開資料規格。沒有擷取行情，未驗證個別交易所的序號重置、通道範圍或訂單回報。",
+        "keyPointsZh": [
+          "採用欄位與資料限制的原文說明。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/schemas/trades"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀 Trades 結構與欄位定義，包含 publisher_id、instrument_id、ts_event、ts_recv 和 sequence。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "採用欄位與資料限制的原文說明。"
+    ],
+    "limitsZh": "僅核對公開資料規格。沒有擷取行情，未驗證個別交易所的序號重置、通道範圍或訂單回報。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/schemas/trades"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 Trades 結構與欄位定義，包含 publisher_id、instrument_id、ts_event、ts_recv 和 sequence。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
+  },
+  {
     "id": "0cc6c38481d15bbb7c50",
     "url": "https://www.tradingview.com/support/solutions/43000709225-what-are-tick-based-intervals/",
     "sourceTitle": "What are tick-based intervals",
@@ -3017,7 +3093,7 @@
       {
         "kind": "article-source",
         "id": "practice-replay-evidence",
-        "index": 3
+        "index": 5
       },
       {
         "kind": "review",
@@ -3159,7 +3235,7 @@
       {
         "kind": "article-source",
         "id": "practice-replay-evidence",
-        "index": 1
+        "index": 3
       },
       {
         "kind": "review",
@@ -4601,6 +4677,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "2feb1fd4f4a2748172de",
+    "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+    "sourceTitle": "Common fields, enums, and types",
+    "titleZh": "Databento｜事件時間與接收時間的差異",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
+    "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "databento-common-event-clock-conventions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "published": "",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "databento-common-event-clock-conventions",
+        "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+        "sourceTitle": "Common fields, enums, and types",
+        "sourceTitleZh": "Databento｜事件時間與接收時間的差異",
+        "authorConfirmed": "Databento",
+        "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
+        "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
+        "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
+        "keyPointsZh": [
+          "採用欄位與資料限制的原文說明。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/conventions/common-fields-enums-types"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "採用欄位與資料限制的原文說明。"
+    ],
+    "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/conventions/common-fields-enums-types"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
   },
   {
     "id": "30448c1eaa4bdc095d16",
@@ -7941,7 +8088,7 @@
       {
         "kind": "article-source",
         "id": "practice-replay-evidence",
-        "index": 4
+        "index": 6
       },
       {
         "kind": "review",
@@ -8599,173 +8746,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）"
-  },
-  {
-    "id": "6ece81e3873a1d178a0a",
-    "url": "https://www.learntotradethemarket.com/price-action-trading-forex",
-    "sourceTitle": "What Is Price Action Trading ?",
-    "titleZh": "什麼是價格行為交易？",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Fuller 主張先從價格結構區分趨勢與整理，再把型態放回關鍵位置觀察；不能只憑一根訊號棒決定交易。",
-    "readScope": "已讀定義、簡潔圖表、趨勢／整理、型態與匯合位置、結語及作者介紹；未觀看付費課、讀取外連全文或驗證圖例成交。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-nial-fuller-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "nial-fuller",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "discovery-nial-fuller-2"
-      }
-    ],
-    "resourceIds": [
-      "discovery-nial-fuller-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-nial-fuller-2",
-        "scope": "免費圖文。 價格結構、趨勢／整理與訊號位置入門；含作者明言的失敗 setup 範例。 圖示為概念教學，不等於該交易曾實際成交。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "discovery-nial-fuller-2",
-        "url": "https://www.learntotradethemarket.com/price-action-trading-forex",
-        "sourceTitle": "What Is Price Action Trading ?",
-        "sourceTitleZh": "什麼是價格行為交易？",
-        "authorConfirmed": "Nial Fuller",
-        "checked": "2026-10-30",
-        "published": null,
-        "status": "body-summary",
-        "readScope": "已讀定義、簡潔圖表、趨勢／整理、型態與匯合位置、結語及作者介紹；未觀看付費課、讀取外連全文或驗證圖例成交。",
-        "summaryZh": "Fuller 主張先從價格結構區分趨勢與整理，再把型態放回關鍵位置觀察；不能只憑一根訊號棒決定交易。",
-        "keyPointsZh": [
-          "以高低點推進或橫向往返描述行情狀態，再檢查型態所在位置。",
-          "把型態與支撐、阻力一起觀察；原文也包含失敗例子，並未宣稱每筆都獲利。"
-        ],
-        "shortExcerpt": {
-          "en": "not every trade will be a winner",
-          "zh": "並非每筆交易都會獲利。",
-          "scope": "作者展示失敗設定，提醒讀者保留虧損可能；不是對成功率的數值估計。"
-        },
-        "limitsZh": "高機率、不必看新聞與指標浪費時間是作者主張，文中未提供可獨立核驗的勝率、成本或樣本外結果。作者銷售課程；學員與追蹤數為自述，不是獨立評價。未取得整篇翻譯授權。",
-        "evidence": {
-          "urls": [
-            "https://www.learntotradethemarket.com/price-action-trading-forex"
-          ],
-          "accessMethod": "實際讀取英文原作者公開正文",
-          "scope": "定義、結構、型態、匯合位置與作者介紹；留言及外連教材另計。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Nial Fuller／Learn To Trade The Market"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "以高低點推進或橫向往返描述行情狀態，再檢查型態所在位置。",
-      "把型態與支撐、阻力一起觀察；原文也包含失敗例子，並未宣稱每筆都獲利。"
-    ],
-    "limitsZh": "高機率、不必看新聞與指標浪費時間是作者主張，文中未提供可獨立核驗的勝率、成本或樣本外結果。作者銷售課程；學員與追蹤數為自述，不是獨立評價。未取得整篇翻譯授權。",
-    "evidence": {
-      "urls": [
-        "https://www.learntotradethemarket.com/price-action-trading-forex"
-      ],
-      "accessMethod": "實際讀取英文原作者公開正文",
-      "scope": "定義、結構、型態、匯合位置與作者介紹；留言及外連教材另計。"
-    },
-    "shortExcerpt": {
-      "en": "not every trade will be a winner",
-      "zh": "並非每筆交易都會獲利。",
-      "scope": "作者展示失敗設定，提醒讀者保留虧損可能；不是對成功率的數值估計。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Nial Fuller"
-  },
-  {
-    "id": "6fd0a5f60ad06b3b7d4e",
-    "url": "https://www.tradingsetupsreview.com/3-price-action-examples-trapped-traders/",
-    "sourceTitle": "3 Price Action Examples Of Trapped Traders",
-    "titleZh": "被套與踏空：觀念、背景與證據",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "作者用被套與踏空的解釋框架，把目光放回背景與重要位置，並明說觀念不等於策略。短句譯文與原創搭配圖集中在來源卡。",
-    "readScope": "已讀三例、背景／對比／自我控制結語及頁尾使用說明；未確認真實部位或績效。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "woods-trapped-context"
-      },
-      {
-        "kind": "review",
-        "id": "source-woods-trapped"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-woods-trapped",
-        "url": "https://www.tradingsetupsreview.com/3-price-action-examples-trapped-traders/",
-        "sourceTitle": "3 Price Action Examples Of Trapped Traders",
-        "sourceTitleZh": "被套與踏空：觀念、背景與證據",
-        "checked": "2026-10-30",
-        "published": null,
-        "status": "body-summary",
-        "readScope": "已讀三例、背景／對比／自我控制結語及頁尾使用說明；未確認真實部位或績效。",
-        "summaryZh": "作者用被套與踏空的解釋框架，把目光放回背景與重要位置，並明說觀念不等於策略。短句譯文與原創搭配圖集中在來源卡。",
-        "keyPointsZh": [],
-        "limitsZh": "三例是選取的教學例子，心理敘事不是帳戶證據；沒有獨立成效評分。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingsetupsreview.com/3-price-action-examples-trapped-traders/"
-          ],
-          "accessMethod": "實際讀取英文原作者完整公開正文",
-          "scope": "三個市場案例與三項原則至頁尾說明；外連教材另計。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Galen Woods"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Woods 區分持有不利部位的被套者，以及提早退出後踏空的交易者，用期貨、外匯與股票例子比較。重點是前段背景、重要位置與後續反應，不是看見外包棒失敗就直接進場。",
-      "readScope": "已讀三個案例、背景／對比／自我控制結語與頁尾說明；未重製圖片、讀取外連全文或確認真實帳戶部位。",
-      "checked": "2026-10-30",
-      "translationScope": "精簡繁中摘要與必要英文短句；圖中的交易者心理仍是作者解釋。",
-      "cardId": "woods-trapped-context"
-    },
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "三例是選取的教學例子，心理敘事不是帳戶證據；沒有獨立成效評分。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingsetupsreview.com/3-price-action-examples-trapped-traders/"
-      ],
-      "accessMethod": "實際讀取英文原作者完整公開正文",
-      "scope": "三個市場案例與三項原則至頁尾說明；外連教材另計。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
   }
 ]

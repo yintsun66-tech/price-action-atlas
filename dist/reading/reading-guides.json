@@ -1522,9 +1522,15 @@
       {
         "id": "pp2-signal-gap",
         "label": "訊號確認與成交時點"
+      },
+      {
+        "id": "practice-replay-evidence",
+        "label": "看同一根 K 棒的乙路徑與模擬回報"
       }
     ],
-    "editorialUpdated": "2026-11-21"
+    "editorialUpdated": "2026-12-13",
+    "advancedFrom": 6,
+    "advancedLabel": "進階｜同時間戳的原始列序"
   },
   "pp2-time-exit": {
     "question": "第六根 K 棒收線時，該記下哪個退出價格？",
@@ -2657,9 +2663,13 @@
       {
         "id": "practice-context-hypothesis",
         "label": "練習在答案出現前記下行情背景"
+      },
+      {
+        "id": "pp2-intrabar-path",
+        "label": "改看甲路徑，比對同時間戳的列序"
       }
     ],
-    "editorialUpdated": "2026-12-11",
+    "editorialUpdated": "2026-12-13",
     "advancedFrom": 5,
     "advancedLabel": "進階資料查核"
   },
