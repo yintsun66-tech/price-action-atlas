@@ -1675,6 +1675,10 @@
       {
         "id": "school-same-chart",
         "label": "同一張圖可加入哪些資料？"
+      },
+      {
+        "id": "licensed-measured-move",
+        "label": "同為 105，波段量度從哪裡開始？"
       }
     ],
     "editorialUpdated": "2026-12-13"
@@ -2368,9 +2372,15 @@
       {
         "id": "licensed-support-resistance",
         "label": "回頭檢查支撐與壓力區怎麼畫"
+      },
+      {
+        "id": "wyckoff-template-uncertainty",
+        "label": "用同一段行情重畫七欄點數圖"
       }
     ],
-    "editorialUpdated": "2026-12-10"
+    "editorialUpdated": "2026-12-13",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜比較兩種投射方法"
   },
   "licensed-trends": {
     "question": "圖上第二點 106 是高點。遮住第三點時，你能確認嗎？",

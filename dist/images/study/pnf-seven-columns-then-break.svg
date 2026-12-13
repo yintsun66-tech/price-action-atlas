@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="313" viewBox="0 0 360 313" role="img" aria-labelledby="title desc">
+  <title id="title">整理帶入、盤整和帶出共七欄</title>
+  <desc id="desc">格值 0.25 點，四格轉向。A 由 95 漲入，B 至 F 整理。G 為向上突破欄，先到 100.25，超過原上緣 100。</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
+    .title { font-size: 18px; font-weight: 750; }
+    .key { font-weight: 700; }
+    .small { font-size: 13px; fill: #354e5f; }
+    .up text { fill: #216b52; }
+    .down text { fill: #8d4425; }
+  </style>
+  <rect x="1" y="1" width="358" height="311" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
+  <text x="20" y="33" class="title">整理帶入、盤整和帶出共七欄</text>
+  <text x="20" y="57" class="small">每格 0.25 點｜四格轉向＝1 點</text>
+  <rect x="308" y="63" width="31" height="171" rx="5" fill="#e2f1e9"/>
+  <path d="M72 77 H341" stroke="#d8e5eb" />
+  <path d="M72 93 H341" stroke="#89a7bc" stroke-dasharray="5 4"/>
+  <path d="M72 109 H341" stroke="#d8e5eb" />
+  <path d="M72 125 H341" stroke="#d8e5eb" />
+  <path d="M72 141 H341" stroke="#d8e5eb" />
+  <path d="M72 157 H341" stroke="#d8e5eb" />
+  <path d="M72 173 H341" stroke="#d8e5eb" />
+  <path d="M72 189 H341" stroke="#d8e5eb" />
+  <path d="M72 205 H341" stroke="#d8e5eb" />
+  <path d="M72 221 H341" stroke="#d8e5eb" />
+  <text x="64" y="81" class="small" text-anchor="end">100.25</text>
+  <text x="64" y="97" class="small" text-anchor="end">100</text>
+  <text x="64" y="129" class="small" text-anchor="end">99.50</text>
+  <text x="64" y="193" class="small" text-anchor="end">98.50</text>
+  <text x="64" y="225" class="small" text-anchor="end">98</text>
+  <g text-anchor="middle" class="key up">
+    <text x="95" y="226">X</text>
+    <text x="95" y="210">X</text>
+    <text x="95" y="194">X</text>
+    <text x="95" y="178">X</text>
+    <text x="95" y="162">X</text>
+    <text x="95" y="146">X</text>
+    <text x="95" y="130">X</text>
+    <text x="95" y="114">X</text>
+    <text x="95" y="98">X</text>
+  </g>
+  <g text-anchor="middle" class="key down">
+    <text x="133" y="114">O</text>
+    <text x="133" y="130">O</text>
+    <text x="133" y="146">O</text>
+    <text x="133" y="162">O</text>
+    <text x="133" y="178">O</text>
+    <text x="133" y="194">O</text>
+    <text x="133" y="210">O</text>
+    <text x="133" y="226">O</text>
+  </g>
+  <g text-anchor="middle" class="key up">
+    <text x="171" y="210">X</text>
+    <text x="171" y="194">X</text>
+    <text x="171" y="178">X</text>
+    <text x="171" y="162">X</text>
+    <text x="171" y="146">X</text>
+    <text x="171" y="130">X</text>
+    <text x="171" y="114">X</text>
+    <text x="171" y="98">X</text>
+  </g>
+  <g text-anchor="middle" class="key down">
+    <text x="209" y="114">O</text>
+    <text x="209" y="130">O</text>
+    <text x="209" y="146">O</text>
+    <text x="209" y="162">O</text>
+    <text x="209" y="178">O</text>
+    <text x="209" y="194">O</text>
+  </g>
+  <g text-anchor="middle" class="key up">
+    <text x="247" y="178">X</text>
+    <text x="247" y="162">X</text>
+    <text x="247" y="146">X</text>
+    <text x="247" y="130">X</text>
+  </g>
+  <g text-anchor="middle" class="key down">
+    <text x="285" y="146">O</text>
+    <text x="285" y="162">O</text>
+    <text x="285" y="178">O</text>
+    <text x="285" y="194">O</text>
+    <text x="285" y="210">O</text>
+    <text x="285" y="226">O</text>
+  </g>
+  <g text-anchor="middle" class="key up">
+    <text x="323" y="210">X</text>
+    <text x="323" y="194">X</text>
+    <text x="323" y="178">X</text>
+    <text x="323" y="162">X</text>
+    <text x="323" y="146">X</text>
+    <text x="323" y="130">X</text>
+    <text x="323" y="114">X</text>
+    <text x="323" y="98">X</text>
+    <text x="323" y="82">X</text>
+  </g>
+  <path d="M95 229 v8" stroke="#328364" stroke-width="2"/>
+  <path d="M91 234 l4 5 4-5" stroke="#328364" stroke-width="2" fill="none"/>
+  <text x="95" y="254" class="key" text-anchor="middle">A</text>
+  <text x="133" y="254" class="key" text-anchor="middle">B</text>
+  <text x="171" y="254" class="key" text-anchor="middle">C</text>
+  <text x="209" y="254" class="key" text-anchor="middle">D</text>
+  <text x="247" y="254" class="key" text-anchor="middle">E</text>
+  <text x="285" y="254" class="key" text-anchor="middle">F</text>
+  <text x="323" y="254" class="key" text-anchor="middle">G</text>
+  <text x="20" y="279" class="small">A 起於 95，圖中省略 98 以下</text>
+  <text x="20" y="299" class="key">98 ＋ 7 × 0.25 × 4 ＝ 105</text>
+</svg>

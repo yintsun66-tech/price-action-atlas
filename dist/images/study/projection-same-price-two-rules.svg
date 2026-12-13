@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="292" viewBox="0 0 360 292" role="img" aria-labelledby="title desc">
+  <title id="title">同一走勢的兩個 105</title>
+  <desc id="desc">波段用整理上緣一百加前一波五點。點數圖用整理低點九十八加七點。兩種方法共用同一合成行情。</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
+    .title { font-size: 18px; font-weight: 750; }
+    .key { font-weight: 700; }
+    .small { font-size: 13px; fill: #354e5f; }
+    .up { fill: #216b52; }
+    .down { fill: #8d4425; }
+  </style>
+  <rect x="1" y="1" width="358" height="290" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
+  <text x="20" y="33" class="title">同一走勢的兩個 105</text>
+  <text x="20" y="57" class="small">整理區 98–100｜向上越界至 100.25</text>
+  <rect x="20" y="75" width="320" height="76" rx="10" fill="#edf4fa" stroke="#bfd5e5"/>
+  <text x="34" y="99" class="key">價格波段｜從整理上緣起算</text>
+  <text x="34" y="125" class="key">100 ＋ (100 − 95) ＝ 105</text>
+  <text x="250" y="125" class="small">前波 5 點</text>
+  <rect x="20" y="163" width="320" height="76" rx="10" fill="#e9f4ee" stroke="#b8d9ca"/>
+  <text x="34" y="188" class="key">點數圖｜本例從整理低點起算</text>
+  <text x="34" y="214" class="key">98 ＋ (7 × 0.25 × 4) ＝ 105</text>
+  <text x="250" y="214" class="small">投射 7 點</text>
+  <text x="20" y="266" class="small">兩個目標價共用同一組合成行情</text>
+</svg>

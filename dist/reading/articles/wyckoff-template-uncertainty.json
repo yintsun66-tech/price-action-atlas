@@ -69,6 +69,15 @@
         "等第八點到 112，才可在這條折線追加「104 為所觀察點的局部低點，隨後越過 110」。各觀察點都未低於 100，所以按本題資料沒有觀察到下破回收。這是可能的區間內測試分支；圖無完整 K 棒和成交量，盤中未取樣價位與價量確認仍未知。",
         "Bruce Fraser 以較高低點示範不含彈簧（Spring）的累積圖式，並稱圖中位置為最後支撐點（Last Point of Support，LPS）。Wyckoff Analytics 的事件定義也指出測試可以留在區間內，該頁的 LPS 條目則描述強勢訊號後的回落低點。請先寫價格、邊界及時點，再寫採用哪份教材的術語。"
       ]
+    },
+    {
+      "heading": "進階｜換了格值，還能用原來的七欄嗎？",
+      "paragraphs": [
+        "本節與「量度漲跌幅目標」共用獨立的上行例，前面的 48 點下行例仍可另讀。價格依序是 95 → 100 → 98 → 100 → 98.50 → 99.50 → 98 → 100.25。點數圖（Point & Figure，P&F）以 X 欄記上行、O 欄記下行。每格 0.25 點，反向移動至少 4 格，也就是 1 點，才建立新欄。",
+        "採用 ChartSchool 對延伸盤整的計數口徑，從帶入欄開始，計入整理欄及突破帶出欄。圖上 A 為帶入，B–F 為整理，G 為向上突破。G 在 100.25 首次超過原上緣 100，合計 7 欄。以整理低點 98 起算，7 × 0.25 × 4＝7 點，目標是 98＋7＝105。這是指定口徑的示範。威科夫作者若選不同的計數線或投射基準，必須連同方法一起記下。",
+        "反例｜把格值改成 0.50 點、轉向仍用 4 格。反向門檻變成 2 點，100 跌到 98.50 的 1.50 點不會起新 O 欄。用同一序列重畫，五欄的方向依序為 X、O、X、O、X；最後的 100.25 只填到 100，尚未超過先前的 X 欄高。直接用舊 7 欄算出 98＋14＝112，會把舊圖的欄數移植到新圖。",
+        "Sierra Chart 文件把每跳的價格變動與一格包含幾跳分開，並說明原始資料與棒內高低處理次序會影響欄的建立。這裡已給出合成價位的順序。若手上只有一根 K 棒的開高低收，實際高低到達次序仍須另外查證。本例的 105 只是一個價格投射，沒有成交或結果驗證。"
+      ]
     }
   ],
   "glossary": [
@@ -162,6 +171,30 @@
       "access": "公開原作者文章與教材",
       "scope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
       "license": "指定範圍繁中摘要，附英文原文。"
+    },
+    {
+      "title": "ChartSchool｜點數圖橫向計數與目標",
+      "originalTitle": "P&F Price Objectives: Horizontal Counts",
+      "url": "https://chartschool.stockcharts.com/table-of-contents/chart-analysis/point-and-figure-charts/p-and-f-price-objectives/p-and-f-price-objectives-horizontal-counts",
+      "author": "StockCharts ChartSchool",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-13",
+      "access": "原作者或官方公開英文正文",
+      "scope": "實讀形態、延伸盤整與風險小節，未重建文中個股行情。原頁未見明確發布或修訂年月日。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Sierra Chart｜點數圖的跳動、格值與資料來源",
+      "originalTitle": "Point and Figure Chart",
+      "url": "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php",
+      "author": "Sierra Chart",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-13",
+      "access": "原作者或官方公開英文正文",
+      "scope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。原頁未見明確發布或修訂年月日。",
+      "license": "本站繁中選段摘要，附英文原文。"
     }
   ],
   "caseQuiz": [
@@ -204,6 +237,16 @@
       ],
       "answerIndex": 0,
       "explanation": "到 104 時只知道回落點高於 103。隨後 112 高於 110，才可更新這組離散點的局部低點與越界紀錄。所給價位沒跌破 100，且題目缺少完整 K 棒與成交量。"
+    },
+    {
+      "question": "格值改成 0.50，仍要反向 4 格。行情由 100 跌到 98.50 時，原圖的第四欄還會出現嗎？",
+      "choices": [
+        "這段先不建新欄，因為反向至少要 2 點",
+        "會，反向 4 格始終等於 1 點",
+        "會，重算時只替換格值，欄數固定"
+      ],
+      "answerIndex": 0,
+      "explanation": "0.50 × 4＝2 點，100 − 98.50＝1.50 點，這段不會建立新 O 欄。因此要從原始序列重畫，不能沿用七欄。"
     }
   ],
   "contentRevisions": [

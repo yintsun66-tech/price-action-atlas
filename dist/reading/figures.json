@@ -1077,7 +1077,7 @@
       "caption": "本站另設路徑丙。前綴最後一點是 103。圖已揭露第八點，作答時先遮住右側 112。",
       "alt": "上緣 110，下緣 100。第五點 103、第六點 109、第七點 104、第八點 112；第八點才越過上緣。",
       "article": "wyckoff-template-uncertainty",
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true,
       "mobileSrc": "images/study/wyckoff-higher-low-without-spring.svg",
       "mobileWidth": 360,
@@ -1322,6 +1322,36 @@
       "mobileSrc": "images/study/cancel-request-before-fill.svg",
       "mobileWidth": 360,
       "mobileHeight": 302
+    },
+    {
+      "id": "projection-same-price-two-rules",
+      "title": "同一個 105 的兩套算式",
+      "src": "images/study/projection-same-price-two-rules.svg",
+      "width": 360,
+      "height": 292,
+      "caption": "本站合成例。同一走勢越過原區間，波段法用 100＋5，點數圖用 98＋7。兩種結果都還未到價。",
+      "alt": "價格波段由上緣一百加五。點數圖由低點九十八加七。兩個目標價都為一百零五，共用同一價格序列。",
+      "article": "licensed-measured-move",
+      "afterSection": 5,
+      "synthetic": true,
+      "mobileSrc": "images/study/projection-same-price-two-rules.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 292
+    },
+    {
+      "id": "pnf-seven-columns-then-break",
+      "title": "格值 0.25、四格轉向時的七欄",
+      "src": "images/study/pnf-seven-columns-then-break.svg",
+      "width": 360,
+      "height": 313,
+      "caption": "本站合成點數圖。A 引入，B–F 整理，G 首次越過 100 至 100.25。七欄投射 7 點，從 98 得 105。",
+      "alt": "七欄方向交替，A 上行帶入，B 至 F 整理，G 上行到一百點二五。最低觀察位置九十八。改用零點五的格值需要重畫。",
+      "article": "wyckoff-template-uncertainty",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/pnf-seven-columns-then-break.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 313
     }
   ]
 }

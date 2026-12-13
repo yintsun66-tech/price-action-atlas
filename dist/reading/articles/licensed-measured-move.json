@@ -4,8 +4,16 @@
   "level": "基礎",
   "minutes": 14,
   "mode": "licensed-section",
-  "revision": "2026-10-31",
-  "courseRefs": [],
+  "revision": "2026-12-13",
+  "courseRefs": [
+    {
+      "version": "Main／Forex 共用",
+      "unit": "20A",
+      "topic": "量度漲跌幅",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
+      "relation": "相關主題補讀"
+    }
+  ],
   "translationStatus": "Targets 小節文字已完整翻譯並保留英文；圖片未重用，其他小節依各自範圍另列。",
   "provenance": "所選原段完整保留，繁中譯文逐段對照。導讀、合成圖、算例及練習為本站新增；原文與新增內容依所列授權提供，沒有使用來源圖片。",
   "id": "licensed-measured-move",
@@ -50,6 +58,15 @@
       "heading": "五、邊際買方是作者敘述，並非可直接交易的門檻",
       "paragraphs": [
         "新增末段依原文描述邊際買方、首次修正與較低高點。原文沒有逐筆委託、明確確認方法或交易成本；不能僅由成交有對手方，就推斷價格何時必然崩跌。"
+      ]
+    },
+    {
+      "heading": "進階｜兩種方法都畫出 105，紀錄能合併嗎？",
+      "paragraphs": [
+        "延伸前面的 95 到 100 與 98–100 整理。這次把完整的合成價格序列固定為 95 → 100 → 98 → 100 → 98.50 → 99.50 → 98 → 100.25。價格波段法沿用原題，先量 100 − 95＝5，再從整理上緣 100 加 5，畫出 105。100.25 是本次看到的第一個越界觀察值，作圖的投射起點仍是事前定好的 100。",
+        "同一序列也能畫點數圖（Point & Figure，P&F）。依配對教材的設定，在向上突破時數到 7 欄，每格 0.25 點，轉向需 4 格。推估距離是 7 點，以這個示例的整理低點 98 為基準，得到 98＋7＝105。兩份紀錄共用同一條價格路徑。目標相同只能記為重合，沒有獨立樣本可用來提高到價機率。",
+        "反例｜把點數圖的 7 點加到波段法的 100，得到 107。算術本身正確，但它混用了兩套規則。要比較 107 的結果，須先把它明列為另一種方法，保留形成時點及獨立的評估紀錄。若目前只看到價格到 100.25，兩個 105 都還只是畫在圖上的目標價。",
+        "英文選讀｜Brad Wolff 的 2023-08-30 日報把雙底向上投射與頸線突破後的跟進分開。2023-08-17 的日報則列出下方推估與短期較小的第二段跌勢。該兩個價位都是原作者歷史判讀；本站 105 算例另編。Brooks 官方 Main／Forex 共用 20A「量度漲跌幅」列為相關補讀。"
       ]
     }
   ],
@@ -104,6 +121,42 @@
       "access": "已核對公開授權政策。",
       "scope": "核對署名、改作及相同授權要求。",
       "license": "政策說明。"
+    },
+    {
+      "title": "Brad Wolff｜雙底量度價與突破後的跟進",
+      "originalTitle": "Emini Bulls Want Measured Move Up",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-measured-move-up/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2023-08-30",
+      "checked": "2026-12-13",
+      "access": "原作者或官方公開英文正文",
+      "scope": "實讀盤前 E-mini 日線正文，包含雙底、頸線與反方情境。原頁署名日期為 2023-08-30。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Brad Wolff｜向下投射和先看第二段下跌",
+      "originalTitle": "Emini Bears Want Measured Move Down",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bears-want-measured-move-down/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2023-08-17",
+      "checked": "2026-12-13",
+      "access": "原作者或官方公開英文正文",
+      "scope": "實讀盤前 E-mini 日線正文的向下突破、投射與後續段落。原頁署名日期為 2023-08-17。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "ChartSchool｜點數圖橫向計數與目標",
+      "originalTitle": "P&F Price Objectives: Horizontal Counts",
+      "url": "https://chartschool.stockcharts.com/table-of-contents/chart-analysis/point-and-figure-charts/p-and-f-price-objectives/p-and-f-price-objectives-horizontal-counts",
+      "author": "StockCharts ChartSchool",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-13",
+      "access": "原作者或官方公開英文正文",
+      "scope": "實讀形態、延伸盤整與風險小節，未重建文中個股行情。原頁未見明確發布或修訂年月日。",
+      "license": "本站繁中選段摘要，附英文原文。"
     }
   ],
   "translationTitle": "Targets／目標：完整小節文字對照",
@@ -213,6 +266,16 @@
       ],
       "answerIndex": 2,
       "explanation": "本頁已補完 Targets 小節文字，其他小節與來源圖片仍按各自範圍另列。"
+    },
+    {
+      "question": "同一走勢的兩套算法都得到 105。要保存哪兩個算式？",
+      "choices": [
+        "波段用 100＋5，點數圖用 100＋7",
+        "波段用 98＋5，點數圖用 100＋7",
+        "波段用 100＋5，點數圖用 98＋7"
+      ],
+      "answerIndex": 2,
+      "explanation": "波段從事先指定的上緣 100 投射前一波的 5 點。點數圖本例從低點 98 投射 7 點。目標價同為 105，兩份資料共用同一條價格路徑。"
     }
   ],
   "translationRevisions": [
