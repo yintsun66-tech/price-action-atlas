@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch99-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "兩篇突破案例加入逐步揭露題目。收盤折線只顯示已給價位。",
+      "articles": [],
+      "referencedArticles": [
+        "bp2-failed-breakout",
+        "community-failed-followthrough"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-above-january-24th-major-lower-high/",
+        "https://www.brookstradingcourse.com/analysis/e-mini-failed-breakout-below-tight-trading-range/",
+        "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/"
+      ],
+      "notes": [
+        "續讀兩篇英文日報，新增回放資料覆蓋的官方英文說明。實讀範圍見 docs/content-batch99.md。"
+      ]
+    },
+    {
       "id": "content-batch98-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

@@ -4219,6 +4219,91 @@
     "authorConfirmed": "Sierra Chart"
   },
   {
+    "id": "2b6d5fc053adac846a26",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-above-january-24th-major-lower-high/",
+    "sourceTitle": "Emini Failed Breakout above January 24th Major Lower High",
+    "titleZh": "Brad Wolff｜越過較低高點後，失敗與回測仍有競爭",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者看到日線越過 1 月 24 日高點後回落，列為可能的突破失敗。空方仍想看到續跌的強空棒，多方則可能把它解讀為對 2 月 12 日突破點的回測；缺少明確向下突破時，橫向整理仍是考量。",
+    "readScope": "實讀 E-mini 日線段的越界、可能失敗、三角形回測及反方條件。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-230276"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-failed-breakout",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-230276"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-230276"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-230276",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "brad-post-230276",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-above-january-24th-major-lower-high/",
+        "sourceTitle": "Emini Failed Breakout above January 24th Major Lower High",
+        "sourceTitleZh": "Brad Wolff｜越過較低高點後，失敗與回測仍有競爭",
+        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+        "published": "2025-02-21",
+        "dateNoteZh": "原頁標示 2025-02-21。",
+        "readScope": "實讀 E-mini 日線段的越界、可能失敗、三角形回測及反方條件。",
+        "summaryZh": "作者看到日線越過 1 月 24 日高點後回落，列為可能的突破失敗。空方仍想看到續跌的強空棒，多方則可能把它解讀為對 2 月 12 日突破點的回測；缺少明確向下突破時，橫向整理仍是考量。",
+        "keyPointsZh": [
+          "「回落」是已見事件，「會延伸下跌」是另待證據的解讀。"
+        ],
+        "limitsZh": "歷史主觀判讀。未重建作者圖表、驗證後續或估算趨勢機率。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-above-january-24th-major-lower-high/"
+          ],
+          "accessMethod": "公開英文正文",
+          "scope": "實讀 E-mini 日線段的越界、可能失敗、三角形回測及反方條件。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2025-02-21",
+    "dateNoteZh": "原頁標示 2025-02-21。",
+    "keyPointsZh": [
+      "「回落」是已見事件，「會延伸下跌」是另待證據的解讀。"
+    ],
+    "limitsZh": "歷史主觀判讀。未重建作者圖表、驗證後續或估算趨勢機率。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-above-january-24th-major-lower-high/"
+      ],
+      "accessMethod": "公開英文正文",
+      "scope": "實讀 E-mini 日線段的越界、可能失敗、三角形回測及反方條件。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
+  },
+  {
     "id": "2e6ca51e566ca9cb9f8f",
     "url": "https://chatwithtraders.com/episode/332-steve-nison",
     "sourceTitle": "332 · Steve Nison - The Man Who Introduced Candlestick Charting to the West",
@@ -4374,6 +4459,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Interactive Brokers"
+  },
+  {
+    "id": "2f9cbe89e8acf2dd4f6d",
+    "url": "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/",
+    "sourceTitle": "How much data is available for Bar Replay?",
+    "titleZh": "TradingView｜回放資料可能因商品與週期不同而缺少",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "能回放的歷史取決於商品、週期、方案與資料類型。官方說明，高週期可回放時，切換至更短週期仍可能顯示資料無法取得。遇到缺資料要把觀察窗標成不完整。",
+    "readScope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "community-failed-followthrough",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-bar-replay-history-coverage"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "tradingview-bar-replay-history-coverage",
+        "url": "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/",
+        "sourceTitle": "How much data is available for Bar Replay?",
+        "sourceTitleZh": "TradingView｜回放資料可能因商品與週期不同而缺少",
+        "authorConfirmed": "TradingView",
+        "published": "",
+        "inventoried": "2026-12-13",
+        "dateNoteZh": "官方支援頁未標確切發布日；方案內容會隨平台變動。",
+        "readScope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。",
+        "summaryZh": "能回放的歷史取決於商品、週期、方案與資料類型。官方說明，高週期可回放時，切換至更短週期仍可能顯示資料無法取得。遇到缺資料要把觀察窗標成不完整。",
+        "keyPointsZh": [
+          "回放按鈕能前進和指定日期具備所需資料，是兩件分別查核的事。"
+        ],
+        "limitsZh": "未登入或驗證特定商品、方案、歷史起日與可用範圍。本次不重刊方案數字。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/"
+          ],
+          "accessMethod": "公開英文正文",
+          "scope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "官方支援頁未標確切發布日；方案內容會隨平台變動。",
+    "keyPointsZh": [
+      "回放按鈕能前進和指定日期具備所需資料，是兩件分別查核的事。"
+    ],
+    "limitsZh": "未登入或驗證特定商品、方案、歷史起日與可用範圍。本次不重刊方案數字。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/"
+      ],
+      "accessMethod": "公開英文正文",
+      "scope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
   },
   {
     "id": "30448c1eaa4bdc095d16",
@@ -8637,176 +8793,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "79747b6d32b01656ad27",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-likely-to-get-pullback-after-failed-breakout-of-6700/",
-    "sourceTitle": "E-Mini Likely to Get Pullback After Failed Breakout of 6,700",
-    "titleZh": "Brad Wolff：E-mini 6,700 附近上破失敗的日線與五分鐘觀察",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "日線雖上破前一根訊號棒，但收在自身中點下方。作者把這個收盤和上漲後段、整數關卡一起考量。盤中另等區間向下突破與跟進，才把測試前一日低點列為可能發展。",
-    "readScope": "實讀公開日線與五分鐘分析。沒有以圖表結果驗證報告的推估。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-250519"
-      },
-      {
-        "kind": "article-source",
-        "id": "bp2-failed-breakout",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b73-brad-6700"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-250519"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-250519",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "source-b73-brad-6700",
-        "url": "https://www.brookstradingcourse.com/analysis/e-mini-likely-to-get-pullback-after-failed-breakout-of-6700/",
-        "sourceTitle": "E-Mini Likely to Get Pullback After Failed Breakout of 6,700",
-        "sourceTitleZh": "Brad Wolff：E-mini 6,700 附近上破失敗的日線與五分鐘觀察",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-09-19",
-        "checked": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀公開日線與五分鐘分析。沒有以圖表結果驗證報告的推估。",
-        "summaryZh": "日線雖上破前一根訊號棒，但收在自身中點下方。作者把這個收盤和上漲後段、整數關卡一起考量。盤中另等區間向下突破與跟進，才把測試前一日低點列為可能發展。",
-        "keyPointsZh": [
-          "日線如何收盤是觀察。五分鐘突破是否續行、前一日低點是否被測到，是兩個待觀察的事件。"
-        ],
-        "limitsZh": "這是作者在指定時刻的情境推演。原文未提供可套用其他市場的統計機率，本次未聲稱逐筆重建或確認交易結果。",
-        "dateNoteZh": "文章標示 2025-09-19，未確認修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/e-mini-likely-to-get-pullback-after-failed-breakout-of-6700/"
-          ],
-          "accessMethod": "直接讀取公開原頁文字",
-          "scope": "Daily chart 與 5-minute chart and what to expect today。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-09-19",
-    "dateNoteZh": "文章標示 2025-09-19，未確認修訂日期。",
-    "keyPointsZh": [
-      "日線如何收盤是觀察。五分鐘突破是否續行、前一日低點是否被測到，是兩個待觀察的事件。"
-    ],
-    "limitsZh": "這是作者在指定時刻的情境推演。原文未提供可套用其他市場的統計機率，本次未聲稱逐筆重建或確認交易結果。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/e-mini-likely-to-get-pullback-after-failed-breakout-of-6700/"
-      ],
-      "accessMethod": "直接讀取公開原頁文字",
-      "scope": "Daily chart 與 5-minute chart and what to expect today。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "7a4abbfd48c352052f10",
-    "url": "https://www.brookstradingcourse.com/how-to-trade-manual/candlestick-charts/",
-    "sourceTitle": "Price action and candlestick charts",
-    "titleZh": "Brooks 公開手冊：K 棒訊號要連著背景讀",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Brooks 把價格行為理解為圖上的價格變化。他區分眼前的訊號棒與左側已發生的背景。同一個棒型在窄區間中段和重要價位附近，提供的交易線索不同。",
-    "readScope": "實讀公開章節正文、刊登日期及頁面修訂標記。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "brooks-candle-evidence",
-        "index": 0
-      },
-      {
-        "kind": "review",
-        "id": "source-b74-brooks-candlestick"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b74-brooks-candlestick",
-        "url": "https://www.brookstradingcourse.com/how-to-trade-manual/candlestick-charts/",
-        "sourceTitle": "Price action and candlestick charts",
-        "sourceTitleZh": "Brooks 公開手冊：K 棒訊號要連著背景讀",
-        "authorConfirmed": "Al Brooks",
-        "published": "2020-04-23",
-        "checked": "2026-12-12",
-        "status": "body-summary",
-        "readScope": "實讀公開章節正文、刊登日期及頁面修訂標記。",
-        "summaryZh": "Brooks 把價格行為理解為圖上的價格變化。他區分眼前的訊號棒與左側已發生的背景。同一個棒型在窄區間中段和重要價位附近，提供的交易線索不同。",
-        "keyPointsZh": [
-          "讀圖時同時寫下訊號及所在位置。背景不符時，即使棒型清晰，也應重新評估。"
-        ],
-        "limitsZh": "文章提供作者的讀圖觀點。未提供可供本站直接核算的棒型績效，付費課 02A 僅核對課綱。",
-        "dateNoteZh": "頁首刊登 2020-04-23，頁面中繼資料標示 2022-05-18 修訂。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/how-to-trade-manual/candlestick-charts/"
-          ],
-          "accessMethod": "直接讀取公開原文",
-          "scope": "公開章節正文，含 Setups and Signals。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用基礎",
-            "unit": "02A",
-            "topic": "圖表基礎與價格行為：圖表用途與類型",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-02a-chart-basics-price-action/",
-            "relation": "相關主題補讀"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用基礎",
-        "unit": "02A",
-        "topic": "圖表基礎與價格行為：圖表用途與類型",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-02a-chart-basics-price-action/",
-        "relation": "相關主題補讀"
-      }
-    ],
-    "published": "2020-04-23",
-    "dateNoteZh": "頁首刊登 2020-04-23，頁面中繼資料標示 2022-05-18 修訂。",
-    "keyPointsZh": [
-      "讀圖時同時寫下訊號及所在位置。背景不符時，即使棒型清晰，也應重新評估。"
-    ],
-    "limitsZh": "文章提供作者的讀圖觀點。未提供可供本站直接核算的棒型績效，付費課 02A 僅核對課綱。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/how-to-trade-manual/candlestick-charts/"
-      ],
-      "accessMethod": "直接讀取公開原文",
-      "scope": "公開章節正文，含 Setups and Signals。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Al Brooks"
   }
 ]

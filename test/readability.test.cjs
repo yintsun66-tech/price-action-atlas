@@ -233,3 +233,28 @@ test('日報估計與外部樣本各自顯示來源、時間與分母', () => {
   assert.equal(figures.find(figure => figure.id === 'probability-brad-two-events').synthetic,false);
   assert.equal(figures.find(figure => figure.id === 'failure-window-same-cohort').synthetic,true);
 });
+
+test('逐步回放的題目不提前揭露，收盤資料不補造開高低',()=>{
+ const practiceContext={};
+ vm.runInNewContext(read('reader-practice.js'),practiceContext);
+ const practice=practiceContext.AtlasPractice;
+ const candles=articles.find(a=>a.id==='bp2-failed-breakout');
+ const closes=articles.find(a=>a.id==='community-failed-followthrough');
+ const candleStart=practice.render(candles),closeStart=practice.render(closes);
+ assert.match(candleStart,/已揭露 4 \/ 10 根/);
+ assert.doesNotMatch(candleStart,/data-visible-bar="5"|第 6 棒收在 107/);
+ assert.match(closeStart,/已揭露 6 \/ 9 點/);
+ assert.match(closeStart,/<polyline /);
+ assert.doesNotMatch(closeStart,/<rect|OHLC|108\.5|更晚出現 114/);
+ assert.match(practice.chartHTML(closes.chartCase,8),/本點收盤 108\.5/);
+ assert.doesNotMatch(practice.chartHTML(closes.chartCase,8),/本點收盤 114/);
+ const questions=practice.quizHTML(closes,{visible:8,answers:{1:0,2:1}});
+ assert.match(questions,/期限到、未觸發/);
+ assert.doesNotMatch(questions,/更晚出現 114|新資料不應改寫/);
+ assert.match(practice.quizHTML(closes,{visible:9,answers:{}}),/更晚出現 114/);
+ const chart=practice.chartHTML(candles.chartCase,5);
+ assert.match(chart,/本根：開 112／高 114／低 109／收 110/);
+ assert.doesNotMatch(chart,/data-visible-bar="6"/);
+ assert.match(context.AtlasReadingGuide.compose(original(candles),candles),/data-open-replay/);
+ assert.doesNotMatch(context.AtlasReadingGuide.compose(original(articles.find(a=>a.id==='flow-depth')),articles.find(a=>a.id==='flow-depth')),/data-open-replay/);
+});

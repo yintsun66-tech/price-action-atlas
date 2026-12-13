@@ -144,6 +144,11 @@
     body.querySelectorAll("[data-reader-plan]").forEach(el=>el.addEventListener("click",()=>{dialog.close();}));
     body.querySelectorAll("[data-reader-probability]").forEach(el=>el.addEventListener("click",()=>{renderTab("probabilities");document.getElementById("reader-prob-"+el.dataset.readerProbability)?.scrollIntoView({behavior:"smooth",block:"start"});}));
     body.querySelectorAll("[data-open-translation]").forEach(el=>el.addEventListener("click",()=>{renderTab("translation");document.getElementById("reader-translation")?.scrollIntoView({block:"start"});}));
+    body.querySelector("[data-open-replay]")?.addEventListener("click",()=>{
+      renderTab("cases");
+      document.getElementById("reader-chart")?.focus({preventScroll:true});
+      document.getElementById("reader-chart")?.scrollIntoView({block:"start"});
+    });
     body.setAttribute("aria-labelledby","reader-tab-"+name);
   }
   async function openArticle(id) {
