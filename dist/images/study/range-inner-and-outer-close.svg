@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="304" viewBox="0 0 360 304" role="img" aria-labelledby="title desc">
+  <title id="title">同一根棒可以出小框、留在大框裡</title>
+  <desc id="desc">外框介於 25000 與 25120，內框介於 25080 與 25100。十點十分收 25110，仍差十點到外框上緣；次兩筆收在外框外。</desc>
+  <rect width="360" height="304" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">先越過的是哪一條線？</text>
+    <text x="18" y="56" font-size="13" fill="#40636b">十分鐘已收線 · 本站合成例</text>
+    <rect x="18" y="74" width="324" height="147" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <rect x="32" y="132" width="296" height="69" fill="#edf4fb"/>
+    <rect x="32" y="158" width="296" height="12" fill="#dceee7"/>
+    <path d="M32 132H328 M32 158H328" stroke="#567c8c" stroke-dasharray="4 3"/>
+    <g font-size="12" fill="#405e6a">
+      <text x="39" y="126">外框上緣 25,120</text>
+      <text x="39" y="154">內框上緣 25,100</text>
+      <text x="39" y="178">內框下緣 25,080</text>
+      <text x="39" y="195">外框下緣 25,000</text>
+    </g>
+    <g font-size="12" text-anchor="middle">
+      <circle cx="162" cy="145" r="5" fill="#155d50"/><text x="162" y="213">10:10</text>
+      <circle cx="227" cy="126" r="5" fill="#155d50"/><text x="227" y="213">10:20</text>
+      <circle cx="295" cy="120" r="5" fill="#155d50"/><text x="295" y="213">10:30</text>
+      <text x="167" y="137">25,110</text><text x="226" y="114">25,125</text><text x="295" y="108">25,130</text>
+    </g>
+    <text x="20" y="245" font-size="14" font-weight="700" fill="#155d50">10:10 到達 25,110，距外框上緣 10 點。</text>
+    <text x="20" y="271" font-size="13" fill="#40636b">框與點為收盤位置示意，價距未依比例。</text>
+  </g>
+</svg>

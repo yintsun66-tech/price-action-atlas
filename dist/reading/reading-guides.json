@@ -140,7 +140,16 @@
     "check": {
       "question": "「收盤 109」和「多方失敗」，哪一句是事實，哪一句是解讀？",
       "answer": "收盤 109 是題目給定的價格事實；「多方失敗」是解讀，還要說明指哪個假說、觀察到什麼時點。後續未知，先保留等待。"
-    }
+    },
+    "related": [
+      {
+        "id": "bp2-range-location",
+        "label": "同一根收盤，也可能位在兩個區間的不同側"
+      }
+    ],
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜兩個週期的確認時點",
+    "editorialUpdated": "2026-12-13"
   },
   "pp2-signal-gap": {
     "question": "訊號不變，為什麼晚一點進場可能讓交易不再合格？",
@@ -441,6 +450,10 @@
       {
         "id": "practice-risk-in-r",
         "label": "價格距離比與淨 R，先固定分母"
+      },
+      {
+        "id": "brooks-context-first",
+        "label": "同一個價格，要等哪個週期收線？"
       }
     ],
     "editorialUpdated": "2026-12-13",

@@ -1,5 +1,310 @@
 [
   {
+    "id": "8e9c0e792e0eb7573cd6",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=24857",
+    "sourceTitle": "showing no bid/ask data on DOM or chart",
+    "titleZh": "訂單流畫面空白：資料與顯示設定分開查",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "繁中摘要、英文短句、原創搭配圖與評價界線集中於新文選讀卡。官方功能說明與交易成效分開。",
+    "readScope": "已讀單頁第 1–13 則全部公開文字，未核驗附件、外連文件或重現軟體設定。",
+    "checked": "2026-10-31",
+    "inventoried": "2026-10-31",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "sierra-depth-data-columns"
+      },
+      {
+        "kind": "review",
+        "id": "source-sierra-depth-data-columns"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-sierra-depth-data-columns",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=24857",
+        "sourceTitle": "showing no bid/ask data on DOM or chart",
+        "sourceTitleZh": "訂單流畫面空白：資料與顯示設定分開查",
+        "authorConfirmed": "Sierra Chart Engineering、John - SC Support（官方回覆）；User610117 等（提問）",
+        "published": "2017-01-09",
+        "dateNoteZh": "另有 2022-07-11、2023-10-09 續帖，非本日新發表。",
+        "checked": "2026-10-31",
+        "status": "body-summary",
+        "readScope": "已讀單頁第 1–13 則全部公開文字，未核驗附件、外連文件或重現軟體設定。",
+        "summaryZh": "繁中摘要、英文短句、原創搭配圖與評價界線集中於新文選讀卡。官方功能說明與交易成效分開。",
+        "keyPointsZh": [],
+        "limitsZh": "舊版支援個案，今日介面須另查；未取得全文翻譯授權，沒有獨立績效評分。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=24857"
+          ],
+          "accessMethod": "實際讀取英文公開社群串及官方支援回覆",
+          "scope": "第 1–13 則全部公開文字、作者角色與帖文日期；附件、外連及今日設定未核驗。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "User610117 等提問；Sierra Chart Engineering、John - SC Support 官方回覆"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "官方支援先要求確認收到幾檔深度，再檢查顯示欄位。2022 年個案只有一檔，因此沒有掛單增減資訊，但仍應有該檔近期成交量；2023 年另提醒檢查價格檔位合併設定。相似的空白畫面，原因可能不同。",
+      "readScope": "已讀單頁第 1–13 則全部公開文字；未核驗附件圖片、外連文件或重現軟體設定。",
+      "checked": "2026-10-31",
+      "translationScope": "繁中短摘要與必要短句，非全文翻譯。",
+      "cardId": "sierra-depth-data-columns"
+    },
+    "published": "2017-01-09",
+    "dateNoteZh": "另有 2022-07-11、2023-10-09 續帖，非本日新發表。",
+    "keyPointsZh": [],
+    "limitsZh": "舊版支援個案，今日介面須另查；未取得全文翻譯授權，沒有獨立績效評分。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=24857"
+      ],
+      "accessMethod": "實際讀取英文公開社群串及官方支援回覆",
+      "scope": "第 1–13 則全部公開文字、作者角色與帖文日期；附件、外連及今日設定未核驗。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart Engineering、John - SC Support（官方回覆）；User610117 等（提問）"
+  },
+  {
+    "id": "915fd7ab2c4254069d4f",
+    "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+    "sourceTitle": "The Probability of Backtest Overfitting",
+    "titleZh": "回測過度配適機率：樣本內最佳者的樣本外排名",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者以樣本內最佳版本在對應樣本外的排名衡量選擇過度配適。其事件是樣本內最佳者的樣本外表現落在候選中位數下方，並提出組合對稱交叉驗證（CSCV）形成多組比較。",
+    "readScope": "實讀摘要、定義 2.1 與 2.2、§2.2 開頭及 §3.1 的估計說明。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-research-register",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b66-bailey-pbo"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b66-bailey-pbo",
+        "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+        "sourceTitle": "The Probability of Backtest Overfitting",
+        "sourceTitleZh": "回測過度配適機率：樣本內最佳者的樣本外排名",
+        "authorConfirmed": "David H. Bailey、Jonathan M. Borwein、Marcos López de Prado、Qiji Jim Zhu",
+        "published": "2017（期刊卷期）",
+        "status": "excerpt-summary",
+        "readScope": "實讀摘要、定義 2.1 與 2.2、§2.2 開頭及 §3.1 的估計說明。",
+        "summaryZh": "作者以樣本內最佳版本在對應樣本外的排名衡量選擇過度配適。其事件是樣本內最佳者的樣本外表現落在候選中位數下方，並提出組合對稱交叉驗證（CSCV）形成多組比較。",
+        "keyPointsZh": [
+          "分開記錄「曾試多少版本」與「採用何種方法估計排名事件」。單次保留期報酬與論文定義各回答不同問題。"
+        ],
+        "limitsZh": "這是方法選段摘要。沒有執行論文模型、重現圖例或替本站策略估計 PBO。",
+        "shortExcerpt": {
+          "en": "ranks below the median OOS",
+          "zh": "在樣本外的排名低於中位數。",
+          "scope": "前提為從同一組候選中選出樣本內最佳版本。"
+        },
+        "dateNoteZh": "期刊出版年份由大學典藏頁核對。作者自存 PDF 的檔案修訂日未核實。",
+        "checked": "2026-12-11",
+        "evidence": {
+          "urls": [
+            "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf"
+          ],
+          "accessMethod": "原始網站公開正文",
+          "scope": "實讀摘要、定義 2.1 與 2.2、§2.2 開頭及 §3.1 的估計說明。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2017（期刊卷期）",
+    "dateNoteZh": "期刊出版年份由大學典藏頁核對。作者自存 PDF 的檔案修訂日未核實。",
+    "keyPointsZh": [
+      "分開記錄「曾試多少版本」與「採用何種方法估計排名事件」。單次保留期報酬與論文定義各回答不同問題。"
+    ],
+    "limitsZh": "這是方法選段摘要。沒有執行論文模型、重現圖例或替本站策略估計 PBO。",
+    "evidence": {
+      "urls": [
+        "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf"
+      ],
+      "accessMethod": "原始網站公開正文",
+      "scope": "實讀摘要、定義 2.1 與 2.2、§2.2 開頭及 §3.1 的估計說明。"
+    },
+    "shortExcerpt": {
+      "en": "ranks below the median OOS",
+      "zh": "在樣本外的排名低於中位數。",
+      "scope": "前提為從同一組候選中選出樣本內最佳版本。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "David H. Bailey、Jonathan M. Borwein、Marcos López de Prado、Qiji Jim Zhu"
+  },
+  {
+    "id": "92ad506a14adec2eb335",
+    "url": "https://www.brookstradingcourse.com/blog/ask-al/",
+    "sourceTitle": "Ask Al Q&A Transcripts Archives",
+    "titleZh": "詢問 Al：問答逐字稿分類入口",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "此分類入口列出交易風險、月報酬期待、演算法、歷史行情與訪談等問答。列表區分問答發生日與文章發布日，部分內容另有錄音重錄或文字更新，適合先選問題，再讀單篇逐字稿核對回答背景。",
+    "readScope": "已讀分類首頁列出的標題、日期與節錄介紹；未因此視為讀過各篇完整逐字稿、播放影片或翻閱全部分頁。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "b-qa"
+      },
+      {
+        "kind": "review",
+        "id": "b-qa"
+      }
+    ],
+    "resourceIds": [
+      "b-qa"
+    ],
+    "legacyObservations": [
+      {
+        "id": "b-qa",
+        "scope": "公開文章索引已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "b-qa",
+        "url": "https://www.brookstradingcourse.com/blog/ask-al/",
+        "sourceTitle": "Ask Al Q&A Transcripts Archives",
+        "sourceTitleZh": "詢問 Al：問答逐字稿分類入口",
+        "checked": "2026-10-29",
+        "published": null,
+        "status": "intro-only",
+        "readScope": "已讀分類首頁列出的標題、日期與節錄介紹；未因此視為讀過各篇完整逐字稿、播放影片或翻閱全部分頁。",
+        "summaryZh": "此分類入口列出交易風險、月報酬期待、演算法、歷史行情與訪談等問答。列表區分問答發生日與文章發布日，部分內容另有錄音重錄或文字更新，適合先選問題，再讀單篇逐字稿核對回答背景。",
+        "keyPointsZh": [
+          "影片長度是頁面提供的資訊，不能當成本站已觀看的時數。"
+        ],
+        "limitsZh": "僅分類首頁摘要；歷史行情討論不作當前市場建議，列表節錄不能代替完整回答。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/blog/ask-al/"
+          ],
+          "accessMethod": "實際讀取英文官方分類首頁",
+          "scope": "當前可見文章列表與摘要；未取全站分類分頁。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Al Brooks"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "影片長度是頁面提供的資訊，不能當成本站已觀看的時數。"
+    ],
+    "limitsZh": "僅分類首頁摘要；歷史行情討論不作當前市場建議，列表節錄不能代替完整回答。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/blog/ask-al/"
+      ],
+      "accessMethod": "實際讀取英文官方分類首頁",
+      "scope": "當前可見文章列表與摘要；未取全站分類分頁。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "946c056d2cf727d71310",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FACSIL_Members_Functions.html",
+    "sourceTitle": "ACSIL Interface Members - Functions",
+    "titleZh": "Sierra Chart｜圖表最後一棒與經過時間的判斷",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "GetBarHasClosedStatus 會把圖表的最後一棒回傳為尚未關閉；新增下一棒後，前一棒才按其索引回報已關閉。固定時間棒另有按經過時間判斷的方式。歷史日線及按成交筆數或量形成的變動週期，不宜直接套用固定分鐘棒的時鐘。",
+    "readScope": "實讀 GetBarHasClosedStatus、IsLastBarClosedBasedOnElapsedTime 和程式概念頁的最後一棒段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-closed-higher-frame",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "sierra-acsil-closed-last-bar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-acsil-closed-last-bar",
+        "url": "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html",
+        "sourceTitle": "ACSIL Interface Members - Functions",
+        "sourceTitleZh": "Sierra Chart｜圖表最後一棒與經過時間的判斷",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "動態參考文件，指定函式段落未標個別發布或修訂日。",
+        "readScope": "實讀 GetBarHasClosedStatus、IsLastBarClosedBasedOnElapsedTime 和程式概念頁的最後一棒段落。",
+        "summaryZh": "GetBarHasClosedStatus 會把圖表的最後一棒回傳為尚未關閉；新增下一棒後，前一棒才按其索引回報已關閉。固定時間棒另有按經過時間判斷的方式。歷史日線及按成交筆數或量形成的變動週期，不宜直接套用固定分鐘棒的時鐘。",
+        "keyPointsZh": [
+          "分開保存桶的時間上限、資料到齊時間與程式何時實際看到最新一棒。"
+        ],
+        "limitsZh": "官方函式說明的指定段落。未執行 Sierra Chart，未實測各資料源、行情缺漏、回放或交易時段。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html#scGetBarHasClosedStatus",
+            "https://www.sierrachart.com/index.php?page=doc/ACSILProgrammingConcepts.html"
+          ],
+          "accessMethod": "實讀公開開發文件",
+          "scope": "指定函式與最後一棒的判斷章節。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "動態參考文件，指定函式段落未標個別發布或修訂日。",
+    "keyPointsZh": [
+      "分開保存桶的時間上限、資料到齊時間與程式何時實際看到最新一棒。"
+    ],
+    "limitsZh": "官方函式說明的指定段落。未執行 Sierra Chart，未實測各資料源、行情缺漏、回放或交易時段。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html#scGetBarHasClosedStatus",
+        "https://www.sierrachart.com/index.php?page=doc/ACSILProgrammingConcepts.html"
+      ],
+      "accessMethod": "實讀公開開發文件",
+      "scope": "指定函式與最後一棒的判斷章節。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "949b132716a1cefc0af6",
     "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
     "sourceTitle": "Time",
@@ -7904,152 +8209,5 @@
     },
     "published": "2021-04-09",
     "dateNoteZh": "原頁明列發布日；本輪新收錄，不是新發布。"
-  },
-  {
-    "id": "2617ab025c0fe09d104e",
-    "url": "https://www.tradingsetupsreview.com/beginners-guide-reading-price-action/",
-    "sourceTitle": "從一根到三根棒：把預期與結果分開",
-    "titleZh": "從一根到三根棒：把預期與結果分開",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "文章由單棒外觀擴展到兩棒背景、價位測試與第三棒對預期的確認或否定，強調讀圖還不是完整交易方法。",
-    "readScope": "已讀公開正文；來源圖未搬入本站。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "community-three-bar-notes",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "woods-three-bars"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Galen Woods"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "文章由單棒外觀擴展到兩棒背景、價位測試與第三棒對預期的確認或否定，強調讀圖還不是完整交易方法。",
-      "readScope": "已讀公開正文；來源圖未搬入本站。",
-      "checked": "2026-10-28",
-      "translationScope": "必要短句翻譯、繁中短摘要與本站自編練習。",
-      "cardId": "woods-three-bars"
-    },
-    "published": null,
-    "dateNoteZh": "原頁未顯示可核對的發布日；不以搜尋估算年份代替。"
-  },
-  {
-    "id": "26e3244d33edc25b40bd",
-    "url": "https://www.tradingview.com/script/PqN9ejOj-FVG-IFVG-Pro-MTF-Fair-Value-Gap-and-Inverse-Fair-Value-Gap/",
-    "sourceTitle": "FVG 統計表：回補事件的百分比不是交易勝率",
-    "titleZh": "FVG 統計表：回補事件的百分比不是交易勝率",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "作者列出觸及、中線、完整回補及反轉後事件，並明示統計表只是描述圖上缺口行為，不是勝率。",
-    "readScope": "已讀公開腳本說明與統計欄位；沒有執行、審計或核發其非重繪聲明。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-event-rates",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "tv-fvg-descriptive-stats"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Stable_Logic"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "作者列出觸及、中線、完整回補及反轉後事件，並明示統計表只是描述圖上缺口行為，不是勝率。",
-      "readScope": "已讀公開腳本說明與統計欄位；沒有執行、審計或核發其非重繪聲明。",
-      "checked": "2026-10-29",
-      "translationScope": "短句翻譯與摘要；屬作者自己的 ICT 風格實作，不是 ICT 原課翻譯。",
-      "cardId": "tv-fvg-descriptive-stats"
-    },
-    "published": null,
-    "dateNoteZh": "頁面只顯示相對時間；確切發布日未核對。"
-  },
-  {
-    "id": "3892838797764325e90f",
-    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/when-al-said-sometimes-on-a-possibility-what-percentage-it-is-up-to-al/",
-    "sourceTitle": "sometimes 要翻成幾成？先辨認會員解讀",
-    "titleZh": "sometimes 要翻成幾成？先辨認會員解讀",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "回答者指出 sometimes 沒有固定百分比，最後另將它解讀為少數可能；後者屬該會員判讀，本站不據此指定低於 50%。",
-    "readScope": "已讀公開提問及所列回答；官方詞彙表另以可見索引核對，直接頁面本輪回應 403。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "brooks-forum-sometimes"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "提問 kenetrader；回覆 Zunquan（會員）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "回答者指出 sometimes 沒有固定百分比，最後另將它解讀為少數可能；後者屬該會員判讀，本站不據此指定低於 50%。",
-      "readScope": "已讀公開提問及所列回答；官方詞彙表另以可見索引核對，直接頁面本輪回應 403。",
-      "checked": "2026-10-28",
-      "translationScope": "會員短句翻譯與摘要；不代表已觀看付費課。",
-      "cardId": "brooks-forum-sometimes"
-    },
-    "published": "2026-01-22",
-    "dateNoteZh": "提問 2026-01-22；所讀回答 2026-08-30；原頁時區未核對。"
-  },
-  {
-    "id": "556ebe1e576b291ac491",
-    "url": "https://en.wikibooks.org/w/index.php?oldid=3562704&title=Technical_Analysis%2FBasis_of_Technical_Analysis",
-    "sourceTitle": "技術分析的基礎：價格預測、價格移動與歷史案例",
-    "titleZh": "技術分析的基礎：價格預測、價格移動與歷史案例",
-    "titleCoverage": "existing-label",
-    "status": "licensed-excerpt",
-    "summaryZh": "原章先列基本面與技術分析，以及趨勢追蹤／預測的分類表；再以股票供需與「價格說明一切」的信念解釋價格和成交量，最後用 Satyam 醜聞作歷史例子。這是教材作者的解釋，未提供回測、因果識別或微台／BTC 的績效證據。",
-    "readScope": "Technical Analysis／Basis of Technical Analysis 固定版本 3562704 的全部教學正文：Price Forecasting 三句正文與五列表格，以及 Basis of Technical Analysis、Price Movement、Case Study、Satyam Computer Scandal 的八段正文與一行圖說；五個小節標題依原順序保留。不含網站導覽、頁尾制式文字、來源圖片或外鏈內容。",
-    "checked": "2026-11-01",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "licensed-price-forecasting",
-        "index": 0
-      },
-      {
-        "kind": "licensed-excerpt",
-        "id": "licensed-price-forecasting"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "existingLicensed": [
-      {
-        "articleId": "licensed-price-forecasting",
-        "scope": "Technical Analysis／Basis of Technical Analysis 固定版本 3562704 的全部教學正文：Price Forecasting 三句正文與五列表格，以及 Basis of Technical Analysis、Price Movement、Case Study、Satyam Computer Scandal 的八段正文與一行圖說；五個小節標題依原順序保留。不含網站導覽、頁尾制式文字、來源圖片或外鏈內容。",
-        "license": "CC BY-SA 4.0",
-        "revision": "2026-11-01"
-      }
-    ]
   }
 ]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="299" viewBox="0 0 360 299" role="img" aria-labelledby="title desc">
+  <title id="title">同一條上緣，兩個週期的可用時間不同</title>
+  <desc id="desc">外框上緣 25120。10:20 十分鐘收 25125，三十分鐘仍尚未結束。到 10:30:03 才確認三十分鐘收 25130。</desc>
+  <rect width="360" height="299" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">何時可更新哪個週期？</text>
+    <text x="18" y="56" font-size="13" fill="#40636b">外框上緣 25,120 · 本站合成例</text>
+    <rect x="18" y="75" width="324" height="72" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <text x="33" y="101" font-size="16" font-weight="700">10:20</text>
+    <text x="33" y="127" font-size="14">十分鐘收 25,125，三十分鐘未完成</text>
+    <rect x="18" y="155" width="324" height="72" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <text x="33" y="181" font-size="16" font-weight="700" fill="#155d50">10:30:03</text>
+    <text x="33" y="207" font-size="14">三十分鐘收 25,130，確認資料可用</text>
+    <rect x="18" y="244" width="324" height="35" rx="7" fill="#dceee7"/>
+    <text x="32" y="266" font-size="13" font-weight="700" fill="#155d50">在實際可用時追加，保留 10:20 的原紀錄。</text>
+  </g>
+</svg>

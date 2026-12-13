@@ -176,3 +176,18 @@ test('威科夫量價和突破跟進共用價量，棒幅與外側收盤分開',
   assert.match(read('images/study/wyckoff-same-relative-volume-results.svg'), /900 ÷ 600＝1\.50 倍/);
   assert.match(read('images/study/breakout-same-volume-close-side.svg'), /25,060，收 24,995/);
 });
+
+test('內外區間共用同一組收盤，較高週期不回填到較早時點', () => {
+  const closes = [25110,25125,25130];
+  assert.deepEqual(closes.map(close => close > 25100), [true,true,true]);
+  assert.deepEqual(closes.map(close => close > 25120), [false,true,true]);
+  assert.equal(25120 - closes[0], 10);
+
+  const range = articles.find(article => article.id === 'bp2-range-location');
+  const contextArticle = articles.find(article => article.id === 'brooks-context-first');
+  assert.equal(range.sections.at(-1).paragraphs[0], contextArticle.sections.at(-1).paragraphs[0]);
+  assert.match(range.caseQuiz.at(-1).explanation, /25,100 ＜ 25,110 ＜ 25,120/);
+  assert.match(contextArticle.caseQuiz.at(-1).explanation, /10:30:03.*25,130/);
+  assert.match(read('images/study/range-inner-and-outer-close.svg'), /外框上緣 10 點/);
+  assert.match(read('images/study/context-event-time-nested-range.svg'), /三十分鐘未完成/);
+});

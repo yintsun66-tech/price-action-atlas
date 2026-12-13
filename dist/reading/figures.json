@@ -1202,6 +1202,36 @@
       "mobileSrc": "images/study/breakout-same-volume-close-side.svg",
       "mobileWidth": 360,
       "mobileHeight": 310
+    },
+    {
+      "id": "range-inner-and-outer-close",
+      "title": "同一根棒可以出小框、留在大框裡",
+      "src": "images/study/range-inner-and-outer-close.svg",
+      "width": 360,
+      "height": 304,
+      "caption": "本站合成例。10:10 的收盤夾在兩條上緣之間；10:20、10:30 依序收在外框外。",
+      "alt": "內框 25,080 到 25,100，外框 25,000 到 25,120。10:10 收 25,110，距大區間上緣 10 點；10:20 收 25,125，10:30 收 25,130。",
+      "article": "bp2-range-location",
+      "afterSection": 8,
+      "synthetic": true,
+      "mobileSrc": "images/study/range-inner-and-outer-close.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 304
+    },
+    {
+      "id": "context-event-time-nested-range",
+      "title": "同一條上緣，兩個週期的可用時間不同",
+      "src": "images/study/context-event-time-nested-range.svg",
+      "width": 360,
+      "height": 299,
+      "caption": "本站合成例。10:20 先寫十分鐘外側收盤；10:30:03 才能更新三十分鐘欄。",
+      "alt": "外框上緣 25,120。10:20 十分鐘收 25,125，三十分鐘仍未結束。10:30:03 確認三十分鐘收 25,130。",
+      "article": "brooks-context-first",
+      "afterSection": 5,
+      "synthetic": true,
+      "mobileSrc": "images/study/context-event-time-nested-range.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 299
     }
   ]
 }

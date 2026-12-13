@@ -68,6 +68,14 @@
         "先記到 25,040 的空間 22 點，價格距離比是 22 ÷ 20＝1.10；再把到中線的 42 點、2.10 另記。B 的假定成交是 25,063，已高於 25,040；不能沿用 A 的第一個上方障礙。這些距離皆未扣成本。",
         "反例｜如果盤後走到了中線，A 的原先紀錄仍須保留 25,040。下一次評估目標，可以用已經越過第一道障礙的時點重新計算。Brad 的公開回覆也把一根空頭棒的外觀與所在區間位置分開判讀。本題的 25,040 與 1.10 都是自編。"
       ]
+    },
+    {
+      "heading": "進階｜突破小區間後，距大區間上緣還有多少？",
+      "paragraphs": [
+        "本站合成例。沿用 25,000–25,120 的外框，假設事先也畫出 25,080–25,100 的內框。十分鐘棒依序在 10:10 收 25,110、10:20 收 25,125、10:30 收 25,130。這三個收盤取自本網站的區間練習，另設時間與小區間，未補作開盤或棒內路徑。",
+        "10:10 的 25,110 比小區間上緣高 10 點，也比大區間上緣低 10 點。按十分鐘收盤看，先記「已出內框、仍在外框內」。到 10:20，25,125 才是這組紀錄第一次收在外框上緣之外。10:30 再收 25,130，這時才有第二次外側收盤。",
+        "反例｜把 25,100 的站上記成已突破 25,120，就會漏記兩者之間的 10 點剩餘距離。Galen Woods 將已形成的盤整區用於支撐、壓力與空間判讀。Brad 也把日線內包棒與較短週期的緊縮分開描述。本站這組兩層邊界用來練習對齊參考線，18B「交易區間與突破模式」只供相關補讀。"
+      ]
     }
   ],
   "glossary": [
@@ -122,6 +130,30 @@
       "access": "直接讀取公開分析文字與官方課綱索引",
       "scope": "實讀日線下緣收回、中線測試展望、當日日內摘要，以及 Brad 於 2022-06-01 的區間中段答覆。",
       "license": "繁中選段摘要，附英文原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜E-mini 橫盤與內包棒的兩側邊界",
+      "originalTitle": "Emini Sideways and Breakout Mode",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-sideways-and-breakout-mode/",
+      "author": "Brad Wolff（原頁署名 Brad）",
+      "language": "英文",
+      "published": "2023-07-24",
+      "checked": "2026-12-13",
+      "access": "實讀公開英文報告正文",
+      "scope": "實讀 E-mini 日線及五分鐘分析，不含 EUR/USD 內容、圖例與盤後影片。發布日期依原頁署名欄。",
+      "license": "本站繁中摘要，附英文原文。"
+    },
+    {
+      "title": "Galen Woods｜盤整區的三種觀察用途",
+      "originalTitle": "The 3 Practical Uses of Price Congestion That Traders Miss",
+      "url": "https://www.tradingsetupsreview.com/3-practical-uses-price-congestion-traders-miss/",
+      "author": "Galen Woods",
+      "language": "英文",
+      "published": "2015-08-29",
+      "checked": "2026-12-13",
+      "access": "實讀公開英文原作正文與範例文字",
+      "scope": "實讀文章導言、三種用途及定義的完整正文；未重新解析原圖、未讀付費課。原頁結構化發布、修訂欄均標 2015-08-29。",
+      "license": "本站繁中摘要，附英文原文。"
     }
   ],
   "courseRefs": [
@@ -130,6 +162,13 @@
       "unit": "18A",
       "topic": "交易區間：定義與特徵",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+      "relation": "相關主題補讀"
+    },
+    {
+      "version": "Main／Forex 共用基礎",
+      "unit": "18B",
+      "topic": "交易區間與突破模式",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18b-trading-ranges/",
       "relation": "相關主題補讀"
     }
   ],
@@ -187,6 +226,16 @@
       ],
       "answerIndex": 0,
       "explanation": "25,040 − 25,018＝22，除以價格風險 20 得到 1.10。中線較遠，另記 42 點。兩者都是教學價格距離，實際到價、成交與成本還要分開。"
+    },
+    {
+      "question": "小區間上緣 25,100，大區間上緣 25,120。10:10 收 25,110 時，正確記錄是什麼？",
+      "choices": [
+        "已出內框，仍在外框內；距外框上緣 10 點",
+        "已同時突破兩個區間",
+        "仍在內框內，因為尚未站上 25,120"
+      ],
+      "answerIndex": 0,
+      "explanation": "25,100 ＜ 25,110 ＜ 25,120。它已越過較近的上緣，距外框上緣仍差 10 點。10:20 收 25,125 時才第一次收在外框外。"
     }
   ],
   "chartCase": {
