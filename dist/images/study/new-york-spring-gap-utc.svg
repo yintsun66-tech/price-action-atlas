@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="293" viewBox="0 0 360 293" role="img" aria-labelledby="title desc">
+  <title id="title">當地鐘面跳時，UTC 邊界仍只隔十分鐘</title>
+  <desc id="desc">紐約 01:50 到 03:00，UTC 為 06:50 到 07:00，台北為 14:50 到 15:00。</desc>
+  <rect width="360" height="293" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">紐約跳過一小時，UTC 呢？</text>
+    <text x="18" y="56" font-size="13" fill="#40636b">2026-03-08 · 時鐘換算練習</text>
+    <rect x="18" y="75" width="324" height="129" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <path d="M30 116H330 M30 158H330" stroke="#d8e3e6"/>
+    <g font-size="15">
+      <text x="32" y="101" font-weight="700" fill="#155d50">UTC</text>
+      <text x="116" y="101">06:50 → 07:00</text>
+      <text x="32" y="144">台北</text>
+      <text x="116" y="144">14:50 → 15:00</text>
+      <text x="32" y="187">紐約</text>
+      <text x="116" y="187">01:50 → 03:00</text>
+    </g>
+    <rect x="18" y="222" width="324" height="39" rx="8" fill="#dceee7"/>
+    <text x="30" y="247" font-size="14" font-weight="700" fill="#155d50">同兩個時間標記，實際只隔十分鐘。</text>
+  </g>
+</svg>

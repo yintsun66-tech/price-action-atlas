@@ -64,6 +64,14 @@
         "來源可能是追價買單、空方停損買回，或兩者混合。若資料只給主動方向、成交價格和數量，「來自停損的量」仍填未知。本題可用同一批紀錄測試「穿過 100 後收回」是否容易重現；若要驗證有幾筆停損觸發，則須另有能對應到觸發及送單的資料。",
         "期交所公開問答把停損功能列為期貨商可提供的服務。Sierra Chart 支援串中，客服於 2025-09-24 回覆當時沒有原生研究工具能辨識提問所指的隱藏量與停損驅動活動。這是當時的平台答覆。即使其他工具顯示「掃單」標籤，仍要先核對它顯示的是原始欄位、事件推定，還是事後標記。"
       ]
+    },
+    {
+      "heading": "進階｜紐約 01:30 出現兩次，如何辨認？",
+      "paragraphs": [
+        "沿用前文的 2026 年切換日。11 月 1 日紐約時鐘從夏令時間回到標準時間，01:30 會發生兩次。第一次是 01:30（UTC−4），對應 UTC 05:30、台北 13:30。第二次是 01:30（UTC−5），對應 UTC 06:30、台北 14:30。這些是時鐘練習，未指定任何開盤或 ICT 入場時點。",
+        "原始紀錄若含 UTC、確定的 UTC 偏移或能核對實際切換點的來源序號，就按來源證據區分兩筆。若匯出只剩下同一日期的 01:30，連紐約時區名稱也只能告訴你有兩種可能。先保留未能定時的紀錄並找原始欄位，不根據相同鐘面值去重，也不挑任一筆補上偏移。",
+        "Python 稱這段重複為時鐘折返（fold），在重複時段以 0、1 標記較早與較晚的兩次出現。Sierra Chart 公開文件也用週日比特幣圖說明，時鐘折返可使圖表顯示的先後順序看起來顛倒。若改用 UTC 顯示，仍須檢查實際資料的唯一鍵及是否缺漏。"
+      ]
     }
   ],
   "glossary": [
@@ -210,6 +218,40 @@
       "license": "繁中摘要與原文連結。"
     },
     {
+      "title": "Python｜使用時區資料區分重複的當地時刻",
+      "originalTitle": "zoneinfo — IANA time zone support",
+      "url": "https://docs.python.org/3/library/zoneinfo.html",
+      "author": "Python 文件團隊",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-13",
+      "access": "實讀官方英文技術文件",
+      "scope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。公開 Python 文件，指定段落未標個別發布或修訂日。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Sierra Chart｜時鐘折返可能使圖表時間顯示倒序",
+      "originalTitle": "Out of Order Timestamps Detected",
+      "url": "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html",
+      "author": "Sierra Chart",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-13",
+      "access": "實讀官方英文支援頁",
+      "scope": "實讀 Sunday Morning Trading and Daylight Savings Time 章與比特幣時間倒序例。原頁標最後修改日 2023-02-22，未見首發日期。",
+      "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "國家時間與頻率標準實驗室｜UTC 與臺灣的日期換算",
+      "url": "https://www.stdtime.gov.tw/chrono/index_1_4.html",
+      "author": "國家時間與頻率標準實驗室",
+      "language": "繁體中文",
+      "checked": "2026-12-13",
+      "access": "實讀公開繁中說明",
+      "scope": "只採用 UTC 和臺灣標準時間的換算段落。未見正文發布或修訂日期。",
+      "license": "本站摘要，附官方繁中原文。"
+    },
+    {
       "title": "Trading Sessions｜交易時段的時區設定",
       "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
       "author": "TradingView",
@@ -296,6 +338,16 @@
       ],
       "answerIndex": 2,
       "explanation": "102 高於 100、99 低於 100，穿越與收回都能核對。主動買量 80 只能證明本題資料把該量歸為買方主動，這些成交的委託來源仍未知。"
+    },
+    {
+      "question": "2026-11-01 紐約 01:30 有兩筆，分別附 UTC−4 和 UTC−5。它們應該怎麼對應台北時間？",
+      "choices": [
+        "13:30 與 14:30，保留為相隔一小時的兩筆",
+        "都換成 13:30，用同一個當地標籤去重",
+        "一筆是 13:30，另一筆隔到隔日同一時間"
+      ],
+      "answerIndex": 0,
+      "explanation": "兩個偏移先換成 UTC 05:30 與 06:30，再換成同日台北 13:30 與 14:30。只保留 01:30 會丟掉辨認先後所需的資訊。"
     }
   ]
 }

@@ -191,3 +191,23 @@ test('內外區間共用同一組收盤，較高週期不回填到較早時點',
   assert.match(read('images/study/range-inner-and-outer-close.svg'), /外框上緣 10 點/);
   assert.match(read('images/study/context-event-time-nested-range.svg'), /三十分鐘未完成/);
 });
+
+test('紐約折返用 UTC 分出兩次 01:30，跳時不會增加切棒長度', () => {
+  const timeAt = (instant, timeZone) => new Intl.DateTimeFormat('en-GB', {
+    timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  }).format(new Date(instant));
+  const fall = ['2026-11-01T05:30:00Z', '2026-11-01T06:30:00Z'];
+  assert.deepEqual(fall.map(time => timeAt(time, 'America/New_York')), ['01:30','01:30']);
+  assert.deepEqual(fall.map(time => timeAt(time, 'Asia/Taipei')), ['13:30','14:30']);
+  assert.equal(Date.parse(fall[1]) - Date.parse(fall[0]), 60 * 60_000);
+  const spring = ['2026-03-08T06:50:00Z', '2026-03-08T07:00:00Z'];
+  assert.deepEqual(spring.map(time => timeAt(time, 'America/New_York')), ['01:50','03:00']);
+  assert.deepEqual(spring.map(time => timeAt(time, 'Asia/Taipei')), ['14:50','15:00']);
+  assert.equal(Date.parse(spring[1]) - Date.parse(spring[0]), 10 * 60_000);
+  const liquidity = articles.find(article => article.id === 'ict-liquidity');
+  const session = articles.find(article => article.id === 'pa3-session-contract');
+  assert.match(liquidity.caseQuiz.at(-1).explanation, /05:30 與 06:30.*13:30 與 14:30/);
+  assert.match(session.caseQuiz.at(-1).explanation, /06:50 至 07:00.*逐分鐘核對 UTC/);
+  assert.match(read('images/study/new-york-fall-back-twice.svg'), /05:30.*13:30/);
+  assert.match(read('images/study/new-york-spring-gap-utc.svg'), /06:50 → 07:00/);
+});

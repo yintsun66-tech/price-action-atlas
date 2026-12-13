@@ -975,7 +975,7 @@
       "mobileSrc": "images/study/ict-session-close-vs-chart-bar-mobile.svg",
       "mobileWidth": 320,
       "article": "ict-liquidity",
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true
     },
     {
@@ -1047,7 +1047,7 @@
       "caption": "本站合成單棒與額外成交分類，無真實交易紀錄。101 的 80 單位無委託來源標記。",
       "alt": "前高 100。事件棒開 100、最高 102、最低 98、收盤 99。在 101 的主動買量為 80，停損來源未知。",
       "article": "ict-liquidity",
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true,
       "mobileSrc": "images/study/ict-prior-high-evidence.svg",
       "mobileWidth": 360,
@@ -1232,6 +1232,36 @@
       "mobileSrc": "images/study/context-event-time-nested-range.svg",
       "mobileWidth": 360,
       "mobileHeight": 299
+    },
+    {
+      "id": "new-york-fall-back-twice",
+      "title": "同一個 01:30，對應兩個瞬間",
+      "src": "images/study/new-york-fall-back-twice.svg",
+      "width": 360,
+      "height": 280,
+      "caption": "2026-11-01 的教學換算。紐約時間字面相同，UTC 與台北時間相差一小時。",
+      "alt": "紐約 01:30 UTC 負四為 UTC 05:30、台北 13:30；01:30 UTC 負五為 UTC 06:30、台北 14:30。",
+      "article": "ict-liquidity",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/new-york-fall-back-twice.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 280
+    },
+    {
+      "id": "new-york-spring-gap-utc",
+      "title": "當地時鐘跳一格，UTC 邊界仍只隔十分鐘",
+      "src": "images/study/new-york-spring-gap-utc.svg",
+      "width": 360,
+      "height": 293,
+      "caption": "2026-03-08 的教學換算。這兩個時間標記相隔十分鐘；完整性仍須另驗 UTC 資料。",
+      "alt": "UTC 06:50 對應紐約 01:50、台北 14:50；UTC 07:00 對應紐約 03:00、台北 15:00。",
+      "article": "pa3-session-contract",
+      "afterSection": 6,
+      "synthetic": true,
+      "mobileSrc": "images/study/new-york-spring-gap-utc.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 293
     }
   ]
 }

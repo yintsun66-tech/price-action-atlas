@@ -1,0 +1,86 @@
+[
+  {
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "python-zoneinfo-fold",
+    "url": "https://docs.python.org/3/library/zoneinfo.html",
+    "sourceTitle": "zoneinfo — IANA time zone support",
+    "sourceTitleZh": "Python｜使用時區資料區分重複的當地時刻",
+    "authorConfirmed": "Python 文件團隊",
+    "published": null,
+    "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
+    "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
+    "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
+    "keyPointsZh": [
+      "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
+    ],
+    "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
+    "evidence": {
+      "urls": [
+        "https://docs.python.org/3/library/zoneinfo.html"
+      ],
+      "accessMethod": "實讀官方英文技術文件",
+      "scope": "fold 與資料來源指定段落。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "python-pep495-local-time-ambiguity",
+    "url": "https://peps.python.org/pep-0495/",
+    "sourceTitle": "PEP 495 – Local Time Disambiguation",
+    "sourceTitleZh": "PEP 495｜重複時刻與不存在的時刻",
+    "authorConfirmed": "Alexander Belopolsky、Tim Peters",
+    "published": "2015-08-02",
+    "dateNoteZh": "日期依原頁 Created 欄；狀態為 Final，未見單獨修訂日期。文末標示公有領域。",
+    "readScope": "實讀術語、fold 屬性、建構及嚴格檢查段落。",
+    "summaryZh": "時鐘向後調時會有兩個可能瞬間，向前調則會跳過一段當地時刻。Python 的 datetime 建構函式可能仍產生落在跳時區間的值，因此程式讀到一個物件不能證明原始當地時刻有效。",
+    "keyPointsZh": [
+      "資料匯入要分別處理能唯一辨認、同時有兩種解讀，以及沒有對應瞬間三種狀態。"
+    ],
+    "shortExcerpt": {
+      "en": "A local time that falls in the fold is called ambiguous.",
+      "zh": "落在時鐘折返重複時段內的當地時刻，稱為有歧義的時刻。",
+      "scope": "Terminology 中的一句，原文標示公有領域；其餘為指定段落摘要。"
+    },
+    "limitsZh": "本項查核 Python 的技術語意；未由時區工具的結果推定成交是否存在。",
+    "evidence": {
+      "urls": [
+        "https://peps.python.org/pep-0495/#terminology",
+        "https://peps.python.org/pep-0495/#copyright"
+      ],
+      "accessMethod": "實讀公開規格及授權說明",
+      "scope": "重複與缺口術語、fold、建構、嚴格檢查與著作聲明。"
+    }
+  },
+  {
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "courseRefs": [],
+    "resourceId": "sierra-time-change-intraday-order",
+    "url": "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html",
+    "sourceTitle": "Out of Order Timestamps Detected",
+    "sourceTitleZh": "Sierra Chart｜時鐘折返可能使圖表時間顯示倒序",
+    "authorConfirmed": "Sierra Chart",
+    "published": null,
+    "dateNoteZh": "原頁標最後修改日 2023-02-22，未見首發日期。",
+    "readScope": "實讀 Sunday Morning Trading and Daylight Savings Time 章與比特幣時間倒序例。",
+    "summaryZh": "支援文件以全天交易市場為例，說明切換當地時鐘時，圖表可能顯示晚一點鐘面值之後反而回到早一點。文件將 UTC 顯示列作避免季節調整的選項。",
+    "keyPointsZh": [
+      "先核對原始時間戳、時區和切換點，再判定資料是否真的倒序。"
+    ],
+    "limitsZh": "限定文件的時區切換情境；一般資料品質警告仍要追查。未實機測試產品。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html"
+      ],
+      "accessMethod": "實讀官方英文支援頁",
+      "scope": "圖表時鐘折返的指定章節。"
+    }
+  }
+]

@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch94-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補紐約折返時刻、受跳時影響的本地標記與 BTC 的 UTC 切棒。",
+      "articles": [],
+      "referencedArticles": [
+        "ict-liquidity",
+        "pa3-session-contract"
+      ],
+      "sources": [
+        "https://docs.python.org/3/library/zoneinfo.html",
+        "https://peps.python.org/pep-0495/",
+        "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html",
+        "https://www.stdtime.gov.tw/chrono/index_1_4.html"
+      ],
+      "notes": [
+        "新增兩張原創圖、三筆英文選段與一筆繁中補讀。詳見 docs/content-batch94.md。"
+      ]
+    },
+    {
       "id": "content-batch93-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

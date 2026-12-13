@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280" role="img" aria-labelledby="title desc">
+  <title id="title">同樣紐約 01:30，對應兩個瞬間</title>
+  <desc id="desc">紐約 01:30 夏令時間是 UTC 05:30、台北 13:30。紐約 01:30 標準時間是 UTC 06:30、台北 14:30。</desc>
+  <rect width="360" height="280" rx="16" fill="#f2f5f6"/>
+  <g font-family="system-ui, sans-serif" fill="#19343a">
+    <text x="18" y="32" font-size="20" font-weight="700">同樣 01:30，哪一次？</text>
+    <text x="18" y="56" font-size="13" fill="#40636b">2026-11-01 · 時區換算練習</text>
+    <rect x="18" y="74" width="324" height="66" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <text x="32" y="99" font-size="15" font-weight="700">第一次　紐約 01:30（UTC−4）</text>
+    <text x="32" y="123" font-size="14" fill="#155d50">UTC 05:30　／　台北 13:30</text>
+    <rect x="18" y="152" width="324" height="66" rx="10" fill="#fff" stroke="#c6d7db"/>
+    <text x="32" y="177" font-size="15" font-weight="700">第二次　紐約 01:30（UTC−5）</text>
+    <text x="32" y="201" font-size="14" fill="#155d50">UTC 06:30　／　台北 14:30</text>
+    <text x="20" y="248" font-size="14" fill="#40636b">兩筆相隔一小時；保留 UTC 或原時差。</text>
+  </g>
+</svg>

@@ -154,6 +154,77 @@
     "authorConfirmed": "David H. Bailey、Jonathan M. Borwein、Marcos López de Prado、Qiji Jim Zhu"
   },
   {
+    "id": "91e47c4a471aad050638",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2Fhelpdetails63.html",
+    "sourceTitle": "Out of Order Timestamps Detected",
+    "titleZh": "Sierra Chart｜時鐘折返可能使圖表時間顯示倒序",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "支援文件以全天交易市場為例，說明切換當地時鐘時，圖表可能顯示晚一點鐘面值之後反而回到早一點。文件將 UTC 顯示列作避免季節調整的選項。",
+    "readScope": "實讀 Sunday Morning Trading and Daylight Savings Time 章與比特幣時間倒序例。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 11
+      },
+      {
+        "kind": "review",
+        "id": "sierra-time-change-intraday-order"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "sierra-time-change-intraday-order",
+        "url": "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html",
+        "sourceTitle": "Out of Order Timestamps Detected",
+        "sourceTitleZh": "Sierra Chart｜時鐘折返可能使圖表時間顯示倒序",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "原頁標最後修改日 2023-02-22，未見首發日期。",
+        "readScope": "實讀 Sunday Morning Trading and Daylight Savings Time 章與比特幣時間倒序例。",
+        "summaryZh": "支援文件以全天交易市場為例，說明切換當地時鐘時，圖表可能顯示晚一點鐘面值之後反而回到早一點。文件將 UTC 顯示列作避免季節調整的選項。",
+        "keyPointsZh": [
+          "先核對原始時間戳、時區和切換點，再判定資料是否真的倒序。"
+        ],
+        "limitsZh": "限定文件的時區切換情境；一般資料品質警告仍要追查。未實機測試產品。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html"
+          ],
+          "accessMethod": "實讀官方英文支援頁",
+          "scope": "圖表時鐘折返的指定章節。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "原頁標最後修改日 2023-02-22，未見首發日期。",
+    "keyPointsZh": [
+      "先核對原始時間戳、時區和切換點，再判定資料是否真的倒序。"
+    ],
+    "limitsZh": "限定文件的時區切換情境；一般資料品質警告仍要追查。未實機測試產品。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/helpdetails63.html"
+      ],
+      "accessMethod": "實讀官方英文支援頁",
+      "scope": "圖表時鐘折返的指定章節。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "92ad506a14adec2eb335",
     "url": "https://www.brookstradingcourse.com/blog/ask-al/",
     "sourceTitle": "Ask Al Q&A Transcripts Archives",
@@ -230,6 +301,88 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "94629d7b7988e3558da4",
+    "url": "https://peps.python.org/pep-0495/",
+    "sourceTitle": "PEP 495 – Local Time Disambiguation",
+    "titleZh": "PEP 495｜重複時刻與不存在的時刻",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "時鐘向後調時會有兩個可能瞬間，向前調則會跳過一段當地時刻。Python 的 datetime 建構函式可能仍產生落在跳時區間的值，因此程式讀到一個物件不能證明原始當地時刻有效。",
+    "readScope": "實讀術語、fold 屬性、建構及嚴格檢查段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "python-pep495-local-time-ambiguity"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "python-pep495-local-time-ambiguity",
+        "url": "https://peps.python.org/pep-0495/",
+        "sourceTitle": "PEP 495 – Local Time Disambiguation",
+        "sourceTitleZh": "PEP 495｜重複時刻與不存在的時刻",
+        "authorConfirmed": "Alexander Belopolsky、Tim Peters",
+        "published": "2015-08-02",
+        "dateNoteZh": "日期依原頁 Created 欄；狀態為 Final，未見單獨修訂日期。文末標示公有領域。",
+        "readScope": "實讀術語、fold 屬性、建構及嚴格檢查段落。",
+        "summaryZh": "時鐘向後調時會有兩個可能瞬間，向前調則會跳過一段當地時刻。Python 的 datetime 建構函式可能仍產生落在跳時區間的值，因此程式讀到一個物件不能證明原始當地時刻有效。",
+        "keyPointsZh": [
+          "資料匯入要分別處理能唯一辨認、同時有兩種解讀，以及沒有對應瞬間三種狀態。"
+        ],
+        "shortExcerpt": {
+          "en": "A local time that falls in the fold is called ambiguous.",
+          "zh": "落在時鐘折返重複時段內的當地時刻，稱為有歧義的時刻。",
+          "scope": "Terminology 中的一句，原文標示公有領域；其餘為指定段落摘要。"
+        },
+        "limitsZh": "本項查核 Python 的技術語意；未由時區工具的結果推定成交是否存在。",
+        "evidence": {
+          "urls": [
+            "https://peps.python.org/pep-0495/#terminology",
+            "https://peps.python.org/pep-0495/#copyright"
+          ],
+          "accessMethod": "實讀公開規格及授權說明",
+          "scope": "重複與缺口術語、fold、建構、嚴格檢查與著作聲明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2015-08-02",
+    "dateNoteZh": "日期依原頁 Created 欄；狀態為 Final，未見單獨修訂日期。文末標示公有領域。",
+    "keyPointsZh": [
+      "資料匯入要分別處理能唯一辨認、同時有兩種解讀，以及沒有對應瞬間三種狀態。"
+    ],
+    "limitsZh": "本項查核 Python 的技術語意；未由時區工具的結果推定成交是否存在。",
+    "evidence": {
+      "urls": [
+        "https://peps.python.org/pep-0495/#terminology",
+        "https://peps.python.org/pep-0495/#copyright"
+      ],
+      "accessMethod": "實讀公開規格及授權說明",
+      "scope": "重複與缺口術語、fold、建構、嚴格檢查與著作聲明。"
+    },
+    "shortExcerpt": {
+      "en": "A local time that falls in the fold is called ambiguous.",
+      "zh": "落在時鐘折返重複時段內的當地時刻，稱為有歧義的時刻。",
+      "scope": "Terminology 中的一句，原文標示公有領域；其餘為指定段落摘要。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Alexander Belopolsky、Tim Peters"
   },
   {
     "id": "946c056d2cf727d71310",
@@ -319,7 +472,7 @@
       {
         "kind": "article-source",
         "id": "ict-liquidity",
-        "index": 11
+        "index": 14
       },
       {
         "kind": "review",
@@ -1724,6 +1877,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView 支援中心"
+  },
+  {
+    "id": "a734111ff9a48550aa9d",
+    "url": "https://docs.python.org/3/library/zoneinfo.html",
+    "sourceTitle": "zoneinfo — IANA time zone support",
+    "titleZh": "Python｜使用時區資料區分重複的當地時刻",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
+    "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 10
+      },
+      {
+        "kind": "review",
+        "id": "python-zoneinfo-fold"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "python-zoneinfo-fold",
+        "url": "https://docs.python.org/3/library/zoneinfo.html",
+        "sourceTitle": "zoneinfo — IANA time zone support",
+        "sourceTitleZh": "Python｜使用時區資料區分重複的當地時刻",
+        "authorConfirmed": "Python 文件團隊",
+        "published": null,
+        "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
+        "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
+        "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
+        "keyPointsZh": [
+          "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
+        ],
+        "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
+        "evidence": {
+          "urls": [
+            "https://docs.python.org/3/library/zoneinfo.html"
+          ],
+          "accessMethod": "實讀官方英文技術文件",
+          "scope": "fold 與資料來源指定段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
+    "keyPointsZh": [
+      "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
+    ],
+    "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
+    "evidence": {
+      "urls": [
+        "https://docs.python.org/3/library/zoneinfo.html"
+      ],
+      "accessMethod": "實讀官方英文技術文件",
+      "scope": "fold 與資料來源指定段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Python 文件團隊"
   },
   {
     "id": "a892a9caba03e37c3bd5",
@@ -5256,7 +5480,7 @@
       {
         "kind": "article-source",
         "id": "ict-liquidity",
-        "index": 10
+        "index": 13
       },
       {
         "kind": "review",
@@ -8031,183 +8255,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "febf783068f48566709c",
-    "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
-    "sourceTitle": "Trader Training Call With Price Action Trader Al Brooks",
-    "titleZh": "Brooks 訓練訪談：原始播放頁本次未取得",
-    "titleCoverage": "reviewed-title",
-    "status": "unavailable",
-    "summaryZh": "本次未取得原始播放頁與字幕；官方文章仍可核對播放入口。本站另提供該官網介紹摘要，沒有將影片正文列為完成。",
-    "readScope": "YouTube watch 與 embed 直接頁面取得失敗，未取得字幕或觀看影片；入口與介紹僅由 Brooks 官方文章核對。",
-    "checked": "2026-11-01",
-    "inventoried": "2026-11-01",
-    "locations": [
-      {
-        "kind": "media",
-        "id": "v07"
-      },
-      {
-        "kind": "review",
-        "id": "source-b21-brooks-youtube"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b21-brooks-youtube",
-        "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
-        "sourceTitle": "Trader Training Call With Price Action Trader Al Brooks",
-        "sourceTitleZh": "Brooks 訓練訪談：原始播放頁本次未取得",
-        "authorConfirmed": "Al Brooks（依 Brooks 官網交叉連結）",
-        "published": null,
-        "checked": "2026-11-01",
-        "status": "unavailable",
-        "readScope": "YouTube watch 與 embed 直接頁面取得失敗，未取得字幕或觀看影片；入口與介紹僅由 Brooks 官方文章核對。",
-        "summaryZh": "本次未取得原始播放頁與字幕；官方文章仍可核對播放入口。本站另提供該官網介紹摘要，沒有將影片正文列為完成。",
-        "keyPointsZh": [
-          "播放入口可辨識，不等於字幕或影片內容已讀。"
-        ],
-        "limitsZh": "YouTube 上架日期、目前片長、觀看數及內容細節未核對，不能由第三方摘要補成已完成。",
-        "evidence": {
-          "urls": [
-            "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
-            "https://www.brookstradingcourse.com/price-action/ukspreadbetting-webinar-al-brooks/"
-          ],
-          "accessMethod": "直接讀取失敗，改核對官方交叉連結作入口證據",
-          "scope": "失敗來源保留；官網介紹另列實讀紀錄。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main（共用基礎）",
-            "unit": "15A",
-            "topic": "突破",
-            "relation": "相關主題補讀；不是本訪談的原始課程出處，未觀看付費影片。",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/"
-          },
-          {
-            "version": "Main（共用基礎）",
-            "unit": "33A",
-            "topic": "保護停損",
-            "relation": "相關主題補讀；依公開課綱核對主題，不表示已讀本訪談細節。",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main（共用基礎）",
-        "unit": "15A",
-        "topic": "突破",
-        "relation": "相關主題補讀；不是本訪談的原始課程出處，未觀看付費影片。",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/"
-      },
-      {
-        "version": "Main（共用基礎）",
-        "unit": "33A",
-        "topic": "保護停損",
-        "relation": "相關主題補讀；依公開課綱核對主題，不表示已讀本訪談細節。",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/"
-      }
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "播放入口可辨識，不等於字幕或影片內容已讀。"
-    ],
-    "limitsZh": "YouTube 上架日期、目前片長、觀看數及內容細節未核對，不能由第三方摘要補成已完成。",
-    "evidence": {
-      "urls": [
-        "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
-        "https://www.brookstradingcourse.com/price-action/ukspreadbetting-webinar-al-brooks/"
-      ],
-      "accessMethod": "直接讀取失敗，改核對官方交叉連結作入口證據",
-      "scope": "失敗來源保留；官網介紹另列實讀紀錄。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Al Brooks（依 Brooks 官網交叉連結）"
-  },
-  {
-    "id": "1d596485e1eff3e7a57f",
-    "url": "https://www.tradingview.com/pine-script-docs/concepts/repainting/",
-    "sourceTitle": "重繪有不同種類：即時更新與偷看未來分開檢查",
-    "titleZh": "重繪有不同種類：即時更新與偷看未來分開檢查",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
-    "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查本批任何腳本實際程式。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-event-rates",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "tv-repainting-definition"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "TradingView"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
-      "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查本批任何腳本實際程式。",
-      "checked": "2026-10-29",
-      "translationScope": "短句與繁中摘要，不轉載完整文件或程式碼。",
-      "cardId": "tv-repainting-definition"
-    },
-    "published": null,
-    "dateNoteZh": "文件未提供本輪可核對的發布日；查核的是目前可讀的 v6 文件。"
-  },
-  {
-    "id": "223ed9e47d26a4e68640",
-    "url": "https://www.adamhgrimes.com/breakouts-and-breakout-failures-real-world-trading/",
-    "sourceTitle": "突破失敗後沒有續跌：重新檢查大背景",
-    "titleZh": "突破失敗後沒有續跌：重新檢查大背景",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "作者以玉米案例提醒：短期型態未如預期發展時，要重看較大結構，空手也可以是有效選擇。",
-    "readScope": "已讀公開文字；未重用原文圖表。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "community-failed-followthrough",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "grimes-failure"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Adam H. Grimes"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "作者以玉米案例提醒：短期型態未如預期發展時，要重看較大結構，空手也可以是有效選擇。",
-      "readScope": "已讀公開文字；未重用原文圖表。",
-      "checked": "2026-10-28",
-      "translationScope": "來源短摘要與必要短句翻譯；非全文譯文。",
-      "cardId": "grimes-failure"
-    },
-    "published": "2021-04-09",
-    "dateNoteZh": "原頁明列發布日；本輪新收錄，不是新發布。"
   }
 ]

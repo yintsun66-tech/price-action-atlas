@@ -858,9 +858,13 @@
       {
         "id": "practice-tick-time-transfer",
         "label": "不同切棒方式，不能直接搬用參數"
+      },
+      {
+        "id": "ict-liquidity",
+        "label": "時鐘折返時，怎麼保留兩次出現的 01:30？"
       }
     ],
-    "editorialUpdated": "2026-12-01",
+    "editorialUpdated": "2026-12-13",
     "advancedFrom": 5,
     "advancedLabel": "進階延伸：時段成交量分布"
   },
@@ -1875,6 +1879,10 @@
       {
         "id": "flow-depth",
         "label": "可見量回升時，逐單資料多告訴我們什麼？"
+      },
+      {
+        "id": "pa3-session-contract",
+        "label": "當地時鐘跳過一小時，怎麼核對 UTC 資料？"
       }
     ],
     "editorialUpdated": "2026-12-13",
