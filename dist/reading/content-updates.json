@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch90-20261213",
+      "collected": "2026-12-13",
+      "updated": "2026-12-13",
+      "timezone": "Asia/Taipei",
+      "description": "補高週期最後一棒與 FVG 兩端取值的時間對照。",
+      "articles": [],
+      "referencedArticles": [
+        "pp2-closed-higher-frame",
+        "ict-fvg"
+      ],
+      "sources": [
+        "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+        "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+        "https://tw.tradingview.com/support/solutions/43000591555/"
+      ],
+      "notes": [
+        "新增兩張本站自編圖、三筆英文選段與一項繁中官方說明。實讀與略過見 docs/content-batch90.md。"
+      ]
+    },
+    {
       "id": "content-batch89-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

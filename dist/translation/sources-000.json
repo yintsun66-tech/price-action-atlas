@@ -5375,6 +5375,77 @@
     "authorConfirmed": "Galen Woods"
   },
   {
+    "id": "5b80aaf923d0803f2216",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+    "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
+    "titleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
+    "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-closed-higher-frame",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sierra-cross-timeframe-bar-close-thread-82522"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-cross-timeframe-bar-close-thread-82522",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+        "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
+        "sourceTitleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
+        "authorConfirmed": "User725043（提問）；User431178（會員回覆）",
+        "published": "2023-03-18",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
+        "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
+        "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
+        "keyPointsZh": [
+          "這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"
+        ],
+        "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"
+          ],
+          "accessMethod": "實讀公開討論頁",
+          "scope": "三則公開貼文。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-03-18",
+    "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
+    "keyPointsZh": [
+      "這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"
+    ],
+    "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"
+      ],
+      "accessMethod": "實讀公開討論頁",
+      "scope": "三則公開貼文。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User725043（提問）；User431178（會員回覆）"
+  },
+  {
     "id": "5c3eb7f0b391b748e060",
     "url": "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/",
     "sourceTitle": "What is price action? 6 aspects to consider",
@@ -8920,6 +8991,79 @@
     "editorNotesZh": []
   },
   {
+    "id": "946c056d2cf727d71310",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FACSIL_Members_Functions.html",
+    "sourceTitle": "ACSIL Interface Members - Functions",
+    "titleZh": "Sierra Chart｜圖表最後一棒與經過時間的判斷",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "GetBarHasClosedStatus 會把圖表的最後一棒回傳為尚未關閉；新增下一棒後，前一棒才按其索引回報已關閉。固定時間棒另有按經過時間判斷的方式。歷史日線及按成交筆數或量形成的變動週期，不宜直接套用固定分鐘棒的時鐘。",
+    "readScope": "實讀 GetBarHasClosedStatus、IsLastBarClosedBasedOnElapsedTime 和程式概念頁的最後一棒段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-closed-higher-frame",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "sierra-acsil-closed-last-bar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-acsil-closed-last-bar",
+        "url": "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html",
+        "sourceTitle": "ACSIL Interface Members - Functions",
+        "sourceTitleZh": "Sierra Chart｜圖表最後一棒與經過時間的判斷",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "動態參考文件，指定函式段落未標個別發布或修訂日。",
+        "readScope": "實讀 GetBarHasClosedStatus、IsLastBarClosedBasedOnElapsedTime 和程式概念頁的最後一棒段落。",
+        "summaryZh": "GetBarHasClosedStatus 會把圖表的最後一棒回傳為尚未關閉；新增下一棒後，前一棒才按其索引回報已關閉。固定時間棒另有按經過時間判斷的方式。歷史日線及按成交筆數或量形成的變動週期，不宜直接套用固定分鐘棒的時鐘。",
+        "keyPointsZh": [
+          "分開保存桶的時間上限、資料到齊時間與程式何時實際看到最新一棒。"
+        ],
+        "limitsZh": "官方函式說明的指定段落。未執行 Sierra Chart，未實測各資料源、行情缺漏、回放或交易時段。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html#scGetBarHasClosedStatus",
+            "https://www.sierrachart.com/index.php?page=doc/ACSILProgrammingConcepts.html"
+          ],
+          "accessMethod": "實讀公開開發文件",
+          "scope": "指定函式與最後一棒的判斷章節。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "動態參考文件，指定函式段落未標個別發布或修訂日。",
+    "keyPointsZh": [
+      "分開保存桶的時間上限、資料到齊時間與程式何時實際看到最新一棒。"
+    ],
+    "limitsZh": "官方函式說明的指定段落。未執行 Sierra Chart，未實測各資料源、行情缺漏、回放或交易時段。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html#scGetBarHasClosedStatus",
+        "https://www.sierrachart.com/index.php?page=doc/ACSILProgrammingConcepts.html"
+      ],
+      "accessMethod": "實讀公開開發文件",
+      "scope": "指定函式與最後一棒的判斷章節。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "949b132716a1cefc0af6",
     "url": "https://www.tradingview.com/pine-script-docs/concepts/time/",
     "sourceTitle": "Time",
@@ -9194,173 +9338,5 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
-  },
-  {
-    "id": "984d1f1de29b4c6ca9fb",
-    "url": "https://www.brookstradingcourse.com/disclaimer-and-agreement/",
-    "sourceTitle": "Disclaimer and Agreements",
-    "titleZh": "官方聲明與使用條件：示範交易及教材使用選讀",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "官方將教學案例與實際帳戶成果區分，說明假設績效會受事後資訊、執行與承受風險能力影響。頁面也限制影片分享與教材再刊，並明說客座文章的收錄本身不代表對其網站或課程的背書。",
-    "readScope": "已讀風險、假設績效、Agreement、Use of Content、客座作者、推薦與見證等公開段落；頁末 Online trading course license 未完整取得。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "b-disclosure"
-      },
-      {
-        "kind": "review",
-        "id": "b-disclosure"
-      }
-    ],
-    "resourceIds": [
-      "b-disclosure"
-    ],
-    "legacyObservations": [
-      {
-        "id": "b-disclosure",
-        "scope": "公開文章已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "b-disclosure",
-        "url": "https://www.brookstradingcourse.com/disclaimer-and-agreement/",
-        "sourceTitle": "Disclaimer and Agreements",
-        "sourceTitleZh": "官方聲明與使用條件：示範交易及教材使用選讀",
-        "checked": "2026-10-29",
-        "published": null,
-        "status": "excerpt-summary",
-        "readScope": "已讀風險、假設績效、Agreement、Use of Content、客座作者、推薦與見證等公開段落；頁末 Online trading course license 未完整取得。",
-        "summaryZh": "官方將教學案例與實際帳戶成果區分，說明假設績效會受事後資訊、執行與承受風險能力影響。頁面也限制影片分享與教材再刊，並明說客座文章的收錄本身不代表對其網站或課程的背書。",
-        "keyPointsZh": [
-          "課程見證可能不代表其他學員結果；推薦關係與獨立評價需要分開看。",
-          "可讀取或列印的權限，不能自行擴張為完整翻譯後重新發布的授權。"
-        ],
-        "limitsZh": "僅讀到的條款段落摘要，未宣稱完整翻譯全部條款；本摘要不是法律意見。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/disclaimer-and-agreement/"
-          ],
-          "accessMethod": "實際讀取英文官方條款指定段落",
-          "scope": "公開正文至 Testimonials；頁末授權段落僅部分取得，不核發全文完成。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brooks 官網"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "課程見證可能不代表其他學員結果；推薦關係與獨立評價需要分開看。",
-      "可讀取或列印的權限，不能自行擴張為完整翻譯後重新發布的授權。"
-    ],
-    "limitsZh": "僅讀到的條款段落摘要，未宣稱完整翻譯全部條款；本摘要不是法律意見。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/disclaimer-and-agreement/"
-      ],
-      "accessMethod": "實際讀取英文官方條款指定段落",
-      "scope": "公開正文至 Testimonials；頁末授權段落僅部分取得，不核發全文完成。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "99b7b5906be57f2a214e",
-    "url": "https://www.tradingview.com/support/solutions/43000675999-gaps/",
-    "sourceTitle": "Gaps",
-    "titleZh": "一般缺口標為關閉，不一定代表整個區域回補",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "一般缺口指標比較相鄰兩棒的高低，另有尺寸篩選與部分關閉設定。預設可在價格僅進入一部分時關閉整框；畫框狀態不等於整區回補或委託成交。",
-    "readScope": "已讀公開 Definition、Summary、Inputs 全部文字；未觀看嵌入影片、重製圖片或操作目前指標。",
-    "checked": "2026-11-11",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "tv-gap-close-definition"
-      },
-      {
-        "kind": "review",
-        "id": "source-b33-tv-gap-close-definition"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b33-tv-gap-close-definition",
-        "url": "https://www.tradingview.com/support/solutions/43000675999-gaps/",
-        "sourceTitle": "Gaps",
-        "sourceTitleZh": "一般缺口標為關閉，不一定代表整個區域回補",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "dateNoteZh": "動態說明頁，首次發布與最後修訂確日未標；查核日另列。",
-        "checked": "2026-11-11",
-        "status": "body-summary",
-        "readScope": "已讀公開 Definition、Summary、Inputs 全部文字；未觀看嵌入影片、重製圖片或操作目前指標。",
-        "summaryZh": "一般缺口指標比較相鄰兩棒的高低，另有尺寸篩選與部分關閉設定。預設可在價格僅進入一部分時關閉整框；畫框狀態不等於整區回補或委託成交。",
-        "keyPointsZh": [
-          "與本站三棒 FVG 定義並列閱讀，先分清比較哪幾根棒，再定義進入、完整覆蓋和成交。"
-        ],
-        "shortExcerpt": {
-          "en": "Close Gaps Partially",
-          "zh": "部分關閉缺口。",
-          "scope": "指標設定名稱；這裡的 Close 是關閉圖框的邏輯，並非 K 棒收盤價或平倉回報。"
-        },
-        "limitsZh": "這是一般 Gaps 指標文件，並非 ICT 官方 FVG 課程或策略驗證；預設參數不當成交易建議，未執行軟體。 未取得獨立教學評分；功能文件不提供獲利證據。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000675999-gaps/"
-          ],
-          "accessMethod": "實讀公開文字；未執行程式或觀看影片",
-          "scope": "已讀公開 Definition、Summary、Inputs 全部文字；未觀看嵌入影片、重製圖片或操作目前指標。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "TradingView"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "一般缺口指標比較相鄰兩棒的高低，另有尺寸篩選與部分關閉設定。預設可在價格僅進入一部分時關閉整框；畫框狀態不等於整區回補或委託成交。",
-      "readScope": "已讀公開 Definition、Summary、Inputs 全部文字；未觀看嵌入影片、重製圖片或操作目前指標。",
-      "checked": "2026-11-11",
-      "translationScope": "正文精簡摘要及三詞設定名稱對照；非全文翻譯。",
-      "cardId": "tv-gap-close-definition"
-    },
-    "published": null,
-    "dateNoteZh": "動態說明頁，首次發布與最後修訂確日未標；查核日另列。",
-    "keyPointsZh": [
-      "與本站三棒 FVG 定義並列閱讀，先分清比較哪幾根棒，再定義進入、完整覆蓋和成交。"
-    ],
-    "limitsZh": "這是一般 Gaps 指標文件，並非 ICT 官方 FVG 課程或策略驗證；預設參數不當成交易建議，未執行軟體。 未取得獨立教學評分；功能文件不提供獲利證據。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000675999-gaps/"
-      ],
-      "accessMethod": "實讀公開文字；未執行程式或觀看影片",
-      "scope": "已讀公開 Definition、Summary、Inputs 全部文字；未觀看嵌入影片、重製圖片或操作目前指標。"
-    },
-    "shortExcerpt": {
-      "en": "Close Gaps Partially",
-      "zh": "部分關閉缺口。",
-      "scope": "指標設定名稱；這裡的 Close 是關閉圖框的邏輯，並非 K 棒收盤價或平倉回報。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
   }
 ]

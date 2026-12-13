@@ -1112,6 +1112,36 @@
       "synthetic": true,
       "caption": "本站合成例。勝率 70%、平均贏 0.5R、平均輸 1R，毛期望為每筆 0.05R。此表成本為完整來回。",
       "alt": "毛期望是每筆 0.05R。來回成本 0.03R、0.05R、0.10R 時，淨值分別是正 0.02R、0、負 0.05R。"
+    },
+    {
+      "id": "higher-frame-clock-vs-next-bar",
+      "title": "計算完成與新增下一棒是兩個時刻",
+      "src": "images/study/higher-frame-clock-vs-next-bar.svg",
+      "width": 360,
+      "height": 327,
+      "caption": "本站合成例。09:30:03 可按甲更新；若採乙，須等到 09:30:06 新增下一棒。",
+      "alt": "09:30:00 區間結束，09:30:02 資料到齊，09:30:03 運算完成，09:30:06 檢查到新一棒。",
+      "article": "pp2-closed-higher-frame",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/higher-frame-clock-vs-next-bar.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 327
+    },
+    {
+      "id": "fvg-align-both-confirmed-bars",
+      "title": "用同一個參考時點回看兩個端點",
+      "src": "images/study/fvg-align-both-confirmed-bars.svg",
+      "width": 360,
+      "height": 319,
+      "caption": "本站合成例。兩個端點相對新區間分別往前一根和三根；第二棒高 103 不代入。",
+      "alt": "在 10:15–10:30 回看。第三棒 10:00–10:15 的低點 102.5，第一棒 09:30–09:45 的高點 101，兩者相差 1.5。",
+      "article": "ict-fvg",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/fvg-align-both-confirmed-bars.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 319
     }
   ]
 }

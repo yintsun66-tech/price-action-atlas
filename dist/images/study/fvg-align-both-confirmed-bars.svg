@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="319" viewBox="0 0 360 319" role="img" aria-labelledby="title desc">
+  <title id="title">用同一個參考時點回看兩個端點</title>
+  <desc id="desc">以 10:15–10:30 為目前區間。回看一根是第三棒低 102.5，回看三根是第一棒高 101。中間第二棒高 103 不代入。本站合成資料。</desc>
+  <rect width="360" height="319" rx="16" fill="#f3f6f7"/>
+  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#152d31">
+    <text x="18" y="34" font-size="20" font-weight="700">第三棒移了，兩端都要對齊</text>
+    <text x="18" y="58" font-size="13" fill="#466468">目前區間 10:15–10:30 · 本站合成例</text>
+    <rect x="18" y="76" width="324" height="160" rx="10" fill="#fff" stroke="#ccd8da"/>
+    <path d="M 32 119 H 328 M 32 170 H 328" stroke="#dde7e8"/>
+    <g font-size="14">
+      <text x="30" y="108">往回 3 根</text><text x="116" y="108">09:30–09:45</text>
+      <text x="326" y="108" text-anchor="end" font-weight="700" fill="#155d50">第一棒高 101</text>
+      <text x="30" y="158">往回 2 根</text><text x="116" y="158">09:45–10:00</text>
+      <text x="326" y="158" text-anchor="end">第二棒高 103</text>
+      <text x="30" y="209">往回 1 根</text><text x="116" y="209">10:00–10:15</text>
+      <text x="326" y="209" text-anchor="end" font-weight="700" fill="#155d50">第三棒低 102.5</text>
+    </g>
+    <rect x="18" y="252" width="324" height="49" rx="8" fill="#e0f0ea"/>
+    <text x="30" y="273" font-size="15" font-weight="700">102.5 − 101＝1.5</text>
+    <text x="30" y="292" font-size="13" fill="#355656">比較原來的第一棒與第三棒。</text>
+  </g>
+</svg>

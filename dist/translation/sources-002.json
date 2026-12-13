@@ -1,5 +1,112 @@
 [
   {
+    "id": "db22cee358b8e2a8e4c6",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=97845",
+    "sourceTitle": "Can't obtain stacking/pulling data on replay",
+    "titleZh": "掛單增加／撤減回放：先確認市場深度歷史",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "官方支援說明，掛單增加與撤減由市場深度變化推導，並非另外儲存的一套資料。回放需要對應時段的深度歷史；連續期貨跨換月時，也可能需要逐契約取得資料。",
+    "readScope": "已讀單頁第 1–14 則全部文字；未操作軟體、下載或驗證深度歷史。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "sierra-depth-replay"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "提問 cmack1011；重點回覆 John — SC Support"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "官方支援說明，掛單增加與撤減由市場深度變化推導，並非另外儲存的一套資料。回放需要對應時段的深度歷史；連續期貨跨換月時，也可能需要逐契約取得資料。",
+      "readScope": "已讀單頁第 1–14 則全部文字；未操作軟體、下載或驗證深度歷史。",
+      "checked": "2026-10-29",
+      "translationScope": "公開討論的短摘要與必要短句；不是軟體操作手冊全文。",
+      "cardId": "sierra-depth-replay"
+    },
+    "published": "2025-02-01",
+    "dateNoteZh": "實讀首帖至 2025-02-17 回覆；原頁時間的時區未核對。"
+  },
+  {
+    "id": "e5df3c433f8f08e4c1b1",
+    "url": "https://bookmap.com/blog/how-to-set-profit-targets-using-liquidity-maps",
+    "sourceTitle": "用流動性圖規劃目標：掛單與已成交仍要分開",
+    "titleZh": "用流動性圖規劃目標：掛單與已成交仍要分開",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "文章把可見掛單、實際成交及價格反應放入目標規劃，並提示資料層級、深度歷史與商品支援需分別檢查。",
+    "readScope": "已讀公開文字的資料與目標規劃段落；未重製原圖或驗證其 ES 案例成交。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "bookmap-target-map"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Bookmap"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "文章把可見掛單、實際成交及價格反應放入目標規劃，並提示資料層級、深度歷史與商品支援需分別檢查。",
+      "readScope": "已讀公開文字的資料與目標規劃段落；未重製原圖或驗證其 ES 案例成交。",
+      "checked": "2026-10-29",
+      "translationScope": "來源短摘要與短句對照；沒有完整重刊供應商文章。",
+      "cardId": "bookmap-target-map"
+    },
+    "published": "2025-10-14",
+    "dateNoteZh": "原頁明列日期並有 Updated 標示；更新日未另提供。"
+  },
+  {
+    "id": "f51078b6a9c53a692968",
+    "url": "https://www.wyckoffanalytics.com/wp-content/uploads/2019/09/WyckoffSchematics-VisualTemplatesForMarketTimingDecisions.pdf",
+    "sourceTitle": "威科夫圖式是視覺範本：不要強迫每段區間照圖演出",
+    "titleZh": "威科夫圖式是視覺範本：不要強迫每段區間照圖演出",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "原文以理想化圖式整理累積與派發，也明示基本累積模型不能涵蓋交易區間的所有變化。",
+    "readScope": "已讀公開 PDF 的文字，核對作者、刊期與模型限制；未重製圖式或原文市場圖。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 0
+      },
+      {
+        "kind": "community",
+        "id": "wyckoff-schematics-paper"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Hank Pruden、Max von Lichtenstein"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "原文以理想化圖式整理累積與派發，也明示基本累積模型不能涵蓋交易區間的所有變化。",
+      "readScope": "已讀公開 PDF 的文字，核對作者、刊期與模型限制；未重製圖式或原文市場圖。",
+      "checked": "2026-10-29",
+      "translationScope": "來源短摘要與必要短句翻譯；非論文全文譯文。",
+      "cardId": "wyckoff-schematics-paper"
+    },
+    "published": null,
+    "dateNoteZh": "刊物明列 Issue 55、2006 年 3 月；不以 2019 年下載路徑當成發表日期。"
+  },
+  {
     "id": "fc5f102a8f296ec9cd48",
     "url": "https://www.reddit.com/r/Daytrading/comments/1xebtgu/price_action_recommendations/",
     "sourceTitle": "看完 Brooks 仍想找更基礎教材：先確認學習缺口",
@@ -3326,94 +3433,6 @@
     "legacyObservations": [
       {
         "id": "brad-post-211865",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "054163fbb71185779959",
-    "url": "https://www.youtube.com/watch?v=0802triShOo",
-    "sourceTitle": "Bitcoin Breakout Mode Pattern at the EMA on Daily Chart - July 19, 2026",
-    "titleZh": "Brooks 共享影片｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0802triShOo"
-      }
-    ],
-    "resourceIds": [
-      "yt-0802triShOo"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0802triShOo",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "056177ca2016d7afbeeb",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-03c-forex-basics/",
-    "sourceTitle": "外匯基礎",
-    "titleZh": "外匯基礎",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "外匯基礎"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "056cb41b2b888c2098d9",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-sideways-and-breakout-mode/",
-    "sourceTitle": "Emini Sideways and Breakout Mode",
-    "titleZh": "Brad 日內案例｜2023-07-24｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-183968"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-183968"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-183968",
         "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
         "checked": "2026-10-22"
       }

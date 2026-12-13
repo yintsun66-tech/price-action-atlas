@@ -74,7 +74,11 @@ test('教材來源連結對應已有閱讀紀錄的去重來源', () => {
  assert.equal(byId.get(links['pa3-research-register'][0]).status, 'excerpt-summary');
 });
 test('收線和資料可用時點分開，候選帳本收合不藏掉延遲限制',()=>{
- const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');assert.ok(g.check.question.includes('09:30:01'));assert.ok(g.check.answer.includes('09:30:03'));assert.equal(g.advancedFrom,6);const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,1);assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));assert.ok(read(g.figure.src).includes('09:35 補傳'));
+ const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');assert.ok(g.check.question.includes('09:30:01'));assert.ok(g.check.answer.includes('09:30:03'));assert.equal(g.advancedFrom,6);const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,2);assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));assert.ok(read(g.figure.src).includes('09:35 補傳'));
+ const check=a.caseQuiz.at(-1);
+ assert.ok(check.question.includes('09:30:04'));
+ assert.ok(check.choices[check.answerIndex].includes('甲可更新'));
+ assert.ok(check.explanation.includes('新增下一棒的 09:30:06'));
 });
 test('後續創高不等於外側收盤，新成交後風險及空間重算',()=>{
  const g=guides['bp2-breakout-followthrough'];assert.ok(25056>25042&&25060>25042);assert.ok(25050>25000&&24995<25000);assert.equal(25052-24987,65);assert.equal(25080-25052,28);assert.ok(g.example.includes('不補造完整 K 棒'));assert.ok(g.check.answer.includes('65 點'));assert.ok(g.check.answer.includes('28 點'));const svg=read(g.figure.src);for(const n of ['25,056','25,060','25,025','24,982','25,050','24,995'])assert.ok(svg.includes(n));assert.ok(svg.includes('未給開盤'));

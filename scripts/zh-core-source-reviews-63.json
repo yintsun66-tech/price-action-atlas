@@ -1,0 +1,71 @@
+[
+  {
+    "resourceId": "sierra-acsil-closed-last-bar",
+    "url": "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html",
+    "sourceTitle": "ACSIL Interface Members - Functions",
+    "sourceTitleZh": "Sierra Chart｜圖表最後一棒與經過時間的判斷",
+    "authorConfirmed": "Sierra Chart",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "動態參考文件，指定函式段落未標個別發布或修訂日。",
+    "readScope": "實讀 GetBarHasClosedStatus、IsLastBarClosedBasedOnElapsedTime 和程式概念頁的最後一棒段落。",
+    "summaryZh": "GetBarHasClosedStatus 會把圖表的最後一棒回傳為尚未關閉；新增下一棒後，前一棒才按其索引回報已關閉。固定時間棒另有按經過時間判斷的方式。歷史日線及按成交筆數或量形成的變動週期，不宜直接套用固定分鐘棒的時鐘。",
+    "keyPointsZh": ["分開保存桶的時間上限、資料到齊時間與程式何時實際看到最新一棒。"],
+    "limitsZh": "官方函式說明的指定段落。未執行 Sierra Chart，未實測各資料源、行情缺漏、回放或交易時段。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html#scGetBarHasClosedStatus",
+        "https://www.sierrachart.com/index.php?page=doc/ACSILProgrammingConcepts.html"
+      ],
+      "accessMethod": "實讀公開開發文件",
+      "scope": "指定函式與最後一棒的判斷章節。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "sierra-cross-timeframe-bar-close-thread-82522",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+    "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
+    "sourceTitleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
+    "authorConfirmed": "User725043（提問）；User431178（會員回覆）",
+    "published": "2023-03-18",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
+    "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
+    "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
+    "keyPointsZh": ["這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"],
+    "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
+    "evidence": {
+      "urls": ["https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"],
+      "accessMethod": "實讀公開討論頁",
+      "scope": "三則公開貼文。"
+    },
+    "courseRefs": []
+  },
+  {
+    "resourceId": "tradingview-v6-higher-timeframe-request-offset",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+    "sourceTitle": "Other timeframes and data",
+    "sourceTitleZh": "Pine Script v6｜讀上一根已確認的高週期資料",
+    "authorConfirmed": "TradingView",
+    "published": null,
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "status": "excerpt-summary",
+    "dateNoteZh": "動態手冊。未見指定段落個別發布或修訂日。",
+    "readScope": "實讀 Lookahead 和 Avoiding repainting 的高週期段落及程式說明。",
+    "summaryZh": "若只開啟向前取值而沒有將高週期表達式回移，歷史圖可能提前取得該週期的最終值。官方示例把高週期表達式回移一根，搭配向前對齊，在新高週期區間使用上一根已確認的資料。範例的取值時點和外部行情收齊的實際時刻是不同問題。",
+    "keyPointsZh": ["本篇把做比較的兩個價格用同一參考時點配對，再檢查是否偷看之後資料。"],
+    "limitsZh": "僅摘要明確請求更高週期的段落。未執行 Pine、未建立快訊，也未將範例延伸至相同或更低週期。",
+    "evidence": {
+      "urls": ["https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/"],
+      "accessMethod": "實讀公開 Pine Script v6 文件",
+      "scope": "向前取值與避免高週期重繪。"
+    },
+    "courseRefs": []
+  }
+]

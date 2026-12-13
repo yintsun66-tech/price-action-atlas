@@ -57,6 +57,14 @@
         "候選數是八，成交數是三，已平倉數是二。若只計已平倉交易，示例勝率為 1÷2＝50%；不能把五筆沒有成交的案件加進獲利分子，也不能把未平倉案件當成零損益。50% 是兩筆教學資料的算術，不是 Woods、微台或 BTC 的估計勝率。",
         "每筆另保存高週期完成時刻、低週期決策時刻與取消依據。即使取消後走出漂亮走勢，也保留原紀錄；要評估這個過濾是否有用，需與同日期、同資料及相同成交成本的對照規則比較，不能把不交易直接稱為避損成功。"
       ]
+    },
+    {
+      "heading": "進階｜09:30 已過，圖表還沒有下一根怎麼辦？",
+      "paragraphs": [
+        "沿用 09:00–09:30 的三十分鐘棒。本題的資料在 09:30:02 到齊，09:30:03 算完。另假設 09:30–10:00 的第一筆資料在 09:30:06 才讓圖表新增下一根，檢查程式也於此時再執行。這些時間均為本站假設。",
+        "甲規則同時要求固定時間區間已結束、資料完整且運算完成，所以在 09:30:03 可以更新。乙規則還要求舊棒離開圖表最後一格，因此需等到 09:30:06。09:30:04 若只有甲的前提成立，就只能按甲更新；回放時應保留版本，不可把兩種紀錄都補成 09:30:00。",
+        "Sierra Chart 說明「最後一棒」的索引判定與固定時間棒的時間判定有不同語意，公開討論也提醒要使用參考圖自己的索引。TradingView 的繁中多週期說明則描述支援該功能的內建指標如何等高週期結束。比較平台時先查條件與收到時間，圖上新增下一棒也無法代替資料品質核對。"
+      ]
     }
   ],
   "glossary": [
@@ -102,13 +110,47 @@
       "scope": "繁中精簡摘要與必要短句；未重刊全文、完整規則清單或來源圖。 本頁新增數字、條件與練習由本站自編，不是原作者參數。",
       "license": "未確認全文翻譯與重刊授權；僅提供短摘要與連結",
       "originalTitle": "Swing Trading Strategy with Multiple Time-Frames"
+    },
+    {
+      "title": "Sierra Chart｜圖表最後一棒與經過時間的判斷",
+      "originalTitle": "ACSIL Interface Members - Functions",
+      "url": "https://www.sierrachart.com/index.php?page=doc/ACSIL_Members_Functions.html",
+      "author": "Sierra Chart",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-13",
+      "access": "實讀公開開發文件",
+      "scope": "實讀 GetBarHasClosedStatus、IsLastBarClosedBasedOnElapsedTime 和程式概念頁的最後一棒段落。",
+      "license": "繁中指定範圍摘要，附英文原文。"
+    },
+    {
+      "title": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
+      "originalTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+      "author": "User725043（提問）；User431178（會員回覆）",
+      "language": "英文",
+      "published": "2023-03-18",
+      "checked": "2026-12-13",
+      "access": "實讀公開討論頁",
+      "scope": "實讀三則公開貼文，核對第三則引用的官方函式。",
+      "license": "繁中指定範圍摘要，附英文原文。"
+    },
+    {
+      "title": "TradingView｜內建指標等待較高週期結束",
+      "url": "https://tw.tradingview.com/support/solutions/43000591555/",
+      "author": "TradingView",
+      "language": "繁體中文",
+      "checked": "2026-12-13",
+      "access": "公開支援說明",
+      "scope": "實讀「等待時間週期關閉」及支援條件，未觀看內嵌影片。頁未標該段發布或修訂日。",
+      "license": "本站摘要，附官方繁中原文。"
     }
   ],
   "courseRefs": [],
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創技術導讀",
   "provenance": "來源摘要依列出的公開可讀文字。正文的計算、門檻、虛構價格路徑、題目與練習由本網站自編，不是作者官方策略或本專案 PA_BREAKOUT_V1 的變更，也不是實際行情、交易建議或回測結果。未重製原圖、影片或付費內容。",
-  "revision": "2026-11-02",
+  "revision": "2026-12-13",
   "batch": 2,
   "topic": "趨勢",
   "caseQuiz": [
@@ -141,6 +183,16 @@
       ],
       "answerIndex": 0,
       "explanation": "多週期濾網的效果要實測，圖表數量不是獨立統計證據。"
+    },
+    {
+      "question": "固定區間於 09:30:00 結束，背景在 09:30:03 算完，直到 09:30:06 才新增下一棒。09:30:04 時哪套規則可用？",
+      "choices": [
+        "甲可更新；乙若還要求新增下一棒就要再等",
+        "兩套都可使用，因為已經是 09:30 之後",
+        "兩套都須回填到 09:30:00"
+      ],
+      "answerIndex": 0,
+      "explanation": "09:30:04 已晚於算完的 09:30:03，符合甲；它仍早於新增下一棒的 09:30:06，乙尚未符合。這兩者是本站自編、各自先定義的取得方式。"
     }
   ],
   "contentRevisions": [
