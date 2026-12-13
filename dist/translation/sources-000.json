@@ -1099,6 +1099,91 @@
     "editorNotesZh": []
   },
   {
+    "id": "02b45d31d365f553f939",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-bears-low-2/",
+    "sourceTitle": "Emini Bears Want Low 2",
+    "titleZh": "Brad Wolff｜空方等待 Low 2，也要留意多頭延續",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在前一日有多頭突破後，作者列出空方希望形成 Low 2 的情境。如果當日轉跌並接近低點收盤，作者才進一步討論再走一段下跌；多頭則期待先前突破得到延續。",
+    "readScope": "實讀 E-mini 盤前日線正文的指定段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-189083"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-second-entry",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-189083"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-189083"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-189083",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "brad-post-189083",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-bears-low-2/",
+        "sourceTitle": "Emini Bears Want Low 2",
+        "sourceTitleZh": "Brad Wolff｜空方等待 Low 2，也要留意多頭延續",
+        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+        "published": "2023-09-15",
+        "dateNoteZh": "日期採原頁署名行。",
+        "readScope": "實讀 E-mini 盤前日線正文的指定段落。",
+        "summaryZh": "在前一日有多頭突破後，作者列出空方希望形成 Low 2 的情境。如果當日轉跌並接近低點收盤，作者才進一步討論再走一段下跌；多頭則期待先前突破得到延續。",
+        "keyPointsZh": [
+          "保留候選方向、觸發條件及作者當時的保留。"
+        ],
+        "limitsZh": "歷史盤前判讀。未重建原圖或核對實際成交與事後表現。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-bears-low-2/"
+          ],
+          "accessMethod": "公開英文日報正文",
+          "scope": "E-mini 盤前日線選段。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2023-09-15",
+    "dateNoteZh": "日期採原頁署名行。",
+    "keyPointsZh": [
+      "保留候選方向、觸發條件及作者當時的保留。"
+    ],
+    "limitsZh": "歷史盤前判讀。未重建原圖或核對實際成交與事後表現。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-bears-low-2/"
+      ],
+      "accessMethod": "公開英文日報正文",
+      "scope": "E-mini 盤前日線選段。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
+  },
+  {
     "id": "0351dec5c13f4a6641cb",
     "url": "https://www.sierrachart.com/SupportBoard.php?PostID=377537",
     "sourceTitle": "Post From: Estimated position in queue is 1 in Replay",
@@ -2347,6 +2432,88 @@
     "editorNotesZh": [],
     "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
     "attributionNoteZh": "公開市場分析是 Brad 的原作。所列 18B 僅供相關補讀。"
+  },
+  {
+    "id": "0fd98ba835e0dce7a95f",
+    "url": "https://www.sierrachart.com/index.php?file=doc%2FTradeStatusWindows.html",
+    "sourceTitle": "Trading Information Windows",
+    "titleZh": "Sierra Chart｜取消待確認與委託狀態",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "送出取消請求後，Pending Cancel 表示正在等待確認。Canceled 有可能包含先前已成交的部分；重新連線後，畫面中的終態也可能少了先前發生的事件。核對時需要查看實際成交紀錄與累計成交量。",
+    "readScope": "實讀重新整理委託資料與狀態欄說明，包括 Pending Cancel、Canceled 及斷線後的顯示。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "sierra-order-window-pending-cancel"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "sierra-order-window-pending-cancel",
+        "url": "https://www.sierrachart.com/index.php?file=doc/TradeStatusWindows.html",
+        "sourceTitle": "Trading Information Windows",
+        "sourceTitleZh": "Sierra Chart｜取消待確認與委託狀態",
+        "authorConfirmed": "Sierra Chart",
+        "published": "",
+        "inventoried": "2026-12-13",
+        "dateNoteZh": "原頁未標首次發布日；頁尾標示最近修訂 2026-03-21。",
+        "readScope": "實讀重新整理委託資料與狀態欄說明，包括 Pending Cancel、Canceled 及斷線後的顯示。",
+        "summaryZh": "送出取消請求後，Pending Cancel 表示正在等待確認。Canceled 有可能包含先前已成交的部分；重新連線後，畫面中的終態也可能少了先前發生的事件。核對時需要查看實際成交紀錄與累計成交量。",
+        "keyPointsZh": [
+          "待確認期間，對帳欄可記成交尚未核實。",
+          "取消剩餘數量後仍要保存較早的成交。"
+        ],
+        "shortExcerpt": {
+          "en": "confirmation of the cancellation is being awaited",
+          "zh": "正在等待取消確認。",
+          "scope": "產品文件的 Pending Cancel 狀態說明。"
+        },
+        "limitsZh": "原頁描述 Sierra Chart 及其串接交易服務；終態名稱與回報規格會因連線服務而異。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?file=doc/TradeStatusWindows.html"
+          ],
+          "accessMethod": "官方英文產品文件正文",
+          "scope": "重新整理、特定委託狀態及斷線說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未標首次發布日；頁尾標示最近修訂 2026-03-21。",
+    "keyPointsZh": [
+      "待確認期間，對帳欄可記成交尚未核實。",
+      "取消剩餘數量後仍要保存較早的成交。"
+    ],
+    "limitsZh": "原頁描述 Sierra Chart 及其串接交易服務；終態名稱與回報規格會因連線服務而異。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?file=doc/TradeStatusWindows.html"
+      ],
+      "accessMethod": "官方英文產品文件正文",
+      "scope": "重新整理、特定委託狀態及斷線說明。"
+    },
+    "shortExcerpt": {
+      "en": "confirmation of the cancellation is being awaited",
+      "zh": "正在等待取消確認。",
+      "scope": "產品文件的 Pending Cancel 狀態說明。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
   },
   {
     "id": "10795e3594bf859fb0b3",
@@ -6364,6 +6531,91 @@
     "editorNotesZh": []
   },
   {
+    "id": "5db0750bb81ed84c3604",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/",
+    "sourceTitle": "Emini bulls want second entry buy signal bar",
+    "titleZh": "Brad Wolff｜第一次上攻失敗後，等待第二次做多訊號棒",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "首次向上脫離空頭微型通道的嘗試失敗後，作者描述多方希望在支撐區等到強勢第二次做多訊號棒，並觀察接續買盤。他把前次已失敗、當前期待及後續要看到的證據分開敘述。",
+    "readScope": "實讀 E-mini 盤前日線正文的指定段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-159699"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-second-entry",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-159699"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-159699"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-159699",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "brad-post-159699",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/",
+        "sourceTitle": "Emini bulls want second entry buy signal bar",
+        "sourceTitleZh": "Brad Wolff｜第一次上攻失敗後，等待第二次做多訊號棒",
+        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+        "published": "2022-09-06",
+        "dateNoteZh": "日期採原頁署名行。",
+        "readScope": "實讀 E-mini 盤前日線正文的指定段落。",
+        "summaryZh": "首次向上脫離空頭微型通道的嘗試失敗後，作者描述多方希望在支撐區等到強勢第二次做多訊號棒，並觀察接續買盤。他把前次已失敗、當前期待及後續要看到的證據分開敘述。",
+        "keyPointsZh": [
+          "保留候選方向、觸發條件及作者當時的保留。"
+        ],
+        "limitsZh": "歷史盤前判讀。未重建原圖或核對實際成交與事後表現。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/"
+          ],
+          "accessMethod": "公開英文日報正文",
+          "scope": "E-mini 盤前日線選段。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2022-09-06",
+    "dateNoteZh": "日期採原頁署名行。",
+    "keyPointsZh": [
+      "保留候選方向、觸發條件及作者當時的保留。"
+    ],
+    "limitsZh": "歷史盤前判讀。未重建原圖或核對實際成交與事後表現。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/"
+      ],
+      "accessMethod": "公開英文日報正文",
+      "scope": "E-mini 盤前日線選段。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
+  },
+  {
     "id": "60db76cbbb3bb4668efd",
     "url": "https://wyckoffstockmarketinstitute.com/wyckoff_articles/Wyckoff_Articles/wyckoff_step3.htm",
     "sourceTitle": "Step Three of the Wyckoff Method",
@@ -7474,6 +7726,95 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）"
+  },
+  {
+    "id": "6d5764e7c35ac94d549c",
+    "url": "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
+    "sourceTitle": "Why is the bar discussed in this video a H2?",
+    "titleZh": "Brooks 公開討論區｜候選棒與越過前棒高點的棒",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "討論者一方面用前一根棒當訊號參考，另一方面看下一棒何時高於它。兩種標註回答的問題不同；標記時可把前棒高點及實際越價的棒分欄。",
+    "readScope": "實讀首段問答及 2023-11-02 關於訊號棒稱呼的指定討論；未播放私人或會員影片。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-second-entry",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-high2-reference-bar-1221"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用",
+            "unit": "09A",
+            "topic": "回檔與棒數計數",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
+            "relation": "相關主題補讀"
+          }
+        ],
+        "resourceId": "brooks-forum-high2-reference-bar-1221",
+        "url": "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
+        "sourceTitle": "Why is the bar discussed in this video a H2?",
+        "sourceTitleZh": "Brooks 公開討論區｜候選棒與越過前棒高點的棒",
+        "authorConfirmed": "KIRAN（發問）；Abir Chatterjee、RAKESH REDDY、Ryan 等（回覆）",
+        "published": "2023-07-02",
+        "inventoried": "2026-12-13",
+        "dateNoteZh": "2023-07-02 開帖；本次也讀及 2023-11-02 的選定答覆。",
+        "readScope": "實讀首段問答及 2023-11-02 關於訊號棒稱呼的指定討論；未播放私人或會員影片。",
+        "summaryZh": "討論者一方面用前一根棒當訊號參考，另一方面看下一棒何時高於它。兩種標註回答的問題不同；標記時可把前棒高點及實際越價的棒分欄。",
+        "keyPointsZh": [
+          "另記訊號參考棒和越價時點；本圖的 E、F 與價格由本站自編。"
+        ],
+        "limitsZh": "社群答覆是計數用語的討論。參與者引用影片的內容與時間戳未經本站核實，未據此重述付費課內容或推估勝率。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
+            "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/"
+          ],
+          "accessMethod": "英文公開論壇正文與官方單元標題",
+          "scope": "原帖、指定回覆及課程名稱。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用",
+        "unit": "09A",
+        "topic": "回檔與棒數計數",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2023-07-02",
+    "dateNoteZh": "2023-07-02 開帖；本次也讀及 2023-11-02 的選定答覆。",
+    "keyPointsZh": [
+      "另記訊號參考棒和越價時點；本圖的 E、F 與價格由本站自編。"
+    ],
+    "limitsZh": "社群答覆是計數用語的討論。參與者引用影片的內容與時間戳未經本站核實，未據此重述付費課內容或推估勝率。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
+        "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/"
+      ],
+      "accessMethod": "英文公開論壇正文與官方單元標題",
+      "scope": "原帖、指定回覆及課程名稱。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "KIRAN（發問）；Abir Chatterjee、RAKESH REDDY、Ryan 等（回覆）"
   },
   {
     "id": "6e110cb7e6bff88e0603",
@@ -8985,397 +9326,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Al Brooks"
-  },
-  {
-    "id": "81fd24b444fc733d8b1d",
-    "url": "https://www.brookstradingcourse.com/price-action-trading-books/",
-    "sourceTitle": "Price Action Trading Books",
-    "titleZh": "Brooks 書籍官方介紹與閱讀順序",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "官方建議以三部曲作為書籍起點，依序讀趨勢、交易區間、反轉，並說明此系列回應早期逐棒分析書較難閱讀的問題。頁面另提供書籍圖表的下載入口；有下載連結不代表允許重新刊載圖表。",
-    "readScope": "已讀官方書介、閱讀順序與圖表下載說明；未讀付費原書，未觀看 Books vs videos 內嵌影片或下載書圖。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "book-trends"
-      },
-      {
-        "kind": "resource",
-        "id": "book-ranges"
-      },
-      {
-        "kind": "resource",
-        "id": "book-reversals"
-      },
-      {
-        "kind": "book",
-        "id": "brooks-trends"
-      },
-      {
-        "kind": "book",
-        "id": "brooks-reversals"
-      },
-      {
-        "kind": "review",
-        "id": "book-trends"
-      }
-    ],
-    "resourceIds": [
-      "book-trends",
-      "book-ranges",
-      "book-reversals"
-    ],
-    "legacyObservations": [
-      {
-        "id": "book-trends",
-        "scope": "官方書目與閱讀順序已核對",
-        "checked": "2026-10-22"
-      },
-      {
-        "id": "book-ranges",
-        "scope": "官方書目與閱讀順序已核對",
-        "checked": "2026-10-22"
-      },
-      {
-        "id": "book-reversals",
-        "scope": "官方書目與閱讀順序已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "book-trends",
-        "url": "https://www.brookstradingcourse.com/price-action-trading-books/",
-        "sourceTitle": "Price Action Trading Books",
-        "sourceTitleZh": "Brooks 書籍官方介紹與閱讀順序",
-        "checked": "2026-10-29",
-        "published": null,
-        "status": "intro-only",
-        "readScope": "已讀官方書介、閱讀順序與圖表下載說明；未讀付費原書，未觀看 Books vs videos 內嵌影片或下載書圖。",
-        "summaryZh": "官方建議以三部曲作為書籍起點，依序讀趨勢、交易區間、反轉，並說明此系列回應早期逐棒分析書較難閱讀的問題。頁面另提供書籍圖表的下載入口；有下載連結不代表允許重新刊載圖表。",
-        "keyPointsZh": [
-          "同一書介網址關聯三卷，摘要僅涵蓋這個介紹頁，不增加三本書的全文完成數。"
-        ],
-        "limitsZh": "暢銷敘述來自官方自述，不是本次獨立銷量排名；尚未取得全書翻譯權限。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/price-action-trading-books/"
-          ],
-          "accessMethod": "實際讀取英文官方書介",
-          "scope": "介紹、推薦閱讀順序及版權／圖表下載說明；原書與影片未取得。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Al Brooks"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "同一書介網址關聯三卷，摘要僅涵蓋這個介紹頁，不增加三本書的全文完成數。"
-    ],
-    "limitsZh": "暢銷敘述來自官方自述，不是本次獨立銷量排名；尚未取得全書翻譯權限。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/price-action-trading-books/"
-      ],
-      "accessMethod": "實際讀取英文官方書介",
-      "scope": "介紹、推薦閱讀順序及版權／圖表下載說明；原書與影片未取得。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "85a044f888653481b535",
-    "url": "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm",
-    "sourceTitle": "Order Flow Volumetric Bars",
-    "titleZh": "NinjaTrader｜價差內成交沿用前一筆方向",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Volumetric Bars 的 Bid Ask 模式把在賣價或更高的量歸買方、在買價或更低的量歸賣方。成交價在兩個報價之間時，沿用上一筆成交在這個模式中的方向。Up Down Tick 按成交價格相對上一筆的升降分方向，同價延續上一筆。",
-    "readScope": "實讀官方說明的資料需求、Delta 類型（Bid Ask／Up Down Tick）及棒統計欄位。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-footprint",
-        "index": 7
-      },
-      {
-        "kind": "article-source",
-        "id": "flow-absorption",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "ninjatrader-volumetric-delta-types"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "ninjatrader-volumetric-delta-types",
-        "url": "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm",
-        "sourceTitle": "Order Flow Volumetric Bars",
-        "sourceTitleZh": "NinjaTrader｜價差內成交沿用前一筆方向",
-        "authorConfirmed": "NinjaTrader",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "NinjaTrader 8 說明頁未標該文發布或修訂日期。",
-        "readScope": "實讀官方說明的資料需求、Delta 類型（Bid Ask／Up Down Tick）及棒統計欄位。",
-        "summaryZh": "Volumetric Bars 的 Bid Ask 模式把在賣價或更高的量歸買方、在買價或更低的量歸賣方。成交價在兩個報價之間時，沿用上一筆成交在這個模式中的方向。Up Down Tick 按成交價格相對上一筆的升降分方向，同價延續上一筆。",
-        "keyPointsZh": [
-          "歷史 Bid Ask 模式要有歷史買賣報價資料。只取得歷史成交價時，文件列出 Up Down Tick 作為另一種分類模式。"
-        ],
-        "limitsZh": "文件描述的是 Volumetric Bars 的 Delta 設定。未實機重播，未驗證任何特定商品資料或交易結果。",
-        "shortExcerpt": {
-          "en": "the same pressure as the previous tick",
-          "zh": "沿用前一筆的買賣方向分類。",
-          "scope": "價差內成交座落在兩邊報價之間，且使用 Volumetric Bars 的 Bid Ask 模式時。"
-        },
-        "evidence": {
-          "urls": [
-            "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm"
-          ],
-          "accessMethod": "直接讀取公開官方文件",
-          "scope": "資料供應條件與 Delta type 設定。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "NinjaTrader 8 說明頁未標該文發布或修訂日期。",
-    "keyPointsZh": [
-      "歷史 Bid Ask 模式要有歷史買賣報價資料。只取得歷史成交價時，文件列出 Up Down Tick 作為另一種分類模式。"
-    ],
-    "limitsZh": "文件描述的是 Volumetric Bars 的 Delta 設定。未實機重播，未驗證任何特定商品資料或交易結果。",
-    "evidence": {
-      "urls": [
-        "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm"
-      ],
-      "accessMethod": "直接讀取公開官方文件",
-      "scope": "資料供應條件與 Delta type 設定。"
-    },
-    "shortExcerpt": {
-      "en": "the same pressure as the previous tick",
-      "zh": "沿用前一筆的買賣方向分類。",
-      "scope": "價差內成交座落在兩邊報價之間，且使用 Volumetric Bars 的 Bid Ask 模式時。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "NinjaTrader"
-  },
-  {
-    "id": "86760c5ac4dea630be42",
-    "url": "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap",
-    "sourceTitle": "Identifying True Liquidity With Bookmap",
-    "titleZh": "Bookmap：掛多少量、成交多少量，分開觀察",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "文章將靜態價位與事件分開看。已掛限價單可以被成交或撤掉，價格反應要對照實際成交與深度變化。主動方突然少打單，也可能造成跟先前類似的停頓。",
-    "readScope": "實讀支撐壓力、掛單變化與主動委託活動減弱的指定文字。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-absorption",
-        "index": 0
-      },
-      {
-        "kind": "review",
-        "id": "source-b72-bookmap-liquidity"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b72-bookmap-liquidity",
-        "url": "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap",
-        "sourceTitle": "Identifying True Liquidity With Bookmap",
-        "sourceTitleZh": "Bookmap：掛多少量、成交多少量，分開觀察",
-        "authorConfirmed": "Bookmap（產品商公開教材）",
-        "published": "2024-07-21",
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀支撐壓力、掛單變化與主動委託活動減弱的指定文字。",
-        "summaryZh": "文章將靜態價位與事件分開看。已掛限價單可以被成交或撤掉，價格反應要對照實際成交與深度變化。主動方突然少打單，也可能造成跟先前類似的停頓。",
-        "keyPointsZh": [
-          "吸收需要觀察成交持續發生時的價格反應，成交活動很少時應另列可能的主動方減弱。"
-        ],
-        "limitsZh": "產品商教材提供判讀框架。單憑熱圖、掛量或正負 Delta，無法確定身分、未顯示委託及後續走勢。",
-        "dateNoteZh": "頁面標示 2024-07-21，未核對後續修訂確日。",
-        "evidence": {
-          "urls": [
-            "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap"
-          ],
-          "accessMethod": "公開文字",
-          "scope": "Real Support & Resistance、Liquidity Dynamics、Aggressive Orders Exhaustion 的相關文字。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2024-07-21",
-    "dateNoteZh": "頁面標示 2024-07-21，未核對後續修訂確日。",
-    "keyPointsZh": [
-      "吸收需要觀察成交持續發生時的價格反應，成交活動很少時應另列可能的主動方減弱。"
-    ],
-    "limitsZh": "產品商教材提供判讀框架。單憑熱圖、掛量或正負 Delta，無法確定身分、未顯示委託及後續走勢。",
-    "evidence": {
-      "urls": [
-        "https://bookmap.com/blog/identifying-true-liquidity-with-bookmap"
-      ],
-      "accessMethod": "公開文字",
-      "scope": "Real Support & Resistance、Liquidity Dynamics、Aggressive Orders Exhaustion 的相關文字。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Bookmap（產品商公開教材）"
-  },
-  {
-    "id": "89a80e33df33142c1ae8",
-    "url": "https://www.brookstradingcourse.com/free-sample-price-action-trading-videos/",
-    "sourceTitle": "Video 12A Market Cycle — Free sample price action trading videos",
-    "titleZh": "12A 市場週期：官方免費樣片介紹",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "官方公開頁把 12A〈市場週期〉列為價格行為基礎系列中的完整免費影片，片長 43 分 28 秒；同頁其他樣片有完整與節選之別。這份摘要說明樣片範圍，不代替影片內容摘要。",
-    "readScope": "只讀官方樣片介紹文字及 12A 單元公開標題；未播放、觀看或取得該影片逐字稿。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "b-cycle"
-      },
-      {
-        "kind": "resource",
-        "id": "b-mm"
-      },
-      {
-        "kind": "resource",
-        "id": "b-how"
-      },
-      {
-        "kind": "resource",
-        "id": "b-failed"
-      },
-      {
-        "kind": "media",
-        "id": "v01"
-      },
-      {
-        "kind": "review",
-        "id": "b-cycle"
-      }
-    ],
-    "resourceIds": [
-      "b-cycle",
-      "b-mm",
-      "b-how",
-      "b-failed"
-    ],
-    "legacyObservations": [
-      {
-        "id": "b-cycle",
-        "scope": "官方頁列為完整免費影片",
-        "checked": "2026-10-22"
-      },
-      {
-        "id": "b-mm",
-        "scope": "官方免費節選頁已核對",
-        "checked": "2026-10-22"
-      },
-      {
-        "id": "b-how",
-        "scope": "官方免費節選頁已核對",
-        "checked": "2026-10-22"
-      },
-      {
-        "id": "b-failed",
-        "scope": "官方外匯課程免費節選頁已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "b-cycle",
-        "url": "https://www.brookstradingcourse.com/free-sample-price-action-trading-videos/",
-        "sourceTitle": "Video 12A Market Cycle — Free sample price action trading videos",
-        "sourceTitleZh": "12A 市場週期：官方免費樣片介紹",
-        "checked": "2026-10-29",
-        "status": "intro-only",
-        "readScope": "只讀官方樣片介紹文字及 12A 單元公開標題；未播放、觀看或取得該影片逐字稿。",
-        "summaryZh": "官方公開頁把 12A〈市場週期〉列為價格行為基礎系列中的完整免費影片，片長 43 分 28 秒；同頁其他樣片有完整與節選之別。這份摘要說明樣片範圍，不代替影片內容摘要。",
-        "keyPointsZh": [
-          "12A 在本頁明列完整影片，不應與其他單元節選混稱。",
-          "官方表示課程影片有英文字幕及動態圖表；本輪未檢查實際字幕內容。"
-        ],
-        "limitsZh": "尚未完成影片內容翻譯或摘要；不得從標題推導片中規則、時間戳或案例。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/free-sample-price-action-trading-videos/",
-            "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/"
-          ],
-          "accessMethod": "web.open 官方樣片頁及正式單元頁；正式單元頁要求會員登入，未登入。",
-          "scope": "樣片公開文字第 57–81 行；正式單元只核對標題。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main 與 Forex（外匯版）共用價格行為基礎",
-            "unit": "12A",
-            "topic": "市場週期",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
-            "relation": "確定的官方樣片出處；僅核對公開介紹，尚未翻譯影片。"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main 與 Forex（外匯版）共用價格行為基礎",
-        "unit": "12A",
-        "topic": "市場週期",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
-        "relation": "確定的官方樣片出處；僅核對公開介紹，尚未翻譯影片。"
-      }
-    ],
-    "titleNote": "",
-    "authors": [
-      "Al Brooks"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "12A 在本頁明列完整影片，不應與其他單元節選混稱。",
-      "官方表示課程影片有英文字幕及動態圖表；本輪未檢查實際字幕內容。"
-    ],
-    "limitsZh": "尚未完成影片內容翻譯或摘要；不得從標題推導片中規則、時間戳或案例。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/free-sample-price-action-trading-videos/",
-        "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/"
-      ],
-      "accessMethod": "web.open 官方樣片頁及正式單元頁；正式單元頁要求會員登入，未登入。",
-      "scope": "樣片公開文字第 57–81 行；正式單元只核對標題。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
   }
 ]

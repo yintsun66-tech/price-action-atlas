@@ -1292,6 +1292,36 @@
       "mobileSrc": "images/study/failure-window-same-cohort.svg",
       "mobileWidth": 360,
       "mobileHeight": 290
+    },
+    {
+      "id": "second-entry-trigger-vs-fill",
+      "title": "一條價格路徑，兩種委託結果",
+      "src": "images/study/second-entry-trigger-vs-fill.svg",
+      "width": 360,
+      "height": 302,
+      "caption": "本站合成例。E 高 25,024，F 於 10:00:03 到 25,025。甲、乙使用同一行情，回報各自獨立。",
+      "alt": "同一價格路徑，F 到 25,025 越過 E 的 25,024。甲取消確認、成交零口；乙後續按回報成交一口。",
+      "article": "bp2-second-entry",
+      "afterSection": 7,
+      "synthetic": true,
+      "mobileSrc": "images/study/second-entry-trigger-vs-fill.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 302
+    },
+    {
+      "id": "cancel-request-before-fill",
+      "title": "取消請求、價格觸發與成交回報的三個時點",
+      "src": "images/study/cancel-request-before-fill.svg",
+      "width": 360,
+      "height": 302,
+      "caption": "本站合成例。10:00:03 時乙的成交尚未核實；10:00:04 收到一口成交回報才更新。",
+      "alt": "10:00:02 兩案都送出取消。甲在 10:00:02.500 確認取消且成交零口。10:00:03 越價時乙仍在等確認，10:00:04 收到一口成交回報。",
+      "article": "brooks-order-intent",
+      "afterSection": 6,
+      "synthetic": true,
+      "mobileSrc": "images/study/cancel-request-before-fill.svg",
+      "mobileWidth": 360,
+      "mobileHeight": 302
     }
   ]
 }

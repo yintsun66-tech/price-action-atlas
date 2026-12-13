@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="302" viewBox="0 0 360 302" role="img" aria-labelledby="title desc">
+  <title id="title">取消請求與回報的時間線</title>
+  <desc id="desc">兩案在 10:00:02 送出取消。甲在 10:00:02.500 收到取消確認。10:00:03 價格越線但乙尚無回報。10:00:04 乙收到一口成交回報。</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
+    .title { font-size: 18px; font-weight: 750; }
+    .key { font-weight: 700; }
+    .small { font-size: 13px; fill: #354e5f; }
+    .time { font-variant-numeric: tabular-nums; }
+  </style>
+  <rect x="1" y="1" width="358" height="300" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
+  <text x="20" y="32" class="title">取消請求與回報的時間線</text>
+  <text x="20" y="54" class="small">時間以接收事件的時鐘為準｜合成例</text>
+  <path d="M28 83 V250" fill="none" stroke="#8ba5b7" stroke-width="2"/>
+  <circle cx="28" cy="86" r="5" fill="#315f82"/>
+  <text x="45" y="89" class="time key">10:00:02</text>
+  <text x="155" y="89">甲乙都送出取消請求</text>
+  <circle cx="28" cy="129" r="5" fill="#315f82"/>
+  <text x="45" y="133" class="time key">10:00:02.500</text>
+  <text x="155" y="133">甲確認取消，成交 0 口</text>
+  <circle cx="28" cy="177" r="5" fill="#945411"/>
+  <text x="45" y="181" class="time key">10:00:03</text>
+  <text x="155" y="181">價格到 25,025</text>
+  <text x="155" y="205" class="small">乙尚未核實成交</text>
+  <circle cx="28" cy="250" r="5" fill="#216b52"/>
+  <text x="45" y="254" class="time key">10:00:04</text>
+  <text x="155" y="254">乙收到 1 口成交回報</text>
+</svg>

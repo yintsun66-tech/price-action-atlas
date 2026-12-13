@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="302" viewBox="0 0 360 302" role="img" aria-labelledby="title desc">
+  <title id="title">F 越價，兩種成交結果</title>
+  <desc id="desc">E 高點 25,024。F 到 25,025，兩案都觸發圖上訊號。甲收到取消確認，成交零口；乙稍後收到一口成交回報。</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
+    .title { font-size: 18px; font-weight: 750; }
+    .key { font-weight: 700; }
+    .small { font-size: 13px; fill: #354e5f; }
+    .time { font-variant-numeric: tabular-nums; }
+  </style>
+  <rect x="1" y="1" width="358" height="300" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
+  <text x="20" y="32" class="title">F 越價，兩種成交結果</text>
+  <text x="20" y="56" class="small">六棒例的最後兩棒｜合成行情</text>
+  <rect x="20" y="72" width="320" height="72" fill="#fff" stroke="#d0dee6" rx="10"/>
+  <path d="M131 115 L188 98" stroke="#387482" stroke-width="2.5" fill="none"/>
+  <circle cx="131" cy="115" r="4" fill="#387482"/>
+  <circle cx="188" cy="98" r="4" fill="#387482"/>
+  <text x="32" y="121" class="key">E 高 25,024</text>
+  <text x="201" y="103" class="key">F 到 25,025</text>
+  <text x="201" y="125" class="small time">10:00:03 觸發</text>
+  <text x="20" y="171" class="small">下方是同一行情的兩個替代情境</text>
+  <rect x="20" y="183" width="320" height="44" fill="#eef4f8" stroke="#c6d9e5" rx="9"/>
+  <text x="32" y="210" class="key">甲　取消已確認</text>
+  <text x="260" y="210" class="key">0 口</text>
+  <rect x="20" y="235" width="320" height="44" fill="#e9f4ee" stroke="#a8cdbb" rx="9"/>
+  <text x="32" y="262" class="key">乙　收到成交回報</text>
+  <text x="260" y="262" class="key">1 口</text>
+</svg>
