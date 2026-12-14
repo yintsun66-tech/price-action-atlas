@@ -8,7 +8,7 @@
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；英文來源僅作有限摘要，不提供未授權完整譯文",
   "provenance": "原典定義與本站應用推論逐段區分。公開英文教材僅用於核對概念；合成數字、重播程序與測驗由本站自編。未觀看或轉載付費課程，未複製原站圖形，未宣稱已辨識操盤者、證實市場意圖或驗證收益。",
-  "revision": "2026-12-14",
+  "revision": "2026-12-15",
   "id": "wyckoff-effort",
   "topic": "成交量",
   "title": "努力與結果：大量卻少有進展，先提出問題再下結論",
@@ -84,6 +84,15 @@
         "本站合成例先給定前收 98，現棒開 101、高 108、低 100、收 104，另給收線時同時可見的最佳買價 104、最佳賣價 105。威科夫公開課綱的 spread 指棒幅（bar range），高 108 減低 100 是 8 點；實體從開 101 到收 104，為向上 3 點。評估「努力與結果」還要再看成交量及所在位置。",
         "真實波幅（True Range，TR）也看前一根收盤。因為前收 98 低於這一根的最低價，最高 108 減前收 98 得 10 點。買賣報價差（bid–ask spread）來自同一時點的兩筆報價，105 減 104 得 1 點。三個量各自記入自己的欄位。",
         "反例｜只把最佳買價改成 102、最佳賣價改成 106，價棒與前收全保留。新快照的報價差變為 4 點，已收線的棒幅仍是 8，真實波幅仍是 10。兩張報價快照是同一價棒資料的兩種假設，無法由此重建時段內平均報價差。"
+      ]
+    },
+    {
+      "heading": "進階｜前五分鐘 1.50 倍，整根卻只有 0.90 倍？",
+      "paragraphs": [
+        "本站合成例只比較同一契約、同一個 09:00–09:10 時段。歷史甲日的前五分鐘量 36、全十分鐘量 96；乙日是 44、104。今天在 09:05 已確認前五分鐘成交 60，09:10 核對完成時，整根成交 90。選取的比較基準是前五分鐘均量 40、全十分鐘均量 100。",
+        "09:05 只用 09:00–09:05 的資料。今天前五分鐘量 60，除以歷史同長度均量 40，為 1.50 倍。到 09:10，全棒才可用 90 ÷ 100＝0.90 倍。後五分鐘則成交 90 − 60＝30，歷史後半均量是 100 − 40＝60，因此後半單獨為 0.50 倍。前半相對活躍、整根低於歷史均量，可以同時成立。",
+        "反例｜09:05 如果把前五分鐘的 60 除以整根十分鐘的歷史均量 100，雖然可以算出 0.60，卻回答「目前累積量占歷史整根均量多少」，不能當成同進度的量比。反過來把後來的全棒 90 寫回 09:05，則用了當時還看不到的成交。",
+        "TradingView 的圖表指標文件與篩選器文件各有定義。Sierra Chart 另分單棒與自時段開始的累積。XQ 的「量比」資料欄位以當日估計量對昨整日量，與本題的同進度觀察不同。使用「努力與結果」時，先記窗口、均量算法與樣本，再另外記價格進展。"
       ]
     }
   ],
@@ -223,6 +232,65 @@
       "access": "原作者或平台維護方的英文公開說明",
       "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。原頁未見可核對的確切發布或修訂日。",
       "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Sierra Chart｜單棒相對量與累積相對量分開",
+      "originalTitle": "Relative Volume",
+      "url": "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php",
+      "author": "Sierra Chart 文件團隊",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-15",
+      "access": "實讀公開英文原文指定段落",
+      "scope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。 頁尾列最後修訂 2025-01-24，首次發布日未確認。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "StockCharts｜指定時刻的單棒相對成交量",
+      "originalTitle": "Relative Volume (RVOL)",
+      "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol",
+      "author": "StockCharts ChartSchool",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-15",
+      "access": "實讀公開英文原文指定段落",
+      "scope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。 未確認初次發布或最近修訂確日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "TradingView｜篩選器的一般相對量與時刻相對量",
+      "originalTitle": "How do we calculate Relative Volume and Relative Volume at Time?",
+      "url": "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/",
+      "author": "TradingView 說明中心",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-15",
+      "access": "實讀公開英文原文指定段落",
+      "scope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。 頁內日期為計算示例，未當成發布日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Reddit r/thinkorswim｜盤中累積量該除以歷史全天量嗎？",
+      "originalTitle": "Relative Volume Calculated Using Volume Totals Up to the Current Time of Day?",
+      "url": "https://www.reddit.com/r/thinkorswim/comments/1f52o25/relative_volume_calculated_using_volume_totals_up/",
+      "author": "outta_gas（首帖）、Mobius_ts（回覆）",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-15",
+      "access": "實讀公開英文原文指定段落",
+      "scope": "實讀首帖的 10:00 截點問題及 Mobius_ts 回覆開頭的設定註記；未執行程式。 讀取頁未核對到確切發布日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "XQ 全球贏家｜量比資料欄位",
+      "url": "https://xshelp.xq.com.tw/XSHelp/?HelpName=%E9%87%8F%E6%AF%94&group=TVOLUME",
+      "author": "XQ 全球贏家",
+      "language": "繁體中文",
+      "published": "",
+      "checked": "2026-12-15",
+      "scope": "實讀「量比」資料欄位的定義、適用頻率與商品。不採用未核對商品或其他平台的同名欄位。",
+      "access": "公開欄位說明",
+      "license": "本網站摘要與原文連結。"
     }
   ],
   "caseQuiz": [
@@ -295,6 +363,16 @@
       ],
       "answerIndex": 0,
       "explanation": "棒幅 108 − 100 = 8。TR 納入前收 98，最大距離為 108 − 98 = 10。報價差是 105 − 104 = 1。"
+    },
+    {
+      "question": "09:05 成交 60，歷史前五分鐘均量 40，歷史整根十分鐘均量 100。要比較同進度，當時應記多少？",
+      "choices": [
+        "0.60 倍，以歷史整根均量為準",
+        "1.50 倍，對齊前五分鐘窗口",
+        "0.90 倍，先用整根收完的 90"
+      ],
+      "answerIndex": 1,
+      "explanation": "先用同進度的 60 ÷ 40＝1.50 倍。0.60 混用了兩種窗口。0.90 倍是 09:10 核對完才得到的全棒比較。"
     }
   ]
 }

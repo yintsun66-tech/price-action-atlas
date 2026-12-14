@@ -1,0 +1,99 @@
+[
+  {
+    "resourceId": "sierra-study-356-relative-volume",
+    "url": "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php",
+    "sourceTitle": "Relative Volume",
+    "sourceTitleZh": "Sierra Chart｜單棒相對量與累積相對量分開",
+    "authorConfirmed": "Sierra Chart 文件團隊",
+    "published": null,
+    "dateNoteZh": "頁尾列最後修訂 2025-01-24，首次發布日未確認。",
+    "readScope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。",
+    "summaryZh": "單棒比對使用同起始時刻的歷史棒；累積比以交易時段起點到同一截止點計算。比對結果會受時段、時間偏差容許值及最低資料比例設定影響。",
+    "limitsZh": "本例採固定的兩個已核對歷史窗口，未執行 Sierra 指標或套用其缺漏補充規則。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "the same starting time",
+      "zh": "同一個起始時刻",
+      "scope": "單棒比較的時間對齊基礎。"
+    },
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。"
+    }
+  },
+  {
+    "resourceId": "stockcharts-rvol-tod-chartschool",
+    "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol",
+    "sourceTitle": "Relative Volume (RVOL)",
+    "sourceTitleZh": "StockCharts｜指定時刻的單棒相對成交量",
+    "authorConfirmed": "StockCharts ChartSchool",
+    "published": null,
+    "dateNoteZh": "未確認初次發布或最近修訂確日。",
+    "readScope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。",
+    "summaryZh": "時刻版把同一時間的單根盤中棒和歷史對應棒作比對。九點半五分鐘棒只比較過去九點半的五分鐘棒。倍數 1.0 可顯示為 100%，只是尺度換算。",
+    "limitsZh": "原頁也列選股示例，本摘要不評估篩選門檻的效果。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。"
+    }
+  },
+  {
+    "resourceId": "tradingview-screener-relative-volume-at-time",
+    "url": "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/",
+    "sourceTitle": "How do we calculate Relative Volume and Relative Volume at Time?",
+    "sourceTitleZh": "TradingView｜篩選器的一般相對量與時刻相對量",
+    "authorConfirmed": "TradingView 說明中心",
+    "published": null,
+    "dateNoteZh": "頁內日期為計算示例，未當成發布日。",
+    "readScope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。",
+    "summaryZh": "說明頁比較最近十根歷史棒的均量與過去十日同時刻五分鐘棒的均量。這些是篩選器指定欄位的定義，圖表端的 Relative Volume at Time 另有錨定週期及累積模式。",
+    "limitsZh": "未實測不同交易所商品或核對加密貨幣欄位的實際輸出。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。"
+    }
+  },
+  {
+    "resourceId": "thinkorswim-relative-volume-comparable-cutoff",
+    "url": "https://www.reddit.com/r/thinkorswim/comments/1f52o25/relative_volume_calculated_using_volume_totals_up/",
+    "sourceTitle": "Relative Volume Calculated Using Volume Totals Up to the Current Time of Day?",
+    "sourceTitleZh": "Reddit r/thinkorswim｜盤中累積量該除以歷史全天量嗎？",
+    "authorConfirmed": "outta_gas（首帖）、Mobius_ts（回覆）",
+    "published": null,
+    "dateNoteZh": "讀取頁未核對到確切發布日。",
+    "readScope": "實讀首帖的 10:00 截點問題及 Mobius_ts 回覆開頭的設定註記；未執行程式。",
+    "summaryZh": "提問希望把今天到 10:00 的累積量與歷史同截至點比較，質疑用整日平均量作分母。這個問題凸顯先寫清楚盤前資料算不算入及兩側是否使用相同視窗。",
+    "limitsZh": "會員對平台預設行為的猜測沒有查證。其程式碼未執行，不當作可靠指標或績效證明。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://www.reddit.com/r/thinkorswim/comments/1f52o25/relative_volume_calculated_using_volume_totals_up/"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀首帖的 10:00 截點問題及 Mobius_ts 回覆開頭的設定註記；未執行程式。"
+    }
+  }
+]

@@ -1,5 +1,75 @@
 [
   {
+    "id": "4dafe14f46dc1e65b2c4",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
+    "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
+    "titleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
+    "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-nist-utc"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-nist-utc",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
+        "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
+        "sourceTitleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
+        "authorConfirmed": "National Institute of Standards and Technology (NIST)",
+        "published": "2024-09-16",
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
+        "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
+        "keyPointsZh": [
+          "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
+        ],
+        "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
+        "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
+        "evidence": {
+          "urls": [
+            "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2024-09-16",
+    "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
+    "keyPointsZh": [
+      "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
+    ],
+    "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
+    "evidence": {
+      "urls": [
+        "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "National Institute of Standards and Technology (NIST)"
+  },
+  {
     "id": "4e02c82c320ebfde37f1",
     "url": "https://www.brookstradingcourse.com/ask-al/trading-range-days-price-action/",
     "sourceTitle": "Ask Al: Trading range days price action",
@@ -1293,6 +1363,85 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "The Jamison Group, Inc.（頁面版權署名；個人作者未列）"
+  },
+  {
+    "id": "60e34cbca304bc1467ac",
+    "url": "https://www.sierrachart.com/index.php?ID=356&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Relative Volume",
+    "titleZh": "Sierra Chart｜單棒相對量與累積相對量分開",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "單棒比對使用同起始時刻的歷史棒；累積比以交易時段起點到同一截止點計算。比對結果會受時段、時間偏差容許值及最低資料比例設定影響。",
+    "readScope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 8
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "sierra-study-356-relative-volume"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-study-356-relative-volume",
+        "url": "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php",
+        "sourceTitle": "Relative Volume",
+        "sourceTitleZh": "Sierra Chart｜單棒相對量與累積相對量分開",
+        "authorConfirmed": "Sierra Chart 文件團隊",
+        "published": null,
+        "dateNoteZh": "頁尾列最後修訂 2025-01-24，首次發布日未確認。",
+        "readScope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。",
+        "summaryZh": "單棒比對使用同起始時刻的歷史棒；累積比以交易時段起點到同一截止點計算。比對結果會受時段、時間偏差容許值及最低資料比例設定影響。",
+        "limitsZh": "本例採固定的兩個已核對歷史窗口，未執行 Sierra 指標或套用其缺漏補充規則。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "the same starting time",
+          "zh": "同一個起始時刻",
+          "scope": "單棒比較的時間對齊基礎。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php"
+          ],
+          "accessMethod": "實讀公開英文原文指定段落",
+          "scope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾列最後修訂 2025-01-24，首次發布日未確認。",
+    "limitsZh": "本例採固定的兩個已核對歷史窗口，未執行 Sierra 指標或套用其缺漏補充規則。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。"
+    },
+    "shortExcerpt": {
+      "en": "the same starting time",
+      "zh": "同一個起始時刻",
+      "scope": "單棒比較的時間對齊基礎。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart 文件團隊"
   },
   {
     "id": "6173b98eef2d24a0d3e6",
@@ -6390,6 +6539,71 @@
     "authorConfirmed": "Dave Mabe、Michael Nauss"
   },
   {
+    "id": "9c1a6f2275fff14a70cd",
+    "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol",
+    "sourceTitle": "Relative Volume (RVOL)",
+    "titleZh": "StockCharts｜指定時刻的單棒相對成交量",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "時刻版把同一時間的單根盤中棒和歷史對應棒作比對。九點半五分鐘棒只比較過去九點半的五分鐘棒。倍數 1.0 可顯示為 100%，只是尺度換算。",
+    "readScope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 9
+      },
+      {
+        "kind": "review",
+        "id": "stockcharts-rvol-tod-chartschool"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "stockcharts-rvol-tod-chartschool",
+        "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol",
+        "sourceTitle": "Relative Volume (RVOL)",
+        "sourceTitleZh": "StockCharts｜指定時刻的單棒相對成交量",
+        "authorConfirmed": "StockCharts ChartSchool",
+        "published": null,
+        "dateNoteZh": "未確認初次發布或最近修訂確日。",
+        "readScope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。",
+        "summaryZh": "時刻版把同一時間的單根盤中棒和歷史對應棒作比對。九點半五分鐘棒只比較過去九點半的五分鐘棒。倍數 1.0 可顯示為 100%，只是尺度換算。",
+        "limitsZh": "原頁也列選股示例，本摘要不評估篩選門檻的效果。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "evidence": {
+          "urls": [
+            "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol"
+          ],
+          "accessMethod": "實讀公開英文原文指定段落",
+          "scope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "未確認初次發布或最近修訂確日。",
+    "limitsZh": "原頁也列選股示例，本摘要不評估篩選門檻的效果。",
+    "evidence": {
+      "urls": [
+        "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-volume-rvol"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀計算段、RVOL-TOD 的 9:30 五分鐘棒例與倍數／百分比顯示。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "StockCharts ChartSchool"
+  },
+  {
     "id": "9c890b3f583ee631a5f5",
     "url": "https://www.brookstradingcourse.com/price-action/ukspreadbetting-webinar-al-brooks/",
     "sourceTitle": "UKSpreadBetting webinar: Price action trading with Al Brooks",
@@ -8629,240 +8843,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "EntrepreneurLost8226；選讀 Leo_The_Tiger_NQ、giantstove 與 gtani 回覆"
-  },
-  {
-    "id": "b329c5b91390849688a4",
-    "url": "https://www.adamhgrimes.com/failure-test/",
-    "sourceTitle": "Market Pattern: The Failure Test",
-    "titleZh": "Grimes：價位被穿過後，如何觀察缺乏延續",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Grimes 將穿過明顯高低點後能否繼續推進，作為判讀失敗測試的線索。他區分延伸行情之後的測試與單次急跌後的案例，並認為兩種背景的強度有別。",
-    "readScope": "選讀突破未延續、案例背景差異與作者結語。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "bp2-failed-breakout",
-        "index": 7
-      },
-      {
-        "kind": "review",
-        "id": "source-b73-grimes-failure-test"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b73-grimes-failure-test",
-        "url": "https://www.adamhgrimes.com/failure-test/",
-        "sourceTitle": "Market Pattern: The Failure Test",
-        "sourceTitleZh": "Grimes：價位被穿過後，如何觀察缺乏延續",
-        "authorConfirmed": "Adam H. Grimes",
-        "published": "2011-10-06",
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "選讀突破未延續、案例背景差異與作者結語。",
-        "summaryZh": "Grimes 將穿過明顯高低點後能否繼續推進，作為判讀失敗測試的線索。他區分延伸行情之後的測試與單次急跌後的案例，並認為兩種背景的強度有別。",
-        "keyPointsZh": [
-          "先確認參考高低點與後續走勢，再比較盤中案例。"
-        ],
-        "limitsZh": "原作者提供選取的例子。本站不把圖形推論成特定參與者的委託動機，亦未重刊配圖。",
-        "dateNoteZh": "原頁標示 2011-10-06，未確認修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.adamhgrimes.com/failure-test/"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "穿越價位、後續反應與案例背景的相關段落。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2011-10-06",
-    "dateNoteZh": "原頁標示 2011-10-06，未確認修訂日期。",
-    "keyPointsZh": [
-      "先確認參考高低點與後續走勢，再比較盤中案例。"
-    ],
-    "limitsZh": "原作者提供選取的例子。本站不把圖形推論成特定參與者的委託動機，亦未重刊配圖。",
-    "evidence": {
-      "urls": [
-        "https://www.adamhgrimes.com/failure-test/"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "穿越價位、後續反應與案例背景的相關段落。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Adam H. Grimes"
-  },
-  {
-    "id": "b39df5897e4a91f01e8e",
-    "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-stock-analysis",
-    "sourceTitle": "Wyckoff Stock Analysis",
-    "titleZh": "先看市場，再比較強弱：相對較強仍可能下跌",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "文章連接市場背景、群組與個股強弱、價量型態及風險規劃。相對表現是與基準比較；原文也將方法限定為概括指引。",
-    "readScope": "實讀完整公開教學文字、個股案例敘述、風險與結語；未逐圖核驗行情、操作平台或讀取外鏈書籍。",
-    "checked": "2026-11-05",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-cycle",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "wyckoff-relative-performance"
-      },
-      {
-        "kind": "review",
-        "id": "source-b27-wyckoff-relative-performance"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b27-wyckoff-relative-performance",
-        "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-stock-analysis",
-        "sourceTitle": "Wyckoff Stock Analysis",
-        "sourceTitleZh": "先看市場，再比較強弱：相對較強仍可能下跌",
-        "authorConfirmed": "StockCharts ChartSchool（頁面未列個人署名）",
-        "published": null,
-        "dateNoteZh": "公開動態教材，未確認發布或修訂確日。",
-        "checked": "2026-11-05",
-        "status": "body-summary",
-        "readScope": "實讀完整公開教學文字、個股案例敘述、風險與結語；未逐圖核驗行情、操作平台或讀取外鏈書籍。",
-        "summaryZh": "文章連接市場背景、群組與個股強弱、價量型態及風險規劃。相對表現是與基準比較；原文也將方法限定為概括指引。",
-        "keyPointsZh": [
-          "同時保留基準方向、相對表現與標的本身漲跌。"
-        ],
-        "shortExcerpt": {
-          "en": "broad guidelines, not an exact science",
-          "zh": "概括性的指引，而非精確科學。",
-          "scope": "原文結語對方法的限定，不替某個型態提供勝率。"
-        },
-        "limitsZh": "XLF 範例前段的 strength 與後文 weakness 措辭不一致，本批不採其圖例作核驗案例；股票框架不直接視為微台或 BTC 策略。 商業教材入口含書籍連結，未取得獨立教學評分或獲利驗證。",
-        "evidence": {
-          "urls": [
-            "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-stock-analysis"
-          ],
-          "accessMethod": "實讀發布者公開教材文字；未核驗圖片或平台",
-          "scope": "實讀完整公開教學文字、個股案例敘述、風險與結語；未逐圖核驗行情、操作平台或讀取外鏈書籍。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "StockCharts ChartSchool（頁面未列個人署名）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "文章連接市場背景、群組與個股強弱、價量型態及風險規劃。相對表現是與基準比較；原文也將方法限定為概括指引。",
-      "readScope": "實讀完整公開教學文字、個股案例敘述、風險與結語；未逐圖核驗行情、操作平台或讀取外鏈書籍。",
-      "checked": "2026-11-05",
-      "translationScope": "精簡繁中摘要與六詞短句，非完整文章翻譯。",
-      "cardId": "wyckoff-relative-performance"
-    },
-    "published": null,
-    "dateNoteZh": "公開動態教材，未確認發布或修訂確日。",
-    "keyPointsZh": [
-      "同時保留基準方向、相對表現與標的本身漲跌。"
-    ],
-    "limitsZh": "XLF 範例前段的 strength 與後文 weakness 措辭不一致，本批不採其圖例作核驗案例；股票框架不直接視為微台或 BTC 策略。 商業教材入口含書籍連結，未取得獨立教學評分或獲利驗證。",
-    "evidence": {
-      "urls": [
-        "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-stock-analysis"
-      ],
-      "accessMethod": "實讀發布者公開教材文字；未核驗圖片或平台",
-      "scope": "實讀完整公開教學文字、個股案例敘述、風險與結語；未逐圖核驗行情、操作平台或讀取外鏈書籍。"
-    },
-    "shortExcerpt": {
-      "en": "broad guidelines, not an exact science",
-      "zh": "概括性的指引，而非精確科學。",
-      "scope": "原文結語對方法的限定，不替某個型態提供勝率。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "StockCharts ChartSchool（頁面未列個人署名）"
-  },
-  {
-    "id": "b450750c9f2472cce3bd",
-    "url": "https://wyckoffnotes.com/learn/events/test",
-    "sourceTitle": "Test",
-    "titleZh": "Yekoi｜威科夫回測先比對位置、成交量與後續走勢",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者把測試視為對關鍵位置的再次探訪。若較小的成交量和棒幅伴隨原方向進展減弱，可先保存為候選，再觀察價格有沒有離開。如果量變小，價格仍順測試方向推進，便要回頭檢查假說。",
-    "readScope": "實讀原作者公開中英對照單元，摘要集中於位置、比較對象、離開及失效條件。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-spring",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "yekoi-wyckoff-testing-context"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "yekoi-wyckoff-testing-context",
-        "url": "https://wyckoffnotes.com/learn/events/test",
-        "sourceTitle": "Test",
-        "sourceTitleZh": "Yekoi｜威科夫回測先比對位置、成交量與後續走勢",
-        "authorConfirmed": "Yekoi",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "頁尾為 © 2026，未見這一課的發布或修訂確日。",
-        "readScope": "實讀原作者公開中英對照單元，摘要集中於位置、比較對象、離開及失效條件。",
-        "summaryZh": "作者把測試視為對關鍵位置的再次探訪。若較小的成交量和棒幅伴隨原方向進展減弱，可先保存為候選，再觀察價格有沒有離開。如果量變小，價格仍順測試方向推進，便要回頭檢查假說。",
-        "keyPointsZh": [
-          "回測紀錄先寫比較對象和失效條件，再記是否出現離開與新的跟進。"
-        ],
-        "limitsZh": "屬 Yekoi 自行編排的公開教學。沒有核實獨立績效評價，也未將作者所稱的買賣力量等同於實際主動方或交易者身分。",
-        "evidence": {
-          "urls": [
-            "https://wyckoffnotes.com/learn/events/test"
-          ],
-          "accessMethod": "直接讀取作者的公開雙語教材",
-          "scope": "候選、確認與失效三段的文字。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁尾為 © 2026，未見這一課的發布或修訂確日。",
-    "keyPointsZh": [
-      "回測紀錄先寫比較對象和失效條件，再記是否出現離開與新的跟進。"
-    ],
-    "limitsZh": "屬 Yekoi 自行編排的公開教學。沒有核實獨立績效評價，也未將作者所稱的買賣力量等同於實際主動方或交易者身分。",
-    "evidence": {
-      "urls": [
-        "https://wyckoffnotes.com/learn/events/test"
-      ],
-      "accessMethod": "直接讀取作者的公開雙語教材",
-      "scope": "候選、確認與失效三段的文字。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Yekoi"
   }
 ]

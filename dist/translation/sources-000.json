@@ -2284,7 +2284,7 @@
       {
         "kind": "article-source",
         "id": "pa3-session-contract",
-        "index": 7
+        "index": 9
       },
       {
         "kind": "review",
@@ -5553,6 +5553,71 @@
     "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   },
   {
+    "id": "2c02116d554c2ef863f8",
+    "url": "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/",
+    "sourceTitle": "How do we calculate Relative Volume and Relative Volume at Time?",
+    "titleZh": "TradingView｜篩選器的一般相對量與時刻相對量",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "說明頁比較最近十根歷史棒的均量與過去十日同時刻五分鐘棒的均量。這些是篩選器指定欄位的定義，圖表端的 Relative Volume at Time 另有錨定週期及累積模式。",
+    "readScope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 10
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-screener-relative-volume-at-time"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tradingview-screener-relative-volume-at-time",
+        "url": "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/",
+        "sourceTitle": "How do we calculate Relative Volume and Relative Volume at Time?",
+        "sourceTitleZh": "TradingView｜篩選器的一般相對量與時刻相對量",
+        "authorConfirmed": "TradingView 說明中心",
+        "published": null,
+        "dateNoteZh": "頁內日期為計算示例，未當成發布日。",
+        "readScope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。",
+        "summaryZh": "說明頁比較最近十根歷史棒的均量與過去十日同時刻五分鐘棒的均量。這些是篩選器指定欄位的定義，圖表端的 Relative Volume at Time 另有錨定週期及累積模式。",
+        "limitsZh": "未實測不同交易所商品或核對加密貨幣欄位的實際輸出。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/"
+          ],
+          "accessMethod": "實讀公開英文原文指定段落",
+          "scope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁內日期為計算示例，未當成發布日。",
+    "limitsZh": "未實測不同交易所商品或核對加密貨幣欄位的實際輸出。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000635874-how-do-we-calculate-relative-volume-and-relative-volume-at-time/"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀篩選器的十期平均、時刻版五分鐘棒及一般時段限制。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView 說明中心"
+  },
+  {
     "id": "2c1f47ffb7e44d291353",
     "url": "https://www.brookstradingcourse.com/analysis/emini-overlapping-bars/",
     "sourceTitle": "Emini Overlapping Bars",
@@ -8497,75 +8562,5 @@
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari",
     "attributionNoteZh": "官方頁署名 Ali，並非 Brooks 親筆。與既有視覺化學習選讀主題重疊；本次補核對 Brooks 網站客座版，不新增閱讀單元。"
-  },
-  {
-    "id": "4dafe14f46dc1e65b2c4",
-    "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
-    "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
-    "titleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
-    "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 4
-      },
-      {
-        "kind": "review",
-        "id": "source-b69-nist-utc"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b69-nist-utc",
-        "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international",
-        "sourceTitle": "How is UTC(NIST) related to Coordinated Universal Time (UTC) International Atomic Time (TAI), Greenwich Mean Time (GMT), USNO time, GPS time and Zulu time?",
-        "sourceTitleZh": "UTC 與地方時間：以美東標準時間及夏令時間為例",
-        "authorConfirmed": "National Institute of Standards and Technology (NIST)",
-        "published": "2024-09-16",
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀 UTC(NIST) 與 UTC 的關係，以及 UTC 和地方時區偏移的段落。",
-        "summaryZh": "UTC 是時間基準。NIST 維持即時的 UTC(NIST)，供校時使用。地方鐘面時間可以用相對 UTC 的偏移表示。美東標準時間（EST）為 UTC−5，美東夏令時間（EDT）為 UTC−4。",
-        "keyPointsZh": [
-          "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
-        ],
-        "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
-        "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
-        "evidence": {
-          "urls": [
-            "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2024-09-16",
-    "dateNoteZh": "頁尾標示 2024-09-16 建立、2024-10-11 更新。",
-    "keyPointsZh": [
-      "進出夏令時間時，改變的是地區對 UTC 的偏移。UTC 本身不進行夏令時間切換。"
-    ],
-    "limitsZh": "所讀段落用來校對時間表示法。交易平台如何命名 K 棒及指定時段，要看該平台文件。",
-    "evidence": {
-      "urls": [
-        "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "UTC(NIST)、TAI 與 UTC 段落中關於即時校時及地方偏移的文字，另查頁尾日期。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "National Institute of Standards and Technology (NIST)"
   }
 ]

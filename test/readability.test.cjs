@@ -327,7 +327,7 @@ test('換月例的接圖差額與分月成交對帳使用同一組合成價', ()
   for (const value of ['20,060', '20,110', '20,114', '+54 點', '+4 點', '+24 點', '+16 點', '400 元']) {
     assert.ok(figures.every(svg => svg.includes(value)), value);
   }
-  assert.match(chart.caseQuiz.at(-1).explanation, /20,114 − 20,110 剩 4 點/);
+  assert.match(chart.caseQuiz.find(item => item.question.startsWith('本例未調整圖')).explanation, /20,114 − 20,110 剩 4 點/);
   assert.match(ledger.caseQuiz.at(-1).explanation, /38 點，毛損益 380 元/);
 });
 
@@ -392,7 +392,7 @@ test('一根價棒的棒幅、真實波幅及報價差各自用正確欄位', ()
   assert.deepEqual(quotes.map(({bid,ask}) => [barRange,trueRange,ask - bid]), [[8,10,1],[8,10,4]]);
   const effort = articles.find(article => article.id === 'wyckoff-effort');
   const school = articles.find(article => article.id === 'school4-comparison');
-  assert.match(effort.caseQuiz.at(-1).explanation,/105 − 104 = 1/);
+  assert.match(effort.caseQuiz.find(item => item.question.startsWith('前收 98')).explanation,/105 − 104 = 1/);
   assert.match(school.caseQuiz.at(-1).explanation,/Delta 另需可核對的成交分類/);
   const svg = read('images/study/wyckoff-spread-tr-quote.svg');
   for (const value of ['高 108 − 低 100 = 8','高 108 − 前收 98 = 10','最佳賣 105 − 最佳買 104 = 1']) assert.ok(svg.includes(value));
@@ -683,4 +683,28 @@ test('同一筆公開賣出可對應三種獨立帳戶紀錄', () => {
   assert.match(svg, /111 買入，106 平多.*−5 點/);
   assert.match(svg, /103 買入，106 平多.*＋3 點/);
   assert.match(svg, /106 新開空單.*尚未平倉/);
+});
+
+test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
+  const current = [60, 90];
+  const reference = [[36,96], [44,104]];
+  const mean = values => values.reduce((sum, v)=>sum+v,0) / values.length;
+  const [first, whole] = current.map((v, i)=>v / mean(reference.map(day=>day[i])));
+  const second = (current[1] - current[0]) / mean(reference.map(day=>day[1]-day[0]));
+  assert.deepEqual([first,second,whole],[1.5,.5,.9]);
+  assert.equal(current[0]/mean([36,44,0]),2.25);
+  const effort = articles.find(article => article.id === 'wyckoff-effort');
+  const session = articles.find(article => article.id === 'pa3-session-contract');
+  assert.equal(effort.sections.at(-1).paragraphs[0], session.sections.at(-1).paragraphs[0]);
+  assert.match(effort.caseQuiz.at(-1).explanation,/60 ÷ 40＝1\.50 倍/);
+  assert.match(session.caseQuiz.at(-1).explanation,/丙日資料缺漏須留在紀錄中/);
+  const figures = JSON.parse(read('reading/figures.json')).figures;
+  const originalRange = figures.find(item => item.id === 'wyckoff-close-vs-range');
+  const originalSpring = figures.find(item => item.id === 'new-york-spring-gap-utc');
+  assert.match(effort.sections[originalRange.afterSection].heading, /同樣收在 101/);
+  assert.match(session.sections[originalSpring.afterSection].heading, /紐約 02:10/);
+  const svg=read('images/study/relative-volume-matched-elapsed-time.svg');
+  for (const entry of ['1.50 倍','0.50 倍','0.90 倍','09:00–09:05','09:05–09:10','09:00–09:10']) {
+    assert.ok(svg.includes(entry),entry);
+  }
 });

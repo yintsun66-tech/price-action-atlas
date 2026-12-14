@@ -71,6 +71,15 @@
         "平台口徑要逐一核對。TradingView 的說明以切換點附近的日棒 Close 差額為參考，Close 可能受顯示與資料設定影響，應核對欄位。Sierra Chart 文件在所述向後調整模式使用切換前一日新舊契約的結算價。不能把不同平台的 Close、最後成交及結算價視為同一欄。",
         "反例｜如果舊月自己從 20,060 升到 20,114，兩筆還是同一月份，那 54 點是該契約的價格變動。本例兩邊月份不同；本站微台研究切換後重新暖機。若另行用連續圖辨認長期結構，應把它列為另一種資料處理方式。"
       ]
+    },
+    {
+      "heading": "進階｜歷史視窗少一天，可以先填零嗎？",
+      "paragraphs": [
+        "本站合成例只比較同一契約、同一個 09:00–09:10 時段。歷史甲日的前五分鐘量 36、全十分鐘量 96；乙日是 44、104。今天在 09:05 已確認前五分鐘成交 60，09:10 核對完成時，整根成交 90。選取的比較基準是前五分鐘均量 40、全十分鐘均量 100。",
+        "再加歷史丙日。資料檢查知道該時段有開市，但缺少 09:00–09:05 的必要資料。本題事前規定固定回看三個候選日、至少兩個可比日，丙日留在缺漏紀錄。採樣為 2／3 日，分母仍是（36＋44）÷ 2＝40。因此今天 09:05 的同進度量比仍是 1.50 倍，並附有效樣本數 2。",
+        "反例｜把丙日補成零，分母變（36＋44＋0）÷ 3，量比就被抬到 2.25 倍。若另有完整行情證明丙日開市且前五分鐘確實零成交，才可按本題規則納入零。若是時段提前結束、不包含整個比對窗口，應註明不具可比性。這三類情形分開保存。",
+        "Sierra Chart 有時間比對容許值和交易日資料門檻，TradingView 的圖表說明也列出缺對應時刻棒時的處理方式。本站練習要求完全對齊，不使用相鄰棒替代，也不往更舊的日補齊。自己複盤時，應先固定契約、有效窗口、排除原因與最後使用的歷史日期。"
+      ]
     }
   ],
   "glossary": [
@@ -182,6 +191,30 @@
       "license": "本站繁中選段摘要，保留英文原題及連結。"
     },
     {
+      "title": "Sierra Chart｜單棒相對量與累積相對量分開",
+      "originalTitle": "Relative Volume",
+      "url": "https://www.sierrachart.com/index.php?ID=356&page=doc/StudiesReference.php",
+      "author": "Sierra Chart 文件團隊",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-15",
+      "access": "實讀公開英文原文指定段落",
+      "scope": "實讀單棒相對量、累積比計算、時間比對容許值與每日資料門檻。 頁尾列最後修訂 2025-01-24，首次發布日未確認。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Reddit r/thinkorswim｜盤中累積量該除以歷史全天量嗎？",
+      "originalTitle": "Relative Volume Calculated Using Volume Totals Up to the Current Time of Day?",
+      "url": "https://www.reddit.com/r/thinkorswim/comments/1f52o25/relative_volume_calculated_using_volume_totals_up/",
+      "author": "outta_gas（首帖）、Mobius_ts（回覆）",
+      "language": "英文",
+      "published": null,
+      "checked": "2026-12-15",
+      "access": "實讀公開英文原文指定段落",
+      "scope": "實讀首帖的 10:00 截點問題及 Mobius_ts 回覆開頭的設定註記；未執行程式。 讀取頁未核對到確切發布日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
       "title": "TradingView Advanced Charts：交易時段右端與切棒起點",
       "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
       "author": "TradingView",
@@ -196,7 +229,7 @@
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；來源僅短摘要，不提供未授權完整譯文",
   "provenance": "英文來源用於核對概念與使用界線。以下數字、案例、研究流程與測驗由本網站自編，未取得或宣稱觀看付費課程；與現有 PA_BREAKOUT_V1 引擎及績效驗收分開，不因學完本篇產生實盤資格。",
-  "revision": "2026-12-14",
+  "revision": "2026-12-15",
   "caseQuiz": [
     {
       "question": "微台到期月契約最後交易日日盤，08:45–13:30 如何拆？",
@@ -247,6 +280,16 @@
       ],
       "answerIndex": 1,
       "explanation": "20,110 − 20,060 是跨月參考價差 50 點；舊月補上 50 後，20,114 − 20,110 剩 4 點。圖上並未新增任何一筆成交。"
+    },
+    {
+      "question": "前五分鐘甲日成交 36、乙日成交 44、丙日資料缺漏。事先要求固定三個候選日且至少兩個可比日。今日前五分鐘成交 60，如何處理？",
+      "choices": [
+        "補零後記 2.25 倍，樣本數為 3",
+        "刪掉丙日且視同原本就只回看兩日",
+        "記 1.50 倍，保留 2／3 日覆蓋及丙日缺漏"
+      ],
+      "answerIndex": 2,
+      "explanation": "有效分母是（36＋44）÷ 2＝40，所以量比為 60 ÷ 40＝1.50 倍。丙日資料缺漏須留在紀錄中，不能填零或把有效樣本數報成三日。"
     }
   ]
 }

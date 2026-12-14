@@ -990,7 +990,7 @@
       "mobileSrc": "images/study/wyckoff-close-vs-range-mobile.svg",
       "mobileWidth": 320,
       "article": "wyckoff-effort",
-      "afterSection": 7,
+      "afterSection": 5,
       "synthetic": true
     },
     {
@@ -1182,7 +1182,7 @@
       "caption": "本站合成例。甲、乙同為 1.50 倍；甲收在線外 50 點，乙收在線內 5 點。",
       "alt": "上緣 25,000；甲價幅 31 點、收 25,050，乙價幅 78 點、收 24,995。兩者相對量同為 900 除以 600。",
       "article": "wyckoff-effort",
-      "afterSection": 8,
+      "afterSection": 7,
       "synthetic": true,
       "mobileSrc": "images/study/wyckoff-same-relative-volume-results.svg",
       "mobileWidth": 360,
@@ -1257,7 +1257,7 @@
       "caption": "2026-03-08 的教學換算。這兩個時間標記相隔十分鐘；完整性仍須另驗 UTC 資料。",
       "alt": "UTC 06:50 對應紐約 01:50、台北 14:50；UTC 07:00 對應紐約 03:00、台北 15:00。",
       "article": "pa3-session-contract",
-      "afterSection": 7,
+      "afterSection": 6,
       "synthetic": true,
       "mobileSrc": "images/study/new-york-spring-gap-utc.svg",
       "mobileWidth": 360,
@@ -1562,6 +1562,21 @@
       "alt": "上緣 110，公開成交節錄依序 103、109、105、111、106。三種替代帳戶紀錄：甲在 111 買入後於 106 平多，毛損益負 5 點；乙在 103 買入後於 106 平多，毛損益正 3 點；丙於 106 新開空單，沒有已平倉損益。",
       "caption": "本站自編，前段只標成交節錄。甲、乙、丙各自解釋同一筆 106 的主動賣出，每案均為一口，獨立比較並且不計費用。",
       "afterSection": 7
+    },
+    {
+      "id": "relative-volume-matched-elapsed-time",
+      "article": "wyckoff-effort",
+      "src": "images/study/relative-volume-matched-elapsed-time.svg",
+      "mobileSrc": "images/study/relative-volume-matched-elapsed-time.svg",
+      "width": 640,
+      "height": 704,
+      "mobileWidth": 640,
+      "mobileHeight": 704,
+      "synthetic": true,
+      "title": "同一根十分鐘棒，前半 1.50 倍、全棒 0.90 倍",
+      "alt": "09:00 至 09:05，今天 60 對同窗口歷史均量 40，為 1.50 倍。09:00 至 09:10，今天 90 對同窗口均量 100，為 0.90 倍。只看後五分鐘是 30 對 60，為 0.50 倍。歷史甲日累積 36、96，乙日 44、104。",
+      "caption": "本站合成成交量。每列分子及分母使用相同起點與截止點；前半、後半與整根是三個可分開核對的窗口。",
+      "afterSection": 9
     }
   ]
 }
