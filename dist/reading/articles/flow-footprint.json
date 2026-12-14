@@ -99,6 +99,14 @@
         "要與足跡圖核對第二棒，應用同棒 CVD 收值減開值，−20 − 0＝−20。若用第二棒收值減第一棒收值，就會得到 −80。這個跨棒差額混入了歸零的影響。到第三棒時沒有再歸零，前一棒的 −20 正好是這棒的開值，所以兩種相減才會相同。",
         "TradingView 公開文檔說明，足跡圖與 CVD 的逐筆設定各自切換。若核對逐筆模式的單棒差額，先對齊商品、資料覆蓋、時段和每一棒的邊界，再讀圖例的主動方向分類方法。文件也說明，逐筆資料若不足以涵蓋 CVD 的累積週期，指標會顯示錯誤。遇到錯誤或資料不齊，對帳先記無法比較。"
       ]
+    },
+    {
+      "heading": "進階｜同一撮合有 T 和 F，成交量算幾次？",
+      "paragraphs": [
+        "先辨認資料的事件類型。Databento 逐筆委託資料（Market by Order，MBO）把主動方成交（Trade，T）與被動掛單成交（Fill，F）分列。每列都可能有數量，但同一次撮合可以同時出現在兩類紀錄裡。",
+        "本站合成例在同一價位有兩次主動買進。第一事件 T 是 9 口，對應兩筆被動 F：4 口和 5 口。第二事件 T 是 3 口，對應一筆被動 F：3 口。本例以 T 統計是 9＋3＝12 口主動買量，用完整的被動明細核對也是 4＋5＋3＝12 口。T 有兩列，F 有三列。若把兩側加總為 24 口，就把同一段成交重算了。",
+        "反例｜有隱含委託（implied orders）參與時，資料商可能給出完整的 T，但直接掛單的 F 只涵蓋一部分。這種差值應先記為待查的覆蓋差異。沒有核對原始欄位和事件關係前，既不能補成交，也不能把明細較少當成簿況缺單。"
+      ]
     }
   ],
   "glossary": [
@@ -267,13 +275,46 @@
       "access": "實讀官方英文支援文件",
       "scope": "實讀 CVD 棒的開收定義、計算週期重置、逐筆模式與涵蓋不足段落。動態支援文件，頁面未標可辨識的發布／修訂日期。",
       "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "CME｜成交彙總訊息與委託明細",
+      "originalTitle": "MDP 3.0 - Trade Summary",
+      "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+      "author": "CME Group Client Systems Wiki",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Databento｜逐單資料的 T、F、C 與事件末筆",
+      "originalTitle": "Learn to track resting orders",
+      "url": "https://databento.com/docs/examples/order-book/order-tracking",
+      "author": "Databento",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀事件類型對照與處理事件末筆旗標的小節。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Databento｜CME 期貨的隱含流動性與異步更新",
+      "originalTitle": "Futures: Intro | Fetch all futures contract expirations",
+      "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+      "author": "Databento",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要及原文連結。"
     }
   ],
   "courseRefs": [],
   "mode": "guide",
   "translationStatus": "繁體中文原創導讀；官方英文文件僅短摘要，未提供未授權完整譯文",
   "provenance": "訂單流資料定義與平台文件分開標示；本篇合成數字、研究流程及測驗為本站自編，不是任何平台的原始交易案例，也不是 Brooks 官方課程內容。未取得或驗證即時訂單流。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "自編價位 Bid 成交量 120、Ask 成交量 180，Delta 為多少？",
@@ -334,6 +375,16 @@
       ],
       "answerIndex": 1,
       "explanation": "同一棒內從 0 變到 −20，量差是 −20。舊週期收值 ＋60 沒有接到新週期的開值，跨重置相減的 −80 含先前累計被歸零的影響。"
+    },
+    {
+      "question": "第一事件 T 9 口對應 F 4＋5 口，第二事件 T 3 口對應 F 3 口。總成交量與 T、F 列數各為多少？",
+      "choices": [
+        "24 口，T 有兩列、F 有三列",
+        "12 口，T 有兩列、F 有三列",
+        "12 口，T 和 F 都只有兩列"
+      ],
+      "answerIndex": 1,
+      "explanation": "成交量可加總單側的 9＋3，結果 12 口。F 拆成 4、5、3 三列，仍是同一批成交。"
     }
   ],
   "contentRevisions": [

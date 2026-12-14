@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch104-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "同一撮合兩種成交列，按事件更新掛量並防止重複計算。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-footprint",
+        "flow-depth"
+      ],
+      "sources": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+        "https://databento.com/docs/examples/order-book/order-tracking",
+        "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+      ],
+      "notes": [
+        "附三筆英文原始文件選段；繁中與社群材料的實讀範圍見 docs/content-batch104.md。"
+      ]
+    },
+    {
       "id": "content-batch103-20261214",
       "collected": "2026-12-14",
       "updated": "2026-12-14",

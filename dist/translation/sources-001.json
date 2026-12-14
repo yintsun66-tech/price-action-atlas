@@ -1,5 +1,78 @@
 [
   {
+    "id": "695857265650c2858a61",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+    "sourceTitle": "Wyckoff Power Charting. Let's Review",
+    "titleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+    "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "fraser-20150701-power-charting-review"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "fraser-20150701-power-charting-review",
+        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "sourceTitle": "Wyckoff Power Charting. Let's Review",
+        "sourceTitleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+        "authorConfirmed": "Bruce Fraser",
+        "published": "2015-07-01",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+        "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+        "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+        "keyPointsZh": [
+          "較高低點出現時先保存觀察，再查離開區間與價量證據。"
+        ],
+        "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+        "evidence": {
+          "urls": [
+            "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+            "https://www.wyckoffanalytics.com/wyckoff-method/"
+          ],
+          "accessMethod": "公開原作者文章與教材",
+          "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2015-07-01",
+    "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+    "keyPointsZh": [
+      "較高低點出現時先保存觀察，再查離開區間與價量證據。"
+    ],
+    "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "https://www.wyckoffanalytics.com/wyckoff-method/"
+      ],
+      "accessMethod": "公開原作者文章與教材",
+      "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Bruce Fraser"
+  },
+  {
     "id": "69c23b9b5e0ff90fe537",
     "url": "https://www.quantsystems.ca/course/bo-research",
     "sourceTitle": "Breakouts Research",
@@ -4523,7 +4596,7 @@
       {
         "kind": "article-source",
         "id": "flow-depth",
-        "index": 9
+        "index": 11
       },
       {
         "kind": "review",
@@ -6188,6 +6261,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "User575399、User907968 與 Sierra Chart Engineering"
+  },
+  {
+    "id": "b87afd0de6828141c492",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+    "sourceTitle": "MDP 3.0 - Trade Summary",
+    "titleZh": "CME｜成交彙總訊息與委託明細",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
+    "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 11
+      },
+      {
+        "kind": "review",
+        "id": "cme-trade-summary-and-order-details"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "cme-trade-summary-and-order-details",
+        "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+        "sourceTitle": "MDP 3.0 - Trade Summary",
+        "sourceTitleZh": "CME｜成交彙總訊息與委託明細",
+        "authorConfirmed": "CME Group Client Systems Wiki",
+        "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
+        "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
+        "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
+        "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
+        "keyPointsZh": [
+          "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
+    "keyPointsZh": [
+      "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
+    ],
+    "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group Client Systems Wiki"
   },
   {
     "id": "ba75a0a9c3bb01bd0e3b",
@@ -8723,154 +8867,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "dbbafe27cc7f928b2788",
-    "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf",
-    "sourceTitle": "CME Globex Reference Guide",
-    "titleZh": "CME Globex｜只揭示部分委託量",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
-    "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "cme-globex-displayed-quantity"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "cme-globex-displayed-quantity",
-        "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
-        "sourceTitle": "CME Globex Reference Guide",
-        "sourceTitleZh": "CME Globex｜只揭示部分委託量",
-        "authorConfirmed": "CME Group",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
-        "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
-        "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
-        "keyPointsZh": [
-          "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
-        ],
-        "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
-        "evidence": {
-          "urls": [
-            "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
-            "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
-            "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
-          ],
-          "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
-          "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
-    "keyPointsZh": [
-      "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
-    ],
-    "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
-    "evidence": {
-      "urls": [
-        "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
-        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
-        "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
-      ],
-      "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
-      "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "CME Group"
-  },
-  {
-    "id": "dc077a4c44eb66cbd5a4",
-    "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
-    "sourceTitle": "Being Right Being Wrong",
-    "titleZh": "看法、觸發與持有條件分開",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "繁中摘要、短句與搭配練習集中在新文選讀卡；讀取本文不等於驗證作者績效。",
-    "readScope": "已讀公開正文至結語；未核驗原圖、成交或外連服務。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "grimes-trigger-before-opinion"
-      },
-      {
-        "kind": "review",
-        "id": "source-grimes-trigger-before-opinion"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-grimes-trigger-before-opinion",
-        "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
-        "sourceTitle": "Being Right Being Wrong",
-        "sourceTitleZh": "看法、觸發與持有條件分開",
-        "authorConfirmed": "Adam H. Grimes",
-        "published": "2022-10-07",
-        "checked": "2026-10-30",
-        "status": "body-summary",
-        "readScope": "已讀公開正文至結語；未核驗原圖、成交或外連服務。",
-        "summaryZh": "繁中摘要、短句與搭配練習集中在新文選讀卡；讀取本文不等於驗證作者績效。",
-        "keyPointsZh": [],
-        "limitsZh": "歷史個案，不是今日訊號；未取得全文翻譯授權。",
-        "evidence": {
-          "urls": [
-            "https://www.adamhgrimes.com/being-right-being-wrong/"
-          ],
-          "accessMethod": "實際讀取英文原作者公開正文",
-          "scope": "XLE 想法、未觸發、持有條件與結語；詳見新文選讀。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Adam H. Grimes"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Grimes 回顧 XLE 看空想法卻遇到向上跳空；他說因未出現向下突破而沒有下單。重點是事前觸發、持有條件，以及願意放下原先看法。",
-      "readScope": "已讀 XLE 背景、觸發與持有條件、彈性調整及結語；未核驗原圖或成交。",
-      "checked": "2026-10-30",
-      "translationScope": "短摘要與必要短句，非全文翻譯。",
-      "cardId": "grimes-trigger-before-opinion"
-    },
-    "published": "2022-10-07",
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "歷史個案，不是今日訊號；未取得全文翻譯授權。",
-    "evidence": {
-      "urls": [
-        "https://www.adamhgrimes.com/being-right-being-wrong/"
-      ],
-      "accessMethod": "實際讀取英文原作者公開正文",
-      "scope": "XLE 想法、未觸發、持有條件與結語；詳見新文選讀。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Adam H. Grimes"
   }
 ]

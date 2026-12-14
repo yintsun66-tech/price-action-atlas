@@ -4225,6 +4225,82 @@
     "editorNotesZh": []
   },
   {
+    "id": "245239f442b60b3a0d10",
+    "url": "https://databento.com/docs/examples/order-book/order-tracking",
+    "sourceTitle": "Learn to track resting orders",
+    "titleZh": "Databento｜逐單資料的 T、F、C 與事件末筆",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Databento 把主動方成交 T 與被動掛單成交 F 分開。兩者保留成交資訊，委託簿的數量則由 C 等更新事件改變。單一發布事件可能拆成多列，可辨認同一商品的事件末筆後再讀簿況。",
+    "readScope": "實讀事件類型對照與處理事件末筆旗標的小節。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 12
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 9
+      },
+      {
+        "kind": "review",
+        "id": "databento-resting-order-actions-trade-fill-cancel"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "databento-resting-order-actions-trade-fill-cancel",
+        "url": "https://databento.com/docs/examples/order-book/order-tracking",
+        "sourceTitle": "Learn to track resting orders",
+        "sourceTitleZh": "Databento｜逐單資料的 T、F、C 與事件末筆",
+        "authorConfirmed": "Databento",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "readScope": "實讀事件類型對照與處理事件末筆旗標的小節。",
+        "summaryZh": "Databento 把主動方成交 T 與被動掛單成交 F 分開。兩者保留成交資訊，委託簿的數量則由 C 等更新事件改變。單一發布事件可能拆成多列，可辨認同一商品的事件末筆後再讀簿況。",
+        "limitsZh": "這是 Databento 的資料模型。未接取實際行情或把規則移植至其他來源。",
+        "keyPointsZh": [
+          "F 是被動掛單的成交類型，F_LAST 是事件結束旗標。這兩個名稱屬於不同欄位。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/examples/order-book/order-tracking"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀事件類型對照與處理事件末筆旗標的小節。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "F 是被動掛單的成交類型，F_LAST 是事件結束旗標。這兩個名稱屬於不同欄位。"
+    ],
+    "limitsZh": "這是 Databento 的資料模型。未接取實際行情或把規則移植至其他來源。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/examples/order-book/order-tracking"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀事件類型對照與處理事件末筆旗標的小節。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
+  },
+  {
     "id": "24edf4a68eaede7673d7",
     "url": "https://www.tradingsetupsreview.com/3-practical-uses-price-congestion-traders-miss/",
     "sourceTitle": "The 3 Practical Uses of Price Congestion That Traders Miss",
@@ -8608,78 +8684,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "695857265650c2858a61",
-    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-    "sourceTitle": "Wyckoff Power Charting. Let's Review",
-    "titleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
-    "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "fraser-20150701-power-charting-review"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "fraser-20150701-power-charting-review",
-        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-        "sourceTitle": "Wyckoff Power Charting. Let's Review",
-        "sourceTitleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
-        "authorConfirmed": "Bruce Fraser",
-        "published": "2015-07-01",
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
-        "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
-        "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
-        "keyPointsZh": [
-          "較高低點出現時先保存觀察，再查離開區間與價量證據。"
-        ],
-        "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
-        "evidence": {
-          "urls": [
-            "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-            "https://www.wyckoffanalytics.com/wyckoff-method/"
-          ],
-          "accessMethod": "公開原作者文章與教材",
-          "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2015-07-01",
-    "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
-    "keyPointsZh": [
-      "較高低點出現時先保存觀察，再查離開區間與價量證據。"
-    ],
-    "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
-    "evidence": {
-      "urls": [
-        "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-        "https://www.wyckoffanalytics.com/wyckoff-method/"
-      ],
-      "accessMethod": "公開原作者文章與教材",
-      "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Bruce Fraser"
   }
 ]

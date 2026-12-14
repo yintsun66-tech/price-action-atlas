@@ -244,9 +244,13 @@
       {
         "id": "flow-absorption",
         "label": "同一走勢換一種量差，吸收候選會變嗎？"
+      },
+      {
+        "id": "flow-depth",
+        "label": "用同一組事件核對可見掛量"
       }
     ],
-    "editorialUpdated": "2026-12-13"
+    "editorialUpdated": "2026-12-14"
   },
   "brooks-candle-evidence": {
     "question": "一根收高的 K 棒，哪些能算出來，哪些仍不知道？",
@@ -1229,9 +1233,13 @@
       {
         "id": "ict-liquidity",
         "label": "前高穿越與停損來源如何分辨？"
+      },
+      {
+        "id": "flow-footprint",
+        "label": "看兩次撮合的主動與被動成交列"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-14",
     "advancedFrom": 5,
     "advancedLabel": "進階｜成交欄、更新序號與逐單涵蓋"
   },

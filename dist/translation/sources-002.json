@@ -1,5 +1,154 @@
 [
   {
+    "id": "dbbafe27cc7f928b2788",
+    "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf",
+    "sourceTitle": "CME Globex Reference Guide",
+    "titleZh": "CME Globex｜只揭示部分委託量",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
+    "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "cme-globex-displayed-quantity"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "cme-globex-displayed-quantity",
+        "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+        "sourceTitle": "CME Globex Reference Guide",
+        "sourceTitleZh": "CME Globex｜只揭示部分委託量",
+        "authorConfirmed": "CME Group",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
+        "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
+        "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
+        "keyPointsZh": [
+          "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
+        ],
+        "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+            "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+            "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
+          ],
+          "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
+          "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
+    "keyPointsZh": [
+      "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
+    ],
+    "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
+      ],
+      "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
+      "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group"
+  },
+  {
+    "id": "dc077a4c44eb66cbd5a4",
+    "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
+    "sourceTitle": "Being Right Being Wrong",
+    "titleZh": "看法、觸發與持有條件分開",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "繁中摘要、短句與搭配練習集中在新文選讀卡；讀取本文不等於驗證作者績效。",
+    "readScope": "已讀公開正文至結語；未核驗原圖、成交或外連服務。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "grimes-trigger-before-opinion"
+      },
+      {
+        "kind": "review",
+        "id": "source-grimes-trigger-before-opinion"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-grimes-trigger-before-opinion",
+        "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
+        "sourceTitle": "Being Right Being Wrong",
+        "sourceTitleZh": "看法、觸發與持有條件分開",
+        "authorConfirmed": "Adam H. Grimes",
+        "published": "2022-10-07",
+        "checked": "2026-10-30",
+        "status": "body-summary",
+        "readScope": "已讀公開正文至結語；未核驗原圖、成交或外連服務。",
+        "summaryZh": "繁中摘要、短句與搭配練習集中在新文選讀卡；讀取本文不等於驗證作者績效。",
+        "keyPointsZh": [],
+        "limitsZh": "歷史個案，不是今日訊號；未取得全文翻譯授權。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/being-right-being-wrong/"
+          ],
+          "accessMethod": "實際讀取英文原作者公開正文",
+          "scope": "XLE 想法、未觸發、持有條件與結語；詳見新文選讀。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Adam H. Grimes"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "Grimes 回顧 XLE 看空想法卻遇到向上跳空；他說因未出現向下突破而沒有下單。重點是事前觸發、持有條件，以及願意放下原先看法。",
+      "readScope": "已讀 XLE 背景、觸發與持有條件、彈性調整及結語；未核驗原圖或成交。",
+      "checked": "2026-10-30",
+      "translationScope": "短摘要與必要短句，非全文翻譯。",
+      "cardId": "grimes-trigger-before-opinion"
+    },
+    "published": "2022-10-07",
+    "dateNoteZh": "",
+    "keyPointsZh": [],
+    "limitsZh": "歷史個案，不是今日訊號；未取得全文翻譯授權。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/being-right-being-wrong/"
+      ],
+      "accessMethod": "實際讀取英文原作者公開正文",
+      "scope": "XLE 想法、未觸發、持有條件與結語；詳見新文選讀。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Adam H. Grimes"
+  },
+  {
     "id": "dc09ede449c1d38922a9",
     "url": "https://link.springer.com/article/10.1007/s11408-023-00433-2",
     "sourceTitle": "The predictive ability of technical trading rules: an empirical analysis of developed and emerging equity markets",
@@ -2315,6 +2464,82 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Interactive Brokers"
+  },
+  {
+    "id": "f8bea3b3c5e664d33a63",
+    "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+    "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+    "titleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+    "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 13
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 10
+      },
+      {
+        "kind": "review",
+        "id": "databento-cme-implied-and-fill-deletions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "databento-cme-implied-and-fill-deletions",
+        "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+        "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+        "sourceTitleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+        "authorConfirmed": "Databento",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+        "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+        "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+        "keyPointsZh": [
+          "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+    ],
+    "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
   },
   {
     "id": "f9b20dd5e323fb0edbd1",
@@ -5053,105 +5278,6 @@
     "titleNote": "",
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "0016aa5ebb7d21845a77",
-    "url": "https://www.youtube.com/watch?v=EScpoMFNvFw",
-    "sourceTitle": "Emini End of Day Review - Monday June 5, 2023 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-EScpoMFNvFw"
-      }
-    ],
-    "resourceIds": [
-      "yt-EScpoMFNvFw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-EScpoMFNvFw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "002cd98c385c1088d3d5",
-    "url": "https://www.youtube.com/watch?v=vAQbTRRPIIc",
-    "sourceTitle": "Emini End of Day Review - Friday, August 1, 2025 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-vAQbTRRPIIc"
-      }
-    ],
-    "resourceIds": [
-      "yt-vAQbTRRPIIc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-vAQbTRRPIIc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "006b6130a75bf094c1fa",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-5200-likely/",
-    "sourceTitle": "Emini Test of 5,200 Likely",
-    "titleZh": "Brad 日內案例｜2025-04-17｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-234834"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-234834"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-234834",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
     ]
   }
 ]

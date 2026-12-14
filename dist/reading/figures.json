@@ -1032,7 +1032,7 @@
       "caption": "本站合成資料。在同一價格呈現 100、80、100、40 兩條完全相同的可見量路徑，逐單資訊另列。",
       "alt": "起始掛量 100，成交 20 後為 80，增加 20 後回到 100，再成交 60 剩 40。兩筆共成交 80。甲給定 R17 原單補量，乙由 R24 新單加入。",
       "article": "flow-depth",
-      "afterSection": 8,
+      "afterSection": 9,
       "synthetic": true,
       "mobileSrc": "images/study/flow-depth-replenishment.svg",
       "mobileWidth": 360,
@@ -1152,7 +1152,7 @@
       "caption": "本站合成例。第二棒重置後開 0、收 −20。跨棒得到 −80，同棒得到 −20。",
       "alt": "三棒的開值、收值、成交量差：0、正 60、正 60；0、負 20、負 20；負 20、負 10、正 10。第二棒開始新週期。",
       "article": "flow-footprint",
-      "afterSection": 10,
+      "afterSection": 11,
       "synthetic": true,
       "mobileSrc": "images/study/cvd-reset-open-close.svg",
       "mobileWidth": 360,
@@ -1167,7 +1167,7 @@
       "caption": "本站合成例。每筆至少 3 口才顯示。甲的 4 筆都低於 3 口，乙有 1 筆正好 3 口。",
       "alt": "甲四筆各 2 口，逐單欄空白。乙四筆為 3、2、2、1 口，逐單欄顯示一筆 3 口。兩組按價彙總均為 8 口、4 筆。",
       "article": "flow-depth",
-      "afterSection": 8,
+      "afterSection": 9,
       "synthetic": true,
       "mobileSrc": "images/study/depth-small-orders-filter.svg",
       "mobileWidth": 360,
@@ -1397,6 +1397,21 @@
       "alt": "未調整從 20,060 接到 20,114，差 54 點。舊月加 50 後從 20,110 接到 20,114，差 4 點。分月成交帳舊月 24 點，新月 16 點，合計 40 點。",
       "caption": "本站合成例。上半部比較跨月接圖，下半部依實際月份列出模擬成交。兩者用來回答不同問題。",
       "afterSection": 7
+    },
+    {
+      "id": "flow-trade-fill-reconciliation",
+      "article": "flow-footprint",
+      "src": "images/study/flow-trade-fill-reconciliation.svg",
+      "width": 440,
+      "height": 436,
+      "synthetic": true,
+      "mobileSrc": "images/study/flow-trade-fill-reconciliation.svg",
+      "mobileWidth": 440,
+      "mobileHeight": 436,
+      "title": "同一段成交，只計一次成交量",
+      "alt": "起始賣方掛量 20 口。第一事件主動成交 9 口，被動成交 4 和 5 口，掛量更新到 11。第二事件主動成交 3 口，被動成交 3 口，掛量更新到 8。成交量合計 12 口。",
+      "caption": "本站合成的直接委託事件。主動成交 T 和被動成交 F 描述同一批撮合，簿況由已給定的 C 減量更新。",
+      "afterSection": 11
     }
   ]
 }

@@ -78,6 +78,14 @@
         "情境甲的四筆分量為 2、2、2、2 口，逐單欄空白；情境乙為 3、2、2、1 口，逐單欄顯示 1 筆 3 口。按價彙總仍是 8 口、4 筆。若逐單欄空白就把量寫成 0，甲的 8 口小單就會被漏記。若兩欄不同步或涵蓋的委託集合未確認，連兩欄差值也先保留為待核對。",
         "Sierra Chart 的逐單文件說明，其所述服務不傳送小於 3 的委託，且可按商品調高下限；畫面只提供可見委託之間的相對位置。相關公開問答對照過 ES 的欄位範圍，使用者的抽樣比例屬自述。這個門檻只適用所述服務與設定，沒有套用到微台或其他資料源。"
       ]
+    },
+    {
+      "heading": "進階｜成交與掛量變化都到了，該用哪一列更新？",
+      "paragraphs": [
+        "沿用足跡篇的 9 口與 3 口。假定起始可見賣量 20 口，沒有新掛單或無關撤單。第一事件提供掛量減少 4 與 5 口的 C 紀錄；等到該事件更新完成，看到 20 − 4 − 5＝11 口。第二事件另有 3 口的 C，更新後為 8 口。",
+        "Databento 此處的 C（Cancel）是取消或縮減掛單的資料事件，也可用來記錄成交後的簿況變動。學這個資料模型時，T、F 用來讀成交，不直接扣掉掛量；由 C 更新。F_LAST 是該商品在這一事件中的末筆旗標。若已按成交先行扣量，等相應 C 到來時必須核對並避免再扣。",
+        "反例｜先把兩次 T 共 12 口從 20 減掉，再把對應的 C 共 12 口扣一次，就算成 −4 口。這是重複更新；本例最後可見量為 8 口。實際資料若只收到 C 4 口，還缺事件末筆或後續更新，先記為尚未核對，不能用 16 口替代事件結束的 11 口。"
+      ]
     }
   ],
   "glossary": [
@@ -220,6 +228,28 @@
       "license": "本站繁中選段摘要，附英文原文。"
     },
     {
+      "title": "Databento｜逐單資料的 T、F、C 與事件末筆",
+      "originalTitle": "Learn to track resting orders",
+      "url": "https://databento.com/docs/examples/order-book/order-tracking",
+      "author": "Databento",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀事件類型對照與處理事件末筆旗標的小節。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Databento｜CME 期貨的隱含流動性與異步更新",
+      "originalTitle": "Futures: Intro | Fetch all futures contract expirations",
+      "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+      "author": "Databento",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
       "title": "TradingView 市場深度：買賣掛量與報價來源",
       "originalTitle": "Depth of market (DOM): what it is and how traders can use it",
       "url": "https://tw.tradingview.com/support/solutions/43000516459/",
@@ -235,7 +265,7 @@
   "mode": "guide",
   "translationStatus": "繁體中文原創導讀；中英文官方文件僅短摘要，不提供未授權整篇翻譯",
   "provenance": "本篇事件數字、資料規格卡及比較為本站自編。沒有取得、測試或重建即時訂單簿，也未辨識任何機構；非 Brooks 官方課程內容，未替現有策略提供績效或實盤資格。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "可見賣單量由 100 降至 40，只有前後快照時能確定什麼？",
@@ -286,6 +316,16 @@
       ],
       "answerIndex": 0,
       "explanation": "門檻逐筆檢查，每筆 2 口都小於 3。逐單欄因此不顯示，彙總仍是 2＋2＋2＋2＝8 口。即使另一組能看到一筆 3 口，欄位也只揭露所顯示的相對隊列。"
+    },
+    {
+      "question": "起始掛量 20 口，兩次撮合的對應 C 分別是 4、5 口以及 3 口。事件結束後分別剩多少？",
+      "choices": [
+        "第一事件剩 11 口，第二事件剩 8 口",
+        "第一事件剩 2 口，第二事件為 −4 口",
+        "第一事件剩 16 口，第二事件剩 13 口"
+      ],
+      "answerIndex": 0,
+      "explanation": "按已給 C 更新，20 − 4 − 5 = 11，11 − 3 = 8。成交事件的數量另外核對，不能再從同一簿況扣一次。"
     }
   ]
 }

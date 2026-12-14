@@ -1,0 +1,80 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "cme-trade-summary-and-order-details",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+    "sourceTitle": "MDP 3.0 - Trade Summary",
+    "sourceTitleZh": "CME｜成交彙總訊息與委託明細",
+    "authorConfirmed": "CME Group Client Systems Wiki",
+    "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
+    "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
+    "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
+    "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
+    "keyPointsZh": [
+      "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "databento-resting-order-actions-trade-fill-cancel",
+    "url": "https://databento.com/docs/examples/order-book/order-tracking",
+    "sourceTitle": "Learn to track resting orders",
+    "sourceTitleZh": "Databento｜逐單資料的 T、F、C 與事件末筆",
+    "authorConfirmed": "Databento",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "readScope": "實讀事件類型對照與處理事件末筆旗標的小節。",
+    "summaryZh": "Databento 把主動方成交 T 與被動掛單成交 F 分開。兩者保留成交資訊，委託簿的數量則由 C 等更新事件改變。單一發布事件可能拆成多列，可辨認同一商品的事件末筆後再讀簿況。",
+    "limitsZh": "這是 Databento 的資料模型。未接取實際行情或把規則移植至其他來源。",
+    "keyPointsZh": [
+      "F 是被動掛單的成交類型，F_LAST 是事件結束旗標。這兩個名稱屬於不同欄位。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/examples/order-book/order-tracking"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀事件類型對照與處理事件末筆旗標的小節。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "databento-cme-implied-and-fill-deletions",
+    "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+    "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+    "sourceTitleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+    "authorConfirmed": "Databento",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+    "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+    "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+    "keyPointsZh": [
+      "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+    }
+  }
+]

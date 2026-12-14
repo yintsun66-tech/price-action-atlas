@@ -149,12 +149,14 @@ test('跨 CVD 重置使用同棒開收，逐單篩選仍保留按價總量', () 
   assert.deepEqual(orders.map(sizes => sizes.reduce((sum, size) => sum + size, 0)), [8, 8]);
   assert.deepEqual(orders.map(sizes => sizes.filter(size => size >= 3)), [[], [3]]);
 
-  const footprint = articles.find(article => article.id === 'flow-footprint').caseQuiz.at(-1);
+  const footprint = articles.find(article => article.id === 'flow-footprint').caseQuiz
+    .find(item => item.question.startsWith('前一棒 CVD 收'));
   assert.match(footprint.choices[footprint.answerIndex], /−20.*同一棒開值/);
   assert.match(footprint.explanation, /−80/);
   assert.match(read('images/study/cvd-reset-open-close.svg'), /−20 − 0＝−20/);
 
-  const depth = articles.find(article => article.id === 'flow-depth').caseQuiz.at(-1);
+  const depth = articles.find(article => article.id === 'flow-depth').caseQuiz
+    .find(item => item.question.startsWith('按價欄顯示 8 口'));
   assert.match(depth.choices[depth.answerIndex], /逐單欄空白.*8 口/);
   assert.match(depth.explanation, /2＋2＋2＋2＝8/);
   assert.match(read('images/study/depth-small-orders-filter.svg'), /3 ＋ 2 ＋ 2 ＋ 1/);
@@ -339,4 +341,20 @@ test('回放區分兩個區間、陰棒與跌破前低，第三根答案不提�
     assert.doesNotMatch(quiz, /收 101/);
     assert.match(runtime.AtlasPractice.quizHTML(article, {visible:3, answers:{1:1}}), /101/);
   }
+});
+
+test('同批成交只算一側，事件完成後依減量更新委託簿', () => {
+  const footprint = articles.find(article => article.id === 'flow-footprint');
+  const depth = articles.find(article => article.id === 'flow-depth');
+  const eventOne = {trade:9, fills:[4,5]};
+  const eventTwo = {trade:3, fills:[3]};
+  const sum = values => values.reduce((total, value) => total + value, 0);
+  for (const event of [eventOne,eventTwo]) assert.equal(sum(event.fills), event.trade);
+  assert.equal(eventOne.trade + eventTwo.trade, 12);
+  assert.equal(20 - sum(eventOne.fills), 11);
+  assert.equal(11 - sum(eventTwo.fills), 8);
+  assert.match(footprint.caseQuiz.at(-1).explanation,/9＋3，結果 12 口/);
+  assert.match(depth.caseQuiz.at(-1).explanation,/20 − 4 − 5 = 11，11 − 3 = 8/);
+  const svg = read('images/study/flow-trade-fill-reconciliation.svg');
+  for (const label of ['4＋5 口','20 → 11','11 → 8','9＋3＝12 口']) assert.ok(svg.includes(label));
 });
