@@ -36,16 +36,12 @@
     },
     "related": [
       {
-        "id": "ict-event-rates",
-        "label": "回補比例與交易勝率，為何要分開？"
-      },
-      {
         "id": "pp2-closed-higher-frame",
         "label": "用時間軸分開收線與圖表更新"
       },
       {
         "id": "ict-event-rates",
-        "label": "改看跳過整區的乙路徑"
+        "label": "比較跳過整區的乙路徑與回補分母"
       }
     ],
     "sourceCards": [
@@ -1247,6 +1243,10 @@
       {
         "id": "flow-footprint",
         "label": "看兩次撮合的主動與被動成交列"
+      },
+      {
+        "id": "brooks-order-intent",
+        "label": "核對部分成交與剩餘量"
       }
     ],
     "editorialUpdated": "2026-12-14",
@@ -1777,16 +1777,12 @@
     },
     "related": [
       {
-        "id": "ict-fvg",
-        "label": "先確認三根棒與區域邊界"
-      },
-      {
         "id": "pa3-bayes-evidence",
         "label": "練習找出條件成立的分母"
       },
       {
         "id": "ict-fvg",
-        "label": "改看在區間內確有成交的甲路徑"
+        "label": "核對甲路徑的區內成交與區域邊界"
       }
     ],
     "editorialUpdated": "2026-12-14",
@@ -2920,9 +2916,13 @@
       {
         "id": "bp2-second-entry",
         "label": "回看 25,024 與 25,025 的圖上觸發"
+      },
+      {
+        "id": "flow-depth",
+        "label": "看撤單在前或在後的成交對照圖"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-14",
     "advancedFrom": 5,
     "advancedLabel": "進階｜比較兩種限價成交假設"
   },

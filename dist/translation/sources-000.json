@@ -5350,6 +5350,77 @@
     "editorNotesZh": []
   },
   {
+    "id": "317fd623e06588fd4522",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173",
+    "sourceTitle": "Estimated Position in Queue",
+    "titleZh": "Sierra Chart 公開支援｜EP 是估計位置",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "工程團隊當時說明，非模擬限價單的估計排隊位置可顯示在圖表或交易 DOM 的委託線，數字位於 EP 標記後。",
+    "readScope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 13
+      },
+      {
+        "kind": "review",
+        "id": "sierra-forum-ep-queue-estimate"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "sierra-forum-ep-queue-estimate",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173",
+        "sourceTitle": "Estimated Position in Queue",
+        "sourceTitleZh": "Sierra Chart 公開支援｜EP 是估計位置",
+        "authorConfirmed": "Sierra Chart Engineering",
+        "published": "2017-12-01",
+        "dateNoteZh": "首帖標示 2018-01-22 最後編輯，亦核對了 2017-12-12 的工程回覆。",
+        "readScope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。",
+        "summaryZh": "工程團隊當時說明，非模擬限價單的估計排隊位置可顯示在圖表或交易 DOM 的委託線，數字位於 EP 標記後。",
+        "limitsZh": "這是 2017 年功能介紹。未執行現行版本或核對所有資料服務。回覆的感謝數只表達社群反應。",
+        "keyPointsZh": [
+          "辨認平台估計欄位，另外保存個別委託的成交回報。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173"
+          ],
+          "accessMethod": "平台官方可公開閱讀的英文原頁",
+          "scope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2017-12-01",
+    "dateNoteZh": "首帖標示 2018-01-22 最後編輯，亦核對了 2017-12-12 的工程回覆。",
+    "keyPointsZh": [
+      "辨認平台估計欄位，另外保存個別委託的成交回報。"
+    ],
+    "limitsZh": "這是 2017 年功能介紹。未執行現行版本或核對所有資料服務。回覆的感謝數只表達社群反應。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173"
+      ],
+      "accessMethod": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart Engineering"
+  },
+  {
     "id": "31a8298b22e47722cd04",
     "url": "https://www.tradingview.com/support/solutions/43000739158-how-to-select-replay-interval-for-the-bar-replay/",
     "sourceTitle": "How to select replay interval for the Bar Replay",
@@ -8582,76 +8653,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "6393af76f5c5818068ab",
-    "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
-    "sourceTitle": "Chart Types: candlestick, line, bar",
-    "titleZh": "CME Group：K 線、條形圖與收盤線各顯示什麼？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "K 線和開高低收條形圖（OHLC bar）都顯示同一週期的四個價格，線圖通常只連接各期的收盤。K 棒配色可因軟體而異。按成交筆數切棒時，每累積指定筆數就開出下一棒。",
-    "readScope": "實讀圖表欄位、顏色與時間或成交筆數切棒的公開文字。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "brooks-candle-evidence",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "source-b74-cme-chart-types"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b74-cme-chart-types",
-        "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
-        "sourceTitle": "Chart Types: candlestick, line, bar",
-        "sourceTitleZh": "CME Group：K 線、條形圖與收盤線各顯示什麼？",
-        "authorConfirmed": "CME Group",
-        "published": null,
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀圖表欄位、顏色與時間或成交筆數切棒的公開文字。",
-        "summaryZh": "K 線和開高低收條形圖（OHLC bar）都顯示同一週期的四個價格，線圖通常只連接各期的收盤。K 棒配色可因軟體而異。按成交筆數切棒時，每累積指定筆數就開出下一棒。",
-        "keyPointsZh": [
-          "顯示樣式及如何把行情分成一棒是不同設定。此處 tick chart 的 tick 指成交筆數。"
-        ],
-        "limitsZh": "摘要採用畫法與資料定義，未採用圖形背後的主觀多空敘事或策略成效。",
-        "dateNoteZh": "未核實課文的發布與修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "Candlestick Charts、Line Charts、Bar Charts 及 Trade-Based Charts 的定義文字。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "未核實課文的發布與修訂日期。",
-    "keyPointsZh": [
-      "顯示樣式及如何把行情分成一棒是不同設定。此處 tick chart 的 tick 指成交筆數。"
-    ],
-    "limitsZh": "摘要採用畫法與資料定義，未採用圖形背後的主觀多空敘事或策略成效。",
-    "evidence": {
-      "urls": [
-        "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "Candlestick Charts、Line Charts、Bar Charts 及 Trade-Based Charts 的定義文字。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "CME Group"
   }
 ]

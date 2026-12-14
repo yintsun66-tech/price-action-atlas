@@ -1,5 +1,174 @@
 [
   {
+    "id": "cfcac12d4a966a28c584",
+    "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
+    "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
+    "titleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
+    "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-post-32566"
+      },
+      {
+        "kind": "review",
+        "id": "ali-post-32566"
+      }
+    ],
+    "resourceIds": [
+      "ali-post-32566"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-post-32566",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "ali-post-32566",
+        "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
+        "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
+        "sourceTitleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
+        "checked": "2026-10-30",
+        "published": "2014-11-27",
+        "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
+        "status": "body-summary",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。",
+        "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
+        "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
+        "keyPointsZh": [
+          "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
+        ],
+        "editorNotesZh": [
+          "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
+        ],
+        "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
+        "shortExcerpt": {
+          "en": "For this test, I assumed zero slippage and zero transaction fees.",
+          "zh": "這次測試，我假設滑價為零，交易費用也為零。",
+          "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
+          ],
+          "accessMethod": "實際讀取英文客座正文與原刊日期說明",
+          "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "「有效」為作者原標題論點；本輪未讀正文，不是本站驗證。",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "published": "2014-11-27",
+    "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
+    "keyPointsZh": [
+      "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
+    ],
+    "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
+      ],
+      "accessMethod": "實際讀取英文客座正文與原刊日期說明",
+      "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
+    },
+    "shortExcerpt": {
+      "en": "For this test, I assumed zero slippage and zero transaction fees.",
+      "zh": "這次測試，我假設滑價為零，交易費用也為零。",
+      "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [
+      "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
+    ],
+    "authorConfirmed": "Ali Moin-Afshari",
+    "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。"
+  },
+  {
+    "id": "d5a3bd62e871a3f9b972",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+    "sourceTitle": "Daylight Saving Time Rules",
+    "titleZh": "美國夏令時間規則與 2026 年轉換日期",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
+    "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-nist-dst"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-nist-dst",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+        "sourceTitle": "Daylight Saving Time Rules",
+        "sourceTitleZh": "美國夏令時間規則與 2026 年轉換日期",
+        "authorConfirmed": "National Institute of Standards and Technology (NIST)",
+        "published": "2010-03-02",
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
+        "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
+        "keyPointsZh": [
+          "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
+          "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
+        ],
+        "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
+        "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
+        "evidence": {
+          "urls": [
+            "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2010-03-02",
+    "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
+    "keyPointsZh": [
+      "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
+      "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
+    ],
+    "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
+    "evidence": {
+      "urls": [
+        "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "National Institute of Standards and Technology (NIST)"
+  },
+  {
     "id": "d61508d16a01e82fd3cc",
     "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
     "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
@@ -2299,6 +2468,77 @@
     "authorConfirmed": "Brad Wolff"
   },
   {
+    "id": "eaadc06cc07bdc4a5c84",
+    "url": "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/",
+    "sourceTitle": "Why was my order executed/not executed, although the price on the chart reached or didn't reach the order level?",
+    "titleZh": "TradingView｜FOREX.com 圖表中間價與執行端報價",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "頁面指出 FOREX.com 圖表採用買賣報價中間價，委託執行以經紀商的買賣報價為準。擷取圖表價格前應先確認它代表哪個欄位。",
+    "readScope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-forexcom-mid-versus-execution"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "tradingview-forexcom-mid-versus-execution",
+        "url": "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/",
+        "sourceTitle": "Why was my order executed/not executed, although the price on the chart reached or didn't reach the order level?",
+        "sourceTitleZh": "TradingView｜FOREX.com 圖表中間價與執行端報價",
+        "authorConfirmed": "TradingView 支援中心",
+        "published": "",
+        "dateNoteZh": "原頁未核對到確切發布或修訂日。",
+        "readScope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。",
+        "summaryZh": "頁面指出 FOREX.com 圖表採用買賣報價中間價，委託執行以經紀商的買賣報價為準。擷取圖表價格前應先確認它代表哪個欄位。",
+        "limitsZh": "只適用此頁說明的整合語境。本站例題的 101 是已給的期貨市場成交價，不把外匯報價機制套到期貨。",
+        "keyPointsZh": [
+          "比較價位之前先核對圖表及執行端的欄位。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/"
+          ],
+          "accessMethod": "平台官方可公開閱讀的英文原頁",
+          "scope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未核對到確切發布或修訂日。",
+    "keyPointsZh": [
+      "比較價位之前先核對圖表及執行端的欄位。"
+    ],
+    "limitsZh": "只適用此頁說明的整合語境。本站例題的 101 是已給的期貨市場成交價，不把外匯報價機制套到期貨。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/"
+      ],
+      "accessMethod": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView 支援中心"
+  },
+  {
     "id": "ece9d9d496ebda3c7c40",
     "url": "https://www.tradingview.com/support/solutions/43000745275-session-volume-profile-charts-explained/",
     "sourceTitle": "Session volume profile charts explained",
@@ -3119,7 +3359,7 @@
       {
         "kind": "article-source",
         "id": "brooks-order-intent",
-        "index": 5
+        "index": 8
       },
       {
         "kind": "review",
@@ -5550,128 +5790,6 @@
     "titleNote": "",
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "c1e4e3a383b2fc520122",
-    "url": "https://www.youtube.com/playlist?list=PLjbvx7ZHf-czwdnkUgteDUJFhPp5QiZix",
-    "sourceTitle": "Trading Tutorial For Beginners：免費播放清單",
-    "titleZh": "初學者交易教學：免費播放清單",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-1",
-        "scope": "免費 YouTube。 預錄主題教學播放清單，不是連續交易日直播。 已取回 YouTube 清單頁；Reddit 直接相關討論亦連到同一清單。未逐部觀看。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
-    ]
-  },
-  {
-    "id": "c800071a664890818c46",
-    "url": "https://www.marketlife.com/subscriptions",
-    "sourceTitle": "Daily Insight／Live Trade Rooms／Vault 內容說明",
-    "titleZh": "每日觀點、即時交易室與資料庫內容說明",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-adam-grimes-marketlife-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "adam-grimes-marketlife",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-adam-grimes-marketlife-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-adam-grimes-marketlife-2",
-        "scope": "付費訂閱；試用與價格以現行方案為準。 Daily Insight 明列每個交易日後發布；另每月兩次 live sessions 並提供 replay。Vault 為歷史日評與直播存檔。 不得把日評影片標成全交易日 live execution。完整存檔與透明度為官方自述，未登入逐檔確認。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Adam Grimes／MarketLife"
-    ]
-  },
-  {
-    "id": "c8019364ae9f42cbe62b",
-    "url": "https://wadetradingacademy.com/",
-    "sourceTitle": "Wade Trading Academy 官方入口",
-    "titleZh": "Wade 交易學院官方入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-3"
-      },
-      {
-        "kind": "article-source",
-        "id": "practice-replay-evidence",
-        "index": 0
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-3",
-        "scope": "免費訓練入口；premium 會員付費，首頁本次標示 37 美元／月，方案以結帳頁為準。 付費預錄教育、社群、市場分析與 Q&A；首頁說明 live trading community，但未核對固定直播時間或完整回放權限。 使用無 www 的可取回官網；www 版本本次工具無法存取。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
     ]
   }
 ]

@@ -1,5 +1,76 @@
 [
   {
+    "id": "6393af76f5c5818068ab",
+    "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+    "sourceTitle": "Chart Types: candlestick, line, bar",
+    "titleZh": "CME Group：K 線、條形圖與收盤線各顯示什麼？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "K 線和開高低收條形圖（OHLC bar）都顯示同一週期的四個價格，線圖通常只連接各期的收盤。K 棒配色可因軟體而異。按成交筆數切棒時，每累積指定筆數就開出下一棒。",
+    "readScope": "實讀圖表欄位、顏色與時間或成交筆數切棒的公開文字。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-candle-evidence",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b74-cme-chart-types"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b74-cme-chart-types",
+        "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+        "sourceTitle": "Chart Types: candlestick, line, bar",
+        "sourceTitleZh": "CME Group：K 線、條形圖與收盤線各顯示什麼？",
+        "authorConfirmed": "CME Group",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀圖表欄位、顏色與時間或成交筆數切棒的公開文字。",
+        "summaryZh": "K 線和開高低收條形圖（OHLC bar）都顯示同一週期的四個價格，線圖通常只連接各期的收盤。K 棒配色可因軟體而異。按成交筆數切棒時，每累積指定筆數就開出下一棒。",
+        "keyPointsZh": [
+          "顯示樣式及如何把行情分成一棒是不同設定。此處 tick chart 的 tick 指成交筆數。"
+        ],
+        "limitsZh": "摘要採用畫法與資料定義，未採用圖形背後的主觀多空敘事或策略成效。",
+        "dateNoteZh": "未核實課文的發布與修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "Candlestick Charts、Line Charts、Bar Charts 及 Trade-Based Charts 的定義文字。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "未核實課文的發布與修訂日期。",
+    "keyPointsZh": [
+      "顯示樣式及如何把行情分成一棒是不同設定。此處 tick chart 的 tick 指成交筆數。"
+    ],
+    "limitsZh": "摘要採用畫法與資料定義，未採用圖形背後的主觀多空敘事或策略成效。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "Candlestick Charts、Line Charts、Bar Charts 及 Trade-Based Charts 的定義文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group"
+  },
+  {
     "id": "64104a518105bb3ff8c8",
     "url": "https://scikit-learn.org/stable/common_pitfalls.html",
     "sourceTitle": "Common pitfalls and recommended practices",
@@ -5149,7 +5220,7 @@
       {
         "kind": "article-source",
         "id": "flow-depth",
-        "index": 11
+        "index": 14
       },
       {
         "kind": "review",
@@ -5684,6 +5755,82 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "ab2b87bf16f6c269b218",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+    "sourceTitle": "Supported Matching Algorithms",
+    "titleZh": "CME Group｜同價優先與撮合方式的差異",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "FIFO 先依價格，再依同價委託進入時間排序。該文件的標準 FIFO 說明列出增加數量、改價、換帳戶會重新排隊，也另列按比例等分配方式。",
+    "readScope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 12
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "cme-fifo-order-priority"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "cme-fifo-order-priority",
+        "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+        "sourceTitle": "Supported Matching Algorithms",
+        "sourceTitleZh": "CME Group｜同價優先與撮合方式的差異",
+        "authorConfirmed": "CME Group Client Systems Wiki",
+        "published": "",
+        "dateNoteZh": "原頁未核對到確切發布或修訂日。",
+        "readScope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。",
+        "summaryZh": "FIFO 先依價格，再依同價委託進入時間排序。該文件的標準 FIFO 說明列出增加數量、改價、換帳戶會重新排隊，也另列按比例等分配方式。",
+        "limitsZh": "此卡說明 CME 公開規則的範圍，未核對指定合約當下使用的演算法。合成例排除隱藏量及推導委託。",
+        "keyPointsZh": [
+          "同價按進入時間排序是指定撮合機制的條件。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms"
+          ],
+          "accessMethod": "平台官方可公開閱讀的英文原頁",
+          "scope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未核對到確切發布或修訂日。",
+    "keyPointsZh": [
+      "同價按進入時間排序是指定撮合機制的條件。"
+    ],
+    "limitsZh": "此卡說明 CME 公開規則的範圍，未核對指定合約當下使用的演算法。合成例排除隱藏量及推導委託。",
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms"
+      ],
+      "accessMethod": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group Client Systems Wiki"
   },
   {
     "id": "adcbb3d41652316034fb",
@@ -8679,174 +8826,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "cfcac12d4a966a28c584",
-    "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
-    "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
-    "titleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
-    "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "ali-post-32566"
-      },
-      {
-        "kind": "review",
-        "id": "ali-post-32566"
-      }
-    ],
-    "resourceIds": [
-      "ali-post-32566"
-    ],
-    "legacyObservations": [
-      {
-        "id": "ali-post-32566",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "ali-post-32566",
-        "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
-        "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
-        "sourceTitleZh": "帶狀交易（一）：先理解趨勢與反覆停損",
-        "checked": "2026-10-30",
-        "published": "2014-11-27",
-        "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
-        "status": "body-summary",
-        "authorConfirmed": "Ali Moin-Afshari",
-        "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。",
-        "readScope": "已讀公開正文、均線規則、回測敘述與結語；未重建圖片數值或取得完整回測資料。",
-        "summaryZh": "Ali 從趨勢追蹤談起，比較盤中穿越均線、收盤穿越，以及加入均線方向的規則。均線較穩定，也會延遲；盤整可能反覆受挫，少數較大獲利則對整體結果重要。他的 Nasdaq 100 期貨示例假設零手續費、零滑價，不能直接視為可交易淨收益。",
-        "keyPointsZh": [
-          "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
-        ],
-        "editorNotesZh": [
-          "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
-        ],
-        "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
-        "shortExcerpt": {
-          "en": "For this test, I assumed zero slippage and zero transaction fees.",
-          "zh": "這次測試，我假設滑價為零，交易費用也為零。",
-          "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
-          ],
-          "accessMethod": "實際讀取英文客座正文與原刊日期說明",
-          "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "「有效」為作者原標題論點；本輪未讀正文，不是本站驗證。",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": "2014-11-27",
-    "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-12。",
-    "keyPointsZh": [
-      "原文約 30% 勝率與 100:30 比值是作者示例，不能移作本站策略門檻。"
-    ],
-    "limitsZh": "原文未提供完整資料與測試細節；不代表微台、BTC 或當前市場已驗證。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/"
-      ],
-      "accessMethod": "實際讀取英文客座正文與原刊日期說明",
-      "scope": "Trend Trading、均線訊號、Results Profile 及 Summary；圖表數值未重建。"
-    },
-    "shortExcerpt": {
-      "en": "For this test, I assumed zero slippage and zero transaction fees.",
-      "zh": "這次測試，我假設滑價為零，交易費用也為零。",
-      "scope": "作者介紹其十年 Nasdaq 100 期貨回測時的成本假設。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [
-      "本站算式校註：若勝率恰為 30%，忽略成本，損益平衡的平均獲利／平均虧損為 70/30，須高於此值才有正期望；100/30 是更高的比值，並非最低必要值。這是算式核對，沒有改寫作者原數字。"
-    ],
-    "authorConfirmed": "Ali Moin-Afshari",
-    "attributionNoteZh": "Ali 客座系列，不指定為 Brooks 原課出處。"
-  },
-  {
-    "id": "d5a3bd62e871a3f9b972",
-    "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
-    "sourceTitle": "Daylight Saving Time Rules",
-    "titleZh": "美國夏令時間規則與 2026 年轉換日期",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
-    "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "source-b69-nist-dst"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b69-nist-dst",
-        "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
-        "sourceTitle": "Daylight Saving Time Rules",
-        "sourceTitleZh": "美國夏令時間規則與 2026 年轉換日期",
-        "authorConfirmed": "National Institute of Standards and Technology (NIST)",
-        "published": "2010-03-02",
-        "checked": "2026-12-11",
-        "status": "body-summary",
-        "readScope": "實讀公開頁面正文，包括 2026 年日期、現行規則、適用地區與時鐘相關問答。",
-        "summaryZh": "美國多數地區在 3 月第二個星期日由當地 02:00 跳到 03:00，在 11 月第一個星期日由當地 02:00 撥回 01:00。2026 年的轉換日期為 3 月 8 日和 11 月 1 日。",
-        "keyPointsZh": [
-          "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
-          "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
-        ],
-        "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
-        "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
-        "evidence": {
-          "urls": [
-            "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2010-03-02",
-    "dateNoteZh": "頁尾標示 2010-03-02 建立、2026-02-09 更新。",
-    "keyPointsZh": [
-      "撥慢時，當地的 01:00–01:59 出現兩次。跨過該時段的資料，應同時保留 UTC 時間或時區偏移。",
-      "美國仍有不實施夏令時間的地區。這一規則可查核紐約的轉換日期。"
-    ],
-    "limitsZh": "時制資料。商品交易時間、交易日和提前休市仍須另查交易所。",
-    "evidence": {
-      "urls": [
-        "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "頁面正文、2026 年日期、時鐘問答與頁尾日期。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "National Institute of Standards and Technology (NIST)"
   }
 ]

@@ -1,0 +1,80 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "resourceId": "cme-fifo-order-priority",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+    "sourceTitle": "Supported Matching Algorithms",
+    "sourceTitleZh": "CME Group｜同價優先與撮合方式的差異",
+    "authorConfirmed": "CME Group Client Systems Wiki",
+    "published": "",
+    "dateNoteZh": "原頁未核對到確切發布或修訂日。",
+    "readScope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。",
+    "summaryZh": "FIFO 先依價格，再依同價委託進入時間排序。該文件的標準 FIFO 說明列出增加數量、改價、換帳戶會重新排隊，也另列按比例等分配方式。",
+    "limitsZh": "此卡說明 CME 公開規則的範圍，未核對指定合約當下使用的演算法。合成例排除隱藏量及推導委託。",
+    "keyPointsZh": [
+      "同價按進入時間排序是指定撮合機制的條件。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms"
+      ],
+      "accessMethod": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "resourceId": "sierra-forum-ep-queue-estimate",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173",
+    "sourceTitle": "Estimated Position in Queue",
+    "sourceTitleZh": "Sierra Chart 公開支援｜EP 是估計位置",
+    "authorConfirmed": "Sierra Chart Engineering",
+    "published": "2017-12-01",
+    "dateNoteZh": "首帖標示 2018-01-22 最後編輯，亦核對了 2017-12-12 的工程回覆。",
+    "readScope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。",
+    "summaryZh": "工程團隊當時說明，非模擬限價單的估計排隊位置可顯示在圖表或交易 DOM 的委託線，數字位於 EP 標記後。",
+    "limitsZh": "這是 2017 年功能介紹。未執行現行版本或核對所有資料服務。回覆的感謝數只表達社群反應。",
+    "keyPointsZh": [
+      "辨認平台估計欄位，另外保存個別委託的成交回報。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173"
+      ],
+      "accessMethod": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "resourceId": "tradingview-forexcom-mid-versus-execution",
+    "url": "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/",
+    "sourceTitle": "Why was my order executed/not executed, although the price on the chart reached or didn't reach the order level?",
+    "sourceTitleZh": "TradingView｜FOREX.com 圖表中間價與執行端報價",
+    "authorConfirmed": "TradingView 支援中心",
+    "published": "",
+    "dateNoteZh": "原頁未核對到確切發布或修訂日。",
+    "readScope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。",
+    "summaryZh": "頁面指出 FOREX.com 圖表採用買賣報價中間價，委託執行以經紀商的買賣報價為準。擷取圖表價格前應先確認它代表哪個欄位。",
+    "limitsZh": "只適用此頁說明的整合語境。本站例題的 101 是已給的期貨市場成交價，不把外匯報價機制套到期貨。",
+    "keyPointsZh": [
+      "比較價位之前先核對圖表及執行端的欄位。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/"
+      ],
+      "accessMethod": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。"
+    }
+  }
+]

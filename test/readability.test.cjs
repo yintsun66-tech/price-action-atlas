@@ -30,7 +30,7 @@ test('多義詞與術語不被無語境替換，英文原文仍可展開',()=>{
  assert.ok(c.AtlasZh.original('Last').includes('lang="en"'));
 });
 test('主線先於探索且路線收合，數量與日期一致',()=>{
- const html=read('index.html');assert.ok(html.indexOf('id="learning-map"')<html.indexOf('id="site-map"'));assert.ok(html.includes('reading-route-options'));assert.ok(html.includes('site-map-options'));assert.ok(html.includes('合計 '+JSON.parse(read('reading/figures.json')).figures.length+' 張原創 SVG'));assert.ok(!html.includes('閱讀庫更新：2026.10.29'));assert.ok(read('reader.js').includes('閱讀庫排序 '));assert.ok(read('reader.js').includes('parent.open=true'));assert.ok(read('readability.css').includes('100dvh'));
+ const html=read('index.html');assert.ok(html.indexOf('id="learning-map"')<html.indexOf('id="site-map"'));assert.ok(html.includes('reading-route-options'));assert.ok(html.includes('site-map-options'));assert.ok(html.includes('合計 '+JSON.parse(read('reading/figures.json')).figures.length+' 張原創整理圖'));assert.ok(!html.includes('閱讀庫更新：2026.10.29'));assert.ok(read('reader.js').includes('閱讀庫排序 '));assert.ok(read('reader.js').includes('parent.open=true'));assert.ok(read('readability.css').includes('100dvh'));
 });
 test('FVG 自測只在收線後確認，圖表使用同一組邊界',()=>{
  const g=guides['ict-fvg'];assert.ok(g.example.includes('H1 = 101'));assert.ok(g.example.includes('L3 = 102.5'));assert.equal(102.5-101,1.5);assert.equal(100.8>101,false);assert.ok(g.check.answer.includes('不符合'));assert.ok(g.check.answer.includes('100.8'));assert.match(read(g.figure.src),/L3 102.5 &gt; H1 101/);assert.ok(g.counterexample.includes('中央棒'));
@@ -356,7 +356,7 @@ test('同批成交只算一側，事件完成後依減量更新委託簿', () =>
   assert.equal(20 - sum(eventOne.fills), 11);
   assert.equal(11 - sum(eventTwo.fills), 8);
   assert.match(footprint.caseQuiz.at(-1).explanation,/9＋3，結果 12 口/);
-  assert.match(depth.caseQuiz.at(-1).explanation,/20 − 4 − 5 = 11，11 − 3 = 8/);
+  assert.match(depth.caseQuiz.find(quiz=>quiz.question.startsWith('起始掛量 20 口')).explanation,/20 − 4 − 5 = 11，11 − 3 = 8/);
   const svg = read('images/study/flow-trade-fill-reconciliation.svg');
   for (const label of ['4＋5 口','20 → 11','11 → 8','9＋3＝12 口']) assert.ok(svg.includes(label));
 });
@@ -411,5 +411,39 @@ test('同一根 FVG 回踩棒可有相同 OHLC，但區間內成交結果不同'
     const length = prices(article).length;
     assert.doesNotMatch(runtime.AtlasPractice.quizHTML(article,{visible:length-1,answers:{1:1}}),/1／2|OHLC，與跳過/);
     assert.match(runtime.AtlasPractice.quizHTML(article,{visible:length,answers:{1:1}}),/區間外|無法區分/);
+  }
+});
+test('兩次同價掛量淨變動相同，撤單順位決定模擬部分成交',()=>{
+  const [order,depth]=['brooks-order-intent','flow-depth'].map(id=>articles.find(item=>item.id===id));
+  const start=[4,3,5];
+  const cases=[[2,0,0],[0,0,2]].map(cancel=>{
+    let demand=4;
+    const remaining=start.map((size,index)=>{
+      const resting=size-cancel[index];
+      const fill=Math.min(resting,demand);
+      demand-=fill;
+      return resting-fill;
+    });
+    return {total:remaining.reduce((a,b)=>a+b),own:start[1]-remaining[1],remaining:remaining[1]};
+  });
+  assert.deepEqual(cases,[
+    {total:6,own:2,remaining:1},
+    {total:6,own:0,remaining:3},
+  ]);
+  assert.deepEqual(order.sections.at(-1).paragraphs.slice(0,2),depth.sections.at(-1).paragraphs.slice(0,2));
+  assert.match(order.caseQuiz.at(-1).explanation,/3 − 2＝1/);
+  assert.match(depth.caseQuiz.at(-1).explanation,/2 口、0 口/);
+  const figures=JSON.parse(read('reading/figures.json'));
+  const figure=figures.figures.find(item=>item.id==='queue-cancel-order-priority');
+  assert.equal(figure.afterSection,depth.sections.length-1);
+  const png=fs.readFileSync(path.join(dist,figure.src));
+  assert.equal(png.toString('ascii',12,16),'IHDR');
+  assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
+  const renderer={AtlasFigureData:figures};
+  vm.runInNewContext(read('reader-figures.js'),renderer);
+  assert.ok(renderer.AtlasFigures.render(depth,figure.afterSection).includes(figure.src));
+  for(const id of ['ict-fvg','ict-event-rates']){
+    const guide=guides[id];
+    assert.equal(new Set(guide.related.map(item=>item.id)).size,guide.related.length);
   }
 });

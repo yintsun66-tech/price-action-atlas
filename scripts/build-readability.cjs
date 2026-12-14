@@ -44,8 +44,8 @@ if(routeSelect>=0&&!html.includes('class="reading-route-options"')){
  const end=html.indexOf('<div class="reading-tools',routeSelect);
  if(begin>=0&&end>begin)html=html.slice(0,begin)+'<details class="reading-route-options"><summary>進階選讀：展開十三條閱讀路線</summary>'+html.slice(begin,end)+'</details>'+html.slice(end);
 }
-html=html.replace(/全庫 \d+ 篇皆有整理圖，合計 \d+ 張原創 SVG。/,'全庫 '+total+' 篇皆有整理圖，合計 '+figureCount+' 張原創 SVG。');
-html=html.replace(/全部 \d+ 篇附有整理圖，共 \d+ 張原創 SVG/,'全部 '+total+' 篇附有整理圖，共 '+figureCount+' 張原創 SVG');
+html=html.replace(/全庫 \d+ 篇皆有整理圖，合計 \d+ 張原創(?: SVG|整理圖)。/,'全庫 '+total+' 篇皆有整理圖，合計 '+figureCount+' 張原創整理圖。');
+html=html.replace(/全部 \d+ 篇附有整理圖，共 \d+ 張原創(?: SVG|整理圖)/,'全部 '+total+' 篇附有整理圖，共 '+figureCount+' 張原創整理圖');
 html=html.replace(/<strong>\d+<\/strong><span>張原創向量圖<\/span>/,'<strong>'+figureCount+'</strong><span>張原創向量圖</span>');
 html=html.replace('本批新增 12 篇導讀與 36 題自我檢核','2026-10-28 流派批次新增 12 篇導讀與 36 題自我檢核').replace('篇本批新增導讀','篇 10.28 新增導讀');
 html=html.replaceAll('同樣叫 Last：先確認是原始價還是平均 K 欄位','Last 欄位：先確認是原始價還是平均 K 收盤');

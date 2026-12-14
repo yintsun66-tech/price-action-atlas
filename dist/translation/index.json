@@ -2,11 +2,11 @@
   "version": 1,
   "updated": "2026-12-14",
   "scope": "站內所有英文文字與所有英文來源；中文優先，英文可展開。",
-  "totalSources": 2483,
+  "totalSources": 2486,
   "englishResourceRecords": 2056,
   "resourceRecords": 2110,
   "statusCounts": {
-    "excerpt-summary": 161,
+    "excerpt-summary": 164,
     "body-summary": 73,
     "intro-only": 20,
     "unavailable": 4,
@@ -1021,6 +1021,22 @@
       ]
     },
     {
+      "id": "317fd623e06588fd4522",
+      "titleZh": "Sierra Chart 公開支援｜EP 是估計位置",
+      "sourceTitle": "Estimated Position in Queue",
+      "status": "excerpt-summary",
+      "resourceIds": [],
+      "chunk": "sources-000.json",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173",
+      "titleCoverage": "reviewed-title",
+      "authors": [
+        "Sierra Chart Engineering"
+      ],
+      "articleIds": [
+        "flow-depth"
+      ]
+    },
+    {
       "id": "31a8298b22e47722cd04",
       "titleZh": "TradingView 回放間隔：每次更新會前進多久？",
       "sourceTitle": "How to select replay interval for the Bar Replay",
@@ -1663,7 +1679,7 @@
       "sourceTitle": "Chart Types: candlestick, line, bar",
       "status": "excerpt-summary",
       "resourceIds": [],
-      "chunk": "sources-000.json",
+      "chunk": "sources-001.json",
       "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
       "titleCoverage": "reviewed-title",
       "authors": [
@@ -2642,6 +2658,23 @@
       ]
     },
     {
+      "id": "ab2b87bf16f6c269b218",
+      "titleZh": "CME Group｜同價優先與撮合方式的差異",
+      "sourceTitle": "Supported Matching Algorithms",
+      "status": "excerpt-summary",
+      "resourceIds": [],
+      "chunk": "sources-001.json",
+      "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+      "titleCoverage": "reviewed-title",
+      "authors": [
+        "CME Group Client Systems Wiki"
+      ],
+      "articleIds": [
+        "flow-depth",
+        "brooks-order-intent"
+      ]
+    },
+    {
       "id": "adcbb3d41652316034fb",
       "titleZh": "Sierra Chart｜點數圖的跳動、格值與資料來源",
       "sourceTitle": "Point and Figure Chart",
@@ -3238,7 +3271,7 @@
       "resourceIds": [
         "ali-post-32566"
       ],
-      "chunk": "sources-001.json",
+      "chunk": "sources-002.json",
       "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
       "titleCoverage": "reviewed-title",
       "authors": [
@@ -3251,7 +3284,7 @@
       "sourceTitle": "Daylight Saving Time Rules",
       "status": "body-summary",
       "resourceIds": [],
-      "chunk": "sources-001.json",
+      "chunk": "sources-002.json",
       "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
       "titleCoverage": "reviewed-title",
       "authors": [
@@ -3697,6 +3730,22 @@
       ],
       "articleIds": [
         "bp2-trend-channel"
+      ]
+    },
+    {
+      "id": "eaadc06cc07bdc4a5c84",
+      "titleZh": "TradingView｜FOREX.com 圖表中間價與執行端報價",
+      "sourceTitle": "Why was my order executed/not executed, although the price on the chart reached or didn't reach the order level?",
+      "status": "excerpt-summary",
+      "resourceIds": [],
+      "chunk": "sources-002.json",
+      "url": "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/",
+      "titleCoverage": "reviewed-title",
+      "authors": [
+        "TradingView 支援中心"
+      ],
+      "articleIds": [
+        "brooks-order-intent"
       ]
     },
     {
@@ -4747,7 +4796,7 @@
       "resourceIds": [
         "discovery-thomas-wade-1"
       ],
-      "chunk": "sources-002.json",
+      "chunk": "sources-003.json",
       "url": "https://www.youtube.com/playlist?list=PLjbvx7ZHf-czwdnkUgteDUJFhPp5QiZix",
       "titleCoverage": "existing-label",
       "authors": [
@@ -4762,7 +4811,7 @@
       "resourceIds": [
         "discovery-adam-grimes-marketlife-2"
       ],
-      "chunk": "sources-002.json",
+      "chunk": "sources-003.json",
       "url": "https://www.marketlife.com/subscriptions",
       "titleCoverage": "existing-label",
       "authors": [
@@ -4777,7 +4826,7 @@
       "resourceIds": [
         "discovery-thomas-wade-3"
       ],
-      "chunk": "sources-002.json",
+      "chunk": "sources-003.json",
       "url": "https://wadetradingacademy.com/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -6194,7 +6243,7 @@
       "resourceIds": [
         "brad-post-247572"
       ],
-      "chunk": "sources-003.json",
+      "chunk": "sources-004.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-bears-want-2nd-leg-down/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -6209,7 +6258,7 @@
       "resourceIds": [
         "yt-68x9C8grB60"
       ],
-      "chunk": "sources-003.json",
+      "chunk": "sources-004.json",
       "url": "https://www.youtube.com/watch?v=68x9C8grB60",
       "titleCoverage": "existing-label",
       "authors": [
@@ -6224,7 +6273,7 @@
       "resourceIds": [
         "brad-post-189079"
       ],
-      "chunk": "sources-003.json",
+      "chunk": "sources-004.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-below-low-1/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -7642,7 +7691,7 @@
       "resourceIds": [
         "brad-post-169500"
       ],
-      "chunk": "sources-004.json",
+      "chunk": "sources-005.json",
       "url": "https://www.brookstradingcourse.com/analysis/fomc-to-rally-market/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -7657,7 +7706,7 @@
       "resourceIds": [
         "brad-post-192669"
       ],
-      "chunk": "sources-004.json",
+      "chunk": "sources-005.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-first-reversal-up-likely-to-fail/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -7672,7 +7721,7 @@
       "resourceIds": [
         "brad-post-180181"
       ],
-      "chunk": "sources-004.json",
+      "chunk": "sources-005.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bears-hopeful/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -9104,7 +9153,7 @@
       "resourceIds": [
         "brad-post-156661"
       ],
-      "chunk": "sources-005.json",
+      "chunk": "sources-006.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-breakout-june-high/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -9119,7 +9168,7 @@
       "resourceIds": [
         "brad-post-220523"
       ],
-      "chunk": "sources-005.json",
+      "chunk": "sources-006.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-the-september-26th-high-likely/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -9134,7 +9183,7 @@
       "resourceIds": [
         "yt-3iVjwpgSRus"
       ],
-      "chunk": "sources-005.json",
+      "chunk": "sources-006.json",
       "url": "https://www.youtube.com/watch?v=3iVjwpgSRus",
       "titleCoverage": "existing-label",
       "authors": [
@@ -10586,7 +10635,7 @@
       "resourceIds": [
         "yt-5sPRosjyKnA"
       ],
-      "chunk": "sources-006.json",
+      "chunk": "sources-007.json",
       "url": "https://www.youtube.com/watch?v=5sPRosjyKnA",
       "titleCoverage": "existing-label",
       "authors": [
@@ -10601,7 +10650,7 @@
       "resourceIds": [
         "yt-s6dfXS3QB2M"
       ],
-      "chunk": "sources-006.json",
+      "chunk": "sources-007.json",
       "url": "https://www.youtube.com/watch?v=s6dfXS3QB2M",
       "titleCoverage": "existing-label",
       "authors": [
@@ -10616,7 +10665,7 @@
       "resourceIds": [
         "brad-post-270479"
       ],
-      "chunk": "sources-006.json",
+      "chunk": "sources-007.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-profit-taking-likely-at-7600/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -12049,7 +12098,7 @@
       "resourceIds": [
         "list-PLFA11UMiAJm9ix0rvYDEipmBzZR-sgoGw"
       ],
-      "chunk": "sources-007.json",
+      "chunk": "sources-008.json",
       "url": "https://www.youtube.com/playlist?list=PLFA11UMiAJm9ix0rvYDEipmBzZR-sgoGw",
       "titleCoverage": "existing-label",
       "authors": [
@@ -12064,7 +12113,7 @@
       "resourceIds": [
         "brad-post-272933"
       ],
-      "chunk": "sources-007.json",
+      "chunk": "sources-008.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-7500-round-number-is-important-magnet/",
       "titleCoverage": "title-only",
       "authors": [
@@ -12079,7 +12128,7 @@
       "resourceIds": [
         "brad-post-197595"
       ],
-      "chunk": "sources-007.json",
+      "chunk": "sources-008.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-disappointing-follow-through/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -13517,7 +13566,7 @@
       "resourceIds": [
         "brad-post-219249"
       ],
-      "chunk": "sources-008.json",
+      "chunk": "sources-009.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bears-need-to-do-more-for-downside-breakout/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -13532,7 +13581,7 @@
       "resourceIds": [
         "yt-qg2_SiLRgZ8"
       ],
-      "chunk": "sources-008.json",
+      "chunk": "sources-009.json",
       "url": "https://www.youtube.com/watch?v=qg2_SiLRgZ8",
       "titleCoverage": "existing-label",
       "authors": [
@@ -13547,7 +13596,7 @@
       "resourceIds": [
         "brad-post-199656"
       ],
-      "chunk": "sources-008.json",
+      "chunk": "sources-009.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-testing-5000-round-number/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -14995,7 +15044,7 @@
       "resourceIds": [
         "brad-post-216083"
       ],
-      "chunk": "sources-009.json",
+      "chunk": "sources-010.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-close-near-open-of-week/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -15010,7 +15059,7 @@
       "resourceIds": [
         "yt-IXz7bUsepYg"
       ],
-      "chunk": "sources-009.json",
+      "chunk": "sources-010.json",
       "url": "https://www.youtube.com/watch?v=IXz7bUsepYg",
       "titleCoverage": "existing-label",
       "authors": [
@@ -15025,7 +15074,7 @@
       "resourceIds": [
         "brad-post-167289"
       ],
-      "chunk": "sources-009.json",
+      "chunk": "sources-010.json",
       "url": "https://www.brookstradingcourse.com/analysis/bears-want-second-leg-down/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -16451,7 +16500,7 @@
       "sourceTitle": "Best Price Action Trading Strategy That Will Change The Way You Trade",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-010.json",
+      "chunk": "sources-011.json",
       "url": "https://www.youtube.com/watch?v=asDBegQaupM",
       "titleCoverage": "existing-label",
       "authors": []
@@ -16462,7 +16511,7 @@
       "sourceTitle": "Reddit：What are some of your favorite youtube traders to learn from?（評論來源）",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-010.json",
+      "chunk": "sources-011.json",
       "url": "https://www.reddit.com/r/Daytrading/comments/ngmb0k/",
       "titleCoverage": "existing-label",
       "authors": []
@@ -16475,7 +16524,7 @@
       "resourceIds": [
         "yt-xdv7re9mhPk"
       ],
-      "chunk": "sources-010.json",
+      "chunk": "sources-011.json",
       "url": "https://www.youtube.com/watch?v=xdv7re9mhPk",
       "titleCoverage": "existing-label",
       "authors": [
@@ -17905,7 +17954,7 @@
       "resourceIds": [
         "yt-1EStmzMmpXw"
       ],
-      "chunk": "sources-011.json",
+      "chunk": "sources-012.json",
       "url": "https://www.youtube.com/watch?v=1EStmzMmpXw",
       "titleCoverage": "existing-label",
       "authors": [
@@ -17920,7 +17969,7 @@
       "resourceIds": [
         "yt-U45PXG_y3dw"
       ],
-      "chunk": "sources-011.json",
+      "chunk": "sources-012.json",
       "url": "https://www.youtube.com/watch?v=U45PXG_y3dw",
       "titleCoverage": "existing-label",
       "authors": [
@@ -17935,7 +17984,7 @@
       "resourceIds": [
         "yt-71e9kTDGiqQ"
       ],
-      "chunk": "sources-011.json",
+      "chunk": "sources-012.json",
       "url": "https://www.youtube.com/watch?v=71e9kTDGiqQ",
       "titleCoverage": "existing-label",
       "authors": [
@@ -19349,7 +19398,7 @@
       "resourceIds": [
         "brad-post-261100"
       ],
-      "chunk": "sources-012.json",
+      "chunk": "sources-013.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-likely-sellers-above-7000-round-number/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -19362,7 +19411,7 @@
       "sourceTitle": "Reddit：What do you think of Tom Hougaard?（評論來源）",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-012.json",
+      "chunk": "sources-013.json",
       "url": "https://www.reddit.com/r/Daytrading/comments/1kigga4/",
       "titleCoverage": "existing-label",
       "authors": []
@@ -19375,7 +19424,7 @@
       "resourceIds": [
         "brad-post-183099"
       ],
-      "chunk": "sources-012.json",
+      "chunk": "sources-013.json",
       "url": "https://www.brookstradingcourse.com/analysis/emin-breakout-above-june-high/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -20799,7 +20848,7 @@
       "resourceIds": [
         "yt-SDeHkrpjE9M"
       ],
-      "chunk": "sources-013.json",
+      "chunk": "sources-014.json",
       "url": "https://www.youtube.com/watch?v=SDeHkrpjE9M",
       "titleCoverage": "existing-label",
       "authors": [
@@ -20814,7 +20863,7 @@
       "resourceIds": [
         "yt-AL8LGat062E"
       ],
-      "chunk": "sources-013.json",
+      "chunk": "sources-014.json",
       "url": "https://www.youtube.com/watch?v=AL8LGat062E",
       "titleCoverage": "existing-label",
       "authors": [
@@ -20829,7 +20878,7 @@
       "resourceIds": [
         "yt-xqI75Ca7hRY"
       ],
-      "chunk": "sources-013.json",
+      "chunk": "sources-014.json",
       "url": "https://www.youtube.com/watch?v=xqI75Ca7hRY",
       "titleCoverage": "existing-label",
       "authors": [
@@ -22270,7 +22319,7 @@
       "resourceIds": [
         "yt-S9b7hwEzMSk"
       ],
-      "chunk": "sources-014.json",
+      "chunk": "sources-015.json",
       "url": "https://www.youtube.com/watch?v=S9b7hwEzMSk",
       "titleCoverage": "existing-label",
       "authors": [
@@ -22285,7 +22334,7 @@
       "resourceIds": [
         "yt-eeuYQFsPTBg"
       ],
-      "chunk": "sources-014.json",
+      "chunk": "sources-015.json",
       "url": "https://www.youtube.com/watch?v=eeuYQFsPTBg",
       "titleCoverage": "existing-label",
       "authors": [
@@ -22298,7 +22347,7 @@
       "sourceTitle": "通道",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-014.json",
+      "chunk": "sources-015.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16c-channels/",
       "titleCoverage": "existing-label",
       "authors": []
@@ -23720,7 +23769,7 @@
       "sourceTitle": "緊空頭通道交易",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-015.json",
+      "chunk": "sources-016.json",
       "url": "https://www.brookstradingcourse.com/trade-price-action/video-44a-trading-tight-bear-channels/",
       "titleCoverage": "existing-label",
       "authors": []
@@ -23733,7 +23782,7 @@
       "resourceIds": [
         "brad-post-177359"
       ],
-      "chunk": "sources-015.json",
+      "chunk": "sources-016.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bears-want-break-below-2/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -23748,7 +23797,7 @@
       "resourceIds": [
         "brad-post-176555"
       ],
-      "chunk": "sources-015.json",
+      "chunk": "sources-016.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-oscillating-around-4150/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -25194,7 +25243,7 @@
       "resourceIds": [
         "brad-post-144846"
       ],
-      "chunk": "sources-016.json",
+      "chunk": "sources-017.json",
       "url": "https://www.brookstradingcourse.com/analysis/market-update/emini-reversal-after-failed-breakout/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -25209,7 +25258,7 @@
       "resourceIds": [
         "yt-QUVcu2GILQo"
       ],
-      "chunk": "sources-016.json",
+      "chunk": "sources-017.json",
       "url": "https://www.youtube.com/watch?v=QUVcu2GILQo",
       "titleCoverage": "existing-label",
       "authors": [
@@ -25224,7 +25273,7 @@
       "resourceIds": [
         "brad-post-272094"
       ],
-      "chunk": "sources-016.json",
+      "chunk": "sources-017.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-triangle-on-daily-chart-2/",
       "titleCoverage": "title-only",
       "authors": [
@@ -26658,7 +26707,7 @@
       "resourceIds": [
         "yt-9mPq00zJGBI"
       ],
-      "chunk": "sources-017.json",
+      "chunk": "sources-018.json",
       "url": "https://www.youtube.com/watch?v=9mPq00zJGBI",
       "titleCoverage": "existing-label",
       "authors": [
@@ -26673,7 +26722,7 @@
       "resourceIds": [
         "brad-post-169117"
       ],
-      "chunk": "sources-017.json",
+      "chunk": "sources-018.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-five-consecutive-bull-closes/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -26688,7 +26737,7 @@
       "resourceIds": [
         "brad-post-173524"
       ],
-      "chunk": "sources-017.json",
+      "chunk": "sources-018.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bull-surprise/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -28129,7 +28178,7 @@
       "resourceIds": [
         "brad-post-152755"
       ],
-      "chunk": "sources-018.json",
+      "chunk": "sources-019.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-need-follow-through/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -28144,7 +28193,7 @@
       "resourceIds": [
         "yt-w_yG-63bTqc"
       ],
-      "chunk": "sources-018.json",
+      "chunk": "sources-019.json",
       "url": "https://www.youtube.com/watch?v=w_yG-63bTqc",
       "titleCoverage": "existing-label",
       "authors": [
@@ -28159,7 +28208,7 @@
       "resourceIds": [
         "brad-post-261691"
       ],
-      "chunk": "sources-018.json",
+      "chunk": "sources-019.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-tight-trading-range-on-daily/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -29590,7 +29639,7 @@
       "resourceIds": [
         "brad-post-155965"
       ],
-      "chunk": "sources-019.json",
+      "chunk": "sources-020.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-leg-up/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -29605,7 +29654,7 @@
       "resourceIds": [
         "yt-jy6EA4tzmpY"
       ],
-      "chunk": "sources-019.json",
+      "chunk": "sources-020.json",
       "url": "https://www.youtube.com/watch?v=jy6EA4tzmpY",
       "titleCoverage": "existing-label",
       "authors": [
@@ -29620,7 +29669,7 @@
       "resourceIds": [
         "list-PLFA11UMiAJm9Us45eLF3Xa9G0OLaLVItb"
       ],
-      "chunk": "sources-019.json",
+      "chunk": "sources-020.json",
       "url": "https://www.youtube.com/playlist?list=PLFA11UMiAJm9Us45eLF3Xa9G0OLaLVItb",
       "titleCoverage": "existing-label",
       "authors": [
@@ -31045,7 +31094,7 @@
       "sourceTitle": "波段與短打",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-020.json",
+      "chunk": "sources-021.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-31c-swing-trading-scalping/",
       "titleCoverage": "existing-label",
       "authors": []
@@ -31058,7 +31107,7 @@
       "resourceIds": [
         "brad-post-201861"
       ],
-      "chunk": "sources-020.json",
+      "chunk": "sources-021.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-near-moving-average/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -31073,7 +31122,7 @@
       "resourceIds": [
         "yt-Yz_q1hGX1ZQ"
       ],
-      "chunk": "sources-020.json",
+      "chunk": "sources-021.json",
       "url": "https://www.youtube.com/watch?v=Yz_q1hGX1ZQ",
       "titleCoverage": "existing-label",
       "authors": [
@@ -32502,7 +32551,7 @@
       "resourceIds": [
         "yt-3DTFmXVxaoA"
       ],
-      "chunk": "sources-021.json",
+      "chunk": "sources-022.json",
       "url": "https://www.youtube.com/watch?v=3DTFmXVxaoA",
       "titleCoverage": "existing-label",
       "authors": [
@@ -32517,7 +32566,7 @@
       "resourceIds": [
         "yt-cMEOyliVY0k"
       ],
-      "chunk": "sources-021.json",
+      "chunk": "sources-022.json",
       "url": "https://www.youtube.com/watch?v=cMEOyliVY0k",
       "titleCoverage": "existing-label",
       "authors": [
@@ -32532,7 +32581,7 @@
       "resourceIds": [
         "brad-post-254495"
       ],
-      "chunk": "sources-021.json",
+      "chunk": "sources-022.json",
       "url": "https://www.brookstradingcourse.com/analysis/e-mini-sell-vacuum-down-to-6700/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -33964,7 +34013,7 @@
       "resourceIds": [
         "brad-post-195357"
       ],
-      "chunk": "sources-022.json",
+      "chunk": "sources-023.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-sideways-at-resistance/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -33979,7 +34028,7 @@
       "resourceIds": [
         "yt-RkR9gnoEZHg"
       ],
-      "chunk": "sources-022.json",
+      "chunk": "sources-023.json",
       "url": "https://www.youtube.com/watch?v=RkR9gnoEZHg",
       "titleCoverage": "existing-label",
       "authors": [
@@ -33994,7 +34043,7 @@
       "resourceIds": [
         "brad-post-191551"
       ],
-      "chunk": "sources-022.json",
+      "chunk": "sources-023.json",
       "url": "https://www.brookstradingcourse.com/analysis/no-report-today-brad-travelling-2/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -35427,7 +35476,7 @@
       "resourceIds": [
         "brad-post-170229"
       ],
-      "chunk": "sources-023.json",
+      "chunk": "sources-024.json",
       "url": "https://www.brookstradingcourse.com/analysis/emini-bears-want-second-leg-down/",
       "titleCoverage": "existing-label",
       "authors": [
@@ -35440,7 +35489,7 @@
       "sourceTitle": "趨勢",
       "status": "pending",
       "resourceIds": [],
-      "chunk": "sources-023.json",
+      "chunk": "sources-024.json",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-14b-trends/",
       "titleCoverage": "existing-label",
       "authors": []
@@ -35453,7 +35502,7 @@
       "resourceIds": [
         "yt-7BOUf-lSFmk"
       ],
-      "chunk": "sources-023.json",
+      "chunk": "sources-024.json",
       "url": "https://www.youtube.com/watch?v=7BOUf-lSFmk",
       "titleCoverage": "existing-label",
       "authors": [
@@ -36717,7 +36766,7 @@
   "fullTextProgress": {
     "completeSources": 1,
     "excerptSources": 1,
-    "notAssessedSources": 2481,
+    "notAssessedSources": 2484,
     "bilingualUnits": 6
   }
 }

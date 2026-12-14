@@ -86,6 +86,14 @@
         "Databento 此處的 C（Cancel）是取消或縮減掛單的資料事件，也可用來記錄成交後的簿況變動。學這個資料模型時，T、F 用來讀成交，不直接扣掉掛量；由 C 更新。F_LAST 是該商品在這一事件中的末筆旗標。若已按成交先行扣量，等相應 C 到來時必須核對並避免再扣。",
         "反例｜先把兩次 T 共 12 口從 20 減掉，再把對應的 C 共 12 口扣一次，就算成 −4 口。這是重複更新；本例最後可見量為 8 口。實際資料若只收到 C 4 口，還缺事件末筆或後續更新，先記為尚未核對，不能用 16 口替代事件結束的 11 口。"
       ]
+    },
+    {
+      "heading": "進階｜同樣少了 2 口，能看出撤單排在哪裡嗎？",
+      "paragraphs": [
+        "本站另設合成情境。買進限價 101 已生效，同價依進入時間排序。起初前方 4 口、自己 3 口、後方 5 口，共 12 口。接著別人的掛單撤掉 2 口，然後有主動賣單在 101 成交 4 口。期間無其他掛單變動、隱藏量或跨市場成交。",
+        "甲的撤單在前方。前方剩 2 口，4 口成交依序分給前方 2 口、自己 2 口；自己還掛 1 口。乙的撤單在後方，前方仍有 4 口，成交全分給前方；自己仍掛 3 口。兩案可見總掛量都由 12 降至 10，再降至 6。",
+        "兩案在按價彙總欄完全相同。缺少可辨認的逐單前後順序時，撤的位置仍未知，不能只從總量推算個別成交。Sierra Chart 歷史支援帖把 EP 稱為位置估計。讀平台欄位時，另外確認它使用的資料及適用版本。"
+      ]
     }
   ],
   "glossary": [
@@ -250,6 +258,41 @@
       "license": "本站繁中選段摘要及原文連結。"
     },
     {
+      "title": "臺灣期貨交易所｜盤中逐筆撮合與當盤有效委託",
+      "url": "https://www.taifex.com.tw/cht/4/oamPrinciple",
+      "author": "臺灣期貨交易所",
+      "language": "繁體中文",
+      "published": "",
+      "checked": "2026-12-14",
+      "scope": "核對逐筆撮合段落的價格、時間順位，以及減量與改價的差異。未核對頁面首次發布日。",
+      "access": "官方公開說明",
+      "license": "本站摘要及原文連結。"
+    },
+    {
+      "title": "CME Group｜同價優先與撮合方式的差異",
+      "originalTitle": "Supported Matching Algorithms",
+      "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+      "author": "CME Group Client Systems Wiki",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-14",
+      "access": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。原頁未核對到確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Sierra Chart 公開支援｜EP 是估計位置",
+      "originalTitle": "Estimated Position in Queue",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173",
+      "author": "Sierra Chart Engineering",
+      "language": "英文",
+      "published": "2017-12-01",
+      "checked": "2026-12-14",
+      "access": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀第一則工程公告及第三則工程回覆，核對非模擬限價單的適用語境與 EP 標記。首帖標示 2018-01-22 最後編輯，亦核對了 2017-12-12 的工程回覆。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
       "title": "TradingView 市場深度：買賣掛量與報價來源",
       "originalTitle": "Depth of market (DOM): what it is and how traders can use it",
       "url": "https://tw.tradingview.com/support/solutions/43000516459/",
@@ -326,6 +369,16 @@
       ],
       "answerIndex": 0,
       "explanation": "按已給 C 更新，20 − 4 − 5 = 11，11 − 3 = 8。成交事件的數量另外核對，不能再從同一簿況扣一次。"
+    },
+    {
+      "question": "若你只有掛量 12 → 10 → 6、已知撤單 2 口與成交 4 口，可以分出甲、乙嗎？",
+      "choices": [
+        "可以，掛量少 2 口必定是自己前方",
+        "可以，已成交 4 口一定有輪到自己的 3 口",
+        "不行，按價彙總沒有標明是哪張委託撤掉"
+      ],
+      "answerIndex": 2,
+      "explanation": "甲、乙最後的掛量都是 6 口，市場成交都為 4 口。兩案的自己成交分別是 2 口、0 口；需另查逐單順位或個別委託回報才能確認。"
     }
   ]
 }

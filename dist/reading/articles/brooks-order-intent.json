@@ -64,6 +64,14 @@
         "接續第二次進場教材的 E、F 案。F 在 10:00:03 到 25,025，越過 E 的 25,024。甲、乙都在 10:00:02 送出同一種取消請求。甲在 10:00:02.500 收到含累計成交 0 口的取消確認；乙在 10:00:03 尚無取消確認或成交回報，當時應記「取消待確認，成交尚未核實」。乙到 10:00:04 收到一口成交回報，才更新累計成交至 1 口。這些秒數以例題接收事件的時鐘為準。",
         "反例｜看到畫面顯示已取消就把累計成交覆寫為 0。Sierra Chart 指出，取消狀態可以伴隨已成交的數量，斷線後畫面終態也可能漏掉較早事件。對帳時用同一委託識別碼串起取消請求、確認及成交回報；另存成交識別碼及累計數量。期交所公開問答也分別描述委託回報與成交回報。這裡只練習讀取不同種類的證據，各平台的名稱和回報時序需分開核對。"
       ]
+    },
+    {
+      "heading": "進階｜碰到限價後，只成交一部分怎麼記？",
+      "paragraphs": [
+        "本站另設合成情境。買進限價 101 已生效，同價依進入時間排序。起初前方 4 口、自己 3 口、後方 5 口，共 12 口。接著別人的掛單撤掉 2 口，然後有主動賣單在 101 成交 4 口。期間無其他掛單變動、隱藏量或跨市場成交。",
+        "甲的撤單在前方。前方剩 2 口，4 口成交依序分給前方 2 口、自己 2 口；自己還掛 1 口。乙的撤單在後方，前方仍有 4 口，成交全分給前方；自己仍掛 3 口。兩案可見總掛量都由 12 降至 10，再降至 6。",
+        "如果只拿到按價掛量與市場逐筆，當時個別委託欄應標「成交尚未核實」。即使模擬器在甲推算成交 2 口，實際帳務仍以該委託編號的回報核對成交量與未成交量。甲在收到回報時可更新為「累計成交 2 口、剩餘 1 口」；市場成交 4 口另保留。"
+      ]
     }
   ],
   "glossary": [
@@ -155,6 +163,41 @@
       "license": "本站摘要及原文連結。"
     },
     {
+      "title": "臺灣期貨交易所｜盤中逐筆撮合與當盤有效委託",
+      "url": "https://www.taifex.com.tw/cht/4/oamPrinciple",
+      "author": "臺灣期貨交易所",
+      "language": "繁體中文",
+      "published": "",
+      "checked": "2026-12-14",
+      "scope": "核對逐筆撮合段落的價格、時間順位，以及減量與改價的差異。未核對頁面首次發布日。",
+      "access": "官方公開說明",
+      "license": "本站摘要及原文連結。"
+    },
+    {
+      "title": "CME Group｜同價優先與撮合方式的差異",
+      "originalTitle": "Supported Matching Algorithms",
+      "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+      "author": "CME Group Client Systems Wiki",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-14",
+      "access": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀支援演算法表、FIFO、FIFO 範例及按比例分配節。原頁未核對到確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "TradingView｜FOREX.com 圖表中間價與執行端報價",
+      "originalTitle": "Why was my order executed/not executed, although the price on the chart reached or didn't reach the order level?",
+      "url": "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/",
+      "author": "TradingView 支援中心",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-14",
+      "access": "平台官方可公開閱讀的英文原頁",
+      "scope": "實讀指定經紀商問題的完整短答，核對圖表欄位及從下單面板查買賣報價。原頁未核對到確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
       "title": "Interactive Brokers 的停止單觸發方法",
       "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
       "author": "Interactive Brokers",
@@ -187,7 +230,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "官方公開文章作有限主題摘要，實作練習為本專案原創。Main 33A 是保護停損的相關補讀，並非上述平台操作或模擬成交設計的課程出處；未觀看會員影片。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "101 的買進限價單已生效。一跳為 1 點，之後最低成交價只有 101。若歷史回測要求往有利方向多一跳，最低價要到多少才通過？",
@@ -208,6 +251,16 @@
       ],
       "answerIndex": 2,
       "explanation": "在 10:00:03 只能確認取消請求已送出、價格已越過。成交尚未核實。10:00:04 的一口成交回報另記為後續事件。"
+    },
+    {
+      "question": "甲收到這張 3 口委託的首筆 2 口成交回報，且未取消。帳本要怎麼更新？",
+      "choices": [
+        "市場成交 4 口，自己也成交 4 口",
+        "已成交 2 口，剩餘 1 口",
+        "價格到了 101，已成交 3 口"
+      ],
+      "answerIndex": 1,
+      "explanation": "這張委託的回報只成交 2 口，所以 3 − 2＝1 口仍掛著。市場成交量 4 口要留在市場欄。"
     }
   ]
 }

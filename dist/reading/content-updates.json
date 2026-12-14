@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch108-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "依撤單位置比較相同掛量與成交資料下的限價委託部分成交。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-order-intent",
+        "flow-depth"
+      ],
+      "sources": [
+        "https://www.taifex.com.tw/cht/4/oamPrinciple",
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218479/Supported%2BMatching%2BAlgorithms",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=31173",
+        "https://www.tradingview.com/support/solutions/43000612409-why-was-my-order-executed-not-executed-although-the-price-on-the-chart-reached-or-didn-t-reach-the-order-level/"
+      ],
+      "notes": [
+        "新增三張英文說明選讀及一張原創整理圖。採用與略過見 docs/content-batch108.md。"
+      ]
+    },
+    {
       "id": "content-batch107-20261214",
       "collected": "2026-12-14",
       "updated": "2026-12-14",
