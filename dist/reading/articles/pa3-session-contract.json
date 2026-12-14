@@ -62,6 +62,15 @@
         "切換當天紐約從 01:59:59 跳到 03:00:00，所以當地 02:10 沒有合法的對應瞬間。若 CSV 給了紐約 02:10，欄位需查原始時區或時間戳。若 UTC 原始一分鐘應有的紀錄確實缺少，才按資料規則記為缺漏。檢查 BTC 資料完整性時，以 UTC 預期序列驗證。",
         "PEP 495 指出，一些建構方式即使接納落在跳時範圍的值，也未自動替你驗證。研究中應先確認輸入時間的有效性；將本地時間轉成 UTC 再換回原時區是一項檢查。遇到無法還原原值或同時有兩種有效結果，保留待核對。本例只比較時間邊界，未改微台日盤或交易日規則。"
       ]
+    },
+    {
+      "heading": "進階｜連續圖的 54 點缺口，如何拆開？",
+      "paragraphs": [
+        "看見換月附近突然跳升，先核對缺口兩側的契約月份。連續契約圖（continuous futures chart）由不同月份依規則接成。本站合成例中，切換前的同一日參考收盤欄位，舊月是 20,060、新月是 20,110。新月接入後首個觀察價為 20,114。未調整圖從 20,060 接到 20,114，看似上升 54 點，裡面同時有 50 點的跨月差額，以及新月自身的 4 點變動。",
+        "向後調整（back-adjustment）在本例以價差相加。舊月歷史整段加 50，參考收盤從 20,060 顯示為 20,110。接到 20,114 時，圖上剩 4 點變動。當再往後換月，更新後的連續圖可能再次改寫同一筆舊價；複盤應保留當時所見版本、切換日、價格欄與合約代碼。",
+        "平台口徑要逐一核對。TradingView 的說明以切換點附近的日棒 Close 差額為參考，Close 可能受顯示與資料設定影響，應核對欄位。Sierra Chart 文件在所述向後調整模式使用切換前一日新舊契約的結算價。不能把不同平台的 Close、最後成交及結算價視為同一欄。",
+        "反例｜如果舊月自己從 20,060 升到 20,114，兩筆還是同一月份，那 54 點是該契約的價格變動。本例兩邊月份不同；本站微台研究切換後重新暖機。若另行用連續圖辨認長期結構，應把它列為另一種資料處理方式。"
+      ]
     }
   ],
   "glossary": [
@@ -140,6 +149,39 @@
       "license": "本站繁中選段摘要，附英文原文。"
     },
     {
+      "title": "TradingView｜期貨連續圖如何向後調整",
+      "originalTitle": "How can I enable backadjustment for continuous futures?",
+      "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+      "author": "TradingView",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要，保留英文原題及連結。"
+    },
+    {
+      "title": "Sierra Chart｜連續契約的切換規則與結算價",
+      "originalTitle": "Continuous Futures Contract Charts",
+      "url": "https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html",
+      "author": "Sierra Chart",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀依日期與依成交量切換、向後調整及顯示切換月份的段落。頁尾標示 2026-04-19 最近修訂，初次發布日未核對。",
+      "license": "本站繁中選段摘要，保留英文原題及連結。"
+    },
+    {
+      "title": "TradingView｜日線 Close 可用結算價或最後成交價",
+      "originalTitle": "Can I switch Settlement and Last prices as close for futures?",
+      "url": "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/",
+      "author": "TradingView",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀日線及以上 Close 顯示、日內資料及其他介面的差異。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要，保留英文原題及連結。"
+    },
+    {
       "title": "TradingView Advanced Charts：交易時段右端與切棒起點",
       "url": "https://tw.tradingview.com/charting-library-docs/latest/connecting_data/time-and-sessions/Trading-Sessions/",
       "author": "TradingView",
@@ -154,7 +196,7 @@
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；來源僅短摘要，不提供未授權完整譯文",
   "provenance": "英文來源用於核對概念與使用界線。以下數字、案例、研究流程與測驗由本網站自編，未取得或宣稱觀看付費課程；與現有 PA_BREAKOUT_V1 引擎及績效驗收分開，不因學完本篇產生實盤資格。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "微台到期月契約最後交易日日盤，08:45–13:30 如何拆？",
@@ -195,6 +237,16 @@
       ],
       "answerIndex": 1,
       "explanation": "UTC 06:50 至 07:00 仍是連續的十分鐘邊界。紐約時鐘跳過的是當地 02:00–02:59 的標籤；若要驗證棒內的一分鐘有沒有缺，仍需逐分鐘核對 UTC 序列。"
+    },
+    {
+      "question": "本例未調整圖從 20,060 跳到 20,114。採用舊月加 50 的向後調整後，剩下多少點？",
+      "choices": [
+        "54 點，代表舊月當時的漲幅",
+        "4 點，對應新月參考價到首個觀察價",
+        "0 點，因為換月時所有變動都會被移除"
+      ],
+      "answerIndex": 1,
+      "explanation": "20,110 − 20,060 是跨月參考價差 50 點；舊月補上 50 後，20,114 − 20,110 剩 4 點。圖上並未新增任何一筆成交。"
     }
   ]
 }

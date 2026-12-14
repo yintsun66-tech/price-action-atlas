@@ -1,12 +1,12 @@
 {
-  "version": "1.67.0",
-  "released": "2026-12-13",
+  "version": "1.68.0",
+  "released": "2026-12-14",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261213c101",
-  "contentBuild": "scripts/build-content-batch101.cjs",
+  "contentEdition": "20261214c102",
+  "contentBuild": "scripts/build-content-batch102.cjs",
   "notes": [
-    "新增棒內同時間戳的對照回放，分開核對事件及成交"
+    "加入微台連續圖換月缺口、向後調整與分月成交對帳練習"
   ]
 }

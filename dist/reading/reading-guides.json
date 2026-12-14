@@ -876,11 +876,15 @@
       {
         "id": "ict-liquidity",
         "label": "時鐘折返時，怎麼保留兩次出現的 01:30？"
+      },
+      {
+        "id": "school-market-fit",
+        "label": "用兩個契約月份核對毛損益"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-14",
     "advancedFrom": 5,
-    "advancedLabel": "進階延伸：時段成交量分布"
+    "advancedLabel": "進階｜時段、時鐘與連續契約"
   },
   "practice-tick-time-transfer": {
     "question": "同六筆成交，第一根棒為什麼可以一張收跌、另一張收漲？",
@@ -1003,9 +1007,15 @@
       {
         "id": "ict-liquidity",
         "label": "圖形敘事與真實委託分開"
+      },
+      {
+        "id": "pa3-session-contract",
+        "label": "拆解連續圖換月時的價格缺口"
       }
     ],
-    "editorialUpdated": "2026-11-13"
+    "editorialUpdated": "2026-12-14",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜換月的成交帳"
   },
   "practice-journal-before-after": {
     "question": "網頁重新整理與後來的反轉，應增加交易，還是增加紀錄版本？",

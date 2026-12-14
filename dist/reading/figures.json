@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "original": true,
   "figures": [
     {
@@ -1257,7 +1257,7 @@
       "caption": "2026-03-08 的教學換算。這兩個時間標記相隔十分鐘；完整性仍須另驗 UTC 資料。",
       "alt": "UTC 06:50 對應紐約 01:50、台北 14:50；UTC 07:00 對應紐約 03:00、台北 15:00。",
       "article": "pa3-session-contract",
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true,
       "mobileSrc": "images/study/new-york-spring-gap-utc.svg",
       "mobileWidth": 360,
@@ -1382,6 +1382,21 @@
       "mobileSrc": "images/study/pivot-real-vs-display-tie.svg",
       "mobileWidth": 360,
       "mobileHeight": 309
+    },
+    {
+      "id": "tmf-continuous-roll-and-ledger",
+      "article": "pa3-session-contract",
+      "src": "images/study/tmf-continuous-roll-and-ledger.svg",
+      "mobileSrc": "images/study/tmf-continuous-roll-and-ledger-mobile.svg",
+      "width": 620,
+      "height": 443,
+      "mobileWidth": 380,
+      "mobileHeight": 506,
+      "synthetic": true,
+      "title": "同一組價格，連續圖與分月成交帳",
+      "alt": "未調整從 20,060 接到 20,114，差 54 點。舊月加 50 後從 20,110 接到 20,114，差 4 點。分月成交帳舊月 24 點，新月 16 點，合計 40 點。",
+      "caption": "本站合成例。上半部比較跨月接圖，下半部依實際月份列出模擬成交。兩者用來回答不同問題。",
+      "afterSection": 7
     }
   ]
 }

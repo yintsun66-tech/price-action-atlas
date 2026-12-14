@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch102-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "以同一組微台合成價位辨認換月缺口、向後調整及分月成交損益。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-session-contract",
+        "school-market-fit"
+      ],
+      "sources": [
+        "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+        "https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html",
+        "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/"
+      ],
+      "notes": [
+        "三筆英文原始文件選段摘要。繁中規格與社群候選的採用範圍見 docs/content-batch102.md。"
+      ]
+    },
+    {
       "id": "content-batch101-20261213",
       "collected": "2026-12-13",
       "updated": "2026-12-13",

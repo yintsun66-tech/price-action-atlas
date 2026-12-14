@@ -1,0 +1,68 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "tradingview-continuous-futures-backadjustment",
+    "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+    "sourceTitle": "How can I enable backadjustment for continuous futures?",
+    "sourceTitleZh": "TradingView｜期貨連續圖如何向後調整",
+    "authorConfirmed": "TradingView",
+    "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
+    "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
+    "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
+    "keyPointsZh": ["先確認切換月份、日期與使用的價格欄。"],
+    "evidence": {
+      "urls": ["https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"],
+      "accessMethod": "官方公開英文文件",
+      "scope": "操作說明正文的定義、計算來源與適用條件。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "dateNoteZh": "頁尾標示 2026-04-19 最近修訂，初次發布日未核對。",
+    "courseRefs": [],
+    "resourceId": "sierra-continuous-futures-rollover-settlement",
+    "url": "https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html",
+    "sourceTitle": "Continuous Futures Contract Charts",
+    "sourceTitleZh": "Sierra Chart｜連續契約的切換規則與結算價",
+    "authorConfirmed": "Sierra Chart",
+    "readScope": "實讀依日期與依成交量切換、向後調整及顯示切換月份的段落。",
+    "summaryZh": "文件區分預定日期與以日成交量比較的切換規則。啟用向後調整時，以切換前一日新舊月的結算價計算單次差額，較早月份可累加多次差額。",
+    "limitsZh": "未實際操作 Sierra Chart，也未判定不同公司對某一天 TMF 的切換、取樣或價位一致。",
+    "keyPointsZh": ["切換條件與價差調整使用不同欄位。"],
+    "evidence": {
+      "urls": ["https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html"],
+      "accessMethod": "官方公開英文文件",
+      "scope": "日期、成交量、向後調整、切換月份小節及頁尾日期。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "courseRefs": [],
+    "resourceId": "tradingview-futures-close-last-settlement",
+    "url": "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/",
+    "sourceTitle": "Can I switch Settlement and Last prices as close for futures?",
+    "sourceTitleZh": "TradingView｜日線 Close 可用結算價或最後成交價",
+    "authorConfirmed": "TradingView",
+    "readScope": "實讀日線及以上 Close 顯示、日內資料及其他介面的差異。",
+    "summaryZh": "在提供此選項的期貨上，日線及以上的 Close 可顯示交易所結算價或交易日最後一筆成交價。當中日內資料不因這項設定而改變。",
+    "limitsZh": "文件說明的是圖表設定，不能單憑畫面確認研究資料匯出格式、調整公式如何取用欄位或個人帳戶的成交。",
+    "keyPointsZh": ["Close 是收盤欄位名稱；實際數值欄位仍要依設定核對。"],
+    "evidence": {
+      "urls": ["https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/"],
+      "accessMethod": "官方公開英文文件",
+      "scope": "日線期貨顯示與日內限制的說明正文。"
+    }
+  }
+]

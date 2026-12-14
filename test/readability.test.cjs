@@ -207,7 +207,8 @@ test('紐約折返用 UTC 分出兩次 01:30，跳時不會增加切棒長度', 
   const liquidity = articles.find(article => article.id === 'ict-liquidity');
   const session = articles.find(article => article.id === 'pa3-session-contract');
   assert.match(liquidity.caseQuiz.at(-1).explanation, /05:30 與 06:30.*13:30 與 14:30/);
-  assert.match(session.caseQuiz.at(-1).explanation, /06:50 至 07:00.*逐分鐘核對 UTC/);
+  const springQuiz = session.caseQuiz.find(item => item.question.includes('UTC 06:50 與 07:00'));
+  assert.match(springQuiz.explanation, /06:50 至 07:00.*逐分鐘核對 UTC/);
   assert.match(read('images/study/new-york-fall-back-twice.svg'), /05:30.*13:30/);
   assert.match(read('images/study/new-york-spring-gap-utc.svg'), /06:50 → 07:00/);
 });
@@ -302,4 +303,22 @@ test('同時間戳的兩組事件產生同一 OHLC，逐步回放仍依給定列
  assert.match(practice.chartHTML(chartB,2),/10:03:00／價格 94/);
  assert.doesNotMatch(practice.quizHTML(beta,{visible:3,answers:{}}),/94\.5/);
  assert.match(practice.quizHTML(beta,{visible:4,answers:{1:1}}),/模擬成交回報/);
+});
+test('換月例的接圖差額與分月成交對帳使用同一組合成價', () => {
+  const chart = JSON.parse(fs.readFileSync(path.join(dist, 'reading/articles/pa3-session-contract.json'), 'utf8'));
+  const ledger = JSON.parse(fs.readFileSync(path.join(dist, 'reading/articles/school-market-fit.json'), 'utf8'));
+  const figures = ['.svg','-mobile.svg'].map(suffix => read('images/study/tmf-continuous-roll-and-ledger' + suffix));
+  const [oldClose, newClose, firstNew] = [20060, 20110, 20114];
+  const roll = newClose - oldClose;
+  assert.equal(roll, 50);
+  assert.equal(firstNew - oldClose, 54);
+  assert.equal(firstNew - (oldClose + roll), 4);
+  const oldLeg = 20064 - 20040;
+  assert.equal((oldLeg + 20130 - firstNew) * 10, 400);
+  assert.equal((oldLeg + 20130 - 20116) * 10, 380);
+  for (const value of ['20,060', '20,110', '20,114', '+54 點', '+4 點', '+24 點', '+16 點', '400 元']) {
+    assert.ok(figures.every(svg => svg.includes(value)), value);
+  }
+  assert.match(chart.caseQuiz.at(-1).explanation, /20,114 − 20,110 剩 4 點/);
+  assert.match(ledger.caseQuiz.at(-1).explanation, /38 點，毛損益 380 元/);
 });

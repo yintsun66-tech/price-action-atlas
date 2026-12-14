@@ -46,6 +46,14 @@
       "paragraphs": [
         "三種新流派都從規則定義開始，固定樣本與成本後再回測、保留資料驗證。沒有通過以前，圖解只教如何提出與推翻情境；模擬盤、人工提示及全自動仍按原有門檻。記錄所有嘗試，包括加一個流派條件後反而更差的結果，避免只把最好組合呈現為研究結論。"
       ]
+    },
+    {
+      "heading": "進階｜用兩個契約月份核對換月損益",
+      "paragraphs": [
+        "延續切棒與契約教材的合成例。以一口微台示意，舊月在 20,040 買進、20,064 平倉，為 24 點。新月在 20,114 建倉、20,130 平倉，為 16 點。把各月內的兩筆差額相加是 40 點，按期交所的一點新臺幣 10 元換算為 400 元毛損益。手續費與稅另外扣，本例未提供。",
+        "反例｜直接相減 20,130 − 20,040 得到 90 點，混入兩張契約的價差。就算這次向後調整後的圖從 20,090 到 20,130 也剛好是 40 點，仍需保留兩個契約的實際成交欄。只把新月的示意買價改成 20,116，圖表參考價維持不動，毛損益就變為 38 點或 380 元。",
+        "重做研究時，先固定哪個月份用於辨識型態，再保留每筆委託與成交的實際合約。收盤欄、圖上切換價與成交價各自有用途。研究若在日內收盤前已平倉，不能把這個跨月持倉的算例算進原策略。"
+      ]
     }
   ],
   "glossary": [
@@ -109,6 +117,38 @@
       "language": "英文",
       "checked": "2026-10-28",
       "license": "未取得全文翻譯或原圖重刊授權；本篇為短摘要及本站原創整理。"
+    },
+    {
+      "title": "TradingView｜期貨連續圖如何向後調整",
+      "originalTitle": "How can I enable backadjustment for continuous futures?",
+      "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+      "author": "TradingView",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要，保留英文原題及連結。"
+    },
+    {
+      "title": "TradingView｜日線 Close 可用結算價或最後成交價",
+      "originalTitle": "Can I switch Settlement and Last prices as close for futures?",
+      "url": "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/",
+      "author": "TradingView",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "官方公開英文文件",
+      "scope": "實讀日線及以上 Close 顯示、日內資料及其他介面的差異。原頁未見確切發布或修訂年月日。",
+      "license": "本站繁中選段摘要，保留英文原題及連結。"
+    },
+    {
+      "title": "微型臺指期貨契約規格",
+      "url": "https://www.taifex.com.tw/cht/2/tMF?menuid1=12",
+      "author": "臺灣期貨交易所",
+      "language": "繁體中文",
+      "checked": "2026-12-14",
+      "access": "官方公開繁中規格",
+      "scope": "核對契約月份、交易時間與每點金額。",
+      "license": "本站摘要與原頁連結。"
     }
   ],
   "courseRefs": [
@@ -129,7 +169,7 @@
   ],
   "translationStatus": "本站原創比較；非來源全文翻譯。",
   "provenance": "不同作者與平台的定義分別歸屬來源。Brooks Main 12A／15A 僅為相關補讀，與 Forex 共用的基礎部分；其他流派沒有因此變成 Brooks 官方課程內容。",
-  "revision": "2026-10-28",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "手上只有微台十分鐘 OHLCV，下一步較合理的是？",
@@ -160,6 +200,16 @@
       ],
       "answerIndex": 2,
       "explanation": "選擇與調整都會影響驗證資料的未使用狀態。"
+    },
+    {
+      "question": "若只有新月買入較原例差 2 點，圖上的參考價均不變，一口微台兩個月份的毛損益是多少？",
+      "choices": [
+        "仍是 400 元，因為調整後的圖沒變",
+        "380 元，舊月 24 點加新月 14 點",
+        "900 元，因為首末價格差 90 點"
+      ],
+      "answerIndex": 1,
+      "explanation": "舊月依然是 20,064 − 20,040 = 24 點。新月是 20,130 − 20,116 = 14 點。合計 38 點，毛損益 380 元。淨值還要扣費用。"
     }
   ]
 }

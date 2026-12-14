@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 443" width="620" height="443" role="img" aria-labelledby="title desc">
+  <title id="title">同一組價格，連續圖與分月成交帳</title>
+  <desc id="desc">未調整接圖 54 點，舊月加 50 後接圖 4 點。不同月份各自用買賣價格對帳，合計 40 點毛損益。</desc>
+  <rect x="1" y="1" width="618" height="441" rx="18" fill="#fff" stroke="#d8e2eb" stroke-width="2"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="28" y="43" font-size="27" font-weight="700" fill="#101a28">連續圖與分月成交帳</text>
+    <text x="28" y="76" font-size="20" fill="#364962">同日參考收盤　舊月 20,060／新月 20,110</text>
+    <rect x="24" y="98" width="572" height="145" rx="12" fill="#eff6ff"/>
+    <g fill="#173a63" font-size="21">
+      <text x="42" y="132" font-weight="700">連續圖</text>
+      <text x="42" y="176">未調整</text><text x="220" y="176">20,060 → 20,114</text>
+      <text x="42" y="218">舊月加 50</text><text x="220" y="218">20,110 → 20,114</text>
+    </g>
+    <g fill="#173a63" font-size="21" font-weight="700" text-anchor="end">
+      <text x="578" y="176">+54 點</text><text x="578" y="218">+4 點</text>
+    </g>
+    <rect x="24" y="257" width="572" height="133" rx="12" fill="#edf8f1"/>
+    <g fill="#224e37" font-size="21">
+      <text x="42" y="290" font-weight="700">分月成交帳</text>
+      <text x="42" y="330">舊月買 → 賣</text><text x="220" y="330">20,040 → 20,064</text>
+      <text x="42" y="367">新月買 → 賣</text><text x="220" y="367">20,114 → 20,130</text>
+    </g>
+    <g fill="#224e37" font-size="21" font-weight="700" text-anchor="end">
+      <text x="578" y="330">+24 點</text><text x="578" y="367">+16 點</text>
+    </g>
+    <text x="28" y="422" font-size="19" fill="#364962">合成例｜一口毛損益 40 點，合計新臺幣 400 元</text>
+  </g>
+</svg>

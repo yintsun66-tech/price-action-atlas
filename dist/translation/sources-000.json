@@ -1857,7 +1857,7 @@
       {
         "kind": "article-source",
         "id": "pa3-session-contract",
-        "index": 4
+        "index": 7
       },
       {
         "kind": "review",
@@ -3660,6 +3660,77 @@
     "authorConfirmed": "User370531、User566250；Sierra_Chart Engineering、John - SC Support"
   },
   {
+    "id": "20de694960179c885d4e",
+    "url": "https://www.sierrachart.com/index.php?l=doc%2FContinuousFuturesContractCharts.html",
+    "sourceTitle": "Continuous Futures Contract Charts",
+    "titleZh": "Sierra Chart｜連續契約的切換規則與結算價",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件區分預定日期與以日成交量比較的切換規則。啟用向後調整時，以切換前一日新舊月的結算價計算單次差額，較早月份可累加多次差額。",
+    "readScope": "實讀依日期與依成交量切換、向後調整及顯示切換月份的段落。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "sierra-continuous-futures-rollover-settlement"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "dateNoteZh": "頁尾標示 2026-04-19 最近修訂，初次發布日未核對。",
+        "courseRefs": [],
+        "resourceId": "sierra-continuous-futures-rollover-settlement",
+        "url": "https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html",
+        "sourceTitle": "Continuous Futures Contract Charts",
+        "sourceTitleZh": "Sierra Chart｜連續契約的切換規則與結算價",
+        "authorConfirmed": "Sierra Chart",
+        "readScope": "實讀依日期與依成交量切換、向後調整及顯示切換月份的段落。",
+        "summaryZh": "文件區分預定日期與以日成交量比較的切換規則。啟用向後調整時，以切換前一日新舊月的結算價計算單次差額，較早月份可累加多次差額。",
+        "limitsZh": "未實際操作 Sierra Chart，也未判定不同公司對某一天 TMF 的切換、取樣或價位一致。",
+        "keyPointsZh": [
+          "切換條件與價差調整使用不同欄位。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "日期、成交量、向後調整、切換月份小節及頁尾日期。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁尾標示 2026-04-19 最近修訂，初次發布日未核對。",
+    "keyPointsZh": [
+      "切換條件與價差調整使用不同欄位。"
+    ],
+    "limitsZh": "未實際操作 Sierra Chart，也未判定不同公司對某一天 TMF 的切換、取樣或價位一致。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?l=doc/ContinuousFuturesContractCharts.html"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "日期、成交量、向後調整、切換月份小節及頁尾日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "2179f3b83515b8f9fd56",
     "url": "https://static.ninjatrader.com/support/helpGuides/nt8/isfilllimitontouch.htm",
     "sourceTitle": "IsFillLimitOnTouch",
@@ -5452,6 +5523,82 @@
       ],
       "accessMethod": "實讀官方英文支援文件",
       "scope": "CVD 棒定義、逐筆計算與累積週期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "430018bb762a3727778e",
+    "url": "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/",
+    "sourceTitle": "Can I switch Settlement and Last prices as close for futures?",
+    "titleZh": "TradingView｜日線 Close 可用結算價或最後成交價",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在提供此選項的期貨上，日線及以上的 Close 可顯示交易所結算價或交易日最後一筆成交價。當中日內資料不因這項設定而改變。",
+    "readScope": "實讀日線及以上 Close 顯示、日內資料及其他介面的差異。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school-market-fit",
+        "index": 4
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-futures-close-last-settlement"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "tradingview-futures-close-last-settlement",
+        "url": "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/",
+        "sourceTitle": "Can I switch Settlement and Last prices as close for futures?",
+        "sourceTitleZh": "TradingView｜日線 Close 可用結算價或最後成交價",
+        "authorConfirmed": "TradingView",
+        "readScope": "實讀日線及以上 Close 顯示、日內資料及其他介面的差異。",
+        "summaryZh": "在提供此選項的期貨上，日線及以上的 Close 可顯示交易所結算價或交易日最後一筆成交價。當中日內資料不因這項設定而改變。",
+        "limitsZh": "文件說明的是圖表設定，不能單憑畫面確認研究資料匯出格式、調整公式如何取用欄位或個人帳戶的成交。",
+        "keyPointsZh": [
+          "Close 是收盤欄位名稱；實際數值欄位仍要依設定核對。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "日線期貨顯示與日內限制的說明正文。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "Close 是收盤欄位名稱；實際數值欄位仍要依設定核對。"
+    ],
+    "limitsZh": "文件說明的是圖表設定，不能單憑畫面確認研究資料匯出格式、調整公式如何取用欄位或個人帳戶的成交。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "日線期貨顯示與日內限制的說明正文。"
     },
     "shortExcerpt": null,
     "termNotes": [],
@@ -7366,6 +7513,82 @@
     "editorNotesZh": []
   },
   {
+    "id": "5d0dff360c0aabd0fdf9",
+    "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+    "sourceTitle": "How can I enable backadjustment for continuous futures?",
+    "titleZh": "TradingView｜期貨連續圖如何向後調整",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
+    "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school-market-fit",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-continuous-futures-backadjustment"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "tradingview-continuous-futures-backadjustment",
+        "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+        "sourceTitle": "How can I enable backadjustment for continuous futures?",
+        "sourceTitleZh": "TradingView｜期貨連續圖如何向後調整",
+        "authorConfirmed": "TradingView",
+        "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
+        "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
+        "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
+        "keyPointsZh": [
+          "先確認切換月份、日期與使用的價格欄。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "操作說明正文的定義、計算來源與適用條件。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "先確認切換月份、日期與使用的價格欄。"
+    ],
+    "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "操作說明正文的定義、計算來源與適用條件。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "5db0750bb81ed84c3604",
     "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/",
     "sourceTitle": "Emini bulls want second entry buy signal bar",
@@ -8475,276 +8698,5 @@
     "editorNotesZh": [
       "原文 4.1 節寫超過五次，4.7 節卻寫至少五次，門檻文字不一致；本摘要不自行判定哪個才是實作條件，重現時須另核對。"
     ]
-  },
-  {
-    "id": "6cce17bb101b9f8a0fc2",
-    "url": "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/",
-    "sourceTitle": "Al Brooks Trading Room Session Recap",
-    "titleZh": "方方土複盤：開盤強棒離參考目標還有多遠",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "方方土在複盤中對照開盤連續強棒和相鄰參考價位。他用前一日收盤或低點與當日開盤之間的距離，示範如何標記可能的量度目標。如果強棒已到數個參考價位聚集的區域，他會再觀察價格如何反應。",
-    "readScope": "選讀公開逐字稿中的開盤跟進、量度移動的基準及目標區反應。未觀看影片。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "louie-replay-audit",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b78-louie-trading-room-recap"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b78-louie-trading-room-recap",
-        "url": "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/",
-        "sourceTitle": "Al Brooks Trading Room Session Recap",
-        "sourceTitleZh": "方方土複盤：開盤強棒離參考目標還有多遠",
-        "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）",
-        "published": "2024-11-06",
-        "checked": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "選讀公開逐字稿中的開盤跟進、量度移動的基準及目標區反應。未觀看影片。",
-        "summaryZh": "方方土在複盤中對照開盤連續強棒和相鄰參考價位。他用前一日收盤或低點與當日開盤之間的距離，示範如何標記可能的量度目標。如果強棒已到數個參考價位聚集的區域，他會再觀察價格如何反應。",
-        "keyPointsZh": [
-          "讀到量度移動時先記參考的兩個價格與投射方向。逐字稿明示引用 Brooks 20A 的一張投影片。"
-        ],
-        "limitsZh": "這是方方土的交易室回顧。本文採用公開文字的可核對部分，沒有核對會員投影片或原場直播。未採信原稿中的主觀機率、個別成交身分與加碼做法。",
-        "dateNoteZh": "頁首標 2024-11-06；回顧場次為 2024-11-01。未核實頁面修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/"
-          ],
-          "accessMethod": "直接閱讀公開逐字稿並核對官方公開課綱",
-          "scope": "開盤強棒、前日參考價、量度移動與 20A 引用段落。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用基礎",
-            "unit": "20A",
-            "topic": "量度移動",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
-            "relation": "方方土在公開逐字稿明示引用 20A 投影片；本站未查閱會員內容"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用基礎",
-        "unit": "20A",
-        "topic": "量度移動",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
-        "relation": "方方土在公開逐字稿明示引用 20A 投影片；本站未查閱會員內容"
-      }
-    ],
-    "published": "2024-11-06",
-    "dateNoteZh": "頁首標 2024-11-06；回顧場次為 2024-11-01。未核實頁面修訂日期。",
-    "keyPointsZh": [
-      "讀到量度移動時先記參考的兩個價格與投射方向。逐字稿明示引用 Brooks 20A 的一張投影片。"
-    ],
-    "limitsZh": "這是方方土的交易室回顧。本文採用公開文字的可核對部分，沒有核對會員投影片或原場直播。未採信原稿中的主觀機率、個別成交身分與加碼做法。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/"
-      ],
-      "accessMethod": "直接閱讀公開逐字稿並核對官方公開課綱",
-      "scope": "開盤強棒、前日參考價、量度移動與 20A 引用段落。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）"
-  },
-  {
-    "id": "6d5764e7c35ac94d549c",
-    "url": "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
-    "sourceTitle": "Why is the bar discussed in this video a H2?",
-    "titleZh": "Brooks 公開討論區｜候選棒與越過前棒高點的棒",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "討論者一方面用前一根棒當訊號參考，另一方面看下一棒何時高於它。兩種標註回答的問題不同；標記時可把前棒高點及實際越價的棒分欄。",
-    "readScope": "實讀首段問答及 2023-11-02 關於訊號棒稱呼的指定討論；未播放私人或會員影片。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "bp2-second-entry",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "brooks-forum-high2-reference-bar-1221"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用",
-            "unit": "09A",
-            "topic": "回檔與棒數計數",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
-            "relation": "相關主題補讀"
-          }
-        ],
-        "resourceId": "brooks-forum-high2-reference-bar-1221",
-        "url": "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
-        "sourceTitle": "Why is the bar discussed in this video a H2?",
-        "sourceTitleZh": "Brooks 公開討論區｜候選棒與越過前棒高點的棒",
-        "authorConfirmed": "KIRAN（發問）；Abir Chatterjee、RAKESH REDDY、Ryan 等（回覆）",
-        "published": "2023-07-02",
-        "inventoried": "2026-12-13",
-        "dateNoteZh": "2023-07-02 開帖；本次也讀及 2023-11-02 的選定答覆。",
-        "readScope": "實讀首段問答及 2023-11-02 關於訊號棒稱呼的指定討論；未播放私人或會員影片。",
-        "summaryZh": "討論者一方面用前一根棒當訊號參考，另一方面看下一棒何時高於它。兩種標註回答的問題不同；標記時可把前棒高點及實際越價的棒分欄。",
-        "keyPointsZh": [
-          "另記訊號參考棒和越價時點；本圖的 E、F 與價格由本站自編。"
-        ],
-        "limitsZh": "社群答覆是計數用語的討論。參與者引用影片的內容與時間戳未經本站核實，未據此重述付費課內容或推估勝率。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
-            "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/"
-          ],
-          "accessMethod": "英文公開論壇正文與官方單元標題",
-          "scope": "原帖、指定回覆及課程名稱。"
-        }
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用",
-        "unit": "09A",
-        "topic": "回檔與棒數計數",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
-        "relation": "相關主題補讀"
-      }
-    ],
-    "published": "2023-07-02",
-    "dateNoteZh": "2023-07-02 開帖；本次也讀及 2023-11-02 的選定答覆。",
-    "keyPointsZh": [
-      "另記訊號參考棒和越價時點；本圖的 E、F 與價格由本站自編。"
-    ],
-    "limitsZh": "社群答覆是計數用語的討論。參與者引用影片的內容與時間戳未經本站核實，未據此重述付費課內容或推估勝率。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/support-forum/09-pullbacks-and-bar-counting/why-is-the-bar-discussed-in-this-video-a-h2/",
-        "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/"
-      ],
-      "accessMethod": "英文公開論壇正文與官方單元標題",
-      "scope": "原帖、指定回覆及課程名稱。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "KIRAN（發問）；Abir Chatterjee、RAKESH REDDY、Ryan 等（回覆）"
-  },
-  {
-    "id": "6e110cb7e6bff88e0603",
-    "url": "https://www.brookstradingcourse.com/analysis/stock-market-in-china-and-hong-kong-on-fire/",
-    "sourceTitle": "Stock Market in China and Hong Kong on Fire",
-    "titleZh": "方方土談中港股市：把強棒放回前段走勢",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "方方土先看前段反彈與突破，再解讀香港開盤的下跌；他也以 E-mini 的例子指出，先前有數次跳空很快回補，因此眼前的強棒要放回更大的交易區間理解。",
-    "readScope": "選讀公開逐字稿中香港開盤下跌的背景、ES 跳空缺口與對前段走勢的參照。未觀看影片。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "louie-chart-notes",
-        "index": 2
-      },
-      {
-        "kind": "article-source",
-        "id": "louie-context-pairs",
-        "index": 2
-      },
-      {
-        "kind": "article-source",
-        "id": "louie-wait-cancel",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b78-louie-china-context"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b78-louie-china-context",
-        "url": "https://www.brookstradingcourse.com/analysis/stock-market-in-china-and-hong-kong-on-fire/",
-        "sourceTitle": "Stock Market in China and Hong Kong on Fire",
-        "sourceTitleZh": "方方土談中港股市：把強棒放回前段走勢",
-        "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）",
-        "published": "2024-10-04",
-        "checked": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "選讀公開逐字稿中香港開盤下跌的背景、ES 跳空缺口與對前段走勢的參照。未觀看影片。",
-        "summaryZh": "方方土先看前段反彈與突破，再解讀香港開盤的下跌；他也以 E-mini 的例子指出，先前有數次跳空很快回補，因此眼前的強棒要放回更大的交易區間理解。",
-        "keyPointsZh": [
-          "同樣是開盤連續強棒，前段若已有強突破或反覆回到區間，能帶來不同的待驗證解讀。"
-        ],
-        "limitsZh": "這是作者對歷史行情的解讀。未採用文中的主觀機率、個人部位與績效敘述，12A 僅為相關補讀。",
-        "dateNoteZh": "頁首標 2024-10-04；未核實修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/stock-market-in-china-and-hong-kong-on-fire/"
-          ],
-          "accessMethod": "直接閱讀公開逐字稿",
-          "scope": "香港開盤與 ES 跳空、缺口回補和區間背景的指定段落。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用基礎",
-            "unit": "12A",
-            "topic": "市場週期：辨認突破、通道與交易區間",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
-            "relation": "相關主題補讀"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用基礎",
-        "unit": "12A",
-        "topic": "市場週期：辨認突破、通道與交易區間",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
-        "relation": "相關主題補讀"
-      }
-    ],
-    "published": "2024-10-04",
-    "dateNoteZh": "頁首標 2024-10-04；未核實修訂日期。",
-    "keyPointsZh": [
-      "同樣是開盤連續強棒，前段若已有強突破或反覆回到區間，能帶來不同的待驗證解讀。"
-    ],
-    "limitsZh": "這是作者對歷史行情的解讀。未採用文中的主觀機率、個人部位與績效敘述，12A 僅為相關補讀。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/stock-market-in-china-and-hong-kong-on-fire/"
-      ],
-      "accessMethod": "直接閱讀公開逐字稿",
-      "scope": "香港開盤與 ES 跳空、缺口回補和區間背景的指定段落。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）"
   }
 ]
