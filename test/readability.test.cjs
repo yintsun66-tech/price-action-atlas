@@ -434,12 +434,16 @@ test('兩次同價掛量淨變動相同，撤單順位決定模擬部分成交',
     {total:6,own:2,remaining:1},
     {total:6,own:0,remaining:3},
   ]);
-  assert.deepEqual(order.sections.at(-1).paragraphs.slice(0,2),depth.sections.at(-1).paragraphs.slice(0,2));
+  const cancellation = depth.sections.find(section => section.heading.includes("撤單排在哪裡"));
+  assert.deepEqual(order.sections.at(-1).paragraphs.slice(0,2),cancellation.paragraphs.slice(0,2));
   assert.match(order.caseQuiz.at(-1).explanation,/3 − 2＝1/);
-  assert.match(depth.caseQuiz.at(-1).explanation,/2 口、0 口/);
+  const depthQuiz = depth.caseQuiz.find(item => item.explanation.includes("2 口、0 口"));
+  assert.match(depthQuiz.explanation,/2 口、0 口/);
   const figures=JSON.parse(read('reading/figures.json'));
   const figure=figures.figures.find(item=>item.id==='queue-cancel-order-priority');
-  assert.equal(figure.afterSection,depth.sections.length-1);
+  assert.equal(figure.afterSection,depth.sections.indexOf(cancellation));
+  assert.match(depth.sections[figures.figures.find(item=>item.id==='flow-depth-replenishment').afterSection].heading,/成交後又多出 20/);
+  assert.match(depth.sections[figures.figures.find(item=>item.id==='depth-small-orders-filter').afterSection].heading,/逐單欄空白時/);
   const png=fs.readFileSync(path.join(dist,figure.src));
   assert.equal(png.toString('ascii',12,16),'IHDR');
   assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
@@ -664,4 +668,19 @@ test('盤中破前低、兩日收低於均線與日收破前低分開驗算', ()
   for (const value of ['09:40 收 98', '10:20 收 96', '13:45:03', '98 ＜ 99.67', '102 ＞ 101.00']) {
     assert.ok(figure.includes(value));
   }
+});
+
+test('同一筆公開賣出可對應三種獨立帳戶紀錄', () => {
+  const exit = 106;
+  assert.deepEqual([111, 103].map(entry => exit - entry), [-5, 3]);
+  const reversal = articles.find(article => article.id === 'bp2-reversal-evidence');
+  const depth = articles.find(article => article.id === 'flow-depth');
+  assert.equal(reversal.sections.at(-1).paragraphs[0], depth.sections.at(-1).paragraphs[0]);
+  assert.match(reversal.caseQuiz.at(-1).explanation, /106 − 111＝−5 點.*106 − 103＝＋3 點/);
+  assert.match(depth.caseQuiz.at(-1).explanation, /賣方是否平倉以及開倉成本未知/);
+  assert.match(depth.sections.at(-1).paragraphs.at(-1), /公開行情的證據範圍/);
+  const svg = read('images/study/same-sell-different-position-histories.svg');
+  assert.match(svg, /111 買入，106 平多.*−5 點/);
+  assert.match(svg, /103 買入，106 平多.*＋3 點/);
+  assert.match(svg, /106 新開空單.*尚未平倉/);
 });

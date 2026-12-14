@@ -1263,9 +1263,13 @@
       {
         "id": "brooks-order-intent",
         "label": "核對部分成交與剩餘量"
+      },
+      {
+        "id": "bp2-reversal-evidence",
+        "label": "對照賣在 106 的三種帳戶紀錄"
       }
     ],
-    "editorialUpdated": "2026-12-14",
+    "editorialUpdated": "2026-12-15",
     "advancedFrom": 5,
     "advancedLabel": "進階｜成交欄、更新序號與逐單涵蓋"
   },
@@ -2308,9 +2312,13 @@
       {
         "id": "bp2-failed-breakout",
         "label": "比較突破後收在線上與收回區域"
+      },
+      {
+        "id": "flow-depth",
+        "label": "看匿名逐單編號能核對什麼"
       }
     ],
-    "editorialUpdated": "2026-12-12",
+    "editorialUpdated": "2026-12-15",
     "advancedFrom": 6,
     "advancedLabel": "進階｜把新證據逐筆追加"
   },

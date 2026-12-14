@@ -1,5 +1,510 @@
 [
   {
+    "id": "b638c20f0b1451e69ecb",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68957",
+    "sourceTitle": "Zig zag cumulative volume",
+    "titleZh": "收線計算建議，與仍未核驗的重繪爭議",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "會員質疑對照圖設定不同，工程團隊建議收線計算；發問者仍自述各設定均會發生。保留分歧，不宣稱問題已證實或已解決。",
+    "readScope": "實讀此頁十一則可見貼文文字，摘要採用第 1、3、4、7、10、11 則；未核驗附件截圖、重現設定或測試軟體。",
+    "checked": "2026-11-07",
+    "inventoried": "2026-11-07",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-structure",
+        "index": 3
+      },
+      {
+        "kind": "community",
+        "id": "zigzag-close-calculation-discussion"
+      },
+      {
+        "kind": "review",
+        "id": "source-b29-zigzag-close-calculation-discussion"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b29-zigzag-close-calculation-discussion",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68957",
+        "sourceTitle": "Zig zag cumulative volume",
+        "sourceTitleZh": "收線計算建議，與仍未核驗的重繪爭議",
+        "authorConfirmed": "User575399、User907968 與 Sierra Chart Engineering",
+        "published": "2021-11-25",
+        "dateNoteZh": "發問日為 2021-11-25，採用答覆涵蓋 11-26 至 11-29；頁面時區未標。",
+        "checked": "2026-11-07",
+        "status": "excerpt-summary",
+        "readScope": "實讀此頁十一則可見貼文文字，摘要採用第 1、3、4、7、10、11 則；未核驗附件截圖、重現設定或測試軟體。",
+        "summaryZh": "會員質疑對照圖設定不同，工程團隊建議收線計算；發問者仍自述各設定均會發生。保留分歧，不宣稱問題已證實或已解決。",
+        "keyPointsZh": [
+          "比較前先固定計算模式、輸入價、版本與時間快照。"
+        ],
+        "shortExcerpt": {
+          "en": "Did you try using calculate on close?",
+          "zh": "你試過用收線時計算嗎？",
+          "scope": "2021-11-26 第三則貼文，User907968 的提問；不是官方修復保證，也不是 Brooks 課程原話。"
+        },
+        "limitsZh": "會員對截圖設定的判讀及發問者反駁，均未經本站實驗核驗；收線計算不被泛化為消除所有回溯變動。 沒有可比教學評分或帳戶對帳；討論串互動不作獲利證明。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=68957"
+          ],
+          "accessMethod": "實讀公開教學或指定貼文文字；未操作軟體",
+          "scope": "實讀此頁十一則可見貼文文字，摘要採用第 1、3、4、7、10、11 則；未核驗附件截圖、重現設定或測試軟體。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "User575399、User907968 與 Sierra Chart Engineering"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "會員質疑對照圖設定不同，工程團隊建議收線計算；發問者仍自述各設定均會發生。保留分歧，不宣稱問題已證實或已解決。",
+      "readScope": "實讀此頁十一則可見貼文文字，摘要採用第 1、3、4、7、10、11 則；未核驗附件截圖、重現設定或測試軟體。",
+      "checked": "2026-11-07",
+      "translationScope": "指定貼文的繁中摘要與必要短句；不重刊整串、附件或附帶廣告。",
+      "cardId": "zigzag-close-calculation-discussion"
+    },
+    "published": "2021-11-25",
+    "dateNoteZh": "發問日為 2021-11-25，採用答覆涵蓋 11-26 至 11-29；頁面時區未標。",
+    "keyPointsZh": [
+      "比較前先固定計算模式、輸入價、版本與時間快照。"
+    ],
+    "limitsZh": "會員對截圖設定的判讀及發問者反駁，均未經本站實驗核驗；收線計算不被泛化為消除所有回溯變動。 沒有可比教學評分或帳戶對帳；討論串互動不作獲利證明。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=68957"
+      ],
+      "accessMethod": "實讀公開教學或指定貼文文字；未操作軟體",
+      "scope": "實讀此頁十一則可見貼文文字，摘要採用第 1、3、4、7、10、11 則；未核驗附件截圖、重現設定或測試軟體。"
+    },
+    "shortExcerpt": {
+      "en": "Did you try using calculate on close?",
+      "zh": "你試過用收線時計算嗎？",
+      "scope": "2021-11-26 第三則貼文，User907968 的提問；不是官方修復保證，也不是 Brooks 課程原話。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User575399、User907968 與 Sierra Chart Engineering"
+  },
+  {
+    "id": "b87afd0de6828141c492",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+    "sourceTitle": "MDP 3.0 - Trade Summary",
+    "titleZh": "CME｜成交彙總訊息與委託明細",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
+    "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 11
+      },
+      {
+        "kind": "review",
+        "id": "cme-trade-summary-and-order-details"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "cme-trade-summary-and-order-details",
+        "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
+        "sourceTitle": "MDP 3.0 - Trade Summary",
+        "sourceTitleZh": "CME｜成交彙總訊息與委託明細",
+        "authorConfirmed": "CME Group Client Systems Wiki",
+        "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
+        "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
+        "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
+        "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
+        "keyPointsZh": [
+          "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
+    "keyPointsZh": [
+      "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
+    ],
+    "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group Client Systems Wiki"
+  },
+  {
+    "id": "ba75a0a9c3bb01bd0e3b",
+    "url": "https://www.brookstradingcourse.com/trade-price-action/",
+    "sourceTitle": "Brooks Trading Course Videos Index",
+    "titleZh": "Brooks 主課程公開課綱：基礎部分選讀",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "公開課綱由術語、圖表、市場與個人準備開始，再進入訊號棒、回檔計數、買賣壓力、缺口及市場週期。單元標題可用來尋找相關補讀，但標題本身無法證明某個外部交易規則或機率數字出自該影片。",
+    "readScope": "本次讀取課綱頁首、01–11 及 12A–13A 起始項目的標題與主題；未逐項翻譯全部課綱或觀看付費影片。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "b-index"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "brooks",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "b-index"
+      }
+    ],
+    "resourceIds": [
+      "b-index"
+    ],
+    "legacyObservations": [
+      {
+        "id": "b-index",
+        "scope": "公開目錄已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "b-index",
+        "url": "https://www.brookstradingcourse.com/trade-price-action/",
+        "sourceTitle": "Brooks Trading Course Videos Index",
+        "sourceTitleZh": "Brooks 主課程公開課綱：基礎部分選讀",
+        "checked": "2026-10-29",
+        "published": null,
+        "status": "intro-only",
+        "readScope": "本次讀取課綱頁首、01–11 及 12A–13A 起始項目的標題與主題；未逐項翻譯全部課綱或觀看付費影片。",
+        "summaryZh": "公開課綱由術語、圖表、市場與個人準備開始，再進入訊號棒、回檔計數、買賣壓力、缺口及市場週期。單元標題可用來尋找相關補讀，但標題本身無法證明某個外部交易規則或機率數字出自該影片。",
+        "keyPointsZh": [
+          "主課程與 Forex 版本分別查核；字幕供應公告不等於本站已取得字幕。"
+        ],
+        "limitsZh": "僅公開課綱指定部分摘要；付費影片、逐字稿與其餘課綱仍需另行處理。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/trade-price-action/"
+          ],
+          "accessMethod": "實際讀取英文官方公開課綱",
+          "scope": "Getting Started、Charting Analysis、Market Cycle 起始項目；未宣稱全課綱已讀完。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "12A",
+            "topic": "市場週期",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
+            "relation": "相關主題補讀；課綱可核對單元標題，不代表已觀看影片。"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "12A",
+        "topic": "市場週期",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
+        "relation": "相關主題補讀；課綱可核對單元標題，不代表已觀看影片。"
+      }
+    ],
+    "titleNote": "",
+    "authors": [
+      "Al Brooks"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "主課程與 Forex 版本分別查核；字幕供應公告不等於本站已取得字幕。"
+    ],
+    "limitsZh": "僅公開課綱指定部分摘要；付費影片、逐字稿與其餘課綱仍需另行處理。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/trade-price-action/"
+      ],
+      "accessMethod": "實際讀取英文官方公開課綱",
+      "scope": "Getting Started、Charting Analysis、Market Cycle 起始項目；未宣稱全課綱已讀完。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "bdcec9ad12761c6f24b2",
+    "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+    "sourceTitle": "CME Liquidity Tool User Guide",
+    "titleZh": "CME｜報價差、深度與成交成本分欄",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
+    "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school4-comparison",
+        "index": 6
+      },
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "cme-liquidity-guide-bid-ask-spread"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "cme-liquidity-guide-bid-ask-spread",
+        "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+        "sourceTitle": "CME Liquidity Tool User Guide",
+        "sourceTitleZh": "CME｜報價差、深度與成交成本分欄",
+        "authorConfirmed": "CME Group",
+        "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
+        "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
+        "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
+        "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
+        "keyPointsZh": [
+          "要把價位差轉成最小跳動數，須另核商品跳動規格。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
+          ],
+          "accessMethod": "原作者或平台維護方的英文公開說明",
+          "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
+    "keyPointsZh": [
+      "要把價位差轉成最小跳動數，須另核商品跳動規格。"
+    ],
+    "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
+      ],
+      "accessMethod": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group"
+  },
+  {
+    "id": "bf0ae9c0ba610abb4162",
+    "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
+    "sourceTitle": "115: Adam Grimes – What Hand Traders Can Learn From System Traders, and Vice Versa",
+    "titleZh": "Chat With Traders 第 115 集：主觀與系統化交易如何互補",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "節目簡介列出兩個主題：主觀判讀與量化交易如何互相借鏡，以及遇到學習瓶頸時可以先問什麼問題。",
+    "readScope": "實讀官方節目簡介。未核對音訊與逐字稿。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-podcast-to-hypothesis",
+        "index": 0
+      },
+      {
+        "kind": "media-episode",
+        "id": "p01",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b72-cwt-grimes-115"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b72-cwt-grimes-115",
+        "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
+        "sourceTitle": "115: Adam Grimes – What Hand Traders Can Learn From System Traders, and Vice Versa",
+        "sourceTitleZh": "Chat With Traders 第 115 集：主觀與系統化交易如何互補",
+        "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）",
+        "published": "2017-03-09",
+        "checked": "2026-12-11",
+        "status": "intro-only",
+        "readScope": "實讀官方節目簡介。未核對音訊與逐字稿。",
+        "summaryZh": "節目簡介列出兩個主題：主觀判讀與量化交易如何互相借鏡，以及遇到學習瓶頸時可以先問什麼問題。",
+        "keyPointsZh": [
+          "站內的人工篩選候選練習，是依主題提出的自編研究。"
+        ],
+        "limitsZh": "簡介足以核對節目主題。策略細節及績效仍未從本次範圍取得。",
+        "dateNoteZh": "官方頁標示 2017-03-09。",
+        "evidence": {
+          "urls": [
+            "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa"
+          ],
+          "accessMethod": "公開節目簡介",
+          "scope": "官方節目介紹與日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2017-03-09",
+    "dateNoteZh": "官方頁標示 2017-03-09。",
+    "keyPointsZh": [
+      "站內的人工篩選候選練習，是依主題提出的自編研究。"
+    ],
+    "limitsZh": "簡介足以核對節目主題。策略細節及績效仍未從本次範圍取得。",
+    "evidence": {
+      "urls": [
+        "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa"
+      ],
+      "accessMethod": "公開節目簡介",
+      "scope": "官方節目介紹與日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）"
+  },
+  {
+    "id": "bf39e30c98859b486e9b",
+    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
+    "sourceTitle": "Breakout Pullback",
+    "titleZh": "Brooks 公開論壇｜先定義區間突破，再談回檔",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "會員 Eric 以盤整區為例，先確認是哪個區域、收盤是否站到外側，再觀察回檔是否收回外側空間。後續討論把突破回檔的概念和實際進場方式分開。",
+    "readScope": "實讀原提問、Eric 兩則回覆及 joe 追問，引用範圍限於突破參考線、收盤與回檔。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-breakout-followthrough",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-breakout-pullback-20261012"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-breakout-pullback-20261012",
+        "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
+        "sourceTitle": "Breakout Pullback",
+        "sourceTitleZh": "Brooks 公開論壇｜先定義區間突破，再談回檔",
+        "authorConfirmed": "joe（提問）；Eric（會員回覆）",
+        "published": "2026-10-12",
+        "dateNoteZh": "頁面日期格式為日／月／年；提問 10 月 12 日，另讀 10 月 13 日的跟進討論。",
+        "readScope": "實讀原提問、Eric 兩則回覆及 joe 追問，引用範圍限於突破參考線、收盤與回檔。",
+        "summaryZh": "會員 Eric 以盤整區為例，先確認是哪個區域、收盤是否站到外側，再觀察回檔是否收回外側空間。後續討論把突破回檔的概念和實際進場方式分開。",
+        "keyPointsZh": [
+          "先把突破邊界、收盤與盤中回測分別記錄。"
+        ],
+        "limitsZh": "會員說法並非 Al Brooks 授課來源；未採用會員的概率或下單主張。15B 只作課綱核對的主題補讀。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
+            "https://www.brookstradingcourse.com/trade-price-action/",
+            "https://www.brookstradingcourse.com/trade-forex-price-action/"
+          ],
+          "accessMethod": "實讀公開論壇；另核對可見課綱及單元頁",
+          "scope": "論壇指定內容；課綱只用於補讀關係。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "15B",
+            "topic": "突破需要後續跟進",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
+            "relation": "相關主題補讀"
+          }
+        ],
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary"
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "15B",
+        "topic": "突破需要後續跟進",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2026-10-12",
+    "dateNoteZh": "頁面日期格式為日／月／年；提問 10 月 12 日，另讀 10 月 13 日的跟進討論。",
+    "keyPointsZh": [
+      "先把突破邊界、收盤與盤中回測分別記錄。"
+    ],
+    "limitsZh": "會員說法並非 Al Brooks 授課來源；未採用會員的概率或下單主張。15B 只作課綱核對的主題補讀。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
+        "https://www.brookstradingcourse.com/trade-price-action/",
+        "https://www.brookstradingcourse.com/trade-forex-price-action/"
+      ],
+      "accessMethod": "實讀公開論壇；另核對可見課綱及單元頁",
+      "scope": "論壇指定內容；課綱只用於補讀關係。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "joe（提問）；Eric（會員回覆）"
+  },
+  {
     "id": "c02ff74b0b9077c20021",
     "url": "https://www.marketlife.com/pullbacks",
     "sourceTitle": "Unlock the Market's Hidden Patterns: Master Trading Pullbacks with Adam H. Grimes",
@@ -6530,220 +7035,6 @@
     "legacyObservations": [
       {
         "id": "yt-PfpNjDSeBp0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "3cf81d409f91f248a5dd",
-    "url": "https://www.youtube.com/watch?v=WmMMGJmy2uc",
-    "sourceTitle": "Coding for Price Action Trading Systems, Part 3",
-    "titleZh": "價格行為交易系統的程式設計，第三部分",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-WmMMGJmy2uc"
-      }
-    ],
-    "resourceIds": [
-      "yt-WmMMGJmy2uc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-WmMMGJmy2uc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "3e2cc94a915d64979600",
-    "url": "https://www.learntotradethemarket.com/forex-university",
-    "sourceTitle": "Beginners Forex Trading Introduction Course",
-    "titleZh": "初學者外匯交易入門課程",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-nial-fuller-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "nial-fuller",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-nial-fuller-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-nial-fuller-3",
-        "scope": "免費公開課程索引。 Forex 入門圖文課；非即時交易室。 適合先補外匯與圖表基礎，但不是期貨合約、保證金與交易所微結構教材。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Nial Fuller／Learn To Trade The Market"
-    ]
-  },
-  {
-    "id": "3fe53e233dc5e2ca8c2d",
-    "url": "https://www.youtube.com/watch?v=ytXNYDMzPAc",
-    "sourceTitle": "Trading Pullbacks",
-    "titleZh": "回檔交易",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-ytXNYDMzPAc"
-      }
-    ],
-    "resourceIds": [
-      "yt-ytXNYDMzPAc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-ytXNYDMzPAc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "46c3de3604f904500882",
-    "url": "https://support.smbtraining.com/support/solutions/articles/44002792391-what-is-included-in-the-smb-inside-access-subscription-",
-    "sourceTitle": "SMB Inside Access：直播與回放範圍",
-    "titleZh": "SMB 內部觀摩：直播與回放範圍",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-smb-capital-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "smb-capital",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-smb-capital-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-smb-capital-3",
-        "scope": "付費訂閱有效期間內存取。 Morning Game Plan、Trader Development、Scalping and Tape Reading、PlayBook Checkup 等排定現場會議；各類近期錄影與完整 archive。 會議不等於全日執行直播。官方說 Positions 僅顯示 long／short／flat，不提供 entry／exit price。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "SMB Capital／SMB Training（Mike Bellafiore 等）"
-    ]
-  },
-  {
-    "id": "4903f90032040fe5d580",
-    "url": "https://www.youtube.com/watch?v=0cm7OufOTYM",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - Breaking Even",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——損益兩平",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0cm7OufOTYM"
-      }
-    ],
-    "resourceIds": [
-      "yt-0cm7OufOTYM"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0cm7OufOTYM",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "4b77d142c5670f2aaa8f",
-    "url": "https://www.youtube.com/watch?v=rZ3XiGtv4Ks",
-    "sourceTitle": "How to Take Profits",
-    "titleZh": "如何獲利了結",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-rZ3XiGtv4Ks"
-      }
-    ],
-    "resourceIds": [
-      "yt-rZ3XiGtv4Ks"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-rZ3XiGtv4Ks",
         "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
         "checked": "2026-10-22"
       }
