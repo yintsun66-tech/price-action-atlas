@@ -990,7 +990,7 @@
       "mobileSrc": "images/study/wyckoff-close-vs-range-mobile.svg",
       "mobileWidth": 320,
       "article": "wyckoff-effort",
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true
     },
     {
@@ -1182,7 +1182,7 @@
       "caption": "本站合成例。甲、乙同為 1.50 倍；甲收在線外 50 點，乙收在線內 5 點。",
       "alt": "上緣 25,000；甲價幅 31 點、收 25,050，乙價幅 78 點、收 24,995。兩者相對量同為 900 除以 600。",
       "article": "wyckoff-effort",
-      "afterSection": 7,
+      "afterSection": 8,
       "synthetic": true,
       "mobileSrc": "images/study/wyckoff-same-relative-volume-results.svg",
       "mobileWidth": 360,
@@ -1427,6 +1427,21 @@
       "alt": "甲從 09:10 觀察到 09:40 且立即可用，納入訓練。乙從 09:30 觀察到 09:50，但結果 10:05 才可用。丙從 09:40 觀察到 10:10，跨過起點。10:00 凍結時乙、丙都排除。",
       "caption": "本站合成案例。這輪只納入 10:00 前已取得結果的訓練候選。10:00 是首次測試決策時點。",
       "afterSection": 5
+    },
+    {
+      "id": "wyckoff-spread-tr-quote",
+      "article": "wyckoff-effort",
+      "src": "images/study/wyckoff-spread-tr-quote.svg",
+      "mobileSrc": "images/study/wyckoff-spread-tr-quote.svg",
+      "width": 440,
+      "height": 477,
+      "mobileWidth": 440,
+      "mobileHeight": 477,
+      "synthetic": true,
+      "title": "同一組資料的三種價差",
+      "alt": "前收 98，現棒高 108、低 100。棒幅 8，真實波幅 10。同時最佳買價 104、最佳賣價 105，報價差 1。",
+      "caption": "本站合成例。8 與 10 都從 K 棒價格算出，1 來自同一時點的第一檔報價。",
+      "afterSection": 8
     }
   ]
 }

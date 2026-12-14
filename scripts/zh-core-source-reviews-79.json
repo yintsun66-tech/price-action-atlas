@@ -1,0 +1,80 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "wyckoff-analytics-session7-spread-and-body",
+    "url": "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/",
+    "sourceTitle": "Wyckoff Trading Course (WTC-1) - Complete 10-Session Curriculum",
+    "sourceTitleZh": "Wyckoff Analytics｜公開課綱的棒幅與實體",
+    "authorConfirmed": "Wyckoff Analytics",
+    "dateNoteZh": "原頁未見第七單元的確切發布或修訂日。",
+    "readScope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。",
+    "summaryZh": "第七單元把價棒最高減最低稱為棒幅。開盤到收盤的實體、收盤在價棒中的位置，分別用於描述方向及收線結果。",
+    "limitsZh": "只讀公開課綱術語，未觀看付費課，未重刊其教材或主張算例是原課參數。",
+    "keyPointsZh": [
+      "只看棒幅的絕對大小，還需要同時記錄收盤位置與前段背景。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/"
+      ],
+      "accessMethod": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "stockcharts-true-range-previous-close",
+    "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/true-range",
+    "sourceTitle": "True Range",
+    "sourceTitleZh": "StockCharts｜真實波幅如何納入前收",
+    "authorConfirmed": "StockCharts ChartSchool",
+    "dateNoteZh": "原頁未顯示可核對的本節確切日。",
+    "readScope": "實讀 TR 計算、前一棒收盤的用途及 TR 與 ATR 的不同。",
+    "summaryZh": "真實波幅取當棒高低差、當棒最高與前收的差、前收與當棒最低的差當中最大者，納入前收可能在目前棒幅之外的情況。ATR 是對 TR 作平滑後的指標。",
+    "limitsZh": "這是價格欄位的運算。本題不由此推斷買賣報價差、成交方向或交易成本。",
+    "keyPointsZh": [
+      "如果前收位於現棒高低之間，TR 等於高低差。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/true-range"
+      ],
+      "accessMethod": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 TR 計算、前一棒收盤的用途及 TR 與 ATR 的不同。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "cme-liquidity-guide-bid-ask-spread",
+    "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+    "sourceTitle": "CME Liquidity Tool User Guide",
+    "sourceTitleZh": "CME｜報價差、深度與成交成本分欄",
+    "authorConfirmed": "CME Group",
+    "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
+    "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
+    "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
+    "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
+    "keyPointsZh": [
+      "要把價位差轉成最小跳動數，須另核商品跳動規格。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
+      ],
+      "accessMethod": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
+    }
+  }
+]

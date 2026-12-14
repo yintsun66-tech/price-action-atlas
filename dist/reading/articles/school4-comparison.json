@@ -46,6 +46,14 @@
       "paragraphs": [
         "本站建議先用現有十分鐘資料完成價格事件的辨認，再評估可靠量能是否增加資訊，最後才考慮逐筆與深度。這是依目前資料能力安排的學習順序。可以得到不採用某個條件的結論；不用為了湊齊四種流派，增加無法保存或驗證的資料。所有後續進場研究仍沿用既定風險、成本與保留資料門檻。"
       ]
+    },
+    {
+      "heading": "進階｜只有 K 棒與總量，哪些數字還需要報價？",
+      "paragraphs": [
+        "沿用威科夫篇的前收 98、現棒開 101、高 108、低 100、收 104。價格行為先看收盤位置：104 距棒底 4 點，正好在 8 點棒幅的一半。威科夫比較這個價格結果和同口徑的成交總量。兩者共用這組價格證據；ICT 若要描述結構或缺口，還需要它所定義的多棒條件。",
+        "如果還給了當下最佳買 104、賣 105，就能另記 1 點報價差。換成最佳買 102、賣 106 時，報價差為 4 點。同一根 OHLC 可以對應不同報價快照。報價差也不能當成主動成交量差（Delta），後者需要另有可核對的成交分類。",
+        "反例｜匯入只含價棒與成交總量時，仍可算棒幅 8 點。若也有前收 98，便能算真實波幅 10 點。由於缺同時的買賣報價，報價差留空；由於沒有主動成交分類，Delta 也留空。"
+      ]
     }
   ],
   "glossary": [
@@ -63,6 +71,16 @@
       "en": "Data availability",
       "zh": "資料可得性",
       "note": "需要的欄位與時點未到齊，就保留未決，不合成不存在的資料。"
+    },
+    {
+      "en": "True Range (TR)",
+      "zh": "真實波幅",
+      "note": "以當棒最高、最低與前收的最遠距離計算。ATR 是把 TR 作平滑後的指標。"
+    },
+    {
+      "en": "Bid–ask spread",
+      "zh": "買賣報價差",
+      "note": "本例使用同一時點的最佳賣價減最佳買價，未含滑價或費用。"
     }
   ],
   "exercise": {
@@ -121,6 +139,39 @@
       "license": "未取得全文翻譯或原圖重刊授權；本篇為短摘要及本站原創整理。"
     },
     {
+      "title": "Wyckoff Analytics｜公開課綱的棒幅與實體",
+      "originalTitle": "Wyckoff Trading Course (WTC-1) - Complete 10-Session Curriculum",
+      "url": "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/",
+      "author": "Wyckoff Analytics",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。原頁未見第七單元的確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "StockCharts｜真實波幅如何納入前收",
+      "originalTitle": "True Range",
+      "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/true-range",
+      "author": "StockCharts ChartSchool",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 TR 計算、前一棒收盤的用途及 TR 與 ATR 的不同。原頁未顯示可核對的本節確切日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "CME｜報價差、深度與成交成本分欄",
+      "originalTitle": "CME Liquidity Tool User Guide",
+      "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+      "author": "CME Group",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。原頁未見可核對的確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
       "title": "CME 最佳買賣報價、成交與深度資料的差異",
       "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
       "author": "CME Group DataMine",
@@ -159,7 +210,7 @@
   ],
   "translationStatus": "本站原創比較；非來源全文翻譯。",
   "provenance": "不同作者與平台的定義分別歸屬來源。Brooks Main 12A／15A 僅為相關補讀，與 Forex 共用的基礎部分；其他流派沒有因此變成 Brooks 官方課程內容。",
-  "revision": "2026-12-11",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "同一突破被三種流派命名，可以把三份主觀機率相乘嗎？",
@@ -190,6 +241,16 @@
       ],
       "answerIndex": 2,
       "explanation": "格式與計算有出處，不等於以該資料交易就獲利。"
+    },
+    {
+      "question": "只有前收和同一根 K 棒的 OHLC、總量，哪些數字可以從這份資料核對？",
+      "choices": [
+        "只有最佳買賣報價差",
+        "棒幅與真實波幅；報價差和 Delta 都待查",
+        "只要知道高低點，就能倒推報價差和 Delta"
+      ],
+      "answerIndex": 1,
+      "explanation": "棒幅 8 與真實波幅 10 都能由給定價格重算。報價差需要同時的最佳買賣報價，Delta 另需可核對的成交分類。"
     }
   ]
 }

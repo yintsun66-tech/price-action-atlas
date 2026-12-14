@@ -8,7 +8,7 @@
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；英文來源僅作有限摘要，不提供未授權完整譯文",
   "provenance": "原典定義與本站應用推論逐段區分。公開英文教材僅用於核對概念；合成數字、重播程序與測驗由本站自編。未觀看或轉載付費課程，未複製原站圖形，未宣稱已辨識操盤者、證實市場意圖或驗證收益。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "id": "wyckoff-effort",
   "topic": "成交量",
   "title": "努力與結果：大量卻少有進展，先提出問題再下結論",
@@ -77,6 +77,14 @@
         "兩條路徑都比各自共同的同時段基準活躍，900 ÷ 600＝1.50 倍。再看價格結果：甲棒幅 31 點，收在上緣外 50 點；乙棒幅 78 點，收在上緣內 5 點。乙的盤中波動較大，卻沒保住外側收盤。若只看相對量或棒幅，兩個欄位都可能遮掉這個差別。",
         "Fraser 的兩個歷史股票案例也觀察突破後有沒有留住外側區域。Miracoup 的繁中算例則把相對量、棒幅和收盤位置分列。本站用合成的十分鐘例練習相同的分欄，圖中沒有更早的累積階段、後續回測或交易者身分資料，因此威科夫階段與止跌／反轉仍須另查。"
       ]
+    },
+    {
+      "heading": "進階｜同一根棒，為什麼有 8、10 和 1 三個數字？",
+      "paragraphs": [
+        "本站合成例先給定前收 98，現棒開 101、高 108、低 100、收 104，另給收線時同時可見的最佳買價 104、最佳賣價 105。威科夫公開課綱的 spread 指棒幅（bar range），高 108 減低 100 是 8 點；實體從開 101 到收 104，為向上 3 點。評估「努力與結果」還要再看成交量及所在位置。",
+        "真實波幅（True Range，TR）也看前一根收盤。因為前收 98 低於這一根的最低價，最高 108 減前收 98 得 10 點。買賣報價差（bid–ask spread）來自同一時點的兩筆報價，105 減 104 得 1 點。三個量各自記入自己的欄位。",
+        "反例｜只把最佳買價改成 102、最佳賣價改成 106，價棒與前收全保留。新快照的報價差變為 4 點，已收線的棒幅仍是 8，真實波幅仍是 10。兩張報價快照是同一價棒資料的兩種假設，無法由此重建時段內平均報價差。"
+      ]
     }
   ],
   "glossary": [
@@ -99,6 +107,16 @@
       "en": "Competing hypotheses",
       "zh": "競爭假說",
       "note": "針對相同證據保留多種解釋，再以事前條件檢查。"
+    },
+    {
+      "en": "True Range (TR)",
+      "zh": "真實波幅",
+      "note": "以當棒最高、最低與前收的最遠距離計算。ATR 是把 TR 作平滑後的指標。"
+    },
+    {
+      "en": "Bid–ask spread",
+      "zh": "買賣報價差",
+      "note": "本例使用同一時點的最佳賣價減最佳買價，未含滑價或費用。"
     }
   ],
   "exercise": {
@@ -172,6 +190,39 @@
       "access": "實讀公開繁中教材",
       "scope": "相對量、假設價量表與後續測試段落。日期以頁尾發布欄核對。日線基準出自作者的算例。",
       "license": "本站摘要，附原文。"
+    },
+    {
+      "title": "Wyckoff Analytics｜公開課綱的棒幅與實體",
+      "originalTitle": "Wyckoff Trading Course (WTC-1) - Complete 10-Session Curriculum",
+      "url": "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/",
+      "author": "Wyckoff Analytics",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。原頁未見第七單元的確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "StockCharts｜真實波幅如何納入前收",
+      "originalTitle": "True Range",
+      "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/true-range",
+      "author": "StockCharts ChartSchool",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 TR 計算、前一棒收盤的用途及 TR 與 ATR 的不同。原頁未顯示可核對的本節確切日。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "CME｜報價差、深度與成交成本分欄",
+      "originalTitle": "CME Liquidity Tool User Guide",
+      "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+      "author": "CME Group",
+      "language": "英文",
+      "checked": "2026-12-14",
+      "access": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。原頁未見可核對的確切發布或修訂日。",
+      "license": "本站繁中選段摘要及原文連結。"
     }
   ],
   "caseQuiz": [
@@ -234,6 +285,16 @@
       ],
       "answerIndex": 0,
       "explanation": "相對量為 900 ÷ 600＝1.50 倍。乙的 78 點是高低範圍，24,995 比 25,000 低 5 點，仍收回區間。"
+    },
+    {
+      "question": "前收 98、現棒高 108、低 100，同時最佳買 104、賣 105。棒幅、TR、報價差各是多少？",
+      "choices": [
+        "8、10、1 點",
+        "10、8、1 點",
+        "8、1、10 點"
+      ],
+      "answerIndex": 0,
+      "explanation": "棒幅 108 − 100 = 8。TR 納入前收 98，最大距離為 108 − 98 = 10。報價差是 105 − 104 = 1。"
     }
   ]
 }

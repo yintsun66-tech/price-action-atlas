@@ -172,8 +172,10 @@ test('威科夫量價和突破跟進共用價量，棒幅與外側收盤分開',
   assert.equal(900 / 600, 1.5);
   const effort = articles.find(article => article.id === 'wyckoff-effort');
   const breakout = articles.find(article => article.id === 'bp2-breakout-followthrough');
-  assert.equal(effort.sections.at(-1).paragraphs[0], breakout.sections.at(-1).paragraphs[0]);
-  assert.match(effort.caseQuiz.at(-1).explanation, /78 點.*低 5 點/);
+  const comparison = effort.sections.find(section => section.heading.includes('同為 1.50 倍'));
+  assert.equal(comparison.paragraphs[0], breakout.sections.at(-1).paragraphs[0]);
+  const comparisonQuestion = effort.caseQuiz.find(item => item.question.startsWith('甲、乙都成交 900'));
+  assert.match(comparisonQuestion.explanation, /78 點.*低 5 點/);
   assert.match(breakout.caseQuiz.at(-1).explanation, /25,050.*24,995/);
   assert.match(read('images/study/wyckoff-same-relative-volume-results.svg'), /900 ÷ 600＝1\.50 倍/);
   assert.match(read('images/study/breakout-same-volume-close-side.svg'), /25,060，收 24,995/);
@@ -376,4 +378,18 @@ test('切分前檢查實際可用時間，保留各起點當時的訓練名單',
   assert.match(lab.caseQuiz.at(-1).explanation,/兩個起點保留自己的快照及前處理參數/);
   const svg = read('images/study/pa3-label-availability-cutoff.svg');
   for (const row of events) for (const value of [row.start,row.end,row.available]) assert.ok(svg.includes(value));
+});
+
+test('一根價棒的棒幅、真實波幅及報價差各自用正確欄位', () => {
+  const prices = {high:108,low:100,previousClose:98};
+  const barRange = prices.high - prices.low;
+  const trueRange = Math.max(barRange, prices.high - prices.previousClose, prices.previousClose - prices.low);
+  const quotes = [{bid:104,ask:105},{bid:102,ask:106}];
+  assert.deepEqual(quotes.map(({bid,ask}) => [barRange,trueRange,ask - bid]), [[8,10,1],[8,10,4]]);
+  const effort = articles.find(article => article.id === 'wyckoff-effort');
+  const school = articles.find(article => article.id === 'school4-comparison');
+  assert.match(effort.caseQuiz.at(-1).explanation,/105 − 104 = 1/);
+  assert.match(school.caseQuiz.at(-1).explanation,/Delta 另需可核對的成交分類/);
+  const svg = read('images/study/wyckoff-spread-tr-quote.svg');
+  for (const value of ['高 108 − 低 100 = 8','高 108 − 前收 98 = 10','最佳賣 105 − 最佳買 104 = 1']) assert.ok(svg.includes(value));
 });
