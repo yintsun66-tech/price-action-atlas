@@ -1063,7 +1063,7 @@
       "height": 333,
       "mobileWidth": 360,
       "mobileHeight": 333,
-      "afterSection": 8,
+      "afterSection": 9,
       "synthetic": true,
       "caption": "本站另設的 B2 甲、乙均在 B1 高低範圍內。僅給高低收，不畫未提供的開盤或棒內路徑。",
       "alt": "上緣為 25,000。B1 高 25,042、低 24,988、收 25,036。B2 甲、乙皆高 25,040；甲低 25,010，收 25,028，乙低 24,995，收 24,998。"
@@ -1122,7 +1122,7 @@
       "caption": "本站合成例。09:30:03 可按甲更新；若採乙，須等到 09:30:06 新增下一棒。",
       "alt": "09:30:00 區間結束，09:30:02 資料到齊，09:30:03 運算完成，09:30:06 檢查到新一棒。",
       "article": "pp2-closed-higher-frame",
-      "afterSection": 7,
+      "afterSection": 8,
       "synthetic": true,
       "mobileSrc": "images/study/higher-frame-clock-vs-next-bar.svg",
       "mobileWidth": 360,
@@ -1197,7 +1197,7 @@
       "caption": "本站合成例。兩條後續路徑都成交 900；甲保留外側收盤，乙盤中創更高卻收回區間。",
       "alt": "上緣 25,000。共同突破棒收 25,036。下一棒甲高 25,056 收 25,050，乙高 25,060 收 24,995。兩條路徑互斥。",
       "article": "bp2-breakout-followthrough",
-      "afterSection": 8,
+      "afterSection": 9,
       "synthetic": true,
       "mobileSrc": "images/study/breakout-same-volume-close-side.svg",
       "mobileWidth": 360,
@@ -1531,6 +1531,21 @@
       "mobileWidth": 640,
       "mobileHeight": 500,
       "synthetic": true,
+      "afterSection": 8
+    },
+    {
+      "id": "two-intraday-closes-two-daily-outcomes",
+      "article": "pp2-closed-higher-frame",
+      "src": "images/study/two-intraday-closes-two-daily-outcomes.svg",
+      "mobileSrc": "images/study/two-intraday-closes-two-daily-outcomes.svg",
+      "width": 640,
+      "height": 650,
+      "mobileWidth": 640,
+      "mobileHeight": 650,
+      "synthetic": true,
+      "title": "同樣兩個盤中收盤，日線可以有兩種結果",
+      "alt": "第 1 日低 97、日收 99、均線 101.67。第 2 日 09:40 十分鐘收 98、10:20 收 96。在 13:45:03 資料確認後，甲日收 98、均線 99.67，連續兩日收在均線下；乙日收 102、均線 101.00，連續中斷。兩案的第 2 日日收均高於前一日低點 97。",
+      "caption": "同一組合成資料。盤中只讀十分鐘收盤。兩條日線分支都在 13:45:03 才能確定，日期與時刻皆為題目設定。",
       "afterSection": 8
     }
   ]

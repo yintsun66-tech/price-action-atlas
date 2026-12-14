@@ -74,9 +74,9 @@ test('教材來源連結對應已有閱讀紀錄的去重來源', () => {
  assert.equal(byId.get(links['pa3-research-register'][0]).status, 'excerpt-summary');
 });
 test('收線和資料可用時點分開，候選帳本收合不藏掉延遲限制',()=>{
- const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');assert.ok(g.check.question.includes('09:30:01'));assert.ok(g.check.answer.includes('09:30:03'));assert.equal(g.advancedFrom,6);const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,2);assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));assert.ok(read(g.figure.src).includes('09:35 補傳'));
- const check=a.caseQuiz.at(-1);
- assert.ok(check.question.includes('09:30:04'));
+ const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');assert.ok(g.check.question.includes('09:30:01'));assert.ok(g.check.answer.includes('09:30:03'));assert.equal(g.advancedFrom,6);const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,a.sections.length-g.advancedFrom);assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));assert.ok(read(g.figure.src).includes('09:35 補傳'));
+ const check=a.caseQuiz.find(item=>item.question.includes('09:30:04'));
+ assert.ok(check);
  assert.ok(check.choices[check.answerIndex].includes('甲可更新'));
  assert.ok(check.explanation.includes('新增下一棒的 09:30:06'));
 });
@@ -173,10 +173,12 @@ test('威科夫量價和突破跟進共用價量，棒幅與外側收盤分開',
   const effort = articles.find(article => article.id === 'wyckoff-effort');
   const breakout = articles.find(article => article.id === 'bp2-breakout-followthrough');
   const comparison = effort.sections.find(section => section.heading.includes('同為 1.50 倍'));
-  assert.equal(comparison.paragraphs[0], breakout.sections.at(-1).paragraphs[0]);
+  const breakoutVolume = breakout.sections.find(section => section.heading.includes('量一樣時'));
+  assert.equal(comparison.paragraphs[0], breakoutVolume.paragraphs[0]);
   const comparisonQuestion = effort.caseQuiz.find(item => item.question.startsWith('甲、乙都成交 900'));
   assert.match(comparisonQuestion.explanation, /78 點.*低 5 點/);
-  assert.match(breakout.caseQuiz.at(-1).explanation, /25,050.*24,995/);
+  const breakoutVolumeQuiz = breakout.caseQuiz.find(item => item.question.includes('成交量相同'));
+  assert.match(breakoutVolumeQuiz.explanation, /25,050.*24,995/);
   assert.match(read('images/study/wyckoff-same-relative-volume-results.svg'), /900 ÷ 600＝1\.50 倍/);
   assert.match(read('images/study/breakout-same-volume-close-side.svg'), /25,060，收 24,995/);
 });
@@ -642,4 +644,24 @@ test('二次進場的共識比例、機會基準與收線比較使用相同資�
     assert.ok(secondEntry.caseQuiz.at(-1).explanation.includes(price));
   }
   assert.match(secondEntry.caseQuiz.at(-1).explanation, /標記只在 10:10 產出/);
+});
+
+test('盤中破前低、兩日收低於均線與日收破前低分開驗算', () => {
+  const avg = values => values.reduce((sum, n) => sum + n, 0) / values.length;
+  assert.equal(avg([104, 102, 99]).toFixed(2), '101.67');
+  assert.equal(avg([102, 99, 98]).toFixed(2), '99.67');
+  assert.equal(avg([102, 99, 102]).toFixed(2), '101.00');
+  const priorDayLow = 97;
+  assert.equal(96 < priorDayLow, true);
+  assert.equal(98 < priorDayLow, false);
+  assert.equal(102 < avg([102, 99, 102]), false);
+  const highFrame = articles.find(article => article.id === 'pp2-closed-higher-frame');
+  const followThrough = articles.find(article => article.id === 'bp2-breakout-followthrough');
+  assert.equal(highFrame.sections.at(-1).paragraphs[0], followThrough.sections.at(-1).paragraphs[0]);
+  assert.match(highFrame.caseQuiz.at(-1).explanation, /第二個日收盤仍待確認/);
+  assert.match(followThrough.caseQuiz.at(-1).explanation, /98 仍高於 97/);
+  const figure = read('images/study/two-intraday-closes-two-daily-outcomes.svg');
+  for (const value of ['09:40 收 98', '10:20 收 96', '13:45:03', '98 ＜ 99.67', '102 ＞ 101.00']) {
+    assert.ok(figure.includes(value));
+  }
 });
