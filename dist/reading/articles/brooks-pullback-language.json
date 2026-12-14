@@ -49,6 +49,14 @@
         "一個人類容易理解的詞，不一定能直接交給程式。若未來要量化，需補上邊界、計數重設、資料缺漏與同棒觸發等細節，並用反例測試。不能因為畫面上寫了『第二次進場』，就把未定義的判斷包成自動交易功能。",
         "目前的學習目標是讓同一份資料在不同日期得到一致的描述。完成後回看五個沒有採用這個名稱的案例，說明缺少哪一項條件。能解釋為何不成立，往往比蒐集更多看似成立的例圖更能檢查理解程度。"
       ]
+    },
+    {
+      "heading": "進階｜陰棒、跌破前棒低點與收回區間",
+      "paragraphs": [
+        "沿用同一組合成價格。第二根開 106、低 103、收 105，是一根陰棒；它的低點 103 仍高於前棒低點 102。盤中曾低於小區間上緣 104，收盤又回到 104 之上。三個條件可以分開記錄。",
+        "第三根低 100、收 101。它跌破前一根低點 103，並收回 98–104 小區間。若把它叫作小區間的上破失敗，應附上本文採用的收回條件。更大範圍是否反轉仍需其他結構證據。",
+        "反例｜單看第二根的陰棒就宣告已跌破前棒低點、或已收回小區間，兩項都和價格資料不符。Brooks 公開論壇也有讀者問這兩個條件的差別，原頁未取得講師答覆。本站範例用價格直接檢查。"
+      ]
     }
   ],
   "glossary": [
@@ -94,6 +102,30 @@
       "license": "未確認全文翻譯與重刊授權"
     },
     {
+      "title": "Brad｜跌破 9 月 27 日低點後，反轉仍等買盤跟進",
+      "originalTitle": "Emini Failed Breakout below September 27 Low",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-september-low/",
+      "author": "Brad（官方頁署名）",
+      "language": "英文",
+      "published": "2023-10-05",
+      "checked": "2026-12-14",
+      "access": "公開 E-mini 日報英文正文",
+      "scope": "實讀 E-mini 日線段落。頁面日報日期與署名可核對；時區未另推定。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Brooks 公開論壇｜陰棒與跌破前棒低點，算同一件事嗎？",
+      "originalTitle": "failed breakout",
+      "url": "https://www.brookstradingcourse.com/support-forum/15-breakouts/failed-breakout/",
+      "author": "Newton Passos（發問會員）",
+      "language": "英文",
+      "published": "2023-08-24",
+      "checked": "2026-12-14",
+      "access": "官方網站上的公開會員問題",
+      "scope": "實讀當頁公開會員問題及帖數，未取得講師答覆。原帖顯示此日，時區未標。所取得頁面只顯示一篇帖文。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
       "title": "Galen Woods 用趨勢線與通道觀察回檔",
       "url": "https://www.tradingsetupsreview.com/trading-pullbacks-using-trend-lines-price-channels/",
       "author": "Galen Woods",
@@ -121,10 +153,89 @@
       "topic": "市場週期",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
       "relation": "相關主題補讀"
+    },
+    {
+      "version": "Main／Forex 共用基礎",
+      "unit": "15F",
+      "topic": "突破失敗後，原趨勢延續或反轉？",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15f-breakouts/",
+      "relation": "相關主題補讀"
     }
   ],
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "官方公開詞彙表為核對入口；本頁不是官方中文詞彙表或完整翻譯。Main 12A 只是背景相關補讀，不聲稱是本頁所有術語的精確課程出處。",
-  "revision": "2026-12-11"
+  "revision": "2026-12-14",
+  "chartCase": {
+    "title": "兩個已知上緣，同一組已收線棒",
+    "context": "本站合成三根棒。研究前已寫下小區間 98–104 與大區間 98–108。先在每根收線後記最高價、收盤及對應區間。",
+    "startAt": 1,
+    "yDomain": [
+      96,
+      112
+    ],
+    "levels": [
+      {
+        "price": 104,
+        "label": "小 104"
+      },
+      {
+        "price": 108,
+        "label": "大 108"
+      },
+      {
+        "price": 98,
+        "label": "下緣 98"
+      }
+    ],
+    "bars": [
+      {
+        "o": 103,
+        "h": 109,
+        "l": 102,
+        "c": 106
+      },
+      {
+        "o": 106,
+        "h": 107,
+        "l": 103,
+        "c": 105
+      },
+      {
+        "o": 105,
+        "h": 106,
+        "l": 100,
+        "c": 101
+      }
+    ],
+    "notes": [
+      "第一根高 109、收 106。先判斷最高價與收盤各自是否越過兩條線。",
+      "第二根開 106、低 103、收 105。比較本根陰陽、前棒低點 102，以及小區間上緣 104。",
+      "第三根收 101，低於小區間上緣 104，且仍高於兩個區間的下緣 98。更新當下記錄，保留前兩根的判讀。"
+    ]
+  },
+  "caseQuiz": [
+    {
+      "afterBar": 2,
+      "question": "第二根開 106、低 103、收 105；前一根最低 102。當下可確認什麼？",
+      "choices": [
+        "陰棒，盤中低於 104，但未跌破前棒低點或收回小區間",
+        "跌破前棒低點，且收回小區間",
+        "只要收陰就已確認大區間趨勢反轉"
+      ],
+      "answerIndex": 0,
+      "explanation": "收 105 低於開 106。低 103 雖低於 104，仍高於前低 102，且 105 收在 104 以上。"
+    },
+    {
+      "afterBar": 3,
+      "question": "第三根低 100、收 101。只用題目資料，最精確的標籤是什麼？",
+      "choices": [
+        "小區間上破失敗，並已證明更大週期反轉",
+        "跌過前棒低點 103 並收回小區間，更大範圍未判定",
+        "盤中越界，收盤仍留在 104 以上"
+      ],
+      "answerIndex": 1,
+      "explanation": "100 低於 103，101 在 98–104 之內。這可更新小區間標籤；大區間趨勢仍待確認。"
+    }
+  ]
 }

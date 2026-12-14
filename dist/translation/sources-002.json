@@ -1,5 +1,309 @@
 [
   {
+    "id": "dc09ede449c1d38922a9",
+    "url": "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+    "sourceTitle": "The predictive ability of technical trading rules: an empirical analysis of developed and emerging equity markets",
+    "titleZh": "Kevin Rink｜技術規則的樣本內優勢能延續嗎？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者以 23 個已開發、18 個新興市場的股票指數日收盤資料，比較 6,406 條簡單技術規則與買入持有。部分市場早期有樣本內優勢，效力隨時間轉弱，且對交易成本敏感。另以每 36 個月選出相對夏普比率最高的規則，在下一個 36 個月觀察。樣本外結果大多未達統計顯著，或顯著落後基準。",
+    "readScope": "實讀摘要、導言研究範圍、第 6 節的成本設計與結果、第 7 節樣本外方法及重要結果、第 8 節限制與結語，以及原頁授權。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "rink-2023-technical-rules-sample-persistence"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "rink-2023-technical-rules-sample-persistence",
+        "url": "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+        "sourceTitle": "The predictive ability of technical trading rules: an empirical analysis of developed and emerging equity markets",
+        "sourceTitleZh": "Kevin Rink｜技術規則的樣本內優勢能延續嗎？",
+        "authorConfirmed": "Kevin Rink",
+        "published": "2023-08-12",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "已核對 2023-08-12 出版版本，期刊卷期為 2023 年 12 月；未發現另列修訂日期。",
+        "readScope": "實讀摘要、導言研究範圍、第 6 節的成本設計與結果、第 7 節樣本外方法及重要結果、第 8 節限制與結語，以及原頁授權。",
+        "summaryZh": "作者以 23 個已開發、18 個新興市場的股票指數日收盤資料，比較 6,406 條簡單技術規則與買入持有。部分市場早期有樣本內優勢，效力隨時間轉弱，且對交易成本敏感。另以每 36 個月選出相對夏普比率最高的規則，在下一個 36 個月觀察。樣本外結果大多未達統計顯著，或顯著落後基準。",
+        "keyPointsZh": [
+          "研究的成本用單程基點，教材的算例用每筆完整來回成本。在兩個口徑之間比較前應先換算。"
+        ],
+        "shortExcerpt": {
+          "en": "However, in-sample outperformance does not imply out-of-sample outperformance",
+          "zh": "不過，樣本內的表現優勢並不意味著在樣本外也會有優勢。",
+          "scope": "第 7 節原句選段。原作者 Kevin Rink；本站繁中譯。",
+          "license": {
+            "name": "原文 CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "limitsZh": "涉及研究列出的規則與國家股票指數日收盤資料。未檢驗人工裁量日內模式、微台、BTC 或本站策略。本站沒有重跑研究、表格或成本檢定。",
+        "evidence": {
+          "urls": [
+            "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "accessMethod": "出版商公開文字。原文 CC BY 4.0，本文內容為摘要與一個翻譯選段。",
+          "scope": "摘要、導言與第 6–8 節的指定範圍，未重刊表圖。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-08-12",
+    "dateNoteZh": "已核對 2023-08-12 出版版本，期刊卷期為 2023 年 12 月；未發現另列修訂日期。",
+    "keyPointsZh": [
+      "研究的成本用單程基點，教材的算例用每筆完整來回成本。在兩個口徑之間比較前應先換算。"
+    ],
+    "limitsZh": "涉及研究列出的規則與國家股票指數日收盤資料。未檢驗人工裁量日內模式、微台、BTC 或本站策略。本站沒有重跑研究、表格或成本檢定。",
+    "evidence": {
+      "urls": [
+        "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "accessMethod": "出版商公開文字。原文 CC BY 4.0，本文內容為摘要與一個翻譯選段。",
+      "scope": "摘要、導言與第 6–8 節的指定範圍，未重刊表圖。"
+    },
+    "shortExcerpt": {
+      "en": "However, in-sample outperformance does not imply out-of-sample outperformance",
+      "zh": "不過，樣本內的表現優勢並不意味著在樣本外也會有優勢。",
+      "scope": "第 7 節原句選段。原作者 Kevin Rink；本站繁中譯。",
+      "license": {
+        "name": "原文 CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Kevin Rink"
+  },
+  {
+    "id": "de85b278e063f39088c3",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-above-trading-range-low/",
+    "sourceTitle": "Emini closed above 9-month trading range low",
+    "titleZh": "Brad Wolff｜區間下緣收回，與區間中段的情境不同",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Brad 描述日線重新收在九個月區間的下緣上方，把區間中段視為後續可能測試的位置。在次日的公開回覆，他另以盤中第 20 棒說明，即使一根空頭棒很大，位於當時正在形成的區間中段，仍須納入較高低點和重新上推的風險。",
+    "readScope": "實讀日線下緣收回、中線測試展望、當日日內摘要，以及 Brad 於 2022-06-01 的區間中段答覆。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-151853"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-range-location",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-151853"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-151853"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-151853",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-151853",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-above-trading-range-low/",
+        "sourceTitle": "Emini closed above 9-month trading range low",
+        "sourceTitleZh": "Brad Wolff｜區間下緣收回，與區間中段的情境不同",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2022-05-31",
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀日線下緣收回、中線測試展望、當日日內摘要，以及 Brad 於 2022-06-01 的區間中段答覆。",
+        "summaryZh": "Brad 描述日線重新收在九個月區間的下緣上方，把區間中段視為後續可能測試的位置。在次日的公開回覆，他另以盤中第 20 棒說明，即使一根空頭棒很大，位於當時正在形成的區間中段，仍須納入較高低點和重新上推的風險。",
+        "keyPointsZh": [
+          "同一個區間內，靠邊時看返回反應，到了中段要重查兩側空間及附近的阻力或支撐。"
+        ],
+        "limitsZh": "歷史 E-mini 報告及作者回覆。未重算行情或檢查委託，原文主觀機率沒有改寫為研究統計。",
+        "dateNoteZh": "文章標 2022-05-31，選讀回覆標 2022-06-01。未核實其他修訂日。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-above-trading-range-low/",
+            "https://www.brookstradingcourse.com/trade-price-action/",
+            "https://www.brookstradingcourse.com/trade-forex-price-action/"
+          ],
+          "accessMethod": "直接讀取公開分析文字與官方課綱索引",
+          "scope": "實讀日線下緣收回、中線測試展望、當日日內摘要，以及 Brad 於 2022-06-01 的區間中段答覆。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "18A",
+            "topic": "交易區間：定義與特徵",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "18A",
+        "topic": "交易區間：定義與特徵",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2022-05-31",
+    "dateNoteZh": "文章標 2022-05-31，選讀回覆標 2022-06-01。未核實其他修訂日。",
+    "keyPointsZh": [
+      "同一個區間內，靠邊時看返回反應，到了中段要重查兩側空間及附近的阻力或支撐。"
+    ],
+    "limitsZh": "歷史 E-mini 報告及作者回覆。未重算行情或檢查委託，原文主觀機率沒有改寫為研究統計。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-above-trading-range-low/",
+        "https://www.brookstradingcourse.com/trade-price-action/",
+        "https://www.brookstradingcourse.com/trade-forex-price-action/"
+      ],
+      "accessMethod": "直接讀取公開分析文字與官方課綱索引",
+      "scope": "實讀日線下緣收回、中線測試展望、當日日內摘要，以及 Brad 於 2022-06-01 的區間中段答覆。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
+    "id": "df4df707ac450b2e8e10",
+    "url": "https://www.tradingsetupsreview.com/price-action-trading-strategies/",
+    "sourceTitle": "Price Action Trading Strategies Beyond Price Patterns",
+    "titleZh": "完整策略超越型態：行情背景、進場條件與退出計畫",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Woods 把策略分成方向判斷、進場條件與退出計畫，型態只是其中一部分。他以事後選例說明背景的重要，也承認盤中即時辨識才是難處。進場條件可協助界定停損；退出則同時處理判斷錯誤，以及方向有利時的目標。",
+    "readScope": "已讀原作者公開文字正文至結語及日期：行情背景、進場條件、退出計畫三部分。未核驗圖像、外連教材或付費課程。",
+    "checked": "2026-10-31",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-structural-stop",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-woods-context-setup-exit"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-woods-context-setup-exit",
+        "url": "https://www.tradingsetupsreview.com/price-action-trading-strategies/",
+        "sourceTitle": "Price Action Trading Strategies Beyond Price Patterns",
+        "sourceTitleZh": "完整策略超越型態：行情背景、進場條件與退出計畫",
+        "authorConfirmed": "Galen Woods",
+        "published": "2014-03-27",
+        "dateNoteZh": "頁尾列首次發布 2014-03-27、更新 2022-04-26；本次收錄不表示新發表。",
+        "checked": "2026-10-31",
+        "status": "body-summary",
+        "readScope": "已讀原作者公開文字正文至結語及日期：行情背景、進場條件、退出計畫三部分。未核驗圖像、外連教材或付費課程。",
+        "summaryZh": "Woods 把策略分成方向判斷、進場條件與退出計畫，型態只是其中一部分。他以事後選例說明背景的重要，也承認盤中即時辨識才是難處。進場條件可協助界定停損；退出則同時處理判斷錯誤，以及方向有利時的目標。",
+        "keyPointsZh": [
+          "高低點、趨勢線、支撐阻力等被列為判讀背景的工具，沒有提供可直接套用的通用勝率。",
+          "作者明說範例是事後挑選；不能把圖例的成功視為前瞻或樣本外驗證。"
+        ],
+        "shortExcerpt": {
+          "en": "price patterns form only a part",
+          "zh": "價格型態只構成其中一部分。",
+          "scope": "原文談完整交易策略的組成；沒有否定型態的用途。"
+        },
+        "termNotes": [
+          {
+            "en": "market bias",
+            "zh": "行情方向判斷",
+            "note": "此處指市場偏向上行或下行的背景，不是研究統計中的偏誤。"
+          },
+          {
+            "en": "100% projection",
+            "zh": "百分之百等幅投射",
+            "note": "本文指把先前推進波幅等量延伸的目標距離；百分比不是勝率。"
+          }
+        ],
+        "editorNotesZh": [
+          "機率語氣校註：文中較近支撐阻力是較可能觸及的目標，屬作者的相對、定性判斷；沒有數值估計或實測分母，不能補成固定勝率。"
+        ],
+        "limitsZh": "原作者教學，非獨立績效驗證。站內銷售教材；頁尾將交易圖例列為教育選例，未取得全文翻譯授權。本摘要不驗證方法對微台或 BTC 的效果。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingsetupsreview.com/price-action-trading-strategies/"
+          ],
+          "accessMethod": "實際讀取英文原作者公開文章正文",
+          "scope": "正文三部分、結語、首次發布與更新日期，以及教育用途聲明；未逐項讀取外連、原圖或付費教材。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2014-03-27",
+    "dateNoteZh": "頁尾列首次發布 2014-03-27、更新 2022-04-26；本次收錄不表示新發表。",
+    "keyPointsZh": [
+      "高低點、趨勢線、支撐阻力等被列為判讀背景的工具，沒有提供可直接套用的通用勝率。",
+      "作者明說範例是事後挑選；不能把圖例的成功視為前瞻或樣本外驗證。"
+    ],
+    "limitsZh": "原作者教學，非獨立績效驗證。站內銷售教材；頁尾將交易圖例列為教育選例，未取得全文翻譯授權。本摘要不驗證方法對微台或 BTC 的效果。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingsetupsreview.com/price-action-trading-strategies/"
+      ],
+      "accessMethod": "實際讀取英文原作者公開文章正文",
+      "scope": "正文三部分、結語、首次發布與更新日期，以及教育用途聲明；未逐項讀取外連、原圖或付費教材。"
+    },
+    "shortExcerpt": {
+      "en": "price patterns form only a part",
+      "zh": "價格型態只構成其中一部分。",
+      "scope": "原文談完整交易策略的組成；沒有否定型態的用途。"
+    },
+    "termNotes": [
+      {
+        "en": "market bias",
+        "zh": "行情方向判斷",
+        "note": "此處指市場偏向上行或下行的背景，不是研究統計中的偏誤。"
+      },
+      {
+        "en": "100% projection",
+        "zh": "百分之百等幅投射",
+        "note": "本文指把先前推進波幅等量延伸的目標距離；百分比不是勝率。"
+      }
+    ],
+    "editorNotesZh": [
+      "機率語氣校註：文中較近支撐阻力是較可能觸及的目標，屬作者的相對、定性判斷；沒有數值估計或實測分母，不能補成固定勝率。"
+    ],
+    "authorConfirmed": "Galen Woods"
+  },
+  {
     "id": "dfafe0282e69d429a562",
     "url": "https://www.youtube.com/watch?v=guYhIhMkTv8",
     "sourceTitle": "Brad Wolff - Brooks Trading Room Open House November 1, 2024",
@@ -566,7 +870,7 @@
       {
         "kind": "article-source",
         "id": "brooks-pullback-language",
-        "index": 1
+        "index": 3
       },
       {
         "kind": "review",
@@ -4848,94 +5152,6 @@
     "courseRefs": [],
     "authors": [
       "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0089eddf1559db1279b2",
-    "url": "https://www.youtube.com/watch?v=LdebksrlWmk",
-    "sourceTitle": "Trade With Me: Live Trading Program",
-    "titleZh": "Trade With Me｜實作交易計畫介紹",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-LdebksrlWmk"
-      }
-    ],
-    "resourceIds": [
-      "yt-LdebksrlWmk"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-LdebksrlWmk",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "00b644cb8c27832dc394",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-19a-support-resistance/",
-    "sourceTitle": "支撐壓力",
-    "titleZh": "支撐壓力",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "支撐壓力"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "00f28c3a12c12c45aa3b",
-    "url": "https://www.quantsystems.ca/course/sa2i",
-    "sourceTitle": "Systems Academy 2i",
-    "titleZh": "Systems Academy｜公開入門與介紹",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-sa2i"
-      }
-    ],
-    "resourceIds": [
-      "qs-sa2i"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-sa2i",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
     ]
   }
 ]

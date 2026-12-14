@@ -322,3 +322,21 @@ test('換月例的接圖差額與分月成交對帳使用同一組合成價', ()
   assert.match(chart.caseQuiz.at(-1).explanation, /20,114 − 20,110 剩 4 點/);
   assert.match(ledger.caseQuiz.at(-1).explanation, /38 點，毛損益 380 元/);
 });
+
+test('回放區分兩個區間、陰棒與跌破前低，第三根答案不提前', () => {
+  const breakout = articles.find(article => article.id === 'brooks-breakout-test');
+  const pullback = articles.find(article => article.id === 'brooks-pullback-language');
+  assert.deepEqual(breakout.chartCase, pullback.chartCase);
+  const [small, large] = breakout.chartCase.levels.map(level => level.price);
+  const [first, second, third] = breakout.chartCase.bars;
+  assert.ok(first.h > large && first.c > small && first.c < large);
+  assert.ok(second.c < second.o && second.l < small && second.c > small && second.l > first.l);
+  assert.ok(third.l < second.l && third.c > 98 && third.c < small);
+  const runtime = {};
+  vm.runInNewContext(read('reader-practice.js'), runtime);
+  for (const article of [breakout, pullback]) {
+    const quiz = runtime.AtlasPractice.quizHTML(article, {visible:2, answers:{}});
+    assert.doesNotMatch(quiz, /收 101/);
+    assert.match(runtime.AtlasPractice.quizHTML(article, {visible:3, answers:{1:1}}), /101/);
+  }
+});
