@@ -60,6 +60,15 @@
         "25,040 到 24,975 回落 65 點，比上一段從 24,982 到 25,040 的 58 點還大。最近低點已跌破 7 點；更早的 24,940 還在下方 35 點。先改寫最近一段的強度紀錄，並保留更早的低點供下一步對照。",
         "反例｜只看到了 24,975，還無法確認形成較低高點，因為題目沒有給後續反彈。Brad 的兩份歷史報告分別示範在較大區間裡看緊密上推，以及跌出通道後繼續比對較早低點。本站的三個檢查價及波段算術是自編。"
       ]
+    },
+    {
+      "heading": "進階｜相鄰棒都重疊，整段還能往同一方向走嗎？",
+      "paragraphs": [
+        "本站合成四棒，各棒只用已收線的最高與最低。甲四根的高低區間依序是 100–104、101–105、100–104、101–105；乙是 100–102、101–103、102–104、103–105。兩段最高都是 105，最低都是 100，外框同為 5 點。",
+        "用乙逐棒計算。第一、二棒共同 101–102，第二、三棒共同 102–103，第三、四棒共同 103–104。相鄰重疊都寬 1 點，但把前三根一起看，只共同碰到 102，寬度已是 0。到第四根，最大低點 103 高於最小高點 102，連共通價位也沒有。",
+        "分開兩欄記錄：相鄰棒是否接續，四根棒共同區是否存在。乙的收盤及高低點逐步上移，這些是在四根收線後可直接讀到的方向證據；之後會不會進入橫盤，仍需等新的棒。",
+        "Brad Wolff 在 2024-03-01 的盤前分析同時提到日線重疊偏向橫盤，以及仍在緊多頭通道內。兩種觀察可以並存。本站算式只核對各棒高低及收盤的幾何關係，沒有代入作者的形態門檻或機率。"
+      ]
     }
   ],
   "glossary": [
@@ -126,6 +135,30 @@
       "access": "直接讀取公開分析文字與官方課綱索引",
       "scope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。",
       "license": "繁中選段摘要，附英文原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜日線重疊與仍存在的多頭通道",
+      "originalTitle": "Emini Overlapping Bars",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-overlapping-bars/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2024-03-01",
+      "checked": "2026-12-14",
+      "access": "原作者網站的公開英文正文",
+      "scope": "實讀 E-mini 日線與五分鐘盤前、前一日圖解說明、EURUSD 日線及盤後連結文字。未看交易室影片。以日報頁發布日為準，未核對修訂日期。",
+      "license": "本站繁中正文摘要與原文連結。"
+    },
+    {
+      "title": "Galen Woods｜單根窄幅棒與整段窄幅整理分開看",
+      "originalTitle": "3 Useful Tips for Intraday Price Action Trading",
+      "url": "https://www.tradingsetupsreview.com/3-useful-tips-intraday-price-action-trading/",
+      "author": "Galen Woods",
+      "language": "英文",
+      "published": "2014-07-29",
+      "checked": "2026-12-14",
+      "access": "原作者網站的公開英文正文",
+      "scope": "實讀開頭、整段窄幅、單根窄幅、動能與結語，另核對選例說明。發布與修訂日期取自原頁結構化資料，兩欄皆標 2014-07-29。",
+      "license": "本站繁中正文摘要與原文連結。"
     }
   ],
   "courseRefs": [
@@ -142,12 +175,19 @@
       "topic": "緊通道與微型通道",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-17a-tight-channels-micro-channels/",
       "relation": "相關主題補讀"
+    },
+    {
+      "version": "Main／Forex 共用基礎",
+      "unit": "18D",
+      "topic": "緊密交易區間、窄平台與限價單市場",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18d-trading-ranges/",
+      "relation": "相關主題補讀"
     }
   ],
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "來源是 Al Brooks 官方公開講義，僅作有限摘要。數字、分類欄位、管理比較皆為網站自編。Main 16D 經官方公開課綱與會員頁標題核對，未觀看付費影片。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "第二條路徑高低點抬高，但幾乎回吐每段漲幅，哪個描述最精確？",
@@ -188,6 +228,16 @@
       ],
       "answerIndex": 0,
       "explanation": "24,975 比 24,982 低 7 點，但比 24,940 高 35 點。題目未給後續反彈，因而仍不能確認新的高點結構。"
+    },
+    {
+      "question": "乙的相鄰棒每組都重疊 1 點。看到第三根收盤後，前三根的共同區是什麼？",
+      "choices": [
+        "共同價位只有 102，寬度為 0",
+        "共同帶是 101–103，寬 2 點",
+        "沒有共同價位，因為最後一根低點是 103"
+      ],
+      "answerIndex": 0,
+      "explanation": "當時只看前三根。最大低點和最小高點都是 102，所以共用一個價格點。第四根低點 103 要等它收線後才納入。"
     }
   ],
   "chartCase": {

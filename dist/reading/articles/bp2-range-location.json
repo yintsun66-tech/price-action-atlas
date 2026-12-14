@@ -76,6 +76,15 @@
         "10:10 的 25,110 比小區間上緣高 10 點，也比大區間上緣低 10 點。按十分鐘收盤看，先記「已出內框、仍在外框內」。到 10:20，25,125 才是這組紀錄第一次收在外框上緣之外。10:30 再收 25,130，這時才有第二次外側收盤。",
         "反例｜把 25,100 的站上記成已突破 25,120，就會漏記兩者之間的 10 點剩餘距離。Galen Woods 將已形成的盤整區用於支撐、壓力與空間判讀。Brad 也把日線內包棒與較短週期的緊縮分開描述。本站這組兩層邊界用來練習對齊參考線，18B「交易區間與突破模式」只供相關補讀。"
       ]
+    },
+    {
+      "heading": "進階｜外框同為 5 點，哪一組價格反覆落在同一帶？",
+      "paragraphs": [
+        "本站合成四棒，各棒只用已收線的最高與最低。甲四根的高低區間依序是 100–104、101–105、100–104、101–105；乙是 100–102、101–103、102–104、103–105。兩段最高都是 105，最低都是 100，外框同為 5 點。",
+        "沿圖由左往右看。想找每根都涵蓋的價格，先取各棒最低價的最大值，再取各棒最高價的最小值。甲的兩個邊界是 101 與 104，所以共同涵蓋 101–104，寬 3 點。最後一棒收 102，仍在這條共同帶內。這條帶是四根棒共同涵蓋的價位，外框 100–105 則包含四根棒的所有極值。",
+        "乙的下界候選為 103、上界候選為 102，沒有共同區。即使外框也是 5 點，收盤依序 101.5、102.5、103.5、104.5，四根棒的高點與低點也都上移。用外框寬度獨自判斷盤整，會把乙混入甲。",
+        "Galen Woods 分開討論整段擁擠與單根窄幅棒。Brad Wolff 則分別在 E-mini 日線與五分鐘段落記區間。用本站的共同帶練習時，先固定週期與觀察窗，另看擺動方向及是否已破原背景。3 點、4 根都只是本題數字。"
+      ]
     }
   ],
   "glossary": [
@@ -154,6 +163,30 @@
       "access": "實讀公開英文原作正文與範例文字",
       "scope": "實讀文章導言、三種用途及定義的完整正文；未重新解析原圖、未讀付費課。原頁結構化發布、修訂欄均標 2015-08-29。",
       "license": "本站繁中摘要，附英文原文。"
+    },
+    {
+      "title": "Brad Wolff｜八棒緊密區間與尾盤突破",
+      "originalTitle": "Emini bears want breakout below 8-bar tight trading range",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2022-06-09",
+      "checked": "2026-12-14",
+      "access": "原作者網站的公開英文正文",
+      "scope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。以日報頁發布日為準。盤後段落獨立標示，未核對更新的確切時刻。",
+      "license": "本站繁中正文摘要與原文連結。"
+    },
+    {
+      "title": "Galen Woods｜單根窄幅棒與整段窄幅整理分開看",
+      "originalTitle": "3 Useful Tips for Intraday Price Action Trading",
+      "url": "https://www.tradingsetupsreview.com/3-useful-tips-intraday-price-action-trading/",
+      "author": "Galen Woods",
+      "language": "英文",
+      "published": "2014-07-29",
+      "checked": "2026-12-14",
+      "access": "原作者網站的公開英文正文",
+      "scope": "實讀開頭、整段窄幅、單根窄幅、動能與結語，另核對選例說明。發布與修訂日期取自原頁結構化資料，兩欄皆標 2014-07-29。",
+      "license": "本站繁中正文摘要與原文連結。"
     }
   ],
   "courseRefs": [
@@ -162,6 +195,13 @@
       "unit": "18A",
       "topic": "交易區間：定義與特徵",
       "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+      "relation": "相關主題補讀"
+    },
+    {
+      "version": "Main／Forex 共用基礎",
+      "unit": "18D",
+      "topic": "緊密交易區間、窄平台與限價單市場",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18d-trading-ranges/",
       "relation": "相關主題補讀"
     },
     {
@@ -175,7 +215,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "官方公開英文問答僅作短摘要；本頁位置分析、計算與反例為網站自編，沒有沿用來源的勝率或獲利宣稱。Main 18A 已由官方公開課綱與會員頁核對，未觀看付費影片。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "自編 A 成交 25,018，停損 24,998，中線 25,060，到中線的價格空間是多少？",
@@ -236,6 +276,16 @@
       ],
       "answerIndex": 0,
       "explanation": "25,100 ＜ 25,110 ＜ 25,120。它已越過較近的上緣，距外框上緣仍差 10 點。10:20 收 25,125 時才第一次收在外框外。"
+    },
+    {
+      "question": "甲的最高 105、最低 100，最大低點為 101，最小高點為 104。共同涵蓋的區間是哪裡？",
+      "choices": [
+        "100–105，寬 5 點",
+        "101–104，寬 3 點",
+        "103–105，寬 2 點"
+      ],
+      "answerIndex": 1,
+      "explanation": "每一棒的價位要同時在其高低點之間，因此下界取最高的低點 101，上界取最低的高點 104，寬度 104 − 101＝3 點。"
     }
   ],
   "chartCase": {

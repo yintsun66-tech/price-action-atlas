@@ -1212,7 +1212,7 @@
       "caption": "本站合成例。10:10 的收盤夾在兩條上緣之間；10:20、10:30 依序收在外框外。",
       "alt": "內框 25,080 到 25,100，外框 25,000 到 25,120。10:10 收 25,110，距大區間上緣 10 點；10:20 收 25,125，10:30 收 25,130。",
       "article": "bp2-range-location",
-      "afterSection": 8,
+      "afterSection": 9,
       "synthetic": true,
       "mobileSrc": "images/study/range-inner-and-outer-close.svg",
       "mobileWidth": 360,
@@ -1472,6 +1472,21 @@
       "alt": "橫軸是預測機率，縱軸是實際成立比例。A 只有 50% 對 50%（4／8）。B 的 25% 對 25%（1／4），75% 對 75%（3／4）。C 的 25% 對 75%（3／4），75% 對 25%（1／4）。",
       "caption": "本站合成例。對角線表示預測機率等於觀察比例。每點附分子與分母，B 與 C 的每組只有四筆。",
       "afterSection": 7
+    },
+    {
+      "id": "shared-range-four-bars",
+      "article": "bp2-range-location",
+      "src": "images/study/shared-range-four-bars.png",
+      "mobileSrc": "images/study/shared-range-four-bars.png",
+      "width": 720,
+      "height": 815,
+      "mobileWidth": 720,
+      "mobileHeight": 815,
+      "synthetic": true,
+      "title": "兩組外框都是 100–105，重疊方式不同",
+      "alt": "甲四根共同涵蓋 101–104，收盤依序 103、102、103、102。乙每兩根相鄰重疊 1 點，四根沒有共同區，收盤依序 101.5、102.5、103.5、104.5。",
+      "caption": "本站合成四棒。兩圖共用價格刻度。色帶標出甲的共同區，乙只保留各棒本身的高低。",
+      "afterSection": 9
     }
   ]
 }

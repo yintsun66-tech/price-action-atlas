@@ -189,8 +189,8 @@ test('內外區間共用同一組收盤，較高週期不回填到較早時點',
 
   const range = articles.find(article => article.id === 'bp2-range-location');
   const contextArticle = articles.find(article => article.id === 'brooks-context-first');
-  assert.equal(range.sections.at(-1).paragraphs[0], contextArticle.sections.at(-1).paragraphs[0]);
-  assert.match(range.caseQuiz.at(-1).explanation, /25,100 ＜ 25,110 ＜ 25,120/);
+  assert.equal(range.sections.find(section=>section.heading.includes('突破小區間後')).paragraphs[0], contextArticle.sections.at(-1).paragraphs[0]);
+  assert.match(range.caseQuiz.find(quiz=>quiz.question.startsWith('小區間上緣 25,100')).explanation, /25,100 ＜ 25,110 ＜ 25,120/);
   assert.match(contextArticle.caseQuiz.at(-1).explanation, /10:30:03.*25,130/);
   assert.match(read('images/study/range-inner-and-outer-close.svg'), /外框上緣 10 點/);
   assert.match(read('images/study/context-event-time-nested-range.svg'), /三十分鐘未完成/);
@@ -472,4 +472,41 @@ test('同平均機率仍能得到不同校準點與二元分數',()=>{
   assert.equal(png.toString('ascii',12,16),'IHDR');
   assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
   for(const pair of ['4／8','1／4','3／4'])assert.ok(figure.alt.includes(pair));
+});
+
+test('同樣外框有相鄰重疊，四棒共同帶仍可不同',()=>{
+ const range=articles.find(article=>article.id==='bp2-range-location');
+ const trend=articles.find(article=>article.id==='bp2-trend-channel');
+ const a=[[100,104],[101,105],[100,104],[101,105]];
+ const b=[[100,102],[101,103],[102,104],[103,105]];
+ const intersection=values=>{
+  const lower=Math.max(...values.map(item=>item[0]));
+  const upper=Math.min(...values.map(item=>item[1]));
+  return lower<=upper?[lower,upper]:null;
+ };
+ const span=values=>Math.max(...values.map(item=>item[1]))-Math.min(...values.map(item=>item[0]));
+ assert.equal(span(a),5);
+ assert.equal(span(b),5);
+ assert.deepEqual(intersection(a),[101,104]);
+ assert.deepEqual(intersection(b.slice(0,3)),[102,102]);
+ assert.equal(intersection(b),null);
+ const adjacentWidths=b.slice(1).map((bar,i)=>{
+  const [lower,upper]=intersection([b[i],bar]);
+  return upper-lower;
+ });
+ assert.deepEqual(adjacentWidths,[1,1,1]);
+ assert.equal(range.sections.at(-1).paragraphs[0],trend.sections.at(-1).paragraphs[0]);
+ assert.match(range.caseQuiz.at(-1).explanation,/104 − 101＝3/);
+ assert.match(trend.caseQuiz.at(-1).explanation,/最大低點和最小高點都是 102/);
+ for(const article of [range,trend]){
+  const unit=article.courseRefs.find(ref=>ref.unit==='18D');
+  assert.match(unit.version,/Main／Forex/);
+  assert.equal(unit.relation,'相關主題補讀');
+ }
+ const figures=JSON.parse(read('reading/figures.json'));
+ const figure=figures.figures.find(item=>item.id==='shared-range-four-bars');
+ assert.equal(figure.afterSection,range.sections.length-1);
+ const png=fs.readFileSync(path.join(dist,figure.src));
+ assert.equal(png.toString('ascii',12,16),'IHDR');
+ assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
 });

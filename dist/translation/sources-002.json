@@ -1,5 +1,153 @@
 [
   {
+    "id": "ce6e97964653ca3bc649",
+    "url": "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/",
+    "sourceTitle": "How I Trade (Part 1 of 2)",
+    "titleZh": "我如何交易（上）：主觀判斷、規則與比較基準",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者指出，主觀判讀可納入行情背景，也容易漏記後來失敗的形態。研究時先找齊符合條件的候選、固定進場口徑，再用同一資產的適當基準衡量結果。",
+    "readScope": "選讀主觀與系統化交易、研究形態及比較基準的段落。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-discretion-audit",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b71-grimes-how-i-trade"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b71-grimes-how-i-trade",
+        "url": "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/",
+        "sourceTitle": "How I Trade (Part 1 of 2)",
+        "sourceTitleZh": "我如何交易（上）：主觀判斷、規則與比較基準",
+        "authorConfirmed": "Adam H. Grimes",
+        "published": "2023-10-31",
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "選讀主觀與系統化交易、研究形態及比較基準的段落。",
+        "summaryZh": "作者指出，主觀判讀可納入行情背景，也容易漏記後來失敗的形態。研究時先找齊符合條件的候選、固定進場口徑，再用同一資產的適當基準衡量結果。",
+        "keyPointsZh": [
+          "規則化研究仍涉及人對樣本、風險與何時停用的決定。",
+          "例如研究股票偏多策略時，可一併比較相同資產的持有報酬與波動。"
+        ],
+        "limitsZh": "這是作者描述的研究方法。適當基準須依問題選擇，文中示例沒有建立微台或 BTC 策略績效。",
+        "dateNoteZh": "文首標示 2023-10-31，未確認修訂確日。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "Discretionary vs Systematic 及 Importance of doing your own work。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-10-31",
+    "dateNoteZh": "文首標示 2023-10-31，未確認修訂確日。",
+    "keyPointsZh": [
+      "規則化研究仍涉及人對樣本、風險與何時停用的決定。",
+      "例如研究股票偏多策略時，可一併比較相同資產的持有報酬與波動。"
+    ],
+    "limitsZh": "這是作者描述的研究方法。適當基準須依問題選擇，文中示例沒有建立微台或 BTC 策略績效。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/how-i-trade-part-1-of-2/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "Discretionary vs Systematic 及 Importance of doing your own work。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Adam H. Grimes"
+  },
+  {
+    "id": "cf54c8a4054a645e2f1b",
+    "url": "https://scikit-learn.org/stable/modules/calibration.html",
+    "sourceTitle": "Probability calibration",
+    "titleZh": "scikit-learn｜如何讀機率校準圖",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "把相近的預測機率分組，橫軸是該組平均預測機率，縱軸是該組實際事件比例。分得更細，每組可用來估比例的筆數可能更少。Brier 分數把多種因素計入，校準情形仍要另看分組。",
+    "readScope": "實讀機率校準定義、評分限制、校準圖座標與分箱說明。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-bayes-evidence",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "sklearn-binary-forecast-calibration-groups"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sklearn-binary-forecast-calibration-groups",
+        "url": "https://scikit-learn.org/stable/modules/calibration.html",
+        "sourceTitle": "Probability calibration",
+        "sourceTitleZh": "scikit-learn｜如何讀機率校準圖",
+        "authorConfirmed": "scikit-learn 開發團隊",
+        "published": "",
+        "dateNoteZh": "已讀 stable 文件，頁面未核對到初版發布日。",
+        "readScope": "實讀機率校準定義、評分限制、校準圖座標與分箱說明。",
+        "summaryZh": "把相近的預測機率分組，橫軸是該組平均預測機率，縱軸是該組實際事件比例。分得更細，每組可用來估比例的筆數可能更少。Brier 分數把多種因素計入，校準情形仍要另看分組。",
+        "limitsZh": "這是機率分類文件，未複製例圖、執行套件或驗證市場策略。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "整體分數低，仍要看各機率組是否貼近實際比例。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://scikit-learn.org/stable/modules/calibration.html"
+          ],
+          "accessMethod": "實讀英文官方文件或原作者公開頁",
+          "scope": "實讀機率校準定義、評分限制、校準圖座標與分箱說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "已讀 stable 文件，頁面未核對到初版發布日。",
+    "keyPointsZh": [
+      "整體分數低，仍要看各機率組是否貼近實際比例。"
+    ],
+    "limitsZh": "這是機率分類文件，未複製例圖、執行套件或驗證市場策略。",
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/calibration.html"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀機率校準定義、評分限制、校準圖座標與分箱說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "scikit-learn 開發團隊"
+  },
+  {
     "id": "cf6a5ca4b64a54c1df49",
     "url": "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php",
     "sourceTitle": "Heikin-Ashi",
@@ -3929,6 +4077,108 @@
     "authorConfirmed": "Krzysztof（發問）、Zunquan（採用答覆）"
   },
   {
+    "id": "fb338069a7d0473daf44",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/",
+    "sourceTitle": "Emini bears want breakout below 8-bar tight trading range",
+    "titleZh": "Brad Wolff｜八棒緊密區間與尾盤突破",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "日線段描述八棒緊密區間內強多頭棒之後接空頭棒，保留向上續行和向下突破的兩種假說。盤後另描述當日五分鐘盤面到尾盤才出現向下突破。",
+    "readScope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-153309"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-range-location",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "brad-20220609-eight-bar-tight-range"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-153309"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-153309",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-20220609-eight-bar-tight-range",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/",
+        "sourceTitle": "Emini bears want breakout below 8-bar tight trading range",
+        "sourceTitleZh": "Brad Wolff｜八棒緊密區間與尾盤突破",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2022-06-09",
+        "inventoried": "2026-10-30",
+        "dateNoteZh": "以日報頁發布日為準。盤後段落獨立標示，未核對更新的確切時刻。",
+        "readScope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。",
+        "summaryZh": "日線段描述八棒緊密區間內強多頭棒之後接空頭棒，保留向上續行和向下突破的兩種假說。盤後另描述當日五分鐘盤面到尾盤才出現向下突破。",
+        "limitsZh": "用於區分日線觀察、盤前預期及事後盤內結果。所述尾盤下破是日內區間，不能當成日線八棒區間已經確認跌破。",
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "18D",
+            "topic": "緊密交易區間、窄平台與限價單市場",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18d-trading-ranges/",
+            "relation": "相關主題補讀"
+          }
+        ],
+        "status": "body-summary",
+        "checked": "2026-12-14",
+        "keyPointsZh": [
+          "先記區間所屬週期，再核對突破發生的位置與時間。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/"
+          ],
+          "accessMethod": "原作者網站的公開英文正文",
+          "scope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "18D",
+        "topic": "緊密交易區間、窄平台與限價單市場",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18d-trading-ranges/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2022-06-09",
+    "dateNoteZh": "以日報頁發布日為準。盤後段落獨立標示，未核對更新的確切時刻。",
+    "keyPointsZh": [
+      "先記區間所屬週期，再核對突破發生的位置與時間。"
+    ],
+    "limitsZh": "用於區分日線觀察、盤前預期及事後盤內結果。所述尾盤下破是日內區間，不能當成日線八棒區間已經確認跌破。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/"
+      ],
+      "accessMethod": "原作者網站的公開英文正文",
+      "scope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
     "id": "fde561fbcd9f88b70690",
     "url": "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/",
     "sourceTitle": "Relative Volume at Time",
@@ -5838,108 +6088,6 @@
     "titleNote": "",
     "authors": [
       "Thomas Wade／Wade Trading Academy"
-    ]
-  },
-  {
-    "id": "925a0dcc8a0c20d23fd1",
-    "url": "https://www.youtube.com/watch?v=n_6Fzigd0Mw",
-    "sourceTitle": "A Trend Filter Concept",
-    "titleZh": "一種趨勢濾網的概念",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n_6Fzigd0Mw"
-      }
-    ],
-    "resourceIds": [
-      "yt-n_6Fzigd0Mw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n_6Fzigd0Mw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "a3c99caa44df88fd6e35",
-    "url": "https://www.youtube.com/watch?v=gIj8pV_0lNw",
-    "sourceTitle": "Why Manual Backtesting Improves System Performance",
-    "titleZh": "為何手動回測能改善系統績效",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-gIj8pV_0lNw"
-      }
-    ],
-    "resourceIds": [
-      "yt-gIj8pV_0lNw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-gIj8pV_0lNw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "a9e35f1d4dd29926fa60",
-    "url": "https://www.youtube.com/watch?v=uKa3m3vEDJU",
-    "sourceTitle": "Market Energy",
-    "titleZh": "市場能量",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-uKa3m3vEDJU"
-      }
-    ],
-    "resourceIds": [
-      "yt-uKa3m3vEDJU"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-uKa3m3vEDJU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
     ]
   }
 ]

@@ -403,10 +403,10 @@
     "related": [
       {
         "id": "bp2-range-location",
-        "label": "回到區間時，再檢查位置與剩餘空間"
+        "label": "看兩段四棒的共用價位圖"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-14",
     "advancedFrom": 6,
     "advancedLabel": "進階｜比較兩個波段低點"
   },
@@ -468,9 +468,13 @@
       {
         "id": "brooks-context-first",
         "label": "同一個價格，要等哪個週期收線？"
+      },
+      {
+        "id": "bp2-trend-channel",
+        "label": "用同一段行情核對相鄰棒重疊"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-14",
     "advancedFrom": 6,
     "advancedLabel": "進階｜區間何時重評"
   },
