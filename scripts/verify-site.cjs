@@ -18,6 +18,8 @@ const linkedKinds = new Set(['article-source', 'course-reference', 'licensed-exc
 for (const row of index.sources) {
   const source = sourceById.get(row.id);
   assert.ok(source, '找不到來源索引所列的內容：' + row.id);
+  const expectedChecked = /^\d{4}-\d{2}-\d{2}$/.test(source.checked ?? '') ? source.checked : null;
+  assert.equal(row.checked, expectedChecked, '來源排序日期須使用逐筆查核日：' + row.id);
   const expected = [...new Set(source.locations.filter(location => linkedKinds.has(location.kind)).map(location => location.id))];
   assert.deepEqual(row.articleIds ?? [], expected, '來源關聯教材與逐筆紀錄不符：' + row.id);
   for (const id of expected) assert.ok(ids.has(id), '來源連到不存在的教材：' + id);

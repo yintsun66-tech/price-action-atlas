@@ -49,6 +49,7 @@ for (let offset = 0; offset < sorted.length; offset += 100) {
       id: source.id, titleZh: source.titleZh, sourceTitle: source.sourceTitle,
       status: source.status, resourceIds: source.resourceIds, chunk, url: source.url,
       titleCoverage: source.titleCoverage, authors,
+      checked: /^\d{4}-\d{2}-\d{2}$/.test(source.checked ?? '') ? source.checked : null,
       ...(articleIds.length ? { articleIds } : {}),
     });
   }

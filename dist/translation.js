@@ -86,6 +86,9 @@
       ].join(' ').normalize('NFKC').toLowerCase();
       return terms.every(term => searchText.includes(term));
     });
+  if (q('order')?.value === 'latest') {
+    rows.sort((a,b) => (b.checked ?? '').localeCompare(a.checked ?? ''));
+  }
   q('status').textContent='正在讀取符合條件的來源…';
   try{const details=await Promise.all(rows.slice(0,limit).map(detail));if(ticket!==revision)return;q('grid').innerHTML=details.map((source,i)=>card(source,rows[i])).join('')||'<p>沒有符合的來源，請縮短關鍵字或清除篩選。</p>';q('status').textContent='顯示 '+details.length+' / '+rows.length+' 筆符合來源（共 '+index.totalSources+' 筆）；正文摘要與介紹／選段分開計數。';q('more').hidden=limit>=rows.length;q('load').hidden=true;}
   catch(e){if(ticket!==revision)return;q('status').textContent='來源內容暫時無法載入，可按「重新載入清單」重試。';q('load').hidden=false;q('load').textContent='重新載入清單';}
@@ -105,6 +108,7 @@
   q('article').value = '';
   q('search').value = '';
   q('filter').value = 'all';
+  if (q('order')) q('order').value = 'latest';
  }
  function refreshFilters() {
   pinnedSourceId = null;
@@ -164,6 +168,7 @@
  q('more').addEventListener('click', () => { limit += 24; render(); });
  q('search').addEventListener('input', refreshFilters);
  q('filter').addEventListener('change', refreshFilters);
+ q('order')?.addEventListener('change', () => { limit = 12; render(); });
  q('article').addEventListener('change', () => {
   if (pinnedSourceId) q('search').value = '';
   refreshFilters();
