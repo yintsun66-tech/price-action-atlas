@@ -1108,7 +1108,7 @@
       "height": 306,
       "mobileWidth": 360,
       "mobileHeight": 306,
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true,
       "caption": "本站合成例。勝率 70%、平均贏 0.5R、平均輸 1R，毛期望為每筆 0.05R。此表成本為完整來回。",
       "alt": "毛期望是每筆 0.05R。來回成本 0.03R、0.05R、0.10R 時，淨值分別是正 0.02R、0、負 0.05R。"
@@ -1273,7 +1273,7 @@
       "caption": "本站整理 Brad Wolff 2023-12-19 公開日報文字。圖上是原作者兩種情境的內容摘記，未重畫原行情圖。",
       "alt": "日線預期一兩天回測 4,779.25，未標百分比。五分鐘的 20% 是開盤起形成趨勢的作者估計。",
       "article": "pa3-bayes-evidence",
-      "afterSection": 6,
+      "afterSection": 7,
       "mobileSrc": "images/study/probability-brad-two-events.svg",
       "mobileWidth": 360,
       "mobileHeight": 300
@@ -1287,7 +1287,7 @@
       "caption": "本站合成例。累計 4、6、8 個，三次分母均為 10。文章的外部報告另有自己的事件分母。",
       "alt": "相同十個事件均可看滿二十根。五根內首次失敗累計四個，十根六個，二十根八個。",
       "article": "pa3-winrate-uncertainty",
-      "afterSection": 6,
+      "afterSection": 7,
       "synthetic": true,
       "mobileSrc": "images/study/failure-window-same-cohort.svg",
       "mobileWidth": 360,
@@ -1457,6 +1457,21 @@
       "alt": "兩案起初前方 4 口、自己 3 口、後方 5 口，都先撤 2 口，再在 101 成交 4 口。撤前方時自己成交 2 口、剩 1 口；撤後方時自己成交 0 口、剩 3 口；總掛量皆剩 6 口。",
       "caption": "本站合成圖。色塊按同價口數及先後順序排列，圖表之外仍要核對個別成交回報。",
       "afterSection": 10
+    },
+    {
+      "id": "forecast-calibration-eight-candidates",
+      "article": "pa3-bayes-evidence",
+      "src": "images/study/forecast-calibration-eight-candidates.png",
+      "mobileSrc": "images/study/forecast-calibration-eight-candidates.png",
+      "width": 720,
+      "height": 764,
+      "mobileWidth": 720,
+      "mobileHeight": 764,
+      "synthetic": true,
+      "title": "整體平均一樣，按組看才知道差別",
+      "alt": "橫軸是預測機率，縱軸是實際成立比例。A 只有 50% 對 50%（4／8）。B 的 25% 對 25%（1／4），75% 對 75%（3／4）。C 的 25% 對 75%（3／4），75% 對 25%（1／4）。",
+      "caption": "本站合成例。對角線表示預測機率等於觀察比例。每點附分子與分母，B 與 C 的每組只有四筆。",
+      "afterSection": 7
     }
   ]
 }

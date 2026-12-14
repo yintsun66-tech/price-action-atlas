@@ -1,0 +1,80 @@
+[
+  {
+    "resourceId": "sklearn-binary-forecast-calibration-groups",
+    "url": "https://scikit-learn.org/stable/modules/calibration.html",
+    "sourceTitle": "Probability calibration",
+    "sourceTitleZh": "scikit-learn｜如何讀機率校準圖",
+    "authorConfirmed": "scikit-learn 開發團隊",
+    "published": "",
+    "dateNoteZh": "已讀 stable 文件，頁面未核對到初版發布日。",
+    "readScope": "實讀機率校準定義、評分限制、校準圖座標與分箱說明。",
+    "summaryZh": "把相近的預測機率分組，橫軸是該組平均預測機率，縱軸是該組實際事件比例。分得更細，每組可用來估比例的筆數可能更少。Brier 分數把多種因素計入，校準情形仍要另看分組。",
+    "limitsZh": "這是機率分類文件，未複製例圖、執行套件或驗證市場策略。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "keyPointsZh": [
+      "整體分數低，仍要看各機率組是否貼近實際比例。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/calibration.html"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀機率校準定義、評分限制、校準圖座標與分箱說明。"
+    }
+  },
+  {
+    "resourceId": "sklearn-binary-brier-scale",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html",
+    "sourceTitle": "brier_score_loss",
+    "sourceTitleZh": "scikit-learn｜二元 Brier 分數的公式與尺度",
+    "authorConfirmed": "scikit-learn 開發團隊",
+    "published": "",
+    "dateNoteZh": "已讀 stable 文件，頁面未核對到初版發布日。",
+    "readScope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。",
+    "summaryZh": "二元事件可逐題用預測機率減去 0 或 1 的結果，平方後取平均。比較不同報表前，要核對尺度及正類定義。",
+    "limitsZh": "本站用無權重二元慣例，與文件多類別預設尺度分開。未執行套件。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "keyPointsZh": [
+      "先核對事件與分數尺度，再比較分數。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。"
+    }
+  },
+  {
+    "resourceId": "capo-june2026-btc-wedge-context-probability",
+    "url": "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/",
+    "sourceTitle": "Bitcoin Suffers 20% Weekly Decline",
+    "sourceTitleZh": "Joseph Capo｜楔形頂的反轉估計如何隨背景變動",
+    "authorConfirmed": "Joseph Capo（刊於 Brooks Trading Course）",
+    "published": "2026-06-07",
+    "dateNoteZh": "原頁署名 Josep；逐字稿開頭自述全名。頁面未核對到修訂日。",
+    "readScope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。",
+    "summaryZh": "作者先以 70%–75% 描述理想背景下楔形頂後的反轉可能，再因圖中的長期多頭慣性，將這次估計降為約 50%–60%。",
+    "limitsZh": "沒有公開這兩個範圍所用的樣本、獨立結果或可計分的反轉期限。屬作者當次行情判讀。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "keyPointsZh": [
+      "標註原作者、事件與背景，保留原範圍，並寫下能否形成可驗證標籤。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。"
+    }
+  }
+]

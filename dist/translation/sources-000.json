@@ -7094,6 +7094,77 @@
     "authorConfirmed": "NIST／SEMATECH"
   },
   {
+    "id": "4caf6f03fb05c1b274e5",
+    "url": "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/",
+    "sourceTitle": "Bitcoin Suffers 20% Weekly Decline",
+    "titleZh": "Joseph Capo｜楔形頂的反轉估計如何隨背景變動",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者先以 70%–75% 描述理想背景下楔形頂後的反轉可能，再因圖中的長期多頭慣性，將這次估計降為約 50%–60%。",
+    "readScope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-bayes-evidence",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "capo-june2026-btc-wedge-context-probability"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "capo-june2026-btc-wedge-context-probability",
+        "url": "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/",
+        "sourceTitle": "Bitcoin Suffers 20% Weekly Decline",
+        "sourceTitleZh": "Joseph Capo｜楔形頂的反轉估計如何隨背景變動",
+        "authorConfirmed": "Joseph Capo（刊於 Brooks Trading Course）",
+        "published": "2026-06-07",
+        "dateNoteZh": "原頁署名 Josep；逐字稿開頭自述全名。頁面未核對到修訂日。",
+        "readScope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。",
+        "summaryZh": "作者先以 70%–75% 描述理想背景下楔形頂後的反轉可能，再因圖中的長期多頭慣性，將這次估計降為約 50%–60%。",
+        "limitsZh": "沒有公開這兩個範圍所用的樣本、獨立結果或可計分的反轉期限。屬作者當次行情判讀。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "標註原作者、事件與背景，保留原範圍，並寫下能否形成可驗證標籤。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/"
+          ],
+          "accessMethod": "實讀英文官方文件或原作者公開頁",
+          "scope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-06-07",
+    "dateNoteZh": "原頁署名 Josep；逐字稿開頭自述全名。頁面未核對到修訂日。",
+    "keyPointsZh": [
+      "標註原作者、事件與背景，保留原範圍，並寫下能否形成可驗證標籤。"
+    ],
+    "limitsZh": "沒有公開這兩個範圍所用的樣本、獨立結果或可計分的反轉期限。屬作者當次行情判讀。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Joseph Capo（刊於 Brooks Trading Course）"
+  },
+  {
     "id": "4cf5819717e6fbeab173",
     "url": "https://www.adamhgrimes.com/a-few-trading-rules/",
     "sourceTitle": "A Few Trading Rules",
@@ -8565,93 +8636,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "blt；John - SC Support"
-  },
-  {
-    "id": "61c3ca0e2d29daf77195",
-    "url": "https://www.sierrachart.com/index.php?page=doc%2FOrderTypes.html",
-    "sourceTitle": "Order Types — Sierra Chart Management of Trailing Stop and Chase Orders; Fully Client Side Managed Orders",
-    "titleZh": "本機觸發與已送出委託：斷線時要分開核對",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "文件指出，部分觸發及追蹤改價由 Sierra Chart 管理，需要程式運作、行情與適用連線。完全由本機管理的 Client 類型，條件成立前尚未送往外部閘道。不能僅憑圖上的線，推定交易所已有保護或持倉已退出。",
-    "readScope": "實讀 Sierra Chart Management of Trailing Stop and Chase Orders 與 Fully Client Side Managed Orders 兩節；另讀相關 Client 委託說明。未讀完全部文件、測試平台、連接帳戶或送單。",
-    "checked": "2026-11-12",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "sierra-client-trigger-lifecycle"
-      },
-      {
-        "kind": "review",
-        "id": "source-b36-sierra-client-trigger-lifecycle"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b36-sierra-client-trigger-lifecycle",
-        "url": "https://www.sierrachart.com/index.php?page=doc/OrderTypes.html",
-        "sourceTitle": "Order Types — Sierra Chart Management of Trailing Stop and Chase Orders; Fully Client Side Managed Orders",
-        "sourceTitleZh": "本機觸發與已送出委託：斷線時要分開核對",
-        "authorConfirmed": "Sierra Chart",
-        "published": "確切日期未核對",
-        "dateNoteZh": "動態文件，所讀段落未標初版與修訂確日；查核日另列。不是 2015 年討論串的功能現況推測。",
-        "checked": "2026-11-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀 Sierra Chart Management of Trailing Stop and Chase Orders 與 Fully Client Side Managed Orders 兩節；另讀相關 Client 委託說明。未讀完全部文件、測試平台、連接帳戶或送單。",
-        "summaryZh": "文件指出，部分觸發及追蹤改價由 Sierra Chart 管理，需要程式運作、行情與適用連線。完全由本機管理的 Client 類型，條件成立前尚未送往外部閘道。不能僅憑圖上的線，推定交易所已有保護或持倉已退出。",
-        "keyPointsZh": [
-          "保存觸發、送出、接受、成交與剩餘持倉，另核對委託保管及改價位置。"
-        ],
-        "shortExcerpt": {
-          "en": "client-side managed orders",
-          "zh": "由本機管理的委託。",
-          "scope": "原段將此類觸發及改價與連線條件連結；不是說所有已送出的委託都會消失。實盤連線與回放條件不同。"
-        },
-        "limitsZh": "只描述指定平台與委託種類；不能套稱所有微台券商、Binance 或外部交易服務都相同。未提供本站可重現的斷線測試或獲利證據。 規格文件可核對功能語意，不是課程評分或策略績效；不以社群票數背書。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc/OrderTypes.html"
-          ],
-          "accessMethod": "實讀兩節指定官方文字；不是整頁翻譯或軟體實測",
-          "scope": "實讀 Sierra Chart Management of Trailing Stop and Chase Orders 與 Fully Client Side Managed Orders 兩節；另讀相關 Client 委託說明。未讀完全部文件、測試平台、連接帳戶或送單。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Sierra Chart"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "文件指出，部分觸發及追蹤改價由 Sierra Chart 管理，需要程式運作、行情與適用連線。完全由本機管理的 Client 類型，條件成立前尚未送往外部閘道。不能僅憑圖上的線，推定交易所已有保護或持倉已退出。",
-      "readScope": "實讀 Sierra Chart Management of Trailing Stop and Chase Orders 與 Fully Client Side Managed Orders 兩節；另讀相關 Client 委託說明。未讀完全部文件、測試平台、連接帳戶或送單。",
-      "checked": "2026-11-12",
-      "translationScope": "指定章節精簡繁中摘要與三詞必要短句；不是整頁全文翻譯。",
-      "cardId": "sierra-client-trigger-lifecycle"
-    },
-    "published": "確切日期未核對",
-    "dateNoteZh": "動態文件，所讀段落未標初版與修訂確日；查核日另列。不是 2015 年討論串的功能現況推測。",
-    "keyPointsZh": [
-      "保存觸發、送出、接受、成交與剩餘持倉，另核對委託保管及改價位置。"
-    ],
-    "limitsZh": "只描述指定平台與委託種類；不能套稱所有微台券商、Binance 或外部交易服務都相同。未提供本站可重現的斷線測試或獲利證據。 規格文件可核對功能語意，不是課程評分或策略績效；不以社群票數背書。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?page=doc/OrderTypes.html"
-      ],
-      "accessMethod": "實讀兩節指定官方文字；不是整頁翻譯或軟體實測",
-      "scope": "實讀 Sierra Chart Management of Trailing Stop and Chase Orders 與 Fully Client Side Managed Orders 兩節；另讀相關 Client 委託說明。未讀完全部文件、測試平台、連接帳戶或送單。"
-    },
-    "shortExcerpt": {
-      "en": "client-side managed orders",
-      "zh": "由本機管理的委託。",
-      "scope": "原段將此類觸發及改價與連線條件連結；不是說所有已送出的委託都會消失。實盤連線與回放條件不同。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
   }
 ]

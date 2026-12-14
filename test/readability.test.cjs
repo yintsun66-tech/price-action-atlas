@@ -231,9 +231,11 @@ test('日報估計與外部樣本各自顯示來源、時間與分母', () => {
   assert.equal(notes.get('brad-dec-opening-trend').checked, '2026-12-13');
   const event = articles.find(article => article.id === 'pa3-bayes-evidence');
   const sample = articles.find(article => article.id === 'pa3-winrate-uncertainty');
-  assert.match(context.AtlasProbabilities.inline(event, event.sections.length - 1), /歷史日報.*20%/);
-  assert.match(context.AtlasProbabilities.inline(sample, sample.sections.length - 1), /第三方歷史樣本/);
+  assert.match(context.AtlasProbabilities.inline(event, event.sections.findIndex(section=>section.heading.includes('同一篇日報'))), /歷史日報.*20%/);
+  assert.match(context.AtlasProbabilities.inline(sample, sample.sections.findIndex(section=>section.heading.includes('觀察 5、10、20 棒'))), /第三方歷史樣本/);
   assert.match(context.AtlasProbabilities.render(event), /核對 2026-12-13/);
+  assert.match(context.AtlasProbabilities.inline(event, event.sections.length - 1), /70%–75%.*50%–60%/);
+  assert.equal(notes.get('capo-btc-wedge-context').refs.length,0);
   const figures = JSON.parse(read('reading/figures.json')).figures;
   assert.equal(figures.find(figure => figure.id === 'probability-brad-two-events').synthetic,false);
   assert.equal(figures.find(figure => figure.id === 'failure-window-same-cohort').synthetic,true);
@@ -446,4 +448,28 @@ test('兩次同價掛量淨變動相同，撤單順位決定模擬部分成交',
     const guide=guides[id];
     assert.equal(new Set(guide.related.map(item=>item.id)).size,guide.related.length);
   }
+});
+
+test('同平均機率仍能得到不同校準點與二元分數',()=>{
+  const event=articles.find(article=>article.id==='pa3-bayes-evidence');
+  const scoreArticle=articles.find(article=>article.id==='pa3-winrate-uncertainty');
+  const y=[0,1,0,0,1,0,1,1];
+  const pA=Array(8).fill(.5);
+  const pB=y.map((_,i)=>i<4?.25:.75);
+  const pC=y.map((_,i)=>i<4?.75:.25);
+  const mean=values=>values.reduce((s,x)=>s+x,0)/values.length;
+  const brier=p=>mean(p.map((x,i)=>(x-y[i])**2));
+  assert.deepEqual([pA,pB,pC].map(mean),[.5,.5,.5]);
+  assert.deepEqual([pA,pB,pC].map(brier),[.25,.1875,.4375]);
+  assert.deepEqual([.25,.75].map(p=>mean(y.filter((_,i)=>pC[i]===p))),[.75,.25]);
+  assert.equal(event.sections.at(-1).paragraphs[0],scoreArticle.sections.at(-1).paragraphs[0]);
+  assert.match(event.caseQuiz.at(-1).explanation,/3／4 成立，為 75%/);
+  assert.match(scoreArticle.caseQuiz.at(-1).explanation,/0\.5625.*0\.1875/);
+  const figures=JSON.parse(read('reading/figures.json'));
+  const figure=figures.figures.find(item=>item.id==='forecast-calibration-eight-candidates');
+  assert.equal(figure.afterSection,event.sections.length-1);
+  const png=fs.readFileSync(path.join(dist,figure.src));
+  assert.equal(png.toString('ascii',12,16),'IHDR');
+  assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
+  for(const pair of ['4／8','1／4','3／4'])assert.ok(figure.alt.includes(pair));
 });

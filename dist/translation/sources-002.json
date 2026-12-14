@@ -1,5 +1,191 @@
 [
   {
+    "id": "cf6a5ca4b64a54c1df49",
+    "url": "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Heikin-Ashi",
+    "titleZh": "平均 K 的開高低收，與最末棒覆寫設定分開",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "文件定義平均 K 的遞迴與平均公式；預設可把圖表最末棒收盤改為當前價。這項覆寫只限最末棒，不會把整份歷史還原成原始價格。",
+    "readScope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。",
+    "checked": "2026-11-10",
+    "inventoried": "2026-11-10",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-signal-gap",
+        "index": 2
+      },
+      {
+        "kind": "community",
+        "id": "sierra-ha-formulas-last-bar"
+      },
+      {
+        "kind": "review",
+        "id": "source-b32-sierra-ha-formulas-last-bar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b32-sierra-ha-formulas-last-bar",
+        "url": "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php",
+        "sourceTitle": "Heikin-Ashi",
+        "sourceTitleZh": "平均 K 的開高低收，與最末棒覆寫設定分開",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "頁尾最後修改日為 2025-01-24；不是首次發布日，查核日另列。",
+        "checked": "2026-11-10",
+        "status": "body-summary",
+        "readScope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。",
+        "summaryZh": "文件定義平均 K 的遞迴與平均公式；預設可把圖表最末棒收盤改為當前價。這項覆寫只限最末棒，不會把整份歷史還原成原始價格。",
+        "keyPointsZh": [
+          "核對是否為首棒、前一棒的合成值，以及 Set Close to Current Price for Last Bar 是否開啟。"
+        ],
+        "shortExcerpt": {
+          "en": "These are average price bars.",
+          "zh": "這些是平均價格棒。",
+          "scope": "指 Heikin-Ashi 棒；不是逐筆委託、主動買賣量或機構行為證據。"
+        },
+        "limitsZh": "本算例用非首根、非最末歷史棒；不得將未完成棒、最末棒覆寫與歷史公式混算。未測試各版本軟體。 未取得可比教學評分；公式可核對不代表策略經過獲利驗證。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php"
+          ],
+          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+          "scope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Sierra Chart"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "文件定義平均 K 的遞迴與平均公式；預設可把圖表最末棒收盤改為當前價。這項覆寫只限最末棒，不會把整份歷史還原成原始價格。",
+      "readScope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。",
+      "checked": "2026-11-10",
+      "translationScope": "精簡繁中摘要及必要短句；算例由本站另設，非全文翻譯。",
+      "cardId": "sierra-ha-formulas-last-bar"
+    },
+    "published": null,
+    "dateNoteZh": "頁尾最後修改日為 2025-01-24；不是首次發布日，查核日另列。",
+    "keyPointsZh": [
+      "核對是否為首棒、前一棒的合成值，以及 Set Close to Current Price for Last Bar 是否開啟。"
+    ],
+    "limitsZh": "本算例用非首根、非最末歷史棒；不得將未完成棒、最末棒覆寫與歷史公式混算。未測試各版本軟體。 未取得可比教學評分；公式可核對不代表策略經過獲利驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=138&Name=Heikin-Ashi&page=doc%2FStudiesReference.php"
+      ],
+      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
+      "scope": "實讀完整 Description、公式、Inputs 與 Spreadsheet 文字；未下載或執行附帶試算表、未操作軟體。"
+    },
+    "shortExcerpt": {
+      "en": "These are average price bars.",
+      "zh": "這些是平均價格棒。",
+      "scope": "指 Heikin-Ashi 棒；不是逐筆委託、主動買賣量或機構行為證據。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
+    "id": "cfc82eb2428dac533b12",
+    "url": "https://www.sierrachart.com/index.php?ID=292&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Cumulative Delta Bars - Volume",
+    "titleZh": "累積成交量差為什麼重載後不同：先核對來源與重置",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
+    "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
+    "checked": "2026-11-01",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 1
+      },
+      {
+        "kind": "community",
+        "id": "sierra-cvd-reset-review"
+      },
+      {
+        "kind": "review",
+        "id": "source-b23-sierra-cvd-reset-review"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b23-sierra-cvd-reset-review",
+        "url": "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php",
+        "sourceTitle": "Cumulative Delta Bars - Volume",
+        "sourceTitleZh": "累積成交量差為什麼重載後不同：先核對來源與重置",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "原頁列最後修改 2025-01-24；這不是首次發布日，查核日另列。",
+        "checked": "2026-11-01",
+        "status": "body-summary",
+        "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
+        "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
+        "keyPointsZh": [
+          "先記錄資料、時鐘及重置方式，再比較 CVD。"
+        ],
+        "shortExcerpt": {
+          "en": "The study only works on Intraday charts.",
+          "zh": "這個指標只適用於日內圖表。",
+          "scope": "指 Sierra Chart 本項指標，不是說所有 CVD 定義都只有同一限制。"
+        },
+        "limitsZh": "平台正確性與其他平台比較屬廠商主張，未獨立核驗；數值差異不自動等於交易訊號。 官方文件沒有可比較的學習評分，不造星等。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php"
+          ],
+          "accessMethod": "實際讀取原作者或官方公開文字",
+          "scope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Sierra Chart"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "官方文件說明「賣價成交量減買價成交量」的累積、棒內高低與重置。起點、時段或資料不同，重載後可能改值；圖中開收不是價格。",
+      "readScope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。",
+      "checked": "2026-11-01",
+      "translationScope": "繁中精簡摘要與必要短句，不翻譯或重刊整份文件。",
+      "cardId": "sierra-cvd-reset-review"
+    },
+    "published": null,
+    "dateNoteZh": "原頁列最後修改 2025-01-24；這不是首次發布日，查核日另列。",
+    "keyPointsZh": [
+      "先記錄資料、時鐘及重置方式，再比較 CVD。"
+    ],
+    "limitsZh": "平台正確性與其他平台比較屬廠商主張，未獨立核驗；數值差異不自動等於交易訊號。 官方文件沒有可比較的學習評分，不造星等。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=292&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "實際讀取原作者或官方公開文字",
+      "scope": "實讀完整公開正文：定義、八步計算、繪圖工具、差異排除、兩節量篩選與兩項輸入；沒有執行平台或連接行情。"
+    },
+    "shortExcerpt": {
+      "en": "The study only works on Intraday charts.",
+      "zh": "這個指標只適用於日內圖表。",
+      "scope": "指 Sierra Chart 本項指標，不是說所有 CVD 定義都只有同一限制。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "cfcac12d4a966a28c584",
     "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-works-part-1-trends/",
     "sourceTitle": "Why Band Trading Works: Part 1 — Trends",
@@ -241,6 +427,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）"
+  },
+  {
+    "id": "d691865f7fb8e05436f7",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html",
+    "sourceTitle": "brier_score_loss",
+    "titleZh": "scikit-learn｜二元 Brier 分數的公式與尺度",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "二元事件可逐題用預測機率減去 0 或 1 的結果，平方後取平均。比較不同報表前，要核對尺度及正類定義。",
+    "readScope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "sklearn-binary-brier-scale"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sklearn-binary-brier-scale",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "sourceTitle": "brier_score_loss",
+        "sourceTitleZh": "scikit-learn｜二元 Brier 分數的公式與尺度",
+        "authorConfirmed": "scikit-learn 開發團隊",
+        "published": "",
+        "dateNoteZh": "已讀 stable 文件，頁面未核對到初版發布日。",
+        "readScope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。",
+        "summaryZh": "二元事件可逐題用預測機率減去 0 或 1 的結果，平方後取平均。比較不同報表前，要核對尺度及正類定義。",
+        "limitsZh": "本站用無權重二元慣例，與文件多類別預設尺度分開。未執行套件。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "先核對事件與分數尺度，再比較分數。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          ],
+          "accessMethod": "實讀英文官方文件或原作者公開頁",
+          "scope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "已讀 stable 文件，頁面未核對到初版發布日。",
+    "keyPointsZh": [
+      "先核對事件與分數尺度，再比較分數。"
+    ],
+    "limitsZh": "本站用無權重二元慣例，與文件多類別預設尺度分開。未執行套件。",
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "scikit-learn 開發團隊"
   },
   {
     "id": "d6c541d5510dda5c4c4c",
@@ -3183,7 +3440,7 @@
       {
         "kind": "article-source",
         "id": "pa3-bayes-evidence",
-        "index": 3
+        "index": 5
       },
       {
         "kind": "review",
@@ -5674,113 +5931,6 @@
     "legacyObservations": [
       {
         "id": "yt-uKa3m3vEDJU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "afac9492aaf43422f2ba",
-    "url": "https://www.youtube.com/watch?v=PohrMfMo2T4",
-    "sourceTitle": "Tactical Entries",
-    "titleZh": "戰術性進場",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-PohrMfMo2T4"
-      }
-    ],
-    "resourceIds": [
-      "yt-PohrMfMo2T4"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-PohrMfMo2T4",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "b9125e6fcdb4401b0472",
-    "url": "https://www.youtube.com/watch?v=Z6lKUPUEYJQ",
-    "sourceTitle": "Price Action Trading For Beginners (The Ultimate Guide)（2021-04-08）",
-    "titleZh": "初學者價格行為交易：完整指南（2021-04-08）",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-rayner-teo-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "rayner-teo",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-rayner-teo-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-rayner-teo-2",
-        "scope": "免費 YouTube；作者 Rayner Teo。 價格行為、進出場與圖表範例的預錄課程；非交易直播。 只核對作者、標題、日期與描述，不採影片標題中的效果宣稱為證據。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Rayner Teo／TradingwithRayner"
-    ]
-  },
-  {
-    "id": "be36eb1f53e0d4927f8d",
-    "url": "https://www.youtube.com/watch?v=j6I4BF-xOm0",
-    "sourceTitle": "Context Filters for System Development",
-    "titleZh": "用於系統開發的行情背景濾網",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-j6I4BF-xOm0"
-      }
-    ],
-    "resourceIds": [
-      "yt-j6I4BF-xOm0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-j6I4BF-xOm0",
         "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
         "checked": "2026-10-22"
       }

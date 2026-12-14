@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch109-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "用八筆相同結果比較三套機率預測的分組校準與二元 Brier 分數。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-bayes-evidence",
+        "pa3-winrate-uncertainty"
+      ],
+      "sources": [
+        "https://scikit-learn.org/stable/modules/calibration.html",
+        "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/"
+      ],
+      "notes": [
+        "新增三張英文來源選讀及一張原創校準圖。採用及延後原因見 docs/content-batch109.md。"
+      ]
+    },
+    {
       "id": "content-batch108-20261214",
       "collected": "2026-12-14",
       "updated": "2026-12-14",
