@@ -8289,6 +8289,82 @@
     "authorConfirmed": "Nephew_Sam_（TradingView 帳號 nephew_sam_）"
   },
   {
+    "id": "55cc4186d088f85cf9be",
+    "url": "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf",
+    "sourceTitle": "Global Investment Performance Standards (GIPS®) for FMPs to UK Pension Schemes: Explanation of the Provisions in Sections 31–34",
+    "titleZh": "CFA Institute｜最大回撤以對應的高點為分母",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "手冊在英國退休金計畫的受託管理規範下，以指定期間內較早高點與之後低點的百分比跌幅辨認最大回撤，並以對應高點作分母。",
+    "readScope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-scalp-math",
+        "index": 2
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-plan-not-stop-only",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "cfa-gips-fmp-peak-trough-drawdown"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "cfa-gips-fmp-peak-trough-drawdown",
+        "url": "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf",
+        "sourceTitle": "Global Investment Performance Standards (GIPS®) for FMPs to UK Pension Schemes: Explanation of the Provisions in Sections 31–34",
+        "sourceTitleZh": "CFA Institute｜最大回撤以對應的高點為分母",
+        "authorConfirmed": "CFA Institute",
+        "published": "2020",
+        "dateNoteZh": "年份按手冊版權頁，下載網址所含年月與出版日分列。",
+        "readScope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。",
+        "summaryZh": "手冊在英國退休金計畫的受託管理規範下，以指定期間內較早高點與之後低點的百分比跌幅辨認最大回撤，並以對應高點作分母。",
+        "limitsZh": "該條文採月度相對報酬。本站借用峰谷與分母的概念，用自編逐筆交易快照練習。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "先指定取樣點和測量期間，再找對應峰谷。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf"
+          ],
+          "accessMethod": "原始英文公開文件或作者論文",
+          "scope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2020",
+    "dateNoteZh": "年份按手冊版權頁，下載網址所含年月與出版日分列。",
+    "keyPointsZh": [
+      "先指定取樣點和測量期間，再找對應峰谷。"
+    ],
+    "limitsZh": "該條文採月度相對報酬。本站借用峰谷與分母的概念，用自編逐筆交易快照練習。",
+    "evidence": {
+      "urls": [
+        "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf"
+      ],
+      "accessMethod": "原始英文公開文件或作者論文",
+      "scope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CFA Institute"
+  },
+  {
     "id": "5b80aaf923d0803f2216",
     "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
     "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
@@ -8565,90 +8641,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "5db0750bb81ed84c3604",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/",
-    "sourceTitle": "Emini bulls want second entry buy signal bar",
-    "titleZh": "Brad Wolff｜第一次上攻失敗後，等待第二次做多訊號棒",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "首次向上脫離空頭微型通道的嘗試失敗後，作者描述多方希望在支撐區等到強勢第二次做多訊號棒，並觀察接續買盤。他把前次已失敗、當前期待及後續要看到的證據分開敘述。",
-    "readScope": "實讀 E-mini 盤前日線正文的指定段落。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-159699"
-      },
-      {
-        "kind": "article-source",
-        "id": "bp2-second-entry",
-        "index": 4
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-159699"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-159699"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-159699",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "courseRefs": [],
-        "resourceId": "brad-post-159699",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/",
-        "sourceTitle": "Emini bulls want second entry buy signal bar",
-        "sourceTitleZh": "Brad Wolff｜第一次上攻失敗後，等待第二次做多訊號棒",
-        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
-        "published": "2022-09-06",
-        "dateNoteZh": "日期採原頁署名行。",
-        "readScope": "實讀 E-mini 盤前日線正文的指定段落。",
-        "summaryZh": "首次向上脫離空頭微型通道的嘗試失敗後，作者描述多方希望在支撐區等到強勢第二次做多訊號棒，並觀察接續買盤。他把前次已失敗、當前期待及後續要看到的證據分開敘述。",
-        "keyPointsZh": [
-          "保留候選方向、觸發條件及作者當時的保留。"
-        ],
-        "limitsZh": "歷史盤前判讀。未重建原圖或核對實際成交與事後表現。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/"
-          ],
-          "accessMethod": "公開英文日報正文",
-          "scope": "E-mini 盤前日線選段。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2022-09-06",
-    "dateNoteZh": "日期採原頁署名行。",
-    "keyPointsZh": [
-      "保留候選方向、觸發條件及作者當時的保留。"
-    ],
-    "limitsZh": "歷史盤前判讀。未重建原圖或核對實際成交與事後表現。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/"
-      ],
-      "accessMethod": "公開英文日報正文",
-      "scope": "E-mini 盤前日線選段。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   }
 ]

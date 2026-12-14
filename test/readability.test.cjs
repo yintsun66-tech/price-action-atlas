@@ -579,3 +579,35 @@ test('回測守住與期限內失敗可在同一候選相繼出現',()=>{
  assert.match(failure.caseQuiz.at(-1).explanation,/第 6 棒收 107/);
  assert.match(retest.caseQuiz.at(-1).explanation,/同一候選的兩個事件/);
 });
+
+test('同期末權益仍有不同最大回撤，停用鐘點沿實際路徑判定',()=>{
+ const equityA=[100,98,102,100,104,102,106];
+ const equityB=[100,104,108,112,110,108,106];
+ const steps=values=>values.slice(1).map((value,index)=>value-values[index]);
+ function drawdowns(values){
+  let peak=values[0];
+  return values.map(value=>{
+   peak=Math.max(peak,value);
+   return (peak-value)/peak;
+  });
+ }
+ assert.deepEqual(steps(equityA).sort(),steps(equityB).sort());
+ assert.equal(equityA.at(-1),equityB.at(-1));
+ assert.equal(Math.max(...drawdowns(equityA)),.02);
+ assert.equal(Math.max(...drawdowns(equityB)),6/112);
+ const haltAfter=drawdowns(equityB).findIndex(value=>value>=.03);
+ assert.equal(haltAfter,5);
+ assert.equal(equityB[haltAfter],108);
+ assert.equal(Math.max(...drawdowns([100,98,96,...equityA.slice(2)])),.04);
+ const a=articles.find(article=>article.id==='brooks-scalp-math');
+ const b=articles.find(article=>article.id==='practice-plan-not-stop-only');
+ assert.equal(a.sections.at(-1).paragraphs[0],b.sections.at(-1).paragraphs[0]);
+ assert.match(a.caseQuiz.at(-1).explanation,/6／112，約 5\.36%/);
+ assert.match(b.caseQuiz.at(-1).explanation,/4／112 約為 3\.57%/);
+ const figures=JSON.parse(read('reading/figures.json'));
+ const figure=figures.figures.find(item=>item.id==='same-trades-different-drawdown');
+ assert.equal(figure.afterSection,a.sections.length-1);
+ const png=fs.readFileSync(path.join(dist,figure.src));
+ assert.equal(png.toString('ascii',12,16),'IHDR');
+ assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
+});

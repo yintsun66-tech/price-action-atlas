@@ -57,6 +57,14 @@
         "反例｜把一筆虧損改成獲利，勝率從 80% 變成 85%。十七筆獲利加總 ＋17，三筆虧損加總 −15，毛損益為 ＋2。二十筆仍扣 2，淨損益剛好是 0。",
         "在這組固定條件下，十八勝兩敗才會留下正的淨損益。實際的平均獲利、平均虧損和執行成本都可能改變，85% 只適用於這個算例。Brooks 逐字稿的原始教學另附在來源頁。"
       ]
+    },
+    {
+      "heading": "進階｜兩組都賺 6，最大回撤一樣嗎？",
+      "paragraphs": [
+        "本站另設六筆合成交易，權益從 100 開始。每筆使用固定金額的淨損益，三筆各＋4、三筆各−2，沒有入金、出金、複利或部位調整。甲的平倉權益是 98、102、100、104、102、106；乙是 104、108、112、110、108、106。兩組都三勝三敗、每筆平均淨賺 1，最後權益同為 106。",
+        "每一列以到當時為止的最高權益作分母。回撤在本題寫成正的跌幅，為「先前高點與當前權益的差」除以該高點。甲最深的是一開始 100 降到 98，為 2.00%；後面也跌 2，但分母更高。乙最深是 112 降到 106，為 6／112，約 5.36%。如果報表另外把同一筆 6 元差額除以初始 100，算出的是占初始資金的 6%。",
+        "這是固定金額、只調順序的算例。實際改成按權益比例、設置停用或改變部位時，須依相同條件重新跑出完整路徑。把交易任意洗牌可示範順序效應，也會拆散原樣本的連敗與時段關聯，不能拿來估一個未驗證系統的真實回撤。"
+      ]
     }
   ],
   "glossary": [
@@ -102,6 +110,41 @@
       "license": "未確認全文翻譯與重刊授權",
       "originalTitle": "Scalping series: #01 Rules for scalping",
       "published": "2021-02-21"
+    },
+    {
+      "title": "元大期貨 TOP｜最大回撤與取樣頻率",
+      "url": "https://www.yuantatop.com/news-post/max-drawdown/",
+      "author": "元大期貨 TOP",
+      "language": "繁體中文",
+      "published": "",
+      "checked": "2026-12-14",
+      "scope": "實讀回撤計算、日收盤示例及資料頻率限制。來源標最後更新 2026-11-07，初次發布日未核對。",
+      "access": "原網站公開文章",
+      "license": "本站摘要及原文連結。未重算文中的台股數字。"
+    },
+    {
+      "title": "CFA Institute｜最大回撤以對應的高點為分母",
+      "originalTitle": "Global Investment Performance Standards (GIPS®) for FMPs to UK Pension Schemes: Explanation of the Provisions in Sections 31–34",
+      "url": "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf",
+      "author": "CFA Institute",
+      "language": "英文",
+      "published": "2020",
+      "checked": "2026-12-14",
+      "access": "原始英文公開文件或作者論文",
+      "scope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。年份按手冊版權頁，下載網址所含年月與出版日分列。",
+      "license": "本站繁中選段摘要與原文連結。"
+    },
+    {
+      "title": "Goldberg、Mahmoud｜回撤依路徑與觀察頻率而變",
+      "originalTitle": "Drawdown: From Practice to Theory and Back Again",
+      "url": "https://arxiv.org/abs/1404.7493",
+      "author": "Lisa R. Goldberg、Ola Mahmoud",
+      "language": "英文",
+      "published": "2014-04-29",
+      "checked": "2026-12-14",
+      "access": "原始英文公開文件或作者論文",
+      "scope": "實讀 §2.1–2.2 與 §6.2 對個別路徑、資料頻率、序列相關與模擬的說明。保留 arXiv 初次提交日。",
+      "license": "本站繁中選段摘要與原文連結。"
     }
   ],
   "courseRefs": [
@@ -130,7 +173,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "官方公開剝頭皮影片的文字逐字稿只作有限摘要。本頁算例與會計作業為本專案自編；沒有使用教材機率作本地市場績效。Main 33A 是風險主題補讀，並非本算式練習的精確出處。",
-  "revision": "2026-12-12",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "同樣二十筆，每筆成本 0.1，十七筆各賺 1，三筆各虧 5。扣完成本，結果是多少？",
@@ -141,6 +184,16 @@
       ],
       "answerIndex": 2,
       "explanation": "17 − 3 × 5＝2 是毛損益。二十筆各扣 0.1，共扣 2，剩下 0。這個 85% 是合成清單的兩平勝率。"
+    },
+    {
+      "question": "乙從歷來高點 112 到最後 106。依本題的峰谷百分比，最大回撤是多少？",
+      "choices": [
+        "6.00%，以初始 100 為分母",
+        "約 5.36%，以高點 112 為分母",
+        "0%，因為最後還高於初始 100"
+      ],
+      "answerIndex": 1,
+      "explanation": "乙的期末雖然淨賺 6，過程中曾從 112 跌回 106。以該次高點計算是 6／112，約 5.36%。"
     }
   ]
 }

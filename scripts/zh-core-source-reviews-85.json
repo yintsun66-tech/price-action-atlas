@@ -1,0 +1,80 @@
+[
+  {
+    "resourceId": "cfa-gips-fmp-peak-trough-drawdown",
+    "url": "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf",
+    "sourceTitle": "Global Investment Performance Standards (GIPS®) for FMPs to UK Pension Schemes: Explanation of the Provisions in Sections 31–34",
+    "sourceTitleZh": "CFA Institute｜最大回撤以對應的高點為分母",
+    "authorConfirmed": "CFA Institute",
+    "published": "2020",
+    "dateNoteZh": "年份按手冊版權頁，下載網址所含年月與出版日分列。",
+    "readScope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。",
+    "summaryZh": "手冊在英國退休金計畫的受託管理規範下，以指定期間內較早高點與之後低點的百分比跌幅辨認最大回撤，並以對應高點作分母。",
+    "limitsZh": "該條文採月度相對報酬。本站借用峰谷與分母的概念，用自編逐筆交易快照練習。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "keyPointsZh": [
+      "先指定取樣點和測量期間，再找對應峰谷。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.gipsstandards.org/wp-content/uploads/2021/06/gips-standards-fmp-handbook.pdf"
+      ],
+      "accessMethod": "原始英文公開文件或作者論文",
+      "scope": "實讀條文 32.A.31 的計算討論與例表，查核觀察期間、峰谷及百分比分母。"
+    }
+  },
+  {
+    "resourceId": "tradingview-intrabar-drawdown-initial-base",
+    "url": "https://www.tradingview.com/support/solutions/43000772907-max-drawdown-as-of-initial-capital-intrabar/",
+    "sourceTitle": "Max drawdown as % of initial capital (intrabar)",
+    "sourceTitleZh": "TradingView｜盤中最大回撤占初始資金",
+    "authorConfirmed": "TradingView 支援中心",
+    "published": "",
+    "dateNoteZh": "來源未核對到首次發布或修訂確日。",
+    "readScope": "實讀指定績效欄位的公式定義，並對照平台另外兩個最大回撤欄。",
+    "summaryZh": "此欄位把盤中最大回撤金額換算成占初始本金的比例。讀報告時，要一起核對名稱內的盤中取樣與初始本金分母。",
+    "limitsZh": "本練習的兩條曲線取逐筆平倉快照，無法復原平台的盤中金額。未執行平台或比對任何券商資料。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "keyPointsZh": [
+      "比例有差異時，先核對分母與取樣時點。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000772907-max-drawdown-as-of-initial-capital-intrabar/"
+      ],
+      "accessMethod": "原始英文公開文件或作者論文",
+      "scope": "實讀指定績效欄位的公式定義，並對照平台另外兩個最大回撤欄。"
+    }
+  },
+  {
+    "resourceId": "goldberg-mahmoud-drawdown-path-time-dependence",
+    "url": "https://arxiv.org/abs/1404.7493",
+    "sourceTitle": "Drawdown: From Practice to Theory and Back Again",
+    "sourceTitleZh": "Goldberg、Mahmoud｜回撤依路徑與觀察頻率而變",
+    "authorConfirmed": "Lisa R. Goldberg、Ola Mahmoud",
+    "published": "2014-04-29",
+    "dateNoteZh": "保留 arXiv 初次提交日。",
+    "readScope": "實讀 §2.1–2.2 與 §6.2 對個別路徑、資料頻率、序列相關與模擬的說明。",
+    "summaryZh": "作者將最大回撤視為同一條路徑從高至後續低點的最大下降，並區分某條路徑和多條路徑的回撤分布。模型實驗顯示序列相關會改變分布中的回撤風險。",
+    "limitsZh": "來源含模型模擬和歷史日資料。結論依模型、期間與頻率，不把文中分布套到微台或 BTC。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "keyPointsZh": [
+      "把交易任意重排只能說明順序可能改變風險，評估仍須考慮資料相依。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://arxiv.org/abs/1404.7493"
+      ],
+      "accessMethod": "原始英文公開文件或作者論文",
+      "scope": "實讀 §2.1–2.2 與 §6.2 對個別路徑、資料頻率、序列相關與模擬的說明。"
+    }
+  }
+]

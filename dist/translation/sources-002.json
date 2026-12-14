@@ -1,5 +1,232 @@
 [
   {
+    "id": "c926a8345fae4f3ef8e6",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/",
+    "sourceTitle": "Emini Inside Bar in Tight Trading Range",
+    "titleZh": "Brad Wolff｜窄區間內收在低點的內包棒",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者把收在低點解讀為賣壓增加，同時指出賣方位置在日線窄幅區間中段，仍要看均線下方的突破與跟進。文中也指出日線內包在較小週期可呈三角形。",
+    "readScope": "實讀盤前日線段及五分鐘開頭的週期對照。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-221576"
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-candle-evidence",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-221576"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-221576"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-221576",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "brad-post-221576",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/",
+        "sourceTitle": "Emini Inside Bar in Tight Trading Range",
+        "sourceTitleZh": "Brad Wolff｜窄區間內收在低點的內包棒",
+        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+        "published": "2024-10-29",
+        "dateNoteZh": "原頁署名日期為 2024-10-29。",
+        "readScope": "實讀盤前日線段及五分鐘開頭的週期對照。",
+        "summaryZh": "作者把收在低點解讀為賣壓增加，同時指出賣方位置在日線窄幅區間中段，仍要看均線下方的突破與跟進。文中也指出日線內包在較小週期可呈三角形。",
+        "keyPointsZh": [
+          "位置、低點收盤及較小週期結構應分欄。"
+        ],
+        "limitsZh": "未觀看日終影音、重畫真實行情或推定後續績效。未據日報推導詞表的等高條件。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/"
+          ],
+          "accessMethod": "公開英文原文",
+          "scope": "實讀盤前日線段及五分鐘開頭的週期對照。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2024-10-29",
+    "dateNoteZh": "原頁署名日期為 2024-10-29。",
+    "keyPointsZh": [
+      "位置、低點收盤及較小週期結構應分欄。"
+    ],
+    "limitsZh": "未觀看日終影音、重畫真實行情或推定後續績效。未據日報推導詞表的等高條件。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀盤前日線段及五分鐘開頭的週期對照。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
+  },
+  {
+    "id": "ca30de3bd332ebb890a2",
+    "url": "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/",
+    "sourceTitle": "Strategy properties",
+    "titleZh": "TradingView 策略屬性：歷史限價成交的驗價設定",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在 TradingView 的歷史策略模擬中，限價驗價設為 0，價格到達限價便可模擬成交。設定為正值時，價格須朝有利於委託的一側再跨越指定的最小跳動數，才符合模擬驗價門檻。",
+    "readScope": "實讀策略屬性中手續費、限價驗價與滑價小節。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b75-tv-strategy-properties"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b75-tv-strategy-properties",
+        "url": "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/",
+        "sourceTitle": "Strategy properties",
+        "sourceTitleZh": "TradingView 策略屬性：歷史限價成交的驗價設定",
+        "authorConfirmed": "TradingView Help Center",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀策略屬性中手續費、限價驗價與滑價小節。",
+        "summaryZh": "在 TradingView 的歷史策略模擬中，限價驗價設為 0，價格到達限價便可模擬成交。設定為正值時，價格須朝有利於委託的一側再跨越指定的最小跳動數，才符合模擬驗價門檻。",
+        "keyPointsZh": [
+          "買進限價看價格往下越過多少，賣出限價看往上。這裡的 tick 指最小跳動單位。手續費與市價單、停止單的滑價另有設定。"
+        ],
+        "limitsZh": "文件說明 Pine 歷史策略模擬器的設定。把驗價變嚴只是更改模擬假設，仍不能還原實際排隊順位、券商回報或模擬下單服務的個案。",
+        "dateNoteZh": "未核實文件的刊登及修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/"
+          ],
+          "accessMethod": "官方公開說明正文",
+          "scope": "Commission、Verify Price For Limit Orders、Slippage。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "未核實文件的刊登及修訂日期。",
+    "keyPointsZh": [
+      "買進限價看價格往下越過多少，賣出限價看往上。這裡的 tick 指最小跳動單位。手續費與市價單、停止單的滑價另有設定。"
+    ],
+    "limitsZh": "文件說明 Pine 歷史策略模擬器的設定。把驗價變嚴只是更改模擬假設，仍不能還原實際排隊順位、券商回報或模擬下單服務的個案。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000628599-strategy-properties/"
+      ],
+      "accessMethod": "官方公開說明正文",
+      "scope": "Commission、Verify Price For Limit Orders、Slippage。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView Help Center"
+  },
+  {
+    "id": "ca7d54da5b087ed3260a",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+    "sourceTitle": "TimeSeriesSplit",
+    "titleZh": "scikit-learn｜gap 參數按樣本列數留空",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "TimeSeriesSplit 依資料列順序切分。gap 從每個訓練集尾端排除指定筆數。文件要求樣本等距，才能直接比較各折同長度測試期間的量測。",
+    "readScope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-research-register",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sklearn-time-series-split-gap-samples"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "sklearn-time-series-split-gap-samples",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "sourceTitle": "TimeSeriesSplit",
+        "sourceTitleZh": "scikit-learn｜gap 參數按樣本列數留空",
+        "authorConfirmed": "scikit-learn 開發團隊",
+        "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+        "readScope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。",
+        "summaryZh": "TimeSeriesSplit 依資料列順序切分。gap 從每個訓練集尾端排除指定筆數。文件要求樣本等距，才能直接比較各折同長度測試期間的量測。",
+        "limitsZh": "工具產生索引。它不會取得訓練標籤的完成時間或資料實際可用時間。本例只示範接縫上一列的概念，未以四筆資料執行工具。",
+        "keyPointsZh": [
+          "候選不等距時，一列沒有固定分鐘數。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+          ],
+          "accessMethod": "作者或工具維護方的英文公開文件",
+          "scope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+    "keyPointsZh": [
+      "候選不等距時，一列沒有固定分鐘數。"
+    ],
+    "limitsZh": "工具產生索引。它不會取得訓練標籤的完成時間或資料實際可用時間。本例只示範接縫上一列的概念，未以四筆資料執行工具。",
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "scikit-learn 開發團隊"
+  },
+  {
     "id": "cc473a56f1a7da0ddab7",
     "url": "https://www.brookstradingcourse.com/support-forum/15-breakouts/failed-breakout/",
     "sourceTitle": "failed breakout",
@@ -6130,108 +6357,6 @@
     "titleNote": "",
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "75704a7e6357da984b9c",
-    "url": "https://www.youtube.com/watch?v=n9psGn-iWtQ",
-    "sourceTitle": "Inside Bars in Trading Ranges",
-    "titleZh": "交易區間中的內包棒",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n9psGn-iWtQ"
-      }
-    ],
-    "resourceIds": [
-      "yt-n9psGn-iWtQ"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n9psGn-iWtQ",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "80a92c8e4e23e9adc99c",
-    "url": "https://www.youtube.com/watch?v=WaJ1OHhgfyI",
-    "sourceTitle": "The Three Possible Outcomes",
-    "titleZh": "三種可能的結果",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-WaJ1OHhgfyI"
-      }
-    ],
-    "resourceIds": [
-      "yt-WaJ1OHhgfyI"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-WaJ1OHhgfyI",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "85b56aa825ccfacfe85f",
-    "url": "https://www.youtube.com/watch?v=T7T3WYk1anQ",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - When to stop trading for the day?  #priceactiontrading",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——何時結束當天交易？ #價格行為交易",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-T7T3WYk1anQ"
-      }
-    ],
-    "resourceIds": [
-      "yt-T7T3WYk1anQ"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-T7T3WYk1anQ",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
     ]
   }
 ]

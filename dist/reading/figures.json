@@ -1487,6 +1487,21 @@
       "alt": "甲四根共同涵蓋 101–104，收盤依序 103、102、103、102。乙每兩根相鄰重疊 1 點，四根沒有共同區，收盤依序 101.5、102.5、103.5、104.5。",
       "caption": "本站合成四棒。兩圖共用價格刻度。色帶標出甲的共同區，乙只保留各棒本身的高低。",
       "afterSection": 9
+    },
+    {
+      "id": "same-trades-different-drawdown",
+      "article": "brooks-scalp-math",
+      "src": "images/study/same-trades-different-drawdown.png",
+      "mobileSrc": "images/study/same-trades-different-drawdown.png",
+      "width": 720,
+      "height": 740,
+      "mobileWidth": 720,
+      "mobileHeight": 740,
+      "synthetic": true,
+      "title": "同樣期末 106，最大回撤可差 3.36 個百分點",
+      "alt": "起始都是 100，甲平倉後的數列為 98、102、100、104、102、106，最大回撤 2.00%。乙為 104、108、112、110、108、106，最大回撤約 5.36%。",
+      "caption": "本站合成六筆。藍線的最大回撤在第一筆，棕線在連續三筆虧損後。圖中只顯示原始平倉快照。",
+      "afterSection": 6
     }
   ]
 }
