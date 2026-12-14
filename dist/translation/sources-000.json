@@ -4107,6 +4107,82 @@
     "authorConfirmed": "Brad（官方頁署名）"
   },
   {
+    "id": "2229e419118c6be00659",
+    "url": "https://www.tradingview.com/script/UUftcSTg/",
+    "sourceTitle": "Breakout Failure Radar",
+    "titleZh": "BotTradeLab｜守住回測後，觀察何時結束？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者的擊穿條件在收線時檢查，以原先的突破價及波幅尺度定義。一次回測守住會先記錄，但在既定觀察窗內仍可出現失敗。",
+    "readScope": "實讀凍結突破基準、回測及失敗門檻、觀察窗終止及研究限制，未複製或執行腳本。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-failed-breakout",
+        "index": 5
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-breakout-test",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "bottradelab-retest-held-before-window-failure"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "bottradelab-retest-held-before-window-failure",
+        "url": "https://www.tradingview.com/script/UUftcSTg/",
+        "sourceTitle": "Breakout Failure Radar",
+        "sourceTitleZh": "BotTradeLab｜守住回測後，觀察何時結束？",
+        "authorConfirmed": "BotTradeLab（TradingView 作者帳號）",
+        "published": "",
+        "inventoried": "2026-12-14",
+        "dateNoteZh": "頁首顯示 9 月 11 日，未另核對年份。",
+        "readScope": "實讀凍結突破基準、回測及失敗門檻、觀察窗終止及研究限制，未複製或執行腳本。",
+        "summaryZh": "作者的擊穿條件在收線時檢查，以原先的突破價及波幅尺度定義。一次回測守住會先記錄，但在既定觀察窗內仍可出現失敗。",
+        "limitsZh": "屬工具定義。原頁的失敗次數不是交易勝率；研究未納成本、資金費、委託成交或投資組合敞口。本站沿用分開記錄的概念，未移植作者數值。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "兩個事件可先後發生，保留各自時點。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/UUftcSTg/"
+          ],
+          "accessMethod": "原作者網站的公開英文內容",
+          "scope": "實讀凍結突破基準、回測及失敗門檻、觀察窗終止及研究限制，未複製或執行腳本。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁首顯示 9 月 11 日，未另核對年份。",
+    "keyPointsZh": [
+      "兩個事件可先後發生，保留各自時點。"
+    ],
+    "limitsZh": "屬工具定義。原頁的失敗次數不是交易勝率；研究未納成本、資金費、委託成交或投資組合敞口。本站沿用分開記錄的概念，未移植作者數值。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/UUftcSTg/"
+      ],
+      "accessMethod": "原作者網站的公開英文內容",
+      "scope": "實讀凍結突破基準、回測及失敗門檻、觀察窗終止及研究限制，未複製或執行腳本。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "BotTradeLab（TradingView 作者帳號）"
+  },
+  {
     "id": "22a57e239dd152a1ab9c",
     "url": "https://www.tradingview.com/support/solutions/43000591664-zigzag-indicator/",
     "sourceTitle": "Zigzag indicator",
@@ -8574,98 +8650,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
-  },
-  {
-    "id": "60db76cbbb3bb4668efd",
-    "url": "https://wyckoffstockmarketinstitute.com/wyckoff_articles/Wyckoff_Articles/wyckoff_step3.htm",
-    "sourceTitle": "Step Three of the Wyckoff Method",
-    "titleZh": "先把目標當參考：不要為了等到價而忽略價量改變",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "第三步以橫向計數估計價格目標，並要求目標距離配合持有期間。目標只是參考，後續價量特徵仍需持續檢查。",
-    "readScope": "實讀 Step Three 全部公開教學正文，含目標區、指數／個股、持有期間與結語；未觀看付費課程、核驗圖片或測試原文可靠性主張。",
-    "checked": "2026-11-09",
-    "inventoried": "2026-11-09",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 2
-      },
-      {
-        "kind": "community",
-        "id": "wyckoff-step-three-indications"
-      },
-      {
-        "kind": "review",
-        "id": "source-b31-wyckoff-step-three-indications"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b31-wyckoff-step-three-indications",
-        "url": "https://wyckoffstockmarketinstitute.com/wyckoff_articles/Wyckoff_Articles/wyckoff_step3.htm",
-        "sourceTitle": "Step Three of the Wyckoff Method",
-        "sourceTitleZh": "先把目標當參考：不要為了等到價而忽略價量改變",
-        "authorConfirmed": "The Jamison Group, Inc.（頁面版權署名；個人作者未列）",
-        "published": null,
-        "dateNoteZh": "首次發布與修訂日期未核對；頁尾 ©2009 是版權年份，不當作發文日。",
-        "checked": "2026-11-09",
-        "status": "body-summary",
-        "readScope": "實讀 Step Three 全部公開教學正文，含目標區、指數／個股、持有期間與結語；未觀看付費課程、核驗圖片或測試原文可靠性主張。",
-        "summaryZh": "第三步以橫向計數估計價格目標，並要求目標距離配合持有期間。目標只是參考，後續價量特徵仍需持續檢查。",
-        "keyPointsZh": [
-          "先固定圖表規格與目標範圍，再記錄是否出現不支持原假說的新價量。"
-        ],
-        "shortExcerpt": {
-          "en": "They provide indications only.",
-          "zh": "它們僅提供參考指引。",
-          "scope": "They 指點數圖、計數與目標；保留 only 的限制，不改成保證實現的預測。"
-        },
-        "limitsZh": "原文關於指數與衍生商品計數可靠性的比較未附可重算實證，本卡不採為交易結論。未指定本文通用最小計數門檻。 未取得獨立教材評分、樣本或績效驗證；不因機構署名補造排名。",
-        "evidence": {
-          "urls": [
-            "https://wyckoffstockmarketinstitute.com/wyckoff_articles/Wyckoff_Articles/wyckoff_step3.htm"
-          ],
-          "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
-          "scope": "實讀 Step Three 全部公開教學正文，含目標區、指數／個股、持有期間與結語；未觀看付費課程、核驗圖片或測試原文可靠性主張。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "The Jamison Group, Inc.（頁面版權署名；個人作者未列）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "第三步以橫向計數估計價格目標，並要求目標距離配合持有期間。目標只是參考，後續價量特徵仍需持續檢查。",
-      "readScope": "實讀 Step Three 全部公開教學正文，含目標區、指數／個股、持有期間與結語；未觀看付費課程、核驗圖片或測試原文可靠性主張。",
-      "checked": "2026-11-09",
-      "translationScope": "精簡繁中摘要與四詞短句；不重刊整篇或完整翻譯。",
-      "cardId": "wyckoff-step-three-indications"
-    },
-    "published": null,
-    "dateNoteZh": "首次發布與修訂日期未核對；頁尾 ©2009 是版權年份，不當作發文日。",
-    "keyPointsZh": [
-      "先固定圖表規格與目標範圍，再記錄是否出現不支持原假說的新價量。"
-    ],
-    "limitsZh": "原文關於指數與衍生商品計數可靠性的比較未附可重算實證，本卡不採為交易結論。未指定本文通用最小計數門檻。 未取得獨立教材評分、樣本或績效驗證；不因機構署名補造排名。",
-    "evidence": {
-      "urls": [
-        "https://wyckoffstockmarketinstitute.com/wyckoff_articles/Wyckoff_Articles/wyckoff_step3.htm"
-      ],
-      "accessMethod": "實讀原作者或機構公開正文文字；未核驗原圖或績效",
-      "scope": "實讀 Step Three 全部公開教學正文，含目標區、指數／個股、持有期間與結語；未觀看付費課程、核驗圖片或測試原文可靠性主張。"
-    },
-    "shortExcerpt": {
-      "en": "They provide indications only.",
-      "zh": "它們僅提供參考指引。",
-      "scope": "They 指點數圖、計數與目標；保留 only 的限制，不改成保證實現的預測。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "The Jamison Group, Inc.（頁面版權署名；個人作者未列）"
   }
 ]

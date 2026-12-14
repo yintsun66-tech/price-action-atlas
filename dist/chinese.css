@@ -12,3 +12,5 @@
 .community-study-figure{margin:1.2em 0}.community-study-figure a{display:block}.community-study-figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}.community-study-figure figcaption{font-size:.92em;line-height:1.7;color:var(--muted,#61616b);margin-top:.55em;overflow-wrap:anywhere}
 /* Keep long source-batch labels inside their allocated flex column. */
 .community-controls label{min-width:0}.community-controls label:not(:first-child){flex:1 1 180px}.community-controls input,.community-controls select{width:100%;min-width:0;box-sizing:border-box}
+
+.reader-source-preview{margin:1rem 0 0;border:1px solid #d9e5f2;border-radius:12px;padding:.65rem .85rem;background:#f7fafe;overflow-wrap:anywhere}.reader-source-preview>summary{cursor:pointer;color:#145c96;font-weight:700;min-height:32px}.reader-source-preview[open]>summary{margin-bottom:.8rem}.reader-source-preview [data-source-progress]:empty{display:none}.reader-source-preview .translation-status{margin-bottom:.3rem}

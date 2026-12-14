@@ -510,3 +510,72 @@ test('同樣外框有相鄰重疊，四棒共同帶仍可不同',()=>{
  assert.equal(png.toString('ascii',12,16),'IHDR');
  assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
 });
+
+test('來源摘要按需載入，重試後保留英文原題與舊來源連結',async()=>{
+ const calls=[];
+ const rows=[
+  {id:'sample-a',chunk:'sources-000.json'},
+  {id:'sample-b',chunk:'sources-000.json'},
+ ];
+ const records=[
+  {id:'sample-a',status:'body-summary',summaryZh:'已讀摘要 <樣本>',readScope:'閱讀指定正文',limitsZh:'指定市場',sourceTitle:'Reading A',url:'https://example.org/a'},
+  {id:'sample-b',status:'pending',readScope:'尚未讀取',sourceTitle:'Reading B',url:'https://example.org/b'},
+ ];
+ const inert={addEventListener(){}};
+ const script={
+  document:{getElementById:()=>inert},
+  window:inert,
+  location:{hash:''},
+  URL,
+  fetch:async url=>{
+   calls.push(url);
+   const index=url==='translation/index.json';
+   if(!index&&calls.filter(call=>call===url).length===1)return {ok:false};
+   return {ok:true,json:async()=>index?{sources:rows,totalSources:rows.length}:records};
+  },
+ };
+ vm.runInNewContext(read('translation.js'),script);
+ function pane(id){
+  const progress={};
+  const contents={};
+  return {
+   dataset:{sourcePreview:id},open:false,isConnected:true,progress,contents,
+   querySelector:selector=>selector.includes('progress')?progress:contents,
+   addEventListener(type,callback){assert.equal(type,'toggle');this.update=callback;},
+  };
+ }
+ const first=pane('sample-a');
+ const second=pane('sample-b');
+ script.AtlasTranslationReader.mount({querySelectorAll:()=>[first,second]});
+ assert.deepEqual(calls,[]);
+ first.open=true;
+ await first.update();
+ assert.match(first.progress.textContent,/可收合後重新展開/);
+ first.open=false;
+ await first.update();
+ first.open=true;
+ await first.update();
+ assert.match(first.contents.innerHTML,/已讀摘要 &lt;樣本&gt;/);
+ assert.match(first.contents.innerHTML,/實際讀取範圍.*閱讀指定正文/);
+ assert.match(first.contents.innerHTML,/lang="en">Reading A/);
+ assert.match(first.contents.innerHTML,/https:\/\/example\.org\/a/);
+ second.open=true;
+ await second.update();
+ assert.match(second.contents.innerHTML,/待讀取內容.*尚無繁中摘要/);
+ assert.doesNotMatch(second.contents.innerHTML,/已讀正文・繁中摘要/);
+ assert.deepEqual(calls,['translation/index.json','translation/sources-000.json','translation/sources-000.json']);
+ assert.match(read('reader.js'),/href="#translation-source-/);
+});
+
+test('回測守住與期限內失敗可在同一候選相繼出現',()=>{
+ const failure=articles.find(article=>article.id==='bp2-failed-breakout');
+ const retest=articles.find(article=>article.id==='brooks-breakout-test');
+ const classify=(bar,level)=>[
+  bar.l<=level&&level<=bar.h&&bar.c>level,
+  bar.c<level,
+ ];
+ assert.deepEqual(failure.chartCase.bars.slice(4,6).map(bar=>classify(bar,110)),[[false,false],[false,true]]);
+ assert.deepEqual(retest.chartCase.bars.slice(1,3).map(bar=>classify(bar,104)),[[true,false],[false,true]]);
+ assert.match(failure.caseQuiz.at(-1).explanation,/第 6 棒收 107/);
+ assert.match(retest.caseQuiz.at(-1).explanation,/同一候選的兩個事件/);
+});

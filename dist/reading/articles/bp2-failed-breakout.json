@@ -77,6 +77,14 @@
         "反例｜把盤中碰線、收在線上與收在線內都記成同一個狀態，結果會把收回判早。原先的 110 與已揭露的高低收不改。圖中的價格和問題都是本站教學例，沒有訂單回報及棒內先後。",
         "Brad Wolff 的 2025-02-21 日報把可能的上破失敗與多方的回測讀法並列。2026-03-09 的日報從反向案例區分向下突破可能失敗、當天回升與隔天跟進。兩篇都是作者當時的語境，練習使用的收盤門檻與時點另由本站設定。"
       ]
+    },
+    {
+      "heading": "進階｜停在邊界，該填「還在觀察」還是「失敗」？",
+      "paragraphs": [
+        "沿用本篇合成圖，觀察窗固定為突破棒之後的兩根已收線棒。對向上突破，當棒高低涵蓋原上緣，且收盤嚴格高於原上緣，記一次回測守住；收盤嚴格低於原上緣則記當窗失敗。這兩欄依時間追加。等於邊界，兩個條件都不符合。",
+        "原上緣為 110。第 4 棒收 112，先登記突破。第 5 棒低 109、收 110，雖然穿過這條線，收盤等於 110，所以兩欄都先留空。第 6 棒收 107，才在當窗登記時點與失敗。原始突破紀錄仍保留，第 7 棒在本題觀察窗外。",
+        "對照 Brad Wolff 的 2025-01-03 日報。作者指出跌破十二月低點後，該棒收盤離開自己的低點，因而對下破的延續較保留；作者也明說強反轉還沒形成。閱讀時須保留「棒自身最低」與「前期低點」兩個基準。對照原文時，先找清楚比較的是哪條價線。"
+      ]
     }
   ],
   "glossary": [
@@ -160,6 +168,30 @@
       "license": "本站繁中選段摘要，附英文原文。"
     },
     {
+      "title": "Brad Wolff｜跌破前低後留尾，仍需觀察反轉力度",
+      "originalTitle": "Emini Failed Breakout below December Low",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-below-december-low/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-01-03",
+      "checked": "2026-12-14",
+      "access": "原作者網站的公開英文內容",
+      "scope": "實讀 E-mini 日線、五分鐘、前一日圖解文字及 EURUSD 日線，未觀看盤後影片。以日報頁發布日為準，未核對修訂日。",
+      "license": "本站繁中摘要與原文連結。"
+    },
+    {
+      "title": "BotTradeLab｜守住回測後，觀察何時結束？",
+      "originalTitle": "Breakout Failure Radar",
+      "url": "https://www.tradingview.com/script/UUftcSTg/",
+      "author": "BotTradeLab（TradingView 作者帳號）",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-14",
+      "access": "原作者網站的公開英文內容",
+      "scope": "實讀凍結突破基準、回測及失敗門檻、觀察窗終止及研究限制，未複製或執行腳本。頁首顯示 9 月 11 日，未另核對年份。",
+      "license": "本站繁中摘要與原文連結。"
+    },
+    {
       "title": "Brad Wolff：E-mini 6,700 附近上破失敗的日線與五分鐘觀察",
       "originalTitle": "E-Mini Likely to Get Pullback After Failed Breakout of 6,700",
       "author": "Brad Wolff",
@@ -196,7 +228,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "已讀官方公開問答文字，僅作短主題摘要。三層分類、價格路徑及空間計算為網站自編；不代表 Al Brooks 原話或固定策略。Main 15F 已核對官方公開課綱與會員頁，未觀看付費影片。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "caseQuiz": [
     {
       "question": "B2 收回上緣內，對要求外側維持的原多單候選，最先該做什麼？",
@@ -259,6 +291,17 @@
       ],
       "answerIndex": 0,
       "explanation": "107 低於事前上緣 110。把這筆收回記在第 6 棒，第 5 棒仍為收在線上。"
+    },
+    {
+      "afterBar": 6,
+      "question": "第 5 棒穿過原上緣 110，收盤剛好也是 110。依本題規則如何登記？",
+      "choices": [
+        "已守住並提前結束",
+        "兩欄暫留空，仍等第 6 棒收線",
+        "已失敗，因最低曾小於 110"
+      ],
+      "answerIndex": 1,
+      "explanation": "收盤等於 110，未嚴格高於或低於。到第 6 棒收 107 才登記本窗的失敗。"
     }
   ],
   "chartCase": {

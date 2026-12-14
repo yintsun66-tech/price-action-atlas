@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch111-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "在閱讀器內展開來源摘要，另用既有突破回放記錄回測與後續失敗。",
+      "articles": [],
+      "referencedArticles": [
+        "bp2-failed-breakout",
+        "brooks-breakout-test"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/analysis/emini-failed-breakout-below-december-low/",
+        "https://www.brookstradingcourse.com/analysis/emini-surprise-breakout-testing-4000/",
+        "https://www.tradingview.com/script/UUftcSTg/"
+      ],
+      "notes": [
+        "完成兩筆待讀日報與一則新來源選讀。查核及介面範圍見 docs/content-batch111.md。"
+      ]
+    },
+    {
       "id": "content-batch110-20261214",
       "collected": "2026-12-14",
       "updated": "2026-12-14",

@@ -93,7 +93,11 @@
   }
   function sourceHTML(a) {
     const sourceLinks = globalThis.AtlasArticleSourceLinks?.[a.id] ?? {};
-    const sources=a.sources.map((s,i)=>'<section class="reader-source"><h3>'+link(s.url,s.title)+'</h3><p><strong>作者：</strong>'+esc(Z.sourceAuthor?Z.sourceAuthor(s):s.author)+'<br><strong>來源語言：</strong>'+esc(s.language)+' · 查核 '+esc(s.checked)+'</p><p><strong>實際取得：</strong>'+esc(s.access)+'</p><p><strong>本頁使用範圍：</strong>'+esc(s.scope)+'</p><p><strong>授權：</strong>'+esc(s.license)+'</p>'+(sourceLinks[i]?'<p><a href="#translation-source-'+esc(sourceLinks[i])+'">查看繁中摘要與實讀範圍</a></p>':'')+'</section>').join("");
+    const sources=a.sources.map((s,i)=>{
+      const id=sourceLinks[i];
+      const preview=id?'<details class="reader-source-preview" data-source-preview="'+esc(id)+'"><summary>查看繁中摘要與實讀範圍</summary><p data-source-progress role="status"></p><div data-source-summary></div><p><a href="#translation-source-'+esc(id)+'">前往來源清單的完整紀錄 →</a></p></details>':"";
+      return '<section class="reader-source"><h3>'+link(s.url,s.title)+'</h3><p><strong>作者：</strong>'+esc(Z.sourceAuthor?Z.sourceAuthor(s):s.author)+'<br><strong>來源語言：</strong>'+esc(s.language)+' · 查核 '+esc(s.checked)+'</p><p><strong>實際取得：</strong>'+esc(s.access)+'</p><p><strong>本頁使用範圍：</strong>'+esc(s.scope)+'</p><p><strong>授權：</strong>'+esc(s.license)+'</p>'+preview+'</section>';
+    }).join("");
     const refs=a.courseRefs.length?'<h2 id="reader-course">Brooks 官方單元對照</h2><p>以下依官方公開頁標題核對。相關補讀不表示本篇是該付費單元的翻譯，也不表示已觀看付費課程。</p>'+a.courseRefs.map(r=>'<p><strong>'+esc(r.version)+" "+esc(r.unit)+" · "+esc(r.topic)+'</strong><br>'+esc(r.relation)+' · '+link(r.url,"官方單元")+'</p>').join(""):'<p>本篇未指定 Brooks 課程出處。作者自有內容不因觀念相近而歸屬 Brooks。</p>';
     const license=a.license?'<section class="reader-license"><h2>本小節的重用授權</h2><p>'+esc(a.license.attribution)+'</p><p><strong>範圍：</strong>'+esc(a.license.scope)+'</p><p><strong>修改：</strong>'+esc(a.license.changes)+'</p><p>'+link(a.license.url,a.license.id)+' · '+link(a.license.sourceRevision,"固定原文版本")+' · '+link(a.license.history,"作者與修訂歷史")+'</p><p>此授權適用本篇節譯與附加說明，不將整個網站程式或其他作者教材一併變更授權。下載檔保留原文、譯文與署名，可依相同授權重用。</p></section>':"";
     const catalog = Object.keys(sourceLinks).length || a.courseRefs.length
@@ -137,7 +141,10 @@
       if(globalThis.AtlasGlossary)globalThis.AtlasGlossary.mount(body,a);
     } else if(name==="cases") {body.innerHTML=globalThis.AtlasPractice.render(a);globalThis.AtlasPractice.mount(body,a);}
     else if(name==="translation") body.innerHTML=translationHTML(a);
-    else body.innerHTML=sourceHTML(a);
+    else {
+      body.innerHTML=sourceHTML(a);
+      globalThis.AtlasTranslationReader?.mount(body);
+    }
     if(name==="guide"&&globalThis.AtlasReadingGuide?.compose)body.innerHTML=globalThis.AtlasReadingGuide.compose(body.innerHTML,a);
     q("#reader-toc").innerHTML='<strong>本頁目錄</strong>'+Array.from(body.querySelectorAll("h2[id]")).map(h=>'<a href="#'+h.id+'" data-toc="'+h.id+'">'+esc(h.textContent)+'</a>').join("");
     q("#reader-toc").querySelectorAll("[data-toc]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();const target=document.getElementById(el.dataset.toc);if(target){let parent=target.parentElement;while(parent&&parent!==body){if(parent.tagName==="DETAILS")parent.open=true;parent=parent.parentElement;}target.scrollIntoView({behavior:"smooth",block:"start"});}}));
