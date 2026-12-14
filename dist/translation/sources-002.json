@@ -1,5 +1,219 @@
 [
   {
+    "id": "c3708000578f39a35fe0",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
+    "sourceTitle": "The predictability of opening returns for the returns of the trading day: Evidence from Taiwan futures market",
+    "titleZh": "臺灣期貨開盤報酬研究：公開摘要與導言選讀",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Chen 以 2001–2006 年資料，研究現貨大盤開盤後兩個五分鐘區間的報酬，能否用來決定 TX 方向並持有至接近收盤。公開摘要報告計入成本後仍有正結果；訊息取自現貨開盤，不能直接改成微台期貨開盤前十分鐘規則。",
+    "readScope": "直接文章及摘要入口均回傳 403；實際讀到出版社搜尋索引中的公開摘要、導言及部分資料說明，未取得完整方法、結果表或全文。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "r-opening"
+      },
+      {
+        "kind": "review",
+        "id": "r-opening"
+      }
+    ],
+    "resourceIds": [
+      "r-opening"
+    ],
+    "legacyObservations": [
+      {
+        "id": "r-opening",
+        "scope": "摘要與公開預覽已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "r-opening",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
+        "sourceTitle": "The predictability of opening returns for the returns of the trading day: Evidence from Taiwan futures market",
+        "sourceTitleZh": "臺灣期貨開盤報酬研究：公開摘要與導言選讀",
+        "checked": "2026-10-29",
+        "published": null,
+        "dateNoteZh": "出版社列 2013 年 1 月、卷 25、頁 272–281；未補造日期。DOI：10.1016/j.iref.2012.07.012。",
+        "status": "excerpt-summary",
+        "readScope": "直接文章及摘要入口均回傳 403；實際讀到出版社搜尋索引中的公開摘要、導言及部分資料說明，未取得完整方法、結果表或全文。",
+        "summaryZh": "Chen 以 2001–2006 年資料，研究現貨大盤開盤後兩個五分鐘區間的報酬，能否用來決定 TX 方向並持有至接近收盤。公開摘要報告計入成本後仍有正結果；訊息取自現貨開盤，不能直接改成微台期貨開盤前十分鐘規則。",
+        "keyPointsZh": [
+          "歷史樣本與資訊時鐘必須保留；不能替今天的微台、比特幣或 Brooks 方法背書。"
+        ],
+        "limitsZh": "只完成可見摘要與導言；未重現交易規則、成本假設或回測，不核發全文摘要完成。",
+        "evidence": {
+          "urls": [
+            "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
+            "https://www.sciencedirect.com/science/article/pii/S105905601200072X"
+          ],
+          "accessMethod": "出版社搜尋索引公開預覽；直接開啟兩個官方入口均 403",
+          "scope": "摘要、導言及部分資料段落；未取得付費全文。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Chun-nan Chen"
+    ],
+    "published": null,
+    "dateNoteZh": "出版社列 2013 年 1 月、卷 25、頁 272–281；未補造日期。DOI：10.1016/j.iref.2012.07.012。",
+    "keyPointsZh": [
+      "歷史樣本與資訊時鐘必須保留；不能替今天的微台、比特幣或 Brooks 方法背書。"
+    ],
+    "limitsZh": "只完成可見摘要與導言；未重現交易規則、成本假設或回測，不核發全文摘要完成。",
+    "evidence": {
+      "urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
+        "https://www.sciencedirect.com/science/article/pii/S105905601200072X"
+      ],
+      "accessMethod": "出版社搜尋索引公開預覽；直接開啟兩個官方入口均 403",
+      "scope": "摘要、導言及部分資料段落；未取得付費全文。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "c5f7326765be153c6069",
+    "url": "https://www.adamhgrimes.com/volatility-has-a-memory/",
+    "sourceTitle": "Volatility Has a Memory",
+    "titleZh": "波動具有記憶：公開索引選段",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Grimes 在可見選段主張，研究市場變化前應先定義量測，並以目前波動作為預估下一期波動的起點，同時保留外部衝擊造成斷裂的例外。他試圖連接量化觀察與裁量解讀；此處尚未取得後續研究細節。",
+    "readScope": "原頁再次無法直接取得；只讀搜尋索引可見的開頭與 Why We Care—A Roadmap 文字，未讀正文全部量化結果、圖表或其餘段落。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "review",
+        "id": "source-grimes-volatility-memory"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-grimes-volatility-memory",
+        "url": "https://www.adamhgrimes.com/volatility-has-a-memory/",
+        "sourceTitle": "Volatility Has a Memory",
+        "sourceTitleZh": "波動具有記憶：公開索引選段",
+        "checked": "2026-10-29",
+        "published": "2026-09-24",
+        "status": "excerpt-summary",
+        "readScope": "原頁再次無法直接取得；只讀搜尋索引可見的開頭與 Why We Care—A Roadmap 文字，未讀正文全部量化結果、圖表或其餘段落。",
+        "summaryZh": "Grimes 在可見選段主張，研究市場變化前應先定義量測，並以目前波動作為預估下一期波動的起點，同時保留外部衝擊造成斷裂的例外。他試圖連接量化觀察與裁量解讀；此處尚未取得後續研究細節。",
+        "keyPointsZh": [
+          "波動幅度的延續不等於價格方向的延續。"
+        ],
+        "limitsZh": "僅公開索引選段，不宣稱已讀整篇八分鐘文章，也不把作者的預測主張當作本站驗證。",
+        "evidence": {
+          "urls": [
+            "https://www.adamhgrimes.com/volatility-has-a-memory/"
+          ],
+          "accessMethod": "讀取原作者頁的公開搜尋索引選段；直接原頁取用失敗",
+          "scope": "開頭與 Roadmap 指定文字；其他內容待取得。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-09-24",
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "波動幅度的延續不等於價格方向的延續。"
+    ],
+    "limitsZh": "僅公開索引選段，不宣稱已讀整篇八分鐘文章，也不把作者的預測主張當作本站驗證。",
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/volatility-has-a-memory/"
+      ],
+      "accessMethod": "讀取原作者頁的公開搜尋索引選段；直接原頁取用失敗",
+      "scope": "開頭與 Roadmap 指定文字；其他內容待取得。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "c914f16c46f34b2a58ea",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
+    "sourceTitle": "Inconsistent volumes",
+    "titleZh": "Sierra Chart 支援答覆：彙總成交時間可能改變棒內歸屬",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "支援人員指出，個別成交依自己的時間歸棒，彙總後則依彙總記錄採用的時間歸棒，所以可能移到相鄰一棒。比較逐筆視窗與圖表時，須確認兩邊的合併設定一致。",
+    "readScope": "實讀首帖與第 2、4 則支援答覆。公開文字足以核對切棒歸屬及對照設定，未取得私有附件。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b77-sierra-68724"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b77-sierra-68724",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
+        "sourceTitle": "Inconsistent volumes",
+        "sourceTitleZh": "Sierra Chart 支援答覆：彙總成交時間可能改變棒內歸屬",
+        "authorConfirmed": "John（SC Support）；提問者 User740709",
+        "published": "2021-11-15",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀首帖與第 2、4 則支援答覆。公開文字足以核對切棒歸屬及對照設定，未取得私有附件。",
+        "summaryZh": "支援人員指出，個別成交依自己的時間歸棒，彙總後則依彙總記錄採用的時間歸棒，所以可能移到相鄰一棒。比較逐筆視窗與圖表時，須確認兩邊的合併設定一致。",
+        "keyPointsZh": [
+          "若仍有不一致，應回查那筆成交與圖表設定。原討論以歷史支援答覆提供排查方向。"
+        ],
+        "limitsZh": "不據此推定現行版本有故障，也不把貼文中的截圖或回報視為可重現的市場樣本。",
+        "dateNoteZh": "首帖及採用答覆為 2021-11-15。最後修訂日期未核實。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724"
+          ],
+          "accessMethod": "公開支援論壇",
+          "scope": "第 1 則提問與第 2、4 則公開答覆。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2021-11-15",
+    "dateNoteZh": "首帖及採用答覆為 2021-11-15。最後修訂日期未核實。",
+    "keyPointsZh": [
+      "若仍有不一致，應回查那筆成交與圖表設定。原討論以歷史支援答覆提供排查方向。"
+    ],
+    "limitsZh": "不據此推定現行版本有故障，也不把貼文中的截圖或回報視為可重現的市場樣本。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724"
+      ],
+      "accessMethod": "公開支援論壇",
+      "scope": "第 1 則提問與第 2、4 則公開答覆。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "John（SC Support）；提問者 User740709"
+  },
+  {
     "id": "c926a8345fae4f3ef8e6",
     "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-in-tight-trading-rnage/",
     "sourceTitle": "Emini Inside Bar in Tight Trading Range",
@@ -6245,118 +6459,6 @@
     "titleNote": "",
     "authors": [
       "SMB Capital／SMB Training（Mike Bellafiore 等）"
-    ]
-  },
-  {
-    "id": "6fd5a89c4e5f2bdf7123",
-    "url": "https://priceactiontradingsystem.com/",
-    "sourceTitle": "Mack 官方教材入口",
-    "titleZh": "Mack 官方教材入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-mack-pats-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "mack-pats",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-mack-pats-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-mack-pats-1",
-        "scope": "公開教材概覽；manual、premium membership、部分工具付費。 教材銷售與概念介紹；首頁單筆 Live ES Trade 不能代表完整交易日。 官方明列 second entries 與 two-legged pullbacks；首頁的通用性或獲利行銷措辭不作實證背書。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Mack／PATs（Price Action Trading System）"
-    ]
-  },
-  {
-    "id": "6fe3c1658fed4fc5c730",
-    "url": "https://www.tradingwithrayner.com/upat-home/",
-    "sourceTitle": "The Ultimate Price Action Trader",
-    "titleZh": "終極價格行為交易者",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-rayner-teo-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "rayner-teo",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-rayner-teo-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-rayner-teo-3",
-        "scope": "付費課程銷售頁；方案／開課檔期可能變動。 自學課搭配 coaching、支援等方案；live coaching 是教學互動，不能逕稱盤中實盤直播。 與免費 academy 為不同產品，不應混用評價或存取標示。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Rayner Teo／TradingwithRayner"
-    ]
-  },
-  {
-    "id": "72d0d3148c87167a090f",
-    "url": "https://www.youtube.com/watch?v=0cWzlanuaYc",
-    "sourceTitle": "Coding for Price Action",
-    "titleZh": "價格行為的程式設計",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0cWzlanuaYc"
-      }
-    ],
-    "resourceIds": [
-      "yt-0cWzlanuaYc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0cWzlanuaYc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
     ]
   }
 ]

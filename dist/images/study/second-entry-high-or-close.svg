@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img">
+<title>同一根 F 收線後，用高點或收盤判斷得出不同標記</title>
+<rect width="640" height="500" rx="24" fill="#f2f7f5"/>
+<g fill="#15332c" font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" font-size="26">
+<text x="32" y="52" font-size="36" font-weight="700">同樣等 F 收線才判斷</text>
+<text x="33" y="94">F 棒期間 10:00–10:10</text>
+<path d="M 95 148 V 376" stroke="#86a299" stroke-width="3"/>
+<path d="M 95 145 l -8 13 h 16 Z" fill="#86a299"/>
+<line x1="96" x2="608" y1="258" y2="258" stroke="#6d817c" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="95" cy="177" r="10" fill="#116245"/><circle cx="95" cy="258" r="8" fill="#526962"/><circle cx="95" cy="340" r="10" fill="#a34825"/>
+<text x="128" y="186" font-size="31" font-weight="700">25,025</text><text x="270" y="185">F 高點</text><text fill="#116245" x="488" y="185">標有</text>
+<text x="128" y="248" font-size="31">25,024</text><text x="270" y="248">E 高點（門檻）</text>
+<text x="128" y="350" font-size="31" font-weight="700">25,023</text><text x="270" y="349">F 收盤</text><text fill="#903a19" x="488" y="349">標無</text>
+<text x="33" y="424">嚴格大於 25,024 才標有</text>
+<text x="33" y="465" font-size="23">本站合成資料，只標三個價位</text>
+</g>
+</svg>

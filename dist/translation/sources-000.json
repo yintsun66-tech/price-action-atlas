@@ -5216,6 +5216,77 @@
     "authorConfirmed": "Interactive Brokers"
   },
   {
+    "id": "2f580e36aeb273cadb1d",
+    "url": "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/",
+    "sourceTitle": "Al Brooks Second Entry",
+    "titleZh": "PriceActionTrader1｜二次進場指標的版本與收線設定",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者在更新紀錄記下兩種不同改動。一是強勢棒的收盤位置篩選，二是預設等收線或改成盤中更新的顯示設定。對照標記前需保存指標版本和設定。",
+    "readScope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-second-entry",
+        "index": 8
+      },
+      {
+        "kind": "review",
+        "id": "tv-priceactiontrader1-second-entry-release-notes"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-priceactiontrader1-second-entry-release-notes",
+        "url": "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/",
+        "sourceTitle": "Al Brooks Second Entry",
+        "sourceTitleZh": "PriceActionTrader1｜二次進場指標的版本與收線設定",
+        "authorConfirmed": "PriceActionTrader1（TradingView 帳號）",
+        "published": "2025-05-11",
+        "dateNoteZh": "原頁首列 2025-05-11，本次另讀 2025-05-22 及 2025-06-17 版本紀錄。",
+        "readScope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。",
+        "summaryZh": "作者在更新紀錄記下兩種不同改動。一是強勢棒的收盤位置篩選，二是預設等收線或改成盤中更新的顯示設定。對照標記前需保存指標版本和設定。",
+        "limitsZh": "社群作者自述。尚未重跑程式或驗證訊號，站方頁面互動量不代表績效。作者名稱及標題保留，沒有官方 Brooks 背書。",
+        "keyPointsZh": [
+          "同名指標的版本或設定不同，標記口徑可能改變。"
+        ],
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/"
+          ],
+          "accessMethod": "實讀公開原文指定段落",
+          "scope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2025-05-11",
+    "dateNoteZh": "原頁首列 2025-05-11，本次另讀 2025-05-22 及 2025-06-17 版本紀錄。",
+    "keyPointsZh": [
+      "同名指標的版本或設定不同，標記口徑可能改變。"
+    ],
+    "limitsZh": "社群作者自述。尚未重跑程式或驗證訊號，站方頁面互動量不代表績效。作者名稱及標題保留，沒有官方 Brooks 背書。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/"
+      ],
+      "accessMethod": "實讀公開原文指定段落",
+      "scope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "PriceActionTrader1（TradingView 帳號）"
+  },
+  {
     "id": "2f9cbe89e8acf2dd4f6d",
     "url": "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/",
     "sourceTitle": "How much data is available for Bar Replay?",
@@ -5670,6 +5741,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "325faa1f17e39dd33289",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FStudyChartAlertsAndScanning.php",
+    "sourceTitle": "Study/Chart Alerts And Scanning",
+    "titleZh": "Sierra Chart｜只對已收線棒評估條件",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "收線評估會把運算限制在已結束的棒。採用已收線棒仍可檢查該棒最高價；是否要求收盤價超越門檻，取決於公式使用的價格欄位。",
+    "readScope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-second-entry",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "sierra-alert-closed-bar-evaluation"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-alert-closed-bar-evaluation",
+        "url": "https://www.sierrachart.com/index.php?page=doc/StudyChartAlertsAndScanning.php#EvaluateOnBarClose",
+        "sourceTitle": "Study/Chart Alerts And Scanning",
+        "sourceTitleZh": "Sierra Chart｜只對已收線棒評估條件",
+        "authorConfirmed": "Sierra Chart 文件團隊",
+        "published": "",
+        "dateNoteZh": "頁尾列最近修訂 2026-11-05，首次發布日與指定小節修訂日未核對。",
+        "readScope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。",
+        "summaryZh": "收線評估會把運算限制在已結束的棒。採用已收線棒仍可檢查該棒最高價；是否要求收盤價超越門檻，取決於公式使用的價格欄位。",
+        "limitsZh": "僅整理這份平台文件。未在 Sierra Chart 實際設定或執行警報，也沒有模擬委託。",
+        "keyPointsZh": [
+          "判斷時點和判斷欄位應各自記錄。"
+        ],
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/StudyChartAlertsAndScanning.php#EvaluateOnBarClose"
+          ],
+          "accessMethod": "實讀公開原文指定段落",
+          "scope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁尾列最近修訂 2026-11-05，首次發布日與指定小節修訂日未核對。",
+    "keyPointsZh": [
+      "判斷時點和判斷欄位應各自記錄。"
+    ],
+    "limitsZh": "僅整理這份平台文件。未在 Sierra Chart 實際設定或執行警報，也沒有模擬委託。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/StudyChartAlertsAndScanning.php#EvaluateOnBarClose"
+      ],
+      "accessMethod": "實讀公開原文指定段落",
+      "scope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart 文件團隊"
   },
   {
     "id": "35e2e313c230833b36e5",
@@ -6142,6 +6284,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Al Brooks"
+  },
+  {
+    "id": "3ec32e5132e6d2c5c1b7",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881211/",
+    "sourceTitle": "A novel agreement statistic using data on uncertainty in ratings",
+    "titleZh": "Zee 等人｜用兩位評分者的邊際比例計算 κ",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "先從逐項配對表取得兩位評分者各自使用類別的比例。Cohen κ 的參考一致率來自兩人比例的相乘與加總，再衡量觀察一致率相對於該基準的差距。",
+    "readScope": "實讀 §1 的兩人二分類配對表，以及 §2.1–2.2 的觀察一致率、正負類一致與 Cohen κ 定義。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-label-consistency",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "zee-paired-raters-kappa-marginal"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "zee-paired-raters-kappa-marginal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881211/",
+        "sourceTitle": "A novel agreement statistic using data on uncertainty in ratings",
+        "sourceTitleZh": "Zee 等人｜用兩位評分者的邊際比例計算 κ",
+        "authorConfirmed": "Jarcy Zee、Laura Mariani、Laura Barisoni、Parag Mahajan、Brenda Gillespie",
+        "published": "2023-07-15",
+        "dateNoteZh": "依期刊最終編輯版日期，卷期為 2023 年 11 月。",
+        "readScope": "實讀 §1 的兩人二分類配對表，以及 §2.1–2.2 的觀察一致率、正負類一致與 Cohen κ 定義。",
+        "summaryZh": "先從逐項配對表取得兩位評分者各自使用類別的比例。Cohen κ 的參考一致率來自兩人比例的相乘與加總，再衡量觀察一致率相對於該基準的差距。",
+        "limitsZh": "機會一致是模型基準，未證明兩位評分者實際隨機標記。本站只使用既有 κ 定義，沒有驗證作者提出的新統計量。",
+        "keyPointsZh": [
+          "先保留四格計數，再算整體與分類一致。"
+        ],
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "evidence": {
+          "urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881211/"
+          ],
+          "accessMethod": "實讀公開原文指定段落",
+          "scope": "實讀 §1 的兩人二分類配對表，以及 §2.1–2.2 的觀察一致率、正負類一致與 Cohen κ 定義。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-07-15",
+    "dateNoteZh": "依期刊最終編輯版日期，卷期為 2023 年 11 月。",
+    "keyPointsZh": [
+      "先保留四格計數，再算整體與分類一致。"
+    ],
+    "limitsZh": "機會一致是模型基準，未證明兩位評分者實際隨機標記。本站只使用既有 κ 定義，沒有驗證作者提出的新統計量。",
+    "evidence": {
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881211/"
+      ],
+      "accessMethod": "實讀公開原文指定段落",
+      "scope": "實讀 §1 的兩人二分類配對表，以及 §2.1–2.2 的觀察一致率、正負類一致與 Cohen κ 定義。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Jarcy Zee、Laura Mariani、Laura Barisoni、Parag Mahajan、Brenda Gillespie"
   },
   {
     "id": "3f63157c401a7e29a9ac",
@@ -8363,283 +8576,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "CFA Institute"
-  },
-  {
-    "id": "5b80aaf923d0803f2216",
-    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
-    "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
-    "titleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
-    "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-closed-higher-frame",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "sierra-cross-timeframe-bar-close-thread-82522"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "sierra-cross-timeframe-bar-close-thread-82522",
-        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
-        "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
-        "sourceTitleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
-        "authorConfirmed": "User725043（提問）；User431178（會員回覆）",
-        "published": "2023-03-18",
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
-        "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
-        "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
-        "keyPointsZh": [
-          "這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"
-        ],
-        "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"
-          ],
-          "accessMethod": "實讀公開討論頁",
-          "scope": "三則公開貼文。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2023-03-18",
-    "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
-    "keyPointsZh": [
-      "這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"
-    ],
-    "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"
-      ],
-      "accessMethod": "實讀公開討論頁",
-      "scope": "三則公開貼文。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "User725043（提問）；User431178（會員回覆）"
-  },
-  {
-    "id": "5c3eb7f0b391b748e060",
-    "url": "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/",
-    "sourceTitle": "What is price action? 6 aspects to consider",
-    "titleZh": "什麼是價格行為？六個觀察面向",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Brooks 把價格行為廣義界定為價格移動的各種表示，強調讀圖不只背 K 棒名稱，還要觀察支撐壓力、趨勢或區間、動能與交易管理。他以市場慣性解釋為何要把當前棒放回前後背景。",
-    "readScope": "已讀公開文章正文，包括價格表示、圖表、微小價格變動、行為、背景及市場慣性的討論；沒有重刊圖表或觀看文章所連結的付費影片。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "b-definition"
-      },
-      {
-        "kind": "article-source",
-        "id": "school4-comparison",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "school-same-chart",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "school-market-fit",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "brooks-context-first",
-        "index": 0
-      },
-      {
-        "kind": "review",
-        "id": "b-definition"
-      }
-    ],
-    "resourceIds": [
-      "b-definition"
-    ],
-    "legacyObservations": [
-      {
-        "id": "b-definition",
-        "scope": "公開文章已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "b-definition",
-        "url": "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/",
-        "sourceTitle": "What is price action? 6 aspects to consider",
-        "sourceTitleZh": "什麼是價格行為？六個觀察面向",
-        "checked": "2026-10-29",
-        "status": "body-summary",
-        "readScope": "已讀公開文章正文，包括價格表示、圖表、微小價格變動、行為、背景及市場慣性的討論；沒有重刊圖表或觀看文章所連結的付費影片。",
-        "summaryZh": "Brooks 把價格行為廣義界定為價格移動的各種表示，強調讀圖不只背 K 棒名稱，還要觀察支撐壓力、趨勢或區間、動能與交易管理。他以市場慣性解釋為何要把當前棒放回前後背景。",
-        "keyPointsZh": [
-          "同一市場可以有時間、成交量或其他切棒方式；作者認為可從不同表示觀察價格結構。",
-          "小變動與時間順序也可能影響判讀，不能只挑單根棒型。",
-          "文中八成規則談趨勢反轉嘗試與區間突破嘗試的失敗，兩種背景仍須分開。"
-        ],
-        "limitsZh": "這是作者教學觀點；文中機率不是本站對微台或 BTC 的樣本統計。作者對市場與人類行為的廣泛主張也不等於獨立驗證的獲利證據。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/"
-          ],
-          "accessMethod": "web.open 公開原作者頁正文；另讀尾段 Market inertia。",
-          "scope": "公開文章正文，第 73–171 行；來源頁發布日 2020-08-30。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main（主課程）／共用價格行為基礎",
-            "unit": "02C",
-            "topic": "圖表基礎與價格行為",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-02c-chart-basics-price-action/",
-            "relation": "相關主題補讀；不是此文章的確定課程出處。"
-          },
-          {
-            "version": "Main（主課程）／共用價格行為基礎",
-            "unit": "08A",
-            "topic": "K 棒、交易設定與訊號棒",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
-            "relation": "相關主題補讀；未觀看付費影片。"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main（主課程）／共用價格行為基礎",
-        "unit": "02C",
-        "topic": "圖表基礎與價格行為",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-02c-chart-basics-price-action/",
-        "relation": "相關主題補讀；不是此文章的確定課程出處。"
-      },
-      {
-        "version": "Main（主課程）／共用價格行為基礎",
-        "unit": "08A",
-        "topic": "K 棒、交易設定與訊號棒",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
-        "relation": "相關主題補讀；未觀看付費影片。"
-      }
-    ],
-    "titleNote": "",
-    "authors": [
-      "Al Brooks"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "同一市場可以有時間、成交量或其他切棒方式；作者認為可從不同表示觀察價格結構。",
-      "小變動與時間順序也可能影響判讀，不能只挑單根棒型。",
-      "文中八成規則談趨勢反轉嘗試與區間突破嘗試的失敗，兩種背景仍須分開。"
-    ],
-    "limitsZh": "這是作者教學觀點；文中機率不是本站對微台或 BTC 的樣本統計。作者對市場與人類行為的廣泛主張也不等於獨立驗證的獲利證據。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/"
-      ],
-      "accessMethod": "web.open 公開原作者頁正文；另讀尾段 Market inertia。",
-      "scope": "公開文章正文，第 73–171 行；來源頁發布日 2020-08-30。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "5d0dff360c0aabd0fdf9",
-    "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
-    "sourceTitle": "How can I enable backadjustment for continuous futures?",
-    "titleZh": "TradingView｜期貨連續圖如何向後調整",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
-    "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
-    "checked": "2026-12-14",
-    "inventoried": "2026-12-14",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "school-market-fit",
-        "index": 3
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-session-contract",
-        "index": 4
-      },
-      {
-        "kind": "review",
-        "id": "tradingview-continuous-futures-backadjustment"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "status": "excerpt-summary",
-        "checked": "2026-12-14",
-        "inventoried": "2026-12-14",
-        "published": "",
-        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
-        "courseRefs": [],
-        "resourceId": "tradingview-continuous-futures-backadjustment",
-        "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
-        "sourceTitle": "How can I enable backadjustment for continuous futures?",
-        "sourceTitleZh": "TradingView｜期貨連續圖如何向後調整",
-        "authorConfirmed": "TradingView",
-        "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
-        "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
-        "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
-        "keyPointsZh": [
-          "先確認切換月份、日期與使用的價格欄。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"
-          ],
-          "accessMethod": "官方公開英文文件",
-          "scope": "操作說明正文的定義、計算來源與適用條件。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
-    "keyPointsZh": [
-      "先確認切換月份、日期與使用的價格欄。"
-    ],
-    "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"
-      ],
-      "accessMethod": "官方公開英文文件",
-      "scope": "操作說明正文的定義、計算來源與適用條件。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
   }
 ]

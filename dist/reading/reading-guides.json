@@ -664,9 +664,13 @@
       {
         "id": "brooks-order-intent",
         "label": "取消待確認時，成交欄要怎麼填？"
+      },
+      {
+        "id": "pa3-label-consistency",
+        "label": "把二次進場標記整理成配對表"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-15",
     "advancedFrom": 6,
     "advancedLabel": "進階｜候選未觸發的紀錄"
   },
@@ -2168,15 +2172,15 @@
     },
     "related": [
       {
-        "id": "bp2-second-entry",
-        "label": "練習辨認第二次進場的訊號與觸發"
-      },
-      {
         "id": "practice-journal-before-after",
         "label": "先把決策當時可用的資料留下"
+      },
+      {
+        "id": "bp2-second-entry",
+        "label": "看同一根 F 的高點與收盤如何給出不同標記"
       }
     ],
-    "editorialUpdated": "2026-12-13",
+    "editorialUpdated": "2026-12-15",
     "advancedFrom": 5,
     "advancedLabel": "進階標記一致"
   },

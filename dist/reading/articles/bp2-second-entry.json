@@ -68,6 +68,14 @@
         "反例｜兩條合成分支使用同一條價格路徑。甲、乙都有一筆先前接受的一口委託，且都在 10:00:02 送出取消請求。甲在 10:00:02.500 收到取消確認，累計成交 0 口。乙到 10:00:03 還在等取消確認，10:00:04 才收到一口成交回報。圖上兩次都符合越價，自己的成交紀錄分別是 0 口與 1 口。遇到只有 OHLC 的資料，只能核對高點有無超越，棒內秒數和委託狀態需要獨立資料。",
         "英文延伸｜Brooks 公開討論區的會員回覆分開談參考棒與越價的棒。Brad Wolff 的兩篇日報分別示範第一次上攻失敗後期待強棒，及第二次做多候選仍要看後續棒品質；另一篇日報從做空方向列出 Low 2 與多頭延續的兩種情境。三篇都以作者當時的公開判讀為限，這裡的價位、時間與成交回報均為本站自編。"
       ]
+    },
+    {
+      "heading": "進階｜等 F 收線後，是看最高價還是收盤價？",
+      "paragraphs": [
+        "沿用 E 的高點 25,024 作門檻，候選只在 F 棒有效。這裡加一個自編條件：仍然用原例 10:00:03 出現的 25,025 作 F 高點，但假設 F 在 10:10 收於 25,023。保留同一條價格資料，比較兩個都等 F 收線才執行的標記規則。",
+        "甲在 10:10 問「F 的最高價是否高於 25,024」，所以標有，因為 25,025 大於 25,024。乙同樣在 10:10 評估，但問「F 的收盤價是否高於 25,024」，所以標無，因為 25,023 低於 25,024。兩人同時看同一根棒，分歧來自欄位。若有人用逐筆資料，他可在 10:00:03 首次觀察到越界，仍須與甲在 10:10 才確定的收線標記分開保存。",
+        "整理分歧時，記下資料版本、候選參考棒、判斷時刻、價格欄位與比較符號。假如兩個人原本要標的是不同事件，修訂時先統一定義，再用新案例測試。真實成交仍查委託回報。Sierra Chart 文件可核對收線設定與欄位的分別，TradingView 社群指標則示範版本紀錄要留存的理由。"
+      ]
     }
   ],
   "glossary": [
@@ -170,6 +178,41 @@
       "access": "英文公開論壇正文與官方單元標題",
       "scope": "實讀首段問答及 2023-11-02 關於訊號棒稱呼的指定討論；未播放私人或會員影片。2023-07-02 開帖；本次也讀及 2023-11-02 的選定答覆。",
       "license": "本站繁中選段摘要，附英文原文。"
+    },
+    {
+      "title": "Brooks Main／Forex 共用 09A｜回檔與 K 棒計數（相關補讀）",
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
+      "author": "Al Brooks",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-15",
+      "scope": "以 Main 公開課綱與共用單元入口核對單元主題。付費影片未閱。本節的收線欄位比較是本站練習。",
+      "access": "公開課綱、單元標題及會員限制",
+      "license": "課程索引連結。"
+    },
+    {
+      "title": "Sierra Chart｜只對已收線棒評估條件",
+      "originalTitle": "Study/Chart Alerts And Scanning",
+      "url": "https://www.sierrachart.com/index.php?page=doc/StudyChartAlertsAndScanning.php#EvaluateOnBarClose",
+      "author": "Sierra Chart 文件團隊",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-15",
+      "access": "實讀公開原文指定段落",
+      "scope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。 頁尾列最近修訂 2026-11-05，首次發布日與指定小節修訂日未核對。",
+      "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "PriceActionTrader1｜二次進場指標的版本與收線設定",
+      "originalTitle": "Al Brooks Second Entry",
+      "url": "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/",
+      "author": "PriceActionTrader1（TradingView 帳號）",
+      "language": "英文",
+      "published": "2025-05-11",
+      "checked": "2026-12-15",
+      "access": "實讀公開原文指定段落",
+      "scope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。 原頁首列 2025-05-11，本次另讀 2025-05-22 及 2025-06-17 版本紀錄。",
+      "license": "本站繁中選段摘要及原文連結。"
     }
   ],
   "courseRefs": [
@@ -184,7 +227,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "公開文章是概念核對入口；本頁自訂簡化算例與風險計算，不是付費影片逐字翻譯，也不宣稱處理所有 H2 變形。Main 09A 的編號與頁面已經官方公開課綱核對，未觀看付費影片。",
-  "revision": "2026-12-13",
+  "revision": "2026-12-15",
   "caseQuiz": [
     {
       "question": "自編例中哪一組分別是第二次的訊號參考棒與觸發棒？",
@@ -235,6 +278,16 @@
       ],
       "answerIndex": 1,
       "explanation": "兩案都達到圖上的嚴格越價條件。自己的成交量要讀同一委託的回報，甲為 0 口、乙為 1 口。"
+    },
+    {
+      "question": "F 在 10:10 收線。高點 25,025，收盤 25,023。兩套規則都這時判斷，門檻都是嚴格大於 E 的 25,024。結果為何？",
+      "choices": [
+        "兩套都標有，因為盤中有成交在門檻上方",
+        "兩套都標無，因為收盤跌回門檻下方",
+        "以最高價判斷標有；以收盤價判斷標無"
+      ],
+      "answerIndex": 2,
+      "explanation": "同樣等 10:10 才判斷，F 高點 25,025 高於 25,024，但 F 收盤 25,023 低於 25,024。兩套用的是不同欄位。歷史收線標記只在 10:10 產出。"
     }
   ],
   "chartCase": {

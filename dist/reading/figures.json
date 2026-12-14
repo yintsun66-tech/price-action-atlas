@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "original": true,
   "figures": [
     {
@@ -1302,7 +1302,7 @@
       "caption": "本站合成例。E 高 25,024，F 於 10:00:03 到 25,025。甲、乙使用同一行情，回報各自獨立。",
       "alt": "同一價格路徑，F 到 25,025 越過 E 的 25,024。甲取消確認、成交零口；乙後續按回報成交一口。",
       "article": "bp2-second-entry",
-      "afterSection": 7,
+      "afterSection": 8,
       "synthetic": true,
       "mobileSrc": "images/study/second-entry-trigger-vs-fill.svg",
       "mobileWidth": 360,
@@ -1502,6 +1502,36 @@
       "alt": "起始都是 100，甲平倉後的數列為 98、102、100、104、102、106，最大回撤 2.00%。乙為 104、108、112、110、108、106，最大回撤約 5.36%。",
       "caption": "本站合成六筆。藍線的最大回撤在第一筆，棕線在連續三筆虧損後。圖中只顯示原始平倉快照。",
       "afterSection": 6
+    },
+    {
+      "id": "same-agreement-different-margins",
+      "article": "pa3-label-consistency",
+      "width": 640,
+      "height": 790,
+      "title": "同樣有 16 張一致，先看各組一致在哪裡",
+      "alt": "第一組都標有 8、都標無 8、各單方標有 2，參考一致 50%，κ 0.60。第二組都標有 0、都標無 16、各單方標有 2，參考一致 82%，κ 約 −0.11。兩組各二十張，觀察一致率均為 80%。",
+      "caption": "本站合成標記。四格都是張數。兩個綠色格代表雙方給出相同標記。",
+      "src": "images/study/same-agreement-different-margins.svg",
+      "mobileSrc": "images/study/same-agreement-different-margins.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 790,
+      "synthetic": true,
+      "afterSection": 6
+    },
+    {
+      "id": "second-entry-high-or-close",
+      "article": "bp2-second-entry",
+      "width": 640,
+      "height": 500,
+      "title": "同一根 F、同樣在 10:10 評估，兩種答案",
+      "alt": "E 的高點是 25,024。F 在 10:00:03 到 25,025，最終高點為 25,025，10:10 收盤是 25,023。用 F 高點判斷標有，用 F 收盤判斷標無。",
+      "caption": "本站合成案例。三個標記點分別是高點、參考價、收盤價。完整棒內路徑與自己的委託成交不在圖中。",
+      "src": "images/study/second-entry-high-or-close.svg",
+      "mobileSrc": "images/study/second-entry-high-or-close.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 500,
+      "synthetic": true,
+      "afterSection": 8
     }
   ]
 }

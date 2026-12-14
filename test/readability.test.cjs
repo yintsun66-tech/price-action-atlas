@@ -611,3 +611,35 @@ test('同期末權益仍有不同最大回撤，停用鐘點沿實際路徑判�
  assert.equal(png.toString('ascii',12,16),'IHDR');
  assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
 });
+
+test('二次進場的共識比例、機會基準與收線比較使用相同資料', () => {
+  const kappa = ([bothYes, firstOnly, secondOnly, bothNo]) => {
+    const n = bothYes + firstOnly + secondOnly + bothNo;
+    const observed = (bothYes + bothNo) / n;
+    const firstYes = (bothYes + firstOnly) / n;
+    const secondYes = (bothYes + secondOnly) / n;
+    const expected = firstYes * secondYes + (1 - firstYes) * (1 - secondYes);
+    return expected === 1 ? null : ((observed - expected) / (1 - expected)).toFixed(2);
+  };
+  assert.equal(kappa([8, 2, 2, 8]), '0.60');
+  assert.equal(kappa([0, 2, 2, 16]), '-0.11');
+  assert.equal(kappa([0, 0, 0, 20]), null);
+  const markers = articles.find(article => article.id === 'pa3-label-consistency');
+  assert.match(markers.caseQuiz.at(-1).explanation, /82%，因此 κ 約為 −0\.11/);
+  assert.match(markers.sections.at(-1).paragraphs.at(-1), /κ 的分母為 0/);
+  const matrix = read('images/study/same-agreement-different-margins.svg');
+  assert.match(matrix, /參考一致 50%.*κ 0\.60/);
+  assert.match(matrix, /參考一致 82%.*κ 約 −0\.11/);
+
+  const threshold = 25024;
+  const nextBar = { high: 25025, close: 25023 };
+  assert.equal(nextBar.high > threshold, true);
+  assert.equal(nextBar.close > threshold, false);
+  const secondEntry = articles.find(article => article.id === 'bp2-second-entry');
+  const timeline = read('images/study/second-entry-high-or-close.svg');
+  for (const price of ['25,024', '25,025', '25,023']) {
+    assert.ok(timeline.includes(price));
+    assert.ok(secondEntry.caseQuiz.at(-1).explanation.includes(price));
+  }
+  assert.match(secondEntry.caseQuiz.at(-1).explanation, /標記只在 10:10 產出/);
+});

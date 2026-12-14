@@ -1,5 +1,283 @@
 [
   {
+    "id": "5b80aaf923d0803f2216",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+    "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
+    "titleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
+    "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-closed-higher-frame",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sierra-cross-timeframe-bar-close-thread-82522"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-cross-timeframe-bar-close-thread-82522",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
+        "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
+        "sourceTitleZh": "Sierra Chart 公開討論｜跨週期圖的最後一棒要查哪個索引？",
+        "authorConfirmed": "User725043（提問）；User431178（會員回覆）",
+        "published": "2023-03-18",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
+        "readScope": "實讀三則公開貼文，核對第三則引用的官方函式。",
+        "summaryZh": "提問者想從目前執行的圖，辨認另一個時間週期的圖是否已有收線。會員回覆提醒要看參考圖的資料列數及其最後一棒，當前圖的索引不能直接回答另一張圖。提問者對回放實作的結果是自述，討論未提供可重現的測試輸出。",
+        "keyPointsZh": [
+          "這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"
+        ],
+        "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"
+          ],
+          "accessMethod": "實讀公開討論頁",
+          "scope": "三則公開貼文。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-03-18",
+    "dateNoteZh": "原帖 2023-03-18，所讀後續與回覆標 2023-03-25。",
+    "keyPointsZh": [
+      "這則討論說明兩張圖的索引可能不同；實際語意以函式參考為準。"
+    ],
+    "limitsZh": "沒有把論壇回覆當成現版本修復通知或測試績效。未核對提問者的回放環境。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522"
+      ],
+      "accessMethod": "實讀公開討論頁",
+      "scope": "三則公開貼文。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User725043（提問）；User431178（會員回覆）"
+  },
+  {
+    "id": "5c3eb7f0b391b748e060",
+    "url": "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/",
+    "sourceTitle": "What is price action? 6 aspects to consider",
+    "titleZh": "什麼是價格行為？六個觀察面向",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Brooks 把價格行為廣義界定為價格移動的各種表示，強調讀圖不只背 K 棒名稱，還要觀察支撐壓力、趨勢或區間、動能與交易管理。他以市場慣性解釋為何要把當前棒放回前後背景。",
+    "readScope": "已讀公開文章正文，包括價格表示、圖表、微小價格變動、行為、背景及市場慣性的討論；沒有重刊圖表或觀看文章所連結的付費影片。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "b-definition"
+      },
+      {
+        "kind": "article-source",
+        "id": "school4-comparison",
+        "index": 0
+      },
+      {
+        "kind": "article-source",
+        "id": "school-same-chart",
+        "index": 0
+      },
+      {
+        "kind": "article-source",
+        "id": "school-market-fit",
+        "index": 0
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-context-first",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "b-definition"
+      }
+    ],
+    "resourceIds": [
+      "b-definition"
+    ],
+    "legacyObservations": [
+      {
+        "id": "b-definition",
+        "scope": "公開文章已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "b-definition",
+        "url": "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/",
+        "sourceTitle": "What is price action? 6 aspects to consider",
+        "sourceTitleZh": "什麼是價格行為？六個觀察面向",
+        "checked": "2026-10-29",
+        "status": "body-summary",
+        "readScope": "已讀公開文章正文，包括價格表示、圖表、微小價格變動、行為、背景及市場慣性的討論；沒有重刊圖表或觀看文章所連結的付費影片。",
+        "summaryZh": "Brooks 把價格行為廣義界定為價格移動的各種表示，強調讀圖不只背 K 棒名稱，還要觀察支撐壓力、趨勢或區間、動能與交易管理。他以市場慣性解釋為何要把當前棒放回前後背景。",
+        "keyPointsZh": [
+          "同一市場可以有時間、成交量或其他切棒方式；作者認為可從不同表示觀察價格結構。",
+          "小變動與時間順序也可能影響判讀，不能只挑單根棒型。",
+          "文中八成規則談趨勢反轉嘗試與區間突破嘗試的失敗，兩種背景仍須分開。"
+        ],
+        "limitsZh": "這是作者教學觀點；文中機率不是本站對微台或 BTC 的樣本統計。作者對市場與人類行為的廣泛主張也不等於獨立驗證的獲利證據。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/"
+          ],
+          "accessMethod": "web.open 公開原作者頁正文；另讀尾段 Market inertia。",
+          "scope": "公開文章正文，第 73–171 行；來源頁發布日 2020-08-30。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "02C",
+            "topic": "圖表基礎與價格行為",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-02c-chart-basics-price-action/",
+            "relation": "相關主題補讀；不是此文章的確定課程出處。"
+          },
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "08A",
+            "topic": "K 棒、交易設定與訊號棒",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
+            "relation": "相關主題補讀；未觀看付費影片。"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "02C",
+        "topic": "圖表基礎與價格行為",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-02c-chart-basics-price-action/",
+        "relation": "相關主題補讀；不是此文章的確定課程出處。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "08A",
+        "topic": "K 棒、交易設定與訊號棒",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
+        "relation": "相關主題補讀；未觀看付費影片。"
+      }
+    ],
+    "titleNote": "",
+    "authors": [
+      "Al Brooks"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "同一市場可以有時間、成交量或其他切棒方式；作者認為可從不同表示觀察價格結構。",
+      "小變動與時間順序也可能影響判讀，不能只挑單根棒型。",
+      "文中八成規則談趨勢反轉嘗試與區間突破嘗試的失敗，兩種背景仍須分開。"
+    ],
+    "limitsZh": "這是作者教學觀點；文中機率不是本站對微台或 BTC 的樣本統計。作者對市場與人類行為的廣泛主張也不等於獨立驗證的獲利證據。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/price-action/what-is-price-action-6-aspects/"
+      ],
+      "accessMethod": "web.open 公開原作者頁正文；另讀尾段 Market inertia。",
+      "scope": "公開文章正文，第 73–171 行；來源頁發布日 2020-08-30。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
+    "id": "5d0dff360c0aabd0fdf9",
+    "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+    "sourceTitle": "How can I enable backadjustment for continuous futures?",
+    "titleZh": "TradingView｜期貨連續圖如何向後調整",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
+    "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school-market-fit",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-continuous-futures-backadjustment"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "tradingview-continuous-futures-backadjustment",
+        "url": "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/",
+        "sourceTitle": "How can I enable backadjustment for continuous futures?",
+        "sourceTitleZh": "TradingView｜期貨連續圖如何向後調整",
+        "authorConfirmed": "TradingView",
+        "readScope": "實讀向後調整的目的、參考日棒的 Close 與功能適用條件。",
+        "summaryZh": "切到新月份時，平台用切換點附近一根日棒的新舊契約 Close 差額調整較早的資料，以減少月份價差在連續圖上造成的斷層。",
+        "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
+        "keyPointsZh": [
+          "先確認切換月份、日期與使用的價格欄。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "操作說明正文的定義、計算來源與適用條件。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "先確認切換月份、日期與使用的價格欄。"
+    ],
+    "limitsZh": "這是平台說明。未在個別 TMF 商品測試調整功能、實際切換日或 Close 的取值。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000685266-how-can-i-enable-backadjustment-for-continuous-futures/"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "操作說明正文的定義、計算來源與適用條件。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "5db0750bb81ed84c3604",
     "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-second-entry-buy-signal-bar/",
     "sourceTitle": "Emini bulls want second entry buy signal bar",
@@ -8603,219 +8881,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Dave Mabe、Michael Nauss"
-  },
-  {
-    "id": "c3708000578f39a35fe0",
-    "url": "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
-    "sourceTitle": "The predictability of opening returns for the returns of the trading day: Evidence from Taiwan futures market",
-    "titleZh": "臺灣期貨開盤報酬研究：公開摘要與導言選讀",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Chen 以 2001–2006 年資料，研究現貨大盤開盤後兩個五分鐘區間的報酬，能否用來決定 TX 方向並持有至接近收盤。公開摘要報告計入成本後仍有正結果；訊息取自現貨開盤，不能直接改成微台期貨開盤前十分鐘規則。",
-    "readScope": "直接文章及摘要入口均回傳 403；實際讀到出版社搜尋索引中的公開摘要、導言及部分資料說明，未取得完整方法、結果表或全文。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "r-opening"
-      },
-      {
-        "kind": "review",
-        "id": "r-opening"
-      }
-    ],
-    "resourceIds": [
-      "r-opening"
-    ],
-    "legacyObservations": [
-      {
-        "id": "r-opening",
-        "scope": "摘要與公開預覽已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "r-opening",
-        "url": "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
-        "sourceTitle": "The predictability of opening returns for the returns of the trading day: Evidence from Taiwan futures market",
-        "sourceTitleZh": "臺灣期貨開盤報酬研究：公開摘要與導言選讀",
-        "checked": "2026-10-29",
-        "published": null,
-        "dateNoteZh": "出版社列 2013 年 1 月、卷 25、頁 272–281；未補造日期。DOI：10.1016/j.iref.2012.07.012。",
-        "status": "excerpt-summary",
-        "readScope": "直接文章及摘要入口均回傳 403；實際讀到出版社搜尋索引中的公開摘要、導言及部分資料說明，未取得完整方法、結果表或全文。",
-        "summaryZh": "Chen 以 2001–2006 年資料，研究現貨大盤開盤後兩個五分鐘區間的報酬，能否用來決定 TX 方向並持有至接近收盤。公開摘要報告計入成本後仍有正結果；訊息取自現貨開盤，不能直接改成微台期貨開盤前十分鐘規則。",
-        "keyPointsZh": [
-          "歷史樣本與資訊時鐘必須保留；不能替今天的微台、比特幣或 Brooks 方法背書。"
-        ],
-        "limitsZh": "只完成可見摘要與導言；未重現交易規則、成本假設或回測，不核發全文摘要完成。",
-        "evidence": {
-          "urls": [
-            "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
-            "https://www.sciencedirect.com/science/article/pii/S105905601200072X"
-          ],
-          "accessMethod": "出版社搜尋索引公開預覽；直接開啟兩個官方入口均 403",
-          "scope": "摘要、導言及部分資料段落；未取得付費全文。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Chun-nan Chen"
-    ],
-    "published": null,
-    "dateNoteZh": "出版社列 2013 年 1 月、卷 25、頁 272–281；未補造日期。DOI：10.1016/j.iref.2012.07.012。",
-    "keyPointsZh": [
-      "歷史樣本與資訊時鐘必須保留；不能替今天的微台、比特幣或 Brooks 方法背書。"
-    ],
-    "limitsZh": "只完成可見摘要與導言；未重現交易規則、成本假設或回測，不核發全文摘要完成。",
-    "evidence": {
-      "urls": [
-        "https://www.sciencedirect.com/science/article/abs/pii/S105905601200072X",
-        "https://www.sciencedirect.com/science/article/pii/S105905601200072X"
-      ],
-      "accessMethod": "出版社搜尋索引公開預覽；直接開啟兩個官方入口均 403",
-      "scope": "摘要、導言及部分資料段落；未取得付費全文。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "c5f7326765be153c6069",
-    "url": "https://www.adamhgrimes.com/volatility-has-a-memory/",
-    "sourceTitle": "Volatility Has a Memory",
-    "titleZh": "波動具有記憶：公開索引選段",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Grimes 在可見選段主張，研究市場變化前應先定義量測，並以目前波動作為預估下一期波動的起點，同時保留外部衝擊造成斷裂的例外。他試圖連接量化觀察與裁量解讀；此處尚未取得後續研究細節。",
-    "readScope": "原頁再次無法直接取得；只讀搜尋索引可見的開頭與 Why We Care—A Roadmap 文字，未讀正文全部量化結果、圖表或其餘段落。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "review",
-        "id": "source-grimes-volatility-memory"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-grimes-volatility-memory",
-        "url": "https://www.adamhgrimes.com/volatility-has-a-memory/",
-        "sourceTitle": "Volatility Has a Memory",
-        "sourceTitleZh": "波動具有記憶：公開索引選段",
-        "checked": "2026-10-29",
-        "published": "2026-09-24",
-        "status": "excerpt-summary",
-        "readScope": "原頁再次無法直接取得；只讀搜尋索引可見的開頭與 Why We Care—A Roadmap 文字，未讀正文全部量化結果、圖表或其餘段落。",
-        "summaryZh": "Grimes 在可見選段主張，研究市場變化前應先定義量測，並以目前波動作為預估下一期波動的起點，同時保留外部衝擊造成斷裂的例外。他試圖連接量化觀察與裁量解讀；此處尚未取得後續研究細節。",
-        "keyPointsZh": [
-          "波動幅度的延續不等於價格方向的延續。"
-        ],
-        "limitsZh": "僅公開索引選段，不宣稱已讀整篇八分鐘文章，也不把作者的預測主張當作本站驗證。",
-        "evidence": {
-          "urls": [
-            "https://www.adamhgrimes.com/volatility-has-a-memory/"
-          ],
-          "accessMethod": "讀取原作者頁的公開搜尋索引選段；直接原頁取用失敗",
-          "scope": "開頭與 Roadmap 指定文字；其他內容待取得。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2026-09-24",
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "波動幅度的延續不等於價格方向的延續。"
-    ],
-    "limitsZh": "僅公開索引選段，不宣稱已讀整篇八分鐘文章，也不把作者的預測主張當作本站驗證。",
-    "evidence": {
-      "urls": [
-        "https://www.adamhgrimes.com/volatility-has-a-memory/"
-      ],
-      "accessMethod": "讀取原作者頁的公開搜尋索引選段；直接原頁取用失敗",
-      "scope": "開頭與 Roadmap 指定文字；其他內容待取得。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "c914f16c46f34b2a58ea",
-    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
-    "sourceTitle": "Inconsistent volumes",
-    "titleZh": "Sierra Chart 支援答覆：彙總成交時間可能改變棒內歸屬",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "支援人員指出，個別成交依自己的時間歸棒，彙總後則依彙總記錄採用的時間歸棒，所以可能移到相鄰一棒。比較逐筆視窗與圖表時，須確認兩邊的合併設定一致。",
-    "readScope": "實讀首帖與第 2、4 則支援答覆。公開文字足以核對切棒歸屬及對照設定，未取得私有附件。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-tick-time-transfer",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "source-b77-sierra-68724"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b77-sierra-68724",
-        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724",
-        "sourceTitle": "Inconsistent volumes",
-        "sourceTitleZh": "Sierra Chart 支援答覆：彙總成交時間可能改變棒內歸屬",
-        "authorConfirmed": "John（SC Support）；提問者 User740709",
-        "published": "2021-11-15",
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀首帖與第 2、4 則支援答覆。公開文字足以核對切棒歸屬及對照設定，未取得私有附件。",
-        "summaryZh": "支援人員指出，個別成交依自己的時間歸棒，彙總後則依彙總記錄採用的時間歸棒，所以可能移到相鄰一棒。比較逐筆視窗與圖表時，須確認兩邊的合併設定一致。",
-        "keyPointsZh": [
-          "若仍有不一致，應回查那筆成交與圖表設定。原討論以歷史支援答覆提供排查方向。"
-        ],
-        "limitsZh": "不據此推定現行版本有故障，也不把貼文中的截圖或回報視為可重現的市場樣本。",
-        "dateNoteZh": "首帖及採用答覆為 2021-11-15。最後修訂日期未核實。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724"
-          ],
-          "accessMethod": "公開支援論壇",
-          "scope": "第 1 則提問與第 2、4 則公開答覆。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2021-11-15",
-    "dateNoteZh": "首帖及採用答覆為 2021-11-15。最後修訂日期未核實。",
-    "keyPointsZh": [
-      "若仍有不一致，應回查那筆成交與圖表設定。原討論以歷史支援答覆提供排查方向。"
-    ],
-    "limitsZh": "不據此推定現行版本有故障，也不把貼文中的截圖或回報視為可重現的市場樣本。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?ThreadID=68724"
-      ],
-      "accessMethod": "公開支援論壇",
-      "scope": "第 1 則提問與第 2、4 則公開答覆。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "John（SC Support）；提問者 User740709"
   }
 ]

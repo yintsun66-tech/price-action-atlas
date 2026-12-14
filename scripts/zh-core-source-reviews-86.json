@@ -1,0 +1,80 @@
+[
+  {
+    "resourceId": "zee-paired-raters-kappa-marginal",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881211/",
+    "sourceTitle": "A novel agreement statistic using data on uncertainty in ratings",
+    "sourceTitleZh": "Zee 等人｜用兩位評分者的邊際比例計算 κ",
+    "authorConfirmed": "Jarcy Zee、Laura Mariani、Laura Barisoni、Parag Mahajan、Brenda Gillespie",
+    "published": "2023-07-15",
+    "dateNoteZh": "依期刊最終編輯版日期，卷期為 2023 年 11 月。",
+    "readScope": "實讀 §1 的兩人二分類配對表，以及 §2.1–2.2 的觀察一致率、正負類一致與 Cohen κ 定義。",
+    "summaryZh": "先從逐項配對表取得兩位評分者各自使用類別的比例。Cohen κ 的參考一致率來自兩人比例的相乘與加總，再衡量觀察一致率相對於該基準的差距。",
+    "limitsZh": "機會一致是模型基準，未證明兩位評分者實際隨機標記。本站只使用既有 κ 定義，沒有驗證作者提出的新統計量。",
+    "keyPointsZh": [
+      "先保留四格計數，再算整體與分類一致。"
+    ],
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881211/"
+      ],
+      "accessMethod": "實讀公開原文指定段落",
+      "scope": "實讀 §1 的兩人二分類配對表，以及 §2.1–2.2 的觀察一致率、正負類一致與 Cohen κ 定義。"
+    }
+  },
+  {
+    "resourceId": "sierra-alert-closed-bar-evaluation",
+    "url": "https://www.sierrachart.com/index.php?page=doc/StudyChartAlertsAndScanning.php#EvaluateOnBarClose",
+    "sourceTitle": "Study/Chart Alerts And Scanning",
+    "sourceTitleZh": "Sierra Chart｜只對已收線棒評估條件",
+    "authorConfirmed": "Sierra Chart 文件團隊",
+    "published": "",
+    "dateNoteZh": "頁尾列最近修訂 2026-11-05，首次發布日與指定小節修訂日未核對。",
+    "readScope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。",
+    "summaryZh": "收線評估會把運算限制在已結束的棒。採用已收線棒仍可檢查該棒最高價；是否要求收盤價超越門檻，取決於公式使用的價格欄位。",
+    "limitsZh": "僅整理這份平台文件。未在 Sierra Chart 實際設定或執行警報，也沒有模擬委託。",
+    "keyPointsZh": [
+      "判斷時點和判斷欄位應各自記錄。"
+    ],
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/StudyChartAlertsAndScanning.php#EvaluateOnBarClose"
+      ],
+      "accessMethod": "實讀公開原文指定段落",
+      "scope": "實讀 Alert Options 內的 Evaluate on Bar Close、Alert Only Once Per Bar 及圖表欄位 H 與 C 的說明。"
+    }
+  },
+  {
+    "resourceId": "tv-priceactiontrader1-second-entry-release-notes",
+    "url": "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/",
+    "sourceTitle": "Al Brooks Second Entry",
+    "sourceTitleZh": "PriceActionTrader1｜二次進場指標的版本與收線設定",
+    "authorConfirmed": "PriceActionTrader1（TradingView 帳號）",
+    "published": "2025-05-11",
+    "dateNoteZh": "原頁首列 2025-05-11，本次另讀 2025-05-22 及 2025-06-17 版本紀錄。",
+    "readScope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。",
+    "summaryZh": "作者在更新紀錄記下兩種不同改動。一是強勢棒的收盤位置篩選，二是預設等收線或改成盤中更新的顯示設定。對照標記前需保存指標版本和設定。",
+    "limitsZh": "社群作者自述。尚未重跑程式或驗證訊號，站方頁面互動量不代表績效。作者名稱及標題保留，沒有官方 Brooks 背書。",
+    "keyPointsZh": [
+      "同名指標的版本或設定不同，標記口徑可能改變。"
+    ],
+    "status": "excerpt-summary",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/YUixSlPL-Al-Brooks-Second-Entry/"
+      ],
+      "accessMethod": "實讀公開原文指定段落",
+      "scope": "實讀指標文字介紹及 5 月 22 日與 6 月 17 日版本紀錄。"
+    }
+  }
+]
