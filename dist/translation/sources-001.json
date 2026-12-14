@@ -1,5 +1,147 @@
 [
   {
+    "id": "64104a518105bb3ff8c8",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "sourceTitle": "Common pitfalls and recommended practices",
+    "titleZh": "scikit-learn｜切分後再決定前處理參數",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
+    "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-pattern-laboratory",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sklearn-common-pitfalls-preprocessing-fit-split"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "sklearn-common-pitfalls-preprocessing-fit-split",
+        "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+        "sourceTitle": "Common pitfalls and recommended practices",
+        "sourceTitleZh": "scikit-learn｜切分後再決定前處理參數",
+        "authorConfirmed": "scikit-learn 開發團隊",
+        "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+        "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
+        "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
+        "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
+        "keyPointsZh": [
+          "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://scikit-learn.org/stable/common_pitfalls.html"
+          ],
+          "accessMethod": "作者或工具維護方的英文公開文件",
+          "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+    "keyPointsZh": [
+      "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
+    ],
+    "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/common_pitfalls.html"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "scikit-learn 開發團隊"
+  },
+  {
+    "id": "647defc649b6bcf80eff",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
+    "sourceTitle": "Time and Sales Window",
+    "titleZh": "Sierra Chart 成交明細：顯示列、成交筆數與回放",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "成交明細的一列可能是數筆合併後的顯示。特定報價更新列仍會帶最近一次成交的價格、量，所以讀到這些數字不等於多了一筆成交。回放若取自較粗的歷史記錄，畫面也可能列出由歷史高、低、最後價和總量推得的項目。",
+    "readScope": "實讀 Num Trades、紀錄種類、回放資料來源及成交明細和圖表的比較限制。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b77-sierra-time-sales"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b77-sierra-time-sales",
+        "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
+        "sourceTitle": "Time and Sales Window",
+        "sourceTitleZh": "Sierra Chart 成交明細：顯示列、成交筆數與回放",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Num Trades、紀錄種類、回放資料來源及成交明細和圖表的比較限制。",
+        "summaryZh": "成交明細的一列可能是數筆合併後的顯示。特定報價更新列仍會帶最近一次成交的價格、量，所以讀到這些數字不等於多了一筆成交。回放若取自較粗的歷史記錄，畫面也可能列出由歷史高、低、最後價和總量推得的項目。",
+        "keyPointsZh": [
+          "對照圖表時，記下是否合併、是否過濾成交量以及歷史資料是否逐筆。回放的 Num Trades 有文件所述的例外。"
+        ],
+        "limitsZh": "這是該產品的顯示與回放規格。未實測任何資料商、帳戶或券商，亦未將回放推得的項目當真實逐筆。",
+        "dateNoteZh": "頁尾標示最後修訂 2026-11-26，首次發布日未核實。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html"
+          ],
+          "accessMethod": "直接讀取官方公開說明",
+          "scope": "Columns、Accuracy of Time and Sales Data、Comparisons of Time and Sales Data to Chart Bars。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示最後修訂 2026-11-26，首次發布日未核實。",
+    "keyPointsZh": [
+      "對照圖表時，記下是否合併、是否過濾成交量以及歷史資料是否逐筆。回放的 Num Trades 有文件所述的例外。"
+    ],
+    "limitsZh": "這是該產品的顯示與回放規格。未實測任何資料商、帳戶或券商，亦未將回放推得的項目當真實逐筆。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html"
+      ],
+      "accessMethod": "直接讀取官方公開說明",
+      "scope": "Columns、Accuracy of Time and Sales Data、Comparisons of Time and Sales Data to Chart Bars。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "649917cbfea882c231d9",
     "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/the-wyckoff-method-a-tutorial",
     "sourceTitle": "The Wyckoff Method: A Tutorial",
@@ -485,6 +627,82 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "6a365aedff5c9d2c9eff",
+    "url": "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
+    "sourceTitle": "Fair Value Gaps (HTF)",
+    "titleZh": "TradeSymbiotic｜FVG 的三種回補標記條件",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者列出影線先觸區、收盤留在區內及到達遠端三種條件。設定會改變區塊何時轉為已回補。",
+    "readScope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "tradesymbiotic-fvg-htf-three-mitigation-rules"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "tradesymbiotic-fvg-htf-three-mitigation-rules",
+        "url": "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
+        "sourceTitle": "Fair Value Gaps (HTF)",
+        "sourceTitleZh": "TradeSymbiotic｜FVG 的三種回補標記條件",
+        "authorConfirmed": "TradeSymbiotic",
+        "published": "",
+        "dateNoteZh": "未核對發布或修訂的確切日。",
+        "readScope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。",
+        "summaryZh": "作者列出影線先觸區、收盤留在區內及到達遠端三種條件。設定會改變區塊何時轉為已回補。",
+        "limitsZh": "僅讀公開說明，未執行腳本或核驗防重繪宣稱。這些參數是該工具的設計。",
+        "keyPointsZh": [
+          "三種回補狀態由所選設定決定，不能互換。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/"
+          ],
+          "accessMethod": "原作者或平台的公開英文說明",
+          "scope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "未核對發布或修訂的確切日。",
+    "keyPointsZh": [
+      "三種回補狀態由所選設定決定，不能互換。"
+    ],
+    "limitsZh": "僅讀公開說明，未執行腳本或核驗防重繪宣稱。這些參數是該工具的設計。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradeSymbiotic"
   },
   {
     "id": "6b27f6a92edb0bb28ab8",
@@ -8630,257 +8848,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "National Institute of Standards and Technology (NIST)"
-  },
-  {
-    "id": "d61508d16a01e82fd3cc",
-    "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
-    "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
-    "titleZh": "順勢方法：成功、失敗與評級的界線",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "繁中摘要與必要短句集中於新文選讀；原方法與 Woods 整理分開，沒有核發策略成效。",
-    "readScope": "已讀公開規則、兩例、檢討及頁尾限制；原圖、外連與程式未核驗。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "woods-trend-method-counterexample"
-      },
-      {
-        "kind": "review",
-        "id": "source-woods-trend-method-counterexample"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-woods-trend-method-counterexample",
-        "url": "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/",
-        "sourceTitle": "Intraday Trend Trading With Price Action (Trade Price)",
-        "sourceTitleZh": "順勢方法：成功、失敗與評級的界線",
-        "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）",
-        "published": null,
-        "checked": "2026-10-30",
-        "status": "body-summary",
-        "readScope": "已讀公開規則、兩例、檢討及頁尾限制；原圖、外連與程式未核驗。",
-        "summaryZh": "繁中摘要與必要短句集中於新文選讀；原方法與 Woods 整理分開，沒有核發策略成效。",
-        "keyPointsZh": [],
-        "limitsZh": "選例不代表實際交易；未取得全文翻譯授權。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/"
-          ],
-          "accessMethod": "實際讀取英文原作者公開文章",
-          "scope": "多空條件、成功與失敗文字例子、方法限制及署名；外連串及 PDF 未讀。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Galen Woods（整理）；Trade price／Sho（原方法）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Woods 整理 Sho 的順勢想法，以肯特納通道、回檔與訊號棒搭配，並展示停損反例。他明說這只是方法的一種整理，並非規則固定的交易系統。",
-      "readScope": "已讀規則、多空例子、檢討與頁尾限制；未核驗圖表、外連討論串或 PDF。",
-      "checked": "2026-10-30",
-      "translationScope": "短摘要與必要短句，非全文翻譯。",
-      "cardId": "woods-trend-method-counterexample"
-    },
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "選例不代表實際交易；未取得全文翻譯授權。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingsetupsreview.com/intraday-trend-trading-price-action-trade-price/"
-      ],
-      "accessMethod": "實際讀取英文原作者公開文章",
-      "scope": "多空條件、成功與失敗文字例子、方法限制及署名；外連串及 PDF 未讀。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Galen Woods（整理）；Trade price／Sho（原方法）"
-  },
-  {
-    "id": "d6c541d5510dda5c4c4c",
-    "url": "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599",
-    "sourceTitle": "Heikin-Ashi study questions",
-    "titleZh": "同樣叫 Last：先確認是原始價還是平均 K 欄位",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
-    "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
-    "checked": "2026-11-10",
-    "inventoried": "2026-11-10",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-signal-gap",
-        "index": 3
-      },
-      {
-        "kind": "community",
-        "id": "sierra-ha-last-vs-average"
-      },
-      {
-        "kind": "review",
-        "id": "source-b32-sierra-ha-last-vs-average"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b32-sierra-ha-last-vs-average",
-        "url": "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599",
-        "sourceTitle": "Heikin-Ashi study questions",
-        "sourceTitleZh": "同樣叫 Last：先確認是原始價還是平均 K 欄位",
-        "authorConfirmed": "User512353；John - SC Support",
-        "published": "2024-07-18",
-        "dateNoteZh": "兩則貼文同為 2024-07-18；頁面時區未標。工具返回較早頁首時間，不作即時互動量快照。",
-        "checked": "2026-11-10",
-        "status": "excerpt-summary",
-        "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
-        "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
-        "keyPointsZh": [
-          "原始收盤、平均 K 收盤與平均 K OHLC Avg 分欄核對，不能只憑 Last 名稱串接資料。"
-        ],
-        "shortExcerpt": {
-          "en": "We use the terms Last and Close interchangeably.",
-          "zh": "我們交替使用 Last 與 Close 這兩個名稱。",
-          "scope": "客服在此平均 K 指標欄位語境的說明；不把所有商品的 Last 都改定義成平均價。"
-        },
-        "limitsZh": "原答以 only 描述最末棒覆寫條件；本站另作算術校註：合成平均也可能偶然等於原始收盤，同值不證明來源相同。未採未核驗的顏色規則。 貼文感謝數或檢視數不作獲利證明，未列為即時熱門排名。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599"
-          ],
-          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
-          "scope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "User512353；John - SC Support"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "會員詢問 Last、Close 與 OHLC Avg；客服區分平均 K 收盤和對平均 K 四個欄位再次取平均。名稱相似不表示來源或數值相同。",
-      "readScope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。",
-      "checked": "2026-11-10",
-      "translationScope": "指定答覆的繁中摘要與八詞短句；不是整串逐字翻譯。",
-      "cardId": "sierra-ha-last-vs-average"
-    },
-    "published": "2024-07-18",
-    "dateNoteZh": "兩則貼文同為 2024-07-18；頁面時區未標。工具返回較早頁首時間，不作即時互動量快照。",
-    "keyPointsZh": [
-      "原始收盤、平均 K 收盤與平均 K OHLC Avg 分欄核對，不能只憑 Last 名稱串接資料。"
-    ],
-    "limitsZh": "原答以 only 描述最末棒覆寫條件；本站另作算術校註：合成平均也可能偶然等於原始收盤，同值不證明來源相同。未採未核驗的顏色規則。 貼文感謝數或檢視數不作獲利證明，未列為即時熱門排名。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?Page=1&ThreadID=93599"
-      ],
-      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
-      "scope": "實讀整頁兩則可見貼文，摘要採第 2 則客服對欄位的答覆；未操作軟體、未驗證預設顏色或執行測試。"
-    },
-    "shortExcerpt": {
-      "en": "We use the terms Last and Close interchangeably.",
-      "zh": "我們交替使用 Last 與 Close 這兩個名稱。",
-      "scope": "客服在此平均 K 指標欄位語境的說明；不把所有商品的 Last 都改定義成平均價。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "User512353；John - SC Support"
-  },
-  {
-    "id": "d71519f3bc44b8d5736a",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-failed-breakout-below-tight-trading-range/",
-    "sourceTitle": "E-mini Failed Breakout Below Tight Trading Range",
-    "titleZh": "Brad Wolff｜窄幅區間向下失敗後還要看跟進",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "日線跳空下跌後，作者依窄盤背景與缺少強空棒傾向向下失敗。他分開列出當天強勢回升與隔天買方跟進的期待。五分鐘段描述當時已發展的日內事件，不能回填到日線的事前判讀。",
-    "readScope": "實讀日線的跳空、區間背景和後續期待，並看五分鐘段的時點與評論範圍。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-264994"
-      },
-      {
-        "kind": "article-source",
-        "id": "bp2-failed-breakout",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-264994"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-264994"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-264994",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "courseRefs": [],
-        "resourceId": "brad-post-264994",
-        "url": "https://www.brookstradingcourse.com/analysis/e-mini-failed-breakout-below-tight-trading-range/",
-        "sourceTitle": "E-mini Failed Breakout Below Tight Trading Range",
-        "sourceTitleZh": "Brad Wolff｜窄幅區間向下失敗後還要看跟進",
-        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
-        "published": "2026-03-09",
-        "dateNoteZh": "原頁標示 2026-03-09。",
-        "readScope": "實讀日線的跳空、區間背景和後續期待，並看五分鐘段的時點與評論範圍。",
-        "summaryZh": "日線跳空下跌後，作者依窄盤背景與缺少強空棒傾向向下失敗。他分開列出當天強勢回升與隔天買方跟進的期待。五分鐘段描述當時已發展的日內事件，不能回填到日線的事前判讀。",
-        "keyPointsZh": [
-          "期待反轉、回升已出現與後續保持外側，應分別記時。"
-        ],
-        "limitsZh": "未核對實際價量、影像、訂單與損益。省略原文的部位與績效推想。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/e-mini-failed-breakout-below-tight-trading-range/"
-          ],
-          "accessMethod": "公開英文正文",
-          "scope": "實讀日線的跳空、區間背景和後續期待，並看五分鐘段的時點與評論範圍。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2026-03-09",
-    "dateNoteZh": "原頁標示 2026-03-09。",
-    "keyPointsZh": [
-      "期待反轉、回升已出現與後續保持外側，應分別記時。"
-    ],
-    "limitsZh": "未核對實際價量、影像、訂單與損益。省略原文的部位與績效推想。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/e-mini-failed-breakout-below-tight-trading-range/"
-      ],
-      "accessMethod": "公開英文正文",
-      "scope": "實讀日線的跳空、區間背景和後續期待，並看五分鐘段的時點與評論範圍。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   }
 ]

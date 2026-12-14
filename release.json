@@ -1,12 +1,12 @@
 {
-  "version": "1.72.0",
+  "version": "1.73.0",
   "released": "2026-12-14",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261214c106",
-  "contentBuild": "scripts/build-content-batch106.cjs",
+  "contentEdition": "20261214c107",
+  "contentBuild": "scripts/build-content-batch107.cjs",
   "notes": [
-    "加入威科夫棒幅、真實波幅與買賣報價差的對照練習"
+    "加入 FVG 遠端門檻與區間內成交的配對回放"
   ]
 }

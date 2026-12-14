@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch107-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "用相同 OHLC 的兩條逐筆路徑分開檢查遠端門檻與區內成交。",
+      "articles": [],
+      "referencedArticles": [
+        "ict-fvg",
+        "ict-event-rates"
+      ],
+      "sources": [
+        "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
+        "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/",
+        "https://www.sierrachart.com/index.php?ID=396&page=doc/StudiesReference.php"
+      ],
+      "notes": [
+        "新增三筆作者與平台的公開說明選段。社群候選與實讀範圍見 docs/content-batch107.md。"
+      ]
+    },
+    {
       "id": "content-batch106-20261214",
       "collected": "2026-12-14",
       "updated": "2026-12-14",

@@ -6041,6 +6041,82 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "41b18ed6d5bcf4d46517",
+    "url": "https://www.sierrachart.com/index.php?ID=396&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Extend Bar Value Until Future Intersection",
+    "titleZh": "Sierra Chart｜延伸線何時與日後價棒相交",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "指標可以從使用者指定的價棒欄位延伸水平線。未來價棒與延伸線相交時，該線停止。",
+    "readScope": "實讀指標說明，核對可選 K 棒欄位及延伸線結束的條件。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 4
+      },
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "sierra-extend-bar-value-until-future-intersection"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "sierra-extend-bar-value-until-future-intersection",
+        "url": "https://www.sierrachart.com/index.php?ID=396&page=doc/StudiesReference.php",
+        "sourceTitle": "Extend Bar Value Until Future Intersection",
+        "sourceTitleZh": "Sierra Chart｜延伸線何時與日後價棒相交",
+        "authorConfirmed": "Sierra Chart",
+        "published": "",
+        "dateNoteZh": "頁尾標示最近修訂為 2025-01-24，初次發布日未核對。",
+        "readScope": "實讀指標說明，核對可選 K 棒欄位及延伸線結束的條件。",
+        "summaryZh": "指標可以從使用者指定的價棒欄位延伸水平線。未來價棒與延伸線相交時，該線停止。",
+        "limitsZh": "這是圖層及其交會規則，文件沒有為本站合成 FVG 定義逐筆成交、回補率或個別委託成交。未執行平台。",
+        "keyPointsZh": [
+          "畫線的終止規則要和事件或成交資料分開保存。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=396&page=doc/StudiesReference.php"
+          ],
+          "accessMethod": "原作者或平台的公開英文說明",
+          "scope": "實讀指標說明，核對可選 K 棒欄位及延伸線結束的條件。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁尾標示最近修訂為 2025-01-24，初次發布日未核對。",
+    "keyPointsZh": [
+      "畫線的終止規則要和事件或成交資料分開保存。"
+    ],
+    "limitsZh": "這是圖層及其交會規則，文件沒有為本站合成 FVG 定義逐筆成交、回補率或個別委託成交。未執行平台。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=396&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀指標說明，核對可選 K 棒欄位及延伸線結束的條件。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "430018bb762a3727778e",
     "url": "https://www.tradingview.com/support/solutions/43000685268-can-i-switch-settlement-and-last-prices-as-close-for-futures/",
     "sourceTitle": "Can I switch Settlement and Last prices as close for futures?",
@@ -7822,6 +7898,77 @@
     "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   },
   {
+    "id": "54d8be01f807387dfcb7",
+    "url": "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/",
+    "sourceTitle": "FVG (Nephew_Sam_)",
+    "titleZh": "Nephew_Sam_｜影線碰遠端與收盤越遠端",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者在說明中區分影線碰到另一端與收盤越過區域兩種回補口徑。也提供在回補後刪除區塊標線的選項。",
+    "readScope": "實讀英文公開介紹的 Fill Option 與頁面日期。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "nephewsam-fvg-wick-versus-close"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "nephewsam-fvg-wick-versus-close",
+        "url": "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/",
+        "sourceTitle": "FVG (Nephew_Sam_)",
+        "sourceTitleZh": "Nephew_Sam_｜影線碰遠端與收盤越遠端",
+        "authorConfirmed": "Nephew_Sam_（TradingView 帳號 nephew_sam_）",
+        "published": "2021-01-10",
+        "dateNoteZh": "頁面標示最近更新為 2025-08-03。",
+        "readScope": "實讀英文公開介紹的 Fill Option 與頁面日期。",
+        "summaryZh": "作者在說明中區分影線碰到另一端與收盤越過區域兩種回補口徑。也提供在回補後刪除區塊標線的選項。",
+        "limitsZh": "原始碼受保護，只整理作者公開說明。未還原程式行為、檢查等號邊界或採納作者的微結構推測。",
+        "keyPointsZh": [
+          "圖上標線是否保留，由作者列出的顯示設定決定。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/"
+          ],
+          "accessMethod": "原作者或平台的公開英文說明",
+          "scope": "實讀英文公開介紹的 Fill Option 與頁面日期。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2021-01-10",
+    "dateNoteZh": "頁面標示最近更新為 2025-08-03。",
+    "keyPointsZh": [
+      "圖上標線是否保留，由作者列出的顯示設定決定。"
+    ],
+    "limitsZh": "原始碼受保護，只整理作者公開說明。未還原程式行為、檢查等號邊界或採納作者的微結構推測。",
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀英文公開介紹的 Fill Option 與頁面日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Nephew_Sam_（TradingView 帳號 nephew_sam_）"
+  },
+  {
     "id": "5b80aaf923d0803f2216",
     "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=82522",
     "sourceTitle": "sc.GetBarHasClosedStatus from another chart different time frame ACSIL",
@@ -8506,147 +8653,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "CME Group"
-  },
-  {
-    "id": "64104a518105bb3ff8c8",
-    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
-    "sourceTitle": "Common pitfalls and recommended practices",
-    "titleZh": "scikit-learn｜切分後再決定前處理參數",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
-    "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
-    "checked": "2026-12-14",
-    "inventoried": "2026-12-14",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-pattern-laboratory",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "sklearn-common-pitfalls-preprocessing-fit-split"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "status": "excerpt-summary",
-        "checked": "2026-12-14",
-        "inventoried": "2026-12-14",
-        "published": "",
-        "courseRefs": [],
-        "resourceId": "sklearn-common-pitfalls-preprocessing-fit-split",
-        "url": "https://scikit-learn.org/stable/common_pitfalls.html",
-        "sourceTitle": "Common pitfalls and recommended practices",
-        "sourceTitleZh": "scikit-learn｜切分後再決定前處理參數",
-        "authorConfirmed": "scikit-learn 開發團隊",
-        "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
-        "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
-        "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
-        "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
-        "keyPointsZh": [
-          "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://scikit-learn.org/stable/common_pitfalls.html"
-          ],
-          "accessMethod": "作者或工具維護方的英文公開文件",
-          "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
-    "keyPointsZh": [
-      "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
-    ],
-    "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
-    "evidence": {
-      "urls": [
-        "https://scikit-learn.org/stable/common_pitfalls.html"
-      ],
-      "accessMethod": "作者或工具維護方的英文公開文件",
-      "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "scikit-learn 開發團隊"
-  },
-  {
-    "id": "647defc649b6bcf80eff",
-    "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
-    "sourceTitle": "Time and Sales Window",
-    "titleZh": "Sierra Chart 成交明細：顯示列、成交筆數與回放",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "成交明細的一列可能是數筆合併後的顯示。特定報價更新列仍會帶最近一次成交的價格、量，所以讀到這些數字不等於多了一筆成交。回放若取自較粗的歷史記錄，畫面也可能列出由歷史高、低、最後價和總量推得的項目。",
-    "readScope": "實讀 Num Trades、紀錄種類、回放資料來源及成交明細和圖表的比較限制。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-tick-time-transfer",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b77-sierra-time-sales"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b77-sierra-time-sales",
-        "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
-        "sourceTitle": "Time and Sales Window",
-        "sourceTitleZh": "Sierra Chart 成交明細：顯示列、成交筆數與回放",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀 Num Trades、紀錄種類、回放資料來源及成交明細和圖表的比較限制。",
-        "summaryZh": "成交明細的一列可能是數筆合併後的顯示。特定報價更新列仍會帶最近一次成交的價格、量，所以讀到這些數字不等於多了一筆成交。回放若取自較粗的歷史記錄，畫面也可能列出由歷史高、低、最後價和總量推得的項目。",
-        "keyPointsZh": [
-          "對照圖表時，記下是否合併、是否過濾成交量以及歷史資料是否逐筆。回放的 Num Trades 有文件所述的例外。"
-        ],
-        "limitsZh": "這是該產品的顯示與回放規格。未實測任何資料商、帳戶或券商，亦未將回放推得的項目當真實逐筆。",
-        "dateNoteZh": "頁尾標示最後修訂 2026-11-26，首次發布日未核實。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html"
-          ],
-          "accessMethod": "直接讀取官方公開說明",
-          "scope": "Columns、Accuracy of Time and Sales Data、Comparisons of Time and Sales Data to Chart Bars。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁尾標示最後修訂 2026-11-26，首次發布日未核實。",
-    "keyPointsZh": [
-      "對照圖表時，記下是否合併、是否過濾成交量以及歷史資料是否逐筆。回放的 Num Trades 有文件所述的例外。"
-    ],
-    "limitsZh": "這是該產品的顯示與回放規格。未實測任何資料商、帳戶或券商，亦未將回放推得的項目當真實逐筆。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html"
-      ],
-      "accessMethod": "直接讀取官方公開說明",
-      "scope": "Columns、Accuracy of Time and Sales Data、Comparisons of Time and Sales Data to Chart Bars。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
   }
 ]

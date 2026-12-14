@@ -1,0 +1,80 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "resourceId": "tradesymbiotic-fvg-htf-three-mitigation-rules",
+    "url": "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
+    "sourceTitle": "Fair Value Gaps (HTF)",
+    "sourceTitleZh": "TradeSymbiotic｜FVG 的三種回補標記條件",
+    "authorConfirmed": "TradeSymbiotic",
+    "published": "",
+    "dateNoteZh": "未核對發布或修訂的確切日。",
+    "readScope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。",
+    "summaryZh": "作者列出影線先觸區、收盤留在區內及到達遠端三種條件。設定會改變區塊何時轉為已回補。",
+    "limitsZh": "僅讀公開說明，未執行腳本或核驗防重繪宣稱。這些參數是該工具的設計。",
+    "keyPointsZh": [
+      "三種回補狀態由所選設定決定，不能互換。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "resourceId": "nephewsam-fvg-wick-versus-close",
+    "url": "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/",
+    "sourceTitle": "FVG (Nephew_Sam_)",
+    "sourceTitleZh": "Nephew_Sam_｜影線碰遠端與收盤越遠端",
+    "authorConfirmed": "Nephew_Sam_（TradingView 帳號 nephew_sam_）",
+    "published": "2021-01-10",
+    "dateNoteZh": "頁面標示最近更新為 2025-08-03。",
+    "readScope": "實讀英文公開介紹的 Fill Option 與頁面日期。",
+    "summaryZh": "作者在說明中區分影線碰到另一端與收盤越過區域兩種回補口徑。也提供在回補後刪除區塊標線的選項。",
+    "limitsZh": "原始碼受保護，只整理作者公開說明。未還原程式行為、檢查等號邊界或採納作者的微結構推測。",
+    "keyPointsZh": [
+      "圖上標線是否保留，由作者列出的顯示設定決定。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://tw.tradingview.com/script/G8b8t2er-FVG-Nephew-Sam/"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀英文公開介紹的 Fill Option 與頁面日期。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "courseRefs": [],
+    "resourceId": "sierra-extend-bar-value-until-future-intersection",
+    "url": "https://www.sierrachart.com/index.php?ID=396&page=doc/StudiesReference.php",
+    "sourceTitle": "Extend Bar Value Until Future Intersection",
+    "sourceTitleZh": "Sierra Chart｜延伸線何時與日後價棒相交",
+    "authorConfirmed": "Sierra Chart",
+    "published": "",
+    "dateNoteZh": "頁尾標示最近修訂為 2025-01-24，初次發布日未核對。",
+    "readScope": "實讀指標說明，核對可選 K 棒欄位及延伸線結束的條件。",
+    "summaryZh": "指標可以從使用者指定的價棒欄位延伸水平線。未來價棒與延伸線相交時，該線停止。",
+    "limitsZh": "這是圖層及其交會規則，文件沒有為本站合成 FVG 定義逐筆成交、回補率或個別委託成交。未執行平台。",
+    "keyPointsZh": [
+      "畫線的終止規則要和事件或成交資料分開保存。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=396&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀指標說明，核對可選 K 棒欄位及延伸線結束的條件。"
+    }
+  }
+]

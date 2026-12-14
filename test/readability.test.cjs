@@ -393,3 +393,23 @@ test('一根價棒的棒幅、真實波幅及報價差各自用正確欄位', ()
   const svg = read('images/study/wyckoff-spread-tr-quote.svg');
   for (const value of ['高 108 − 低 100 = 8','高 108 − 前收 98 = 10','最佳賣 105 − 最佳買 104 = 1']) assert.ok(svg.includes(value));
 });
+
+test('同一根 FVG 回踩棒可有相同 OHLC，但區間內成交結果不同', () => {
+  const alpha = articles.find(article => article.id === 'ict-fvg');
+  const beta = articles.find(article => article.id === 'ict-event-rates');
+  const prices = article => article.chartCase.events.map(item => item.price);
+  const ohlc = values => [values[0],Math.max(...values),Math.min(...values),values.at(-1)];
+  const [near, middle, far] = alpha.chartCase.levels.map(level => level.price);
+  assert.equal(middle,(near + far) / 2);
+  assert.deepEqual(ohlc(prices(alpha)),ohlc(prices(beta)));
+  assert.deepEqual(ohlc(prices(alpha)),[103,103.5,100.75,102.8]);
+  assert.ok(prices(alpha).includes(middle));
+  assert.ok(prices(beta).every(price => price < far || price > near));
+  const runtime = {};
+  vm.runInNewContext(read('reader-practice.js'), runtime);
+  for (const article of [alpha,beta]) {
+    const length = prices(article).length;
+    assert.doesNotMatch(runtime.AtlasPractice.quizHTML(article,{visible:length-1,answers:{1:1}}),/1／2|OHLC，與跳過/);
+    assert.match(runtime.AtlasPractice.quizHTML(article,{visible:length,answers:{1:1}}),/區間外|無法區分/);
+  }
+});
