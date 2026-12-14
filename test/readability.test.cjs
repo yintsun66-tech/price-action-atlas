@@ -358,3 +358,22 @@ test('同批成交只算一側，事件完成後依減量更新委託簿', () =>
   const svg = read('images/study/flow-trade-fill-reconciliation.svg');
   for (const label of ['4＋5 口','20 → 11','11 → 8','9＋3＝12 口']) assert.ok(svg.includes(label));
 });
+
+test('切分前檢查實際可用時間，保留各起點當時的訓練名單', () => {
+  const events = [
+    {id:'甲', start:'09:10', end:'09:40', available:'09:40'},
+    {id:'乙', start:'09:30', end:'09:50', available:'10:05'},
+    {id:'丙', start:'09:40', end:'10:10', available:'10:10'},
+  ];
+  const eligible = (cutoff) => events.filter(row => row.start < cutoff && row.available < cutoff).map(row => row.id);
+  assert.deepEqual(events.filter(row => row.end < '10:00').map(row => row.id), ['甲','乙']);
+  assert.deepEqual(eligible('10:00'), ['甲']);
+  assert.deepEqual(eligible('10:05'), ['甲']);
+  assert.deepEqual(eligible('10:06'), ['甲','乙']);
+  const register = articles.find(article => article.id === 'pa3-research-register');
+  const lab = articles.find(article => article.id === 'practice-pattern-laboratory');
+  assert.match(register.caseQuiz.at(-1).explanation,/09:50 結束、10:05 才可用/);
+  assert.match(lab.caseQuiz.at(-1).explanation,/兩個起點保留自己的快照及前處理參數/);
+  const svg = read('images/study/pa3-label-availability-cutoff.svg');
+  for (const row of events) for (const value of [row.start,row.end,row.available]) assert.ok(svg.includes(value));
+});

@@ -1183,9 +1183,15 @@
       {
         "id": "practice-journal-before-after",
         "label": "事前與事後紀錄分開保存"
+      },
+      {
+        "id": "practice-pattern-laboratory",
+        "label": "把可用時間和前處理寫入實驗簿"
       }
     ],
-    "editorialUpdated": "2026-11-14"
+    "editorialUpdated": "2026-12-14",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜訓練資料的時間邊界"
   },
   "flow-depth": {
     "question": "可見賣單量從100變40，是否就成交了60？",
@@ -2840,9 +2846,15 @@
       {
         "id": "practice-discretion-audit",
         "label": "用同一批候選檢查人工篩選"
+      },
+      {
+        "id": "pa3-research-register",
+        "label": "核對接縫前各筆結果何時可用"
       }
     ],
-    "editorialUpdated": "2026-12-11"
+    "editorialUpdated": "2026-12-14",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜訓練資料的時間邊界"
   },
   "brooks-order-intent": {
     "question": "價格到了 101，為什麼還不能把部位記為一口？",

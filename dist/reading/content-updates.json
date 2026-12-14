@@ -2,6 +2,26 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch105-20261214",
+      "collected": "2026-12-14",
+      "updated": "2026-12-14",
+      "timezone": "Asia/Taipei",
+      "description": "在切分前核對事件結果的可用時間，並為每個測試起點保留訓練快照。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-research-register",
+        "practice-pattern-laboratory"
+      ],
+      "sources": [
+        "https://otexts.com/fpp3/toolbox.html#time-series-cross-validation",
+        "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/stable/common_pitfalls.html"
+      ],
+      "notes": [
+        "附三筆英文原始文件的選段摘要。範圍與略過見 docs/content-batch105.md。"
+      ]
+    },
+    {
       "id": "content-batch104-20261214",
       "collected": "2026-12-14",
       "updated": "2026-12-14",

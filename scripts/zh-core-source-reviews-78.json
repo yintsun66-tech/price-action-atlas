@@ -1,0 +1,80 @@
+[
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "fpp3-rolling-forecast-origin",
+    "url": "https://otexts.com/fpp3/toolbox.html#time-series-cross-validation",
+    "sourceTitle": "Forecasting: Principles and Practice (3rd ed) — 5.10 Time series cross-validation",
+    "sourceTitleZh": "Hyndman 與 Athanasopoulos｜推進預測起點再驗證",
+    "authorConfirmed": "Rob J. Hyndman、George Athanasopoulos",
+    "dateNoteZh": "核對第三版網路教材 5.10 節。本節的確切修訂日未核對。",
+    "readScope": "實讀 5.10 節的預測起點向前移動、只用過去訓練及多步預測段落。",
+    "summaryZh": "每次先用早於預測起點的觀測建模，之後才評估。將這個起點逐次往前移，可比較各次的樣本外誤差。需要時可評估多步預測，而非只看下一步。",
+    "limitsZh": "這是一般預測方法。本教材的成交資料延遲與候選剔除規則為自編應用；沒有把該書範例當作交易結果。",
+    "keyPointsZh": [
+      "每次推進需要自己的資料截止點及預測步數。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://otexts.com/fpp3/toolbox.html#time-series-cross-validation"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀 5.10 節的預測起點向前移動、只用過去訓練及多步預測段落。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "sklearn-time-series-split-gap-samples",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+    "sourceTitle": "TimeSeriesSplit",
+    "sourceTitleZh": "scikit-learn｜gap 參數按樣本列數留空",
+    "authorConfirmed": "scikit-learn 開發團隊",
+    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+    "readScope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。",
+    "summaryZh": "TimeSeriesSplit 依資料列順序切分。gap 從每個訓練集尾端排除指定筆數。文件要求樣本等距，才能直接比較各折同長度測試期間的量測。",
+    "limitsZh": "工具產生索引。它不會取得訓練標籤的完成時間或資料實際可用時間。本例只示範接縫上一列的概念，未以四筆資料執行工具。",
+    "keyPointsZh": [
+      "候選不等距時，一列沒有固定分鐘數。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。"
+    }
+  },
+  {
+    "status": "excerpt-summary",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "published": "",
+    "courseRefs": [],
+    "resourceId": "sklearn-common-pitfalls-preprocessing-fit-split",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "sourceTitle": "Common pitfalls and recommended practices",
+    "sourceTitleZh": "scikit-learn｜切分後再決定前處理參數",
+    "authorConfirmed": "scikit-learn 開發團隊",
+    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+    "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
+    "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
+    "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
+    "keyPointsZh": [
+      "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
+    ],
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/common_pitfalls.html"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
+    }
+  }
+]

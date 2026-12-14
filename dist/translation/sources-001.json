@@ -1,5 +1,187 @@
 [
   {
+    "id": "66cbaa187e08a1dd329b",
+    "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
+    "sourceTitle": "Top-of-Book (BBO) Files",
+    "titleZh": "CME 最佳買賣報價、成交與深度資料的差異",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
+    "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school4-comparison",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "source-b65-cme-bbo-faq"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b65-cme-bbo-faq",
+        "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
+        "sourceTitle": "Top-of-Book (BBO) Files",
+        "sourceTitleZh": "CME 最佳買賣報價、成交與深度資料的差異",
+        "authorConfirmed": "CME Group DataMine",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
+        "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
+        "keyPointsZh": [
+          "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
+        ],
+        "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
+        "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
+          ],
+          "accessMethod": "公開文件或論壇正文",
+          "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
+    "keyPointsZh": [
+      "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
+    ],
+    "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
+      ],
+      "accessMethod": "公開文件或論壇正文",
+      "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group DataMine"
+  },
+  {
+    "id": "67d78cf8f30d370ca8f1",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
+    "sourceTitle": "Trade Simulation",
+    "titleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+    "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-11-06",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-stop-execution",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "source-b28-sierra-simulation-limit-scope"
+      },
+      {
+        "kind": "review",
+        "id": "source-b70-sierra-quote-origin"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b28-sierra-simulation-limit-scope",
+        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+        "sourceTitle": "Trade Simulation",
+        "sourceTitleZh": "回放成交使用哪些價格？佇列選項又適用何時？",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "官方動態文件，發布及修訂確日未核對。",
+        "checked": "2026-11-06",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Trade Simulation Accuracy and Bid/Ask Prices During Replays、How Orders are Filled 的相關買賣價、紀錄及 Limit Orders 段落；未讀完全部文件、操作軟體或逐項測試設定。",
+        "summaryZh": "限價模擬使用 Bid／Ask；回放可能使用記錄或估算的報價。文件將依佇列追蹤的成交選項限於非回放圖表，不能以回放成交冒充實盤順位。",
+        "keyPointsZh": [
+          "先保存回放／非回放模式、報價來源、設定及成交回報，再討論填單結果。"
+        ],
+        "shortExcerpt": {
+          "en": "This option only applies to non-replaying charts.",
+          "zh": "此選項僅適用於非回放中的圖表。",
+          "scope": "特指 Limit Orders 段落的 Estimated Position in Queue Tracking 選項，不泛指所有模擬功能。"
+        },
+        "limitsZh": "只有指定範圍摘要，未完成全部文件或實測軟體；平台算法不是 TMF 或 Binance 交易所撮合規則。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+          ],
+          "accessMethod": "實讀官方公開指定段落",
+          "scope": "回放 Bid／Ask 資料、成交紀錄與限價模擬條件"
+        },
+        "courseRefs": []
+      },
+      {
+        "resourceId": "source-b70-sierra-quote-origin",
+        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+        "sourceTitle": "Trade Simulation",
+        "sourceTitleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+        "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+        "keyPointsZh": [
+          "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+          "文件中的估算排隊選項僅適用於非回放圖表。"
+        ],
+        "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
+        "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
+    "keyPointsZh": [
+      "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+      "文件中的估算排隊選項僅適用於非回放圖表。"
+    ],
+    "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "695857265650c2858a61",
     "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
     "sourceTitle": "Wyckoff Power Charting. Let's Review",
@@ -7472,6 +7654,77 @@
     "authorConfirmed": "TradingView Help Center"
   },
   {
+    "id": "ca7d54da5b087ed3260a",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+    "sourceTitle": "TimeSeriesSplit",
+    "titleZh": "scikit-learn｜gap 參數按樣本列數留空",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "TimeSeriesSplit 依資料列順序切分。gap 從每個訓練集尾端排除指定筆數。文件要求樣本等距，才能直接比較各折同長度測試期間的量測。",
+    "readScope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-research-register",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sklearn-time-series-split-gap-samples"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "sklearn-time-series-split-gap-samples",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "sourceTitle": "TimeSeriesSplit",
+        "sourceTitleZh": "scikit-learn｜gap 參數按樣本列數留空",
+        "authorConfirmed": "scikit-learn 開發團隊",
+        "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+        "readScope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。",
+        "summaryZh": "TimeSeriesSplit 依資料列順序切分。gap 從每個訓練集尾端排除指定筆數。文件要求樣本等距，才能直接比較各折同長度測試期間的量測。",
+        "limitsZh": "工具產生索引。它不會取得訓練標籤的完成時間或資料實際可用時間。本例只示範接縫上一列的概念，未以四筆資料執行工具。",
+        "keyPointsZh": [
+          "候選不等距時，一列沒有固定分鐘數。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+          ],
+          "accessMethod": "作者或工具維護方的英文公開文件",
+          "scope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+    "keyPointsZh": [
+      "候選不等距時，一列沒有固定分鐘數。"
+    ],
+    "limitsZh": "工具產生索引。它不會取得訓練標籤的完成時間或資料實際可用時間。本例只示範接縫上一列的概念，未以四筆資料執行工具。",
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀切分定義及 gap、等間隔樣本和測試期長度的說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "scikit-learn 開發團隊"
+  },
+  {
     "id": "cc473a56f1a7da0ddab7",
     "url": "https://www.brookstradingcourse.com/support-forum/15-breakouts/failed-breakout/",
     "sourceTitle": "failed breakout",
@@ -8623,249 +8876,5 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
-  },
-  {
-    "id": "d9b705dd273b200e4b65",
-    "url": "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/",
-    "sourceTitle": "Strategy produces unrealistic results on non-standard chart types (Heikin Ashi, Renko, etc.)",
-    "titleZh": "合成圖表上的漂亮成交，可能無法在市場重現",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "預設回測可使用圖表合成價格成交。平均 K 與一般棒一對一對應時間，平台另有標準開高低收成交選項；不能將此例推廣為所有合成圖都已修正。",
-    "readScope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。",
-    "checked": "2026-11-10",
-    "inventoried": "2026-11-10",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-signal-gap",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "tv-synthetic-chart-fills"
-      },
-      {
-        "kind": "review",
-        "id": "source-b32-tv-synthetic-chart-fills"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b32-tv-synthetic-chart-fills",
-        "url": "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/",
-        "sourceTitle": "Strategy produces unrealistic results on non-standard chart types (Heikin Ashi, Renko, etc.)",
-        "sourceTitleZh": "合成圖表上的漂亮成交，可能無法在市場重現",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "dateNoteZh": "動態說明頁；首次發布與修訂確日未核對。",
-        "checked": "2026-11-10",
-        "status": "body-summary",
-        "readScope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。",
-        "summaryZh": "預設回測可使用圖表合成價格成交。平均 K 與一般棒一對一對應時間，平台另有標準開高低收成交選項；不能將此例推廣為所有合成圖都已修正。",
-        "keyPointsZh": [
-          "訊號計算資料與模擬成交資料分開記錄；原頁選項名稱為 Using standard OHLC。"
-        ],
-        "shortExcerpt": {
-          "en": "rather than from real market prices",
-          "zh": "而非來自真實市場價格。",
-          "scope": "原文在 Renko 範例說明策略使用磚塊價位；不是指每筆合成數值都必定不曾與市價相同。"
-        },
-        "limitsZh": "這是指定圖表的成交來源選項，不能保證成本、棒內路徑或即時執行都正確；本批未確認目前選單文字或宣稱實盤獲利。 未取得獨立教材評分或績效對帳；官方功能描述不是收益證明。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/"
-          ],
-          "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
-          "scope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "TradingView"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "預設回測可使用圖表合成價格成交。平均 K 與一般棒一對一對應時間，平台另有標準開高低收成交選項；不能將此例推廣為所有合成圖都已修正。",
-      "readScope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。",
-      "checked": "2026-11-10",
-      "translationScope": "精簡繁中摘要與必要短句；非全文翻譯或原程式重刊。",
-      "cardId": "tv-synthetic-chart-fills"
-    },
-    "published": null,
-    "dateNoteZh": "動態說明頁；首次發布與修訂確日未核對。",
-    "keyPointsZh": [
-      "訊號計算資料與模擬成交資料分開記錄；原頁選項名稱為 Using standard OHLC。"
-    ],
-    "limitsZh": "這是指定圖表的成交來源選項，不能保證成本、棒內路徑或即時執行都正確；本批未確認目前選單文字或宣稱實盤獲利。 未取得獨立教材評分或績效對帳；官方功能描述不是收益證明。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/"
-      ],
-      "accessMethod": "實讀公開文字與公式；未操作軟體或驗證績效",
-      "scope": "實讀全部公開教學文字及程式範例；未執行策略、核驗圖像或操作目前介面。"
-    },
-    "shortExcerpt": {
-      "en": "rather than from real market prices",
-      "zh": "而非來自真實市場價格。",
-      "scope": "原文在 Renko 範例說明策略使用磚塊價位；不是指每筆合成數值都必定不曾與市價相同。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "da3162e2ea6c958819af",
-    "url": "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/",
-    "sourceTitle": "Ask Al #113: How many points to risk per trade?",
-    "titleZh": "每筆應冒多少點風險？公開問答選段",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "提問者希望取得 E-mini 或 Micro E-mini 的固定停損點數。可見回答中 Brooks 傾向依價格結構低點安排保護停損，而不是給所有交易同一點數；文中棒號仍依原案例，不能移作現在的微台或比特幣價位。",
-    "readScope": "直接原頁回傳 403；只讀官方搜尋索引所示提問與首段回答，未讀完整逐字稿、觀看七分鐘影片或核對行情圖。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "review",
-        "id": "source-brooks-points-risk"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-brooks-points-risk",
-        "url": "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/",
-        "sourceTitle": "Ask Al #113: How many points to risk per trade?",
-        "sourceTitleZh": "每筆應冒多少點風險？公開問答選段",
-        "checked": "2026-10-29",
-        "published": "2021-05-29",
-        "dateNoteZh": "文章刊登日；頁面標示原問答發生於 2021-05-19。",
-        "status": "excerpt-summary",
-        "readScope": "直接原頁回傳 403；只讀官方搜尋索引所示提問與首段回答，未讀完整逐字稿、觀看七分鐘影片或核對行情圖。",
-        "summaryZh": "提問者希望取得 E-mini 或 Micro E-mini 的固定停損點數。可見回答中 Brooks 傾向依價格結構低點安排保護停損，而不是給所有交易同一點數；文中棒號仍依原案例，不能移作現在的微台或比特幣價位。",
-        "keyPointsZh": [
-          "只取得首段，因此沒有補造其後的管理建議或機率。"
-        ],
-        "limitsZh": "官方問答的部分文字摘要，不等於完整影片或付費課內容完成。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/"
-          ],
-          "accessMethod": "讀取官方搜尋索引選段；直接原頁 403",
-          "scope": "問題與首段停損回答；其餘未取得。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main（主課程）／共用價格行為基礎",
-            "unit": "33A",
-            "topic": "保護停損",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
-            "relation": "相關主題補讀；已核對公開標題，不宣稱問答取自該付費影片。"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main（主課程）／共用價格行為基礎",
-        "unit": "33A",
-        "topic": "保護停損",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
-        "relation": "相關主題補讀；已核對公開標題，不宣稱問答取自該付費影片。"
-      }
-    ],
-    "published": "2021-05-29",
-    "dateNoteZh": "文章刊登日；頁面標示原問答發生於 2021-05-19。",
-    "keyPointsZh": [
-      "只取得首段，因此沒有補造其後的管理建議或機率。"
-    ],
-    "limitsZh": "官方問答的部分文字摘要，不等於完整影片或付費課內容完成。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/"
-      ],
-      "accessMethod": "讀取官方搜尋索引選段；直接原頁 403",
-      "scope": "問題與首段停損回答；其餘未取得。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "db7a0bcf6653ed9d7c2e",
-    "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
-    "sourceTitle": "Trading Sessions",
-    "titleZh": "TradingView 交易時段指標：時段設定與夏令時間",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
-    "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 13
-      },
-      {
-        "kind": "review",
-        "id": "source-b69-tradingview-sessions"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b69-tradingview-sessions",
-        "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
-        "sourceTitle": "Trading Sessions",
-        "sourceTitleZh": "TradingView 交易時段指標：時段設定與夏令時間",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "body-summary",
-        "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
-        "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
-        "keyPointsZh": [
-          "指標的時段時區留空時，使用圖上商品的交易所時區。",
-          "結束時刻早於起始時刻時，此指標視為跨日。"
-        ],
-        "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
-        "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
-    "keyPointsZh": [
-      "指標的時段時區留空時，使用圖上商品的交易所時區。",
-      "結束時刻早於起始時刻時，此指標視為跨日。"
-    ],
-    "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
   }
 ]

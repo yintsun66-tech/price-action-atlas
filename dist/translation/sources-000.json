@@ -2901,6 +2901,82 @@
     "editorNotesZh": []
   },
   {
+    "id": "15df6d86aea3d26764e1",
+    "url": "https://otexts.com/fpp3/toolbox.html",
+    "sourceTitle": "Forecasting: Principles and Practice (3rd ed) — 5.10 Time series cross-validation",
+    "titleZh": "Hyndman 與 Athanasopoulos｜推進預測起點再驗證",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "每次先用早於預測起點的觀測建模，之後才評估。將這個起點逐次往前移，可比較各次的樣本外誤差。需要時可評估多步預測，而非只看下一步。",
+    "readScope": "實讀 5.10 節的預測起點向前移動、只用過去訓練及多步預測段落。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-research-register",
+        "index": 1
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-pattern-laboratory",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "fpp3-rolling-forecast-origin"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "fpp3-rolling-forecast-origin",
+        "url": "https://otexts.com/fpp3/toolbox.html#time-series-cross-validation",
+        "sourceTitle": "Forecasting: Principles and Practice (3rd ed) — 5.10 Time series cross-validation",
+        "sourceTitleZh": "Hyndman 與 Athanasopoulos｜推進預測起點再驗證",
+        "authorConfirmed": "Rob J. Hyndman、George Athanasopoulos",
+        "dateNoteZh": "核對第三版網路教材 5.10 節。本節的確切修訂日未核對。",
+        "readScope": "實讀 5.10 節的預測起點向前移動、只用過去訓練及多步預測段落。",
+        "summaryZh": "每次先用早於預測起點的觀測建模，之後才評估。將這個起點逐次往前移，可比較各次的樣本外誤差。需要時可評估多步預測，而非只看下一步。",
+        "limitsZh": "這是一般預測方法。本教材的成交資料延遲與候選剔除規則為自編應用；沒有把該書範例當作交易結果。",
+        "keyPointsZh": [
+          "每次推進需要自己的資料截止點及預測步數。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://otexts.com/fpp3/toolbox.html#time-series-cross-validation"
+          ],
+          "accessMethod": "作者或工具維護方的英文公開文件",
+          "scope": "實讀 5.10 節的預測起點向前移動、只用過去訓練及多步預測段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "核對第三版網路教材 5.10 節。本節的確切修訂日未核對。",
+    "keyPointsZh": [
+      "每次推進需要自己的資料截止點及預測步數。"
+    ],
+    "limitsZh": "這是一般預測方法。本教材的成交資料延遲與候選剔除規則為自編應用；沒有把該書範例當作交易結果。",
+    "evidence": {
+      "urls": [
+        "https://otexts.com/fpp3/toolbox.html#time-series-cross-validation"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀 5.10 節的預測起點向前移動、只用過去訓練及多步預測段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Rob J. Hyndman、George Athanasopoulos"
+  },
+  {
     "id": "15ebe946801d570daf35",
     "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/price-relative-relative-strength",
     "sourceTitle": "Price Relative/Relative Strength",
@@ -8280,6 +8356,77 @@
     "authorConfirmed": "CME Group"
   },
   {
+    "id": "64104a518105bb3ff8c8",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "sourceTitle": "Common pitfalls and recommended practices",
+    "titleZh": "scikit-learn｜切分後再決定前處理參數",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
+    "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-pattern-laboratory",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "sklearn-common-pitfalls-preprocessing-fit-split"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "sklearn-common-pitfalls-preprocessing-fit-split",
+        "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+        "sourceTitle": "Common pitfalls and recommended practices",
+        "sourceTitleZh": "scikit-learn｜切分後再決定前處理參數",
+        "authorConfirmed": "scikit-learn 開發團隊",
+        "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+        "readScope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。",
+        "summaryZh": "訓練與測試應先分開。均值、縮放尺度及特徵選擇等會由樣本學出的值，只用訓練集估計，再把同一轉換套到測試集。全樣本先做前處理會讓測試資料影響結果。",
+        "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
+        "keyPointsZh": [
+          "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://scikit-learn.org/stable/common_pitfalls.html"
+          ],
+          "accessMethod": "作者或工具維護方的英文公開文件",
+          "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "stable 文件會隨版本更新，頁面未見此節確切修訂日。",
+    "keyPointsZh": [
+      "逐折重算前處理。固定參數的轉換與估計參數的步驟要分清。"
+    ],
+    "limitsZh": "只整理方法論。未執行示例程式或驗證交易系統。",
+    "evidence": {
+      "urls": [
+        "https://scikit-learn.org/stable/common_pitfalls.html"
+      ],
+      "accessMethod": "作者或工具維護方的英文公開文件",
+      "scope": "實讀 12.2 資料洩漏、避免方法及特徵篩選示例。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "scikit-learn 開發團隊"
+  },
+  {
     "id": "647defc649b6bcf80eff",
     "url": "https://www.sierrachart.com/index.php?page=doc%2FTimeandSalesWindow.html",
     "sourceTitle": "Time and Sales Window",
@@ -8502,187 +8649,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Apple Podcasts US（節目資料：Dave Mabe、Michael Nauss）"
-  },
-  {
-    "id": "66cbaa187e08a1dd329b",
-    "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
-    "sourceTitle": "Top-of-Book (BBO) Files",
-    "titleZh": "CME 最佳買賣報價、成交與深度資料的差異",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
-    "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "school4-comparison",
-        "index": 4
-      },
-      {
-        "kind": "review",
-        "id": "source-b65-cme-bbo-faq"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b65-cme-bbo-faq",
-        "url": "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf",
-        "sourceTitle": "Top-of-Book (BBO) Files",
-        "sourceTitleZh": "CME 最佳買賣報價、成交與深度資料的差異",
-        "authorConfirmed": "CME Group DataMine",
-        "published": null,
-        "checked": "2026-12-11",
-        "inventoried": "2026-12-11",
-        "status": "body-summary",
-        "readScope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。",
-        "summaryZh": "最佳買賣報價檔包含最佳買賣價與數量、最新成交價與成交量。文件另說明市場深度檔的產製來源與時間粒度可能不同。",
-        "keyPointsZh": [
-          "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
-        ],
-        "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
-        "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
-        "evidence": {
-          "urls": [
-            "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
-          ],
-          "accessMethod": "公開文件或論壇正文",
-          "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "修訂日期未核實。若未標發布日期，保留未知。",
-    "keyPointsZh": [
-      "保留資料產品名稱、時間粒度與序號，才能判斷兩種資料是否可對齊。"
-    ],
-    "limitsZh": "為 CME 資料產品規格。未下載付費資料或驗證與微台、BTC 的相容性，無獨立績效評分。",
-    "evidence": {
-      "urls": [
-        "https://www.cmegroup.com/market-data/datamine-historical-data/files/bbo-top-of-book-faq.pdf"
-      ],
-      "accessMethod": "公開文件或論壇正文",
-      "scope": "實讀公開 PDF FAQ 正文，包括欄位、時間戳、同秒序號及資料產品來源。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "CME Group DataMine"
-  },
-  {
-    "id": "67d78cf8f30d370ca8f1",
-    "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
-    "sourceTitle": "Trade Simulation",
-    "titleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
-    "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-11-06",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pa3-stop-execution",
-        "index": 3
-      },
-      {
-        "kind": "article-source",
-        "id": "practice-replay-evidence",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "source-b28-sierra-simulation-limit-scope"
-      },
-      {
-        "kind": "review",
-        "id": "source-b70-sierra-quote-origin"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b28-sierra-simulation-limit-scope",
-        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
-        "sourceTitle": "Trade Simulation",
-        "sourceTitleZh": "回放成交使用哪些價格？佇列選項又適用何時？",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "dateNoteZh": "官方動態文件，發布及修訂確日未核對。",
-        "checked": "2026-11-06",
-        "status": "excerpt-summary",
-        "readScope": "實讀 Trade Simulation Accuracy and Bid/Ask Prices During Replays、How Orders are Filled 的相關買賣價、紀錄及 Limit Orders 段落；未讀完全部文件、操作軟體或逐項測試設定。",
-        "summaryZh": "限價模擬使用 Bid／Ask；回放可能使用記錄或估算的報價。文件將依佇列追蹤的成交選項限於非回放圖表，不能以回放成交冒充實盤順位。",
-        "keyPointsZh": [
-          "先保存回放／非回放模式、報價來源、設定及成交回報，再討論填單結果。"
-        ],
-        "shortExcerpt": {
-          "en": "This option only applies to non-replaying charts.",
-          "zh": "此選項僅適用於非回放中的圖表。",
-          "scope": "特指 Limit Orders 段落的 Estimated Position in Queue Tracking 選項，不泛指所有模擬功能。"
-        },
-        "limitsZh": "只有指定範圍摘要，未完成全部文件或實測軟體；平台算法不是 TMF 或 Binance 交易所撮合規則。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
-          ],
-          "accessMethod": "實讀官方公開指定段落",
-          "scope": "回放 Bid／Ask 資料、成交紀錄與限價模擬條件"
-        },
-        "courseRefs": []
-      },
-      {
-        "resourceId": "source-b70-sierra-quote-origin",
-        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
-        "sourceTitle": "Trade Simulation",
-        "sourceTitleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
-        "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
-        "keyPointsZh": [
-          "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
-          "文件中的估算排隊選項僅適用於非回放圖表。"
-        ],
-        "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
-        "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
-    "keyPointsZh": [
-      "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
-      "文件中的估算排隊選項僅適用於非回放圖表。"
-    ],
-    "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
   }
 ]

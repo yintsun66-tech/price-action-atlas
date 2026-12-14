@@ -1412,6 +1412,21 @@
       "alt": "起始賣方掛量 20 口。第一事件主動成交 9 口，被動成交 4 和 5 口，掛量更新到 11。第二事件主動成交 3 口，被動成交 3 口，掛量更新到 8。成交量合計 12 口。",
       "caption": "本站合成的直接委託事件。主動成交 T 和被動成交 F 描述同一批撮合，簿況由已給定的 C 減量更新。",
       "afterSection": 11
+    },
+    {
+      "id": "pa3-label-availability-cutoff",
+      "article": "pa3-research-register",
+      "src": "images/study/pa3-label-availability-cutoff.svg",
+      "mobileSrc": "images/study/pa3-label-availability-cutoff.svg",
+      "width": 440,
+      "height": 505,
+      "mobileWidth": 440,
+      "mobileHeight": 505,
+      "synthetic": true,
+      "title": "10:00 凍結當下，哪些結果已可用？",
+      "alt": "甲從 09:10 觀察到 09:40 且立即可用，納入訓練。乙從 09:30 觀察到 09:50，但結果 10:05 才可用。丙從 09:40 觀察到 10:10，跨過起點。10:00 凍結時乙、丙都排除。",
+      "caption": "本站合成案例。這輪只納入 10:00 前已取得結果的訓練候選。10:00 是首次測試決策時點。",
+      "afterSection": 5
     }
   ]
 }
