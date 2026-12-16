@@ -2214,6 +2214,104 @@
     "authorConfirmed": "CME Group DataMine"
   },
   {
+    "id": "676d660099c7f172f37b",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
+    "sourceTitle": "stop order disappeared",
+    "titleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
+    "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
+    "checked": "2026-12-16",
+    "inventoried": "2026-12-16",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-wait-cancel",
+        "index": 6
+      },
+      {
+        "kind": "community",
+        "id": "sierra-attached-stop-day-expiry"
+      },
+      {
+        "kind": "review",
+        "id": "sierra-stop-day-expiry-32022"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-stop-day-expiry-32022",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
+        "sourceTitle": "stop order disappeared",
+        "sourceTitleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
+        "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering",
+        "published": "2018-01-11",
+        "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
+        "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
+        "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
+        "keyPointsZh": [
+          "主單與附掛的停利、停損可以各有自己的效期設定。",
+          "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
+          "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
+        ],
+        "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
+        "status": "body-summary",
+        "checked": "2026-12-16",
+        "inventoried": "2026-12-16",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "target and stop orders were set to TIF: DAY",
+          "zh": "停利與停損單的效期被設成 DAY。",
+          "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
+          ],
+          "accessMethod": "實讀公開支援討論串全部貼文",
+          "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "User859795（署名 Zolie）；Sierra Chart Engineering"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "發問者以為 ES 附掛賣出停損是 GTC，休市再開盤後停損消失、部位仍開著，紀錄顯示委託到期。他查到附掛停利與停損的效期是 DAY，工程團隊回覆確認為原因並附效期文件。",
+      "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定，也未核對現行版本預設值。",
+      "checked": "2026-12-16",
+      "translationScope": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "cardId": "sierra-attached-stop-day-expiry"
+    },
+    "published": "2018-01-11",
+    "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
+    "keyPointsZh": [
+      "主單與附掛的停利、停損可以各有自己的效期設定。",
+      "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
+      "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
+    ],
+    "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
+      ],
+      "accessMethod": "實讀公開支援討論串全部貼文",
+      "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
+    },
+    "shortExcerpt": {
+      "en": "target and stop orders were set to TIF: DAY",
+      "zh": "停利與停損單的效期被設成 DAY。",
+      "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering"
+  },
+  {
     "id": "67d78cf8f30d370ca8f1",
     "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
     "sourceTitle": "Trade Simulation",
@@ -3454,6 +3552,133 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
+  },
+  {
+    "id": "75d61abd882e4157d94f",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218264/Order+Qualifiers",
+    "sourceTitle": "Order Qualifiers",
+    "titleZh": "CME Globex｜委託效期與最小成交量條件",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "CME Globex 把委託條件分成必填的效期、可選的最小成交量與揭示數量。未指定時視為當日委託（Day），到交易日結束自動失效，不帶到下一個交易日；取消前有效（GTC）會留到全數成交、取消或契約到期。FAK 立即與委託簿成交，未成交部分取消；FOK 必須一次全數成交，否則整筆取消。",
+    "readScope": "實讀主文：效期種類表（Day、GTC、GTD、FAK、FOK）、最小成交量與揭示數量兩節及排除商品表。未讀連結的 iLink 範例頁。",
+    "checked": "2026-12-16",
+    "inventoried": "2026-12-16",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-wait-cancel",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "cme-order-qualifiers"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "cme-order-qualifiers",
+        "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218264/Order+Qualifiers",
+        "sourceTitle": "Order Qualifiers",
+        "sourceTitleZh": "CME Globex｜委託效期與最小成交量條件",
+        "authorConfirmed": "CME Group Client Systems Wiki（頁面未列個人作者）",
+        "published": null,
+        "dateNoteZh": "頁首的更新標示只寫 Mar 11，未列年份；頁尾著作權年為 2024。本站不推定修訂年。",
+        "readScope": "實讀主文：效期種類表（Day、GTC、GTD、FAK、FOK）、最小成交量與揭示數量兩節及排除商品表。未讀連結的 iLink 範例頁。",
+        "summaryZh": "CME Globex 把委託條件分成必填的效期、可選的最小成交量與揭示數量。未指定時視為當日委託（Day），到交易日結束自動失效，不帶到下一個交易日；取消前有效（GTC）會留到全數成交、取消或契約到期。FAK 立即與委託簿成交，未成交部分取消；FOK 必須一次全數成交，否則整筆取消。",
+        "keyPointsZh": [
+          "Day 是未指定條件時的預設效期。",
+          "GTC 與 GTD 在契約到期時也會結束。",
+          "FOK 以最小成交量等於全部數量的 FAK 構成；FAK、FOK 只在開市狀態接受，其他市場狀態會被拒絕。"
+        ],
+        "limitsZh": "這是 CME Globex 的系統說明，不能直接套用到期交所或台灣期貨商。頁面未定義交易日的起訖時刻；Day 與期交所「當盤有效（ROD）」的有效範圍不同，不能互相替換。",
+        "status": "body-summary",
+        "checked": "2026-12-16",
+        "inventoried": "2026-12-16",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "CME Globex assumes that all orders are day orders unless otherwise specified.",
+          "zh": "除非另有指定，CME Globex 會把所有委託視為當日委託。",
+          "scope": "效期種類表中 Day 一列的說明。"
+        },
+        "termNotes": [
+          {
+            "en": "Day",
+            "zh": "當日委託",
+            "note": "只在該交易日有效；與期交所的當盤有效分開。"
+          },
+          {
+            "en": "GTC (Good Till Cancel)",
+            "zh": "取消前有效",
+            "note": "留到全數成交、取消或契約到期。"
+          },
+          {
+            "en": "FAK (Fill and Kill)",
+            "zh": "立即成交，剩餘取消",
+            "note": "與台灣常見的 IOC 語意相近；名稱依平台核對。"
+          },
+          {
+            "en": "FOK (Fill or Kill)",
+            "zh": "立即全部成交否則取消",
+            "note": "不能部分成交。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218264/Order+Qualifiers"
+          ],
+          "accessMethod": "實讀公開英文官方文件正文",
+          "scope": "主文效期表、Minimum Quantity、Display Quantity 與排除商品表。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁首的更新標示只寫 Mar 11，未列年份；頁尾著作權年為 2024。本站不推定修訂年。",
+    "keyPointsZh": [
+      "Day 是未指定條件時的預設效期。",
+      "GTC 與 GTD 在契約到期時也會結束。",
+      "FOK 以最小成交量等於全部數量的 FAK 構成；FAK、FOK 只在開市狀態接受，其他市場狀態會被拒絕。"
+    ],
+    "limitsZh": "這是 CME Globex 的系統說明，不能直接套用到期交所或台灣期貨商。頁面未定義交易日的起訖時刻；Day 與期交所「當盤有效（ROD）」的有效範圍不同，不能互相替換。",
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218264/Order+Qualifiers"
+      ],
+      "accessMethod": "實讀公開英文官方文件正文",
+      "scope": "主文效期表、Minimum Quantity、Display Quantity 與排除商品表。"
+    },
+    "shortExcerpt": {
+      "en": "CME Globex assumes that all orders are day orders unless otherwise specified.",
+      "zh": "除非另有指定，CME Globex 會把所有委託視為當日委託。",
+      "scope": "效期種類表中 Day 一列的說明。"
+    },
+    "termNotes": [
+      {
+        "en": "Day",
+        "zh": "當日委託",
+        "note": "只在該交易日有效；與期交所的當盤有效分開。"
+      },
+      {
+        "en": "GTC (Good Till Cancel)",
+        "zh": "取消前有效",
+        "note": "留到全數成交、取消或契約到期。"
+      },
+      {
+        "en": "FAK (Fill and Kill)",
+        "zh": "立即成交，剩餘取消",
+        "note": "與台灣常見的 IOC 語意相近；名稱依平台核對。"
+      },
+      {
+        "en": "FOK (Fill or Kill)",
+        "zh": "立即全部成交否則取消",
+        "note": "不能部分成交。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group Client Systems Wiki（頁面未列個人作者）"
   },
   {
     "id": "79747b6d32b01656ad27",
@@ -8671,147 +8896,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "NIST／SEMATECH"
-  },
-  {
-    "id": "b15616c1aa695f0b51fa",
-    "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
-    "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
-    "titleZh": "選擇權社群討論如何記錄略過的候選",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。",
-    "readScope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-discretion-audit",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b62-skipped-options"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b62-skipped-options",
-        "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
-        "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
-        "sourceTitleZh": "選擇權社群討論如何記錄略過的候選",
-        "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者",
-        "published": "2026-10-27",
-        "summaryZh": "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。",
-        "readScope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。",
-        "limitsZh": "公開社群經驗與提問。選擇權價差案例的成交細節不能直接套用到微台或 BTC，票數不作績效證據。",
-        "checked": "2026-12-11",
-        "inventoried": "2026-12-11",
-        "status": "excerpt-summary",
-        "dateNoteZh": "頁面未核實最後修訂日期。",
-        "keyPointsZh": [
-          "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/"
-          ],
-          "accessMethod": "讀取公開網頁正文",
-          "scope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2026-10-27",
-    "dateNoteZh": "頁面未核實最後修訂日期。",
-    "keyPointsZh": [
-      "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。"
-    ],
-    "limitsZh": "公開社群經驗與提問。選擇權價差案例的成交細節不能直接套用到微台或 BTC，票數不作績效證據。",
-    "evidence": {
-      "urls": [
-        "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/"
-      ],
-      "accessMethod": "讀取公開網頁正文",
-      "scope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者"
-  },
-  {
-    "id": "b1b7b0189942077621e3",
-    "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
-    "sourceTitle": "Strategies",
-    "titleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
-    "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-target-trailing",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "source-b71-pine-trailing-faq"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b71-pine-trailing-faq",
-        "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
-        "sourceTitle": "Strategies",
-        "sourceTitleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "checked": "2026-12-11",
-        "inventoried": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
-        "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
-        "keyPointsZh": [
-          "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
-        ],
-        "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
-        "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
-    "keyPointsZh": [
-      "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
-    ],
-    "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
   }
 ]

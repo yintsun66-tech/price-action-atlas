@@ -19,7 +19,7 @@
  }
  async function detail(row){if(!chunks.has(row.chunk))chunks.set(row.chunk,json('translation/'+row.chunk).catch(e=>{chunks.delete(row.chunk);throw e;}));const list=await chunks.get(row.chunk);const result=list.find(r=>r.id===row.id);if(!result)throw Error('來源版本不一致，請重新整理');return result;}
  function sourceNotes(s){
-  const terms=(s.termNotes||[]).length?'<div class="translation-terms"><h4>本批術語選讀</h4><dl>'+(s.termNotes||[]).map(t=>'<dt><strong>'+E(t.zh)+'</strong></dt><dd>'+E(t.note)+'<details class="zh-original"><summary>展開英文術語</summary><div lang="en">'+E(t.en)+'</div></details></dd>').join('')+'</dl></div>':'';
+  const terms=(s.termNotes||[]).length?'<div class="translation-terms"><h4>術語選讀</h4><dl>'+(s.termNotes||[]).map(t=>'<dt><strong>'+E(t.zh)+'</strong></dt><dd>'+E(t.note)+'<details class="zh-original"><summary>展開英文術語</summary><div lang="en">'+E(t.en)+'</div></details></dd>').join('')+'</dl></div>':'';
   const authorization=s.shortExcerpt?.license;
   const quote=s.shortExcerpt?'<div class="translation-excerpt"><p><strong>繁中短句譯文：</strong>'+E(s.shortExcerpt.zh)+'</p><p class="translation-scope">'+E(s.shortExcerpt.scope)+(authorization?(' · '+link(authorization.url,authorization.name)):'')+'</p><details class="zh-original"><summary>展開英文短句</summary><p lang="en">'+E(s.shortExcerpt.en)+'</p></details></div>':'';
   const editorial=(s.editorNotesZh||[]).length?'<aside class="translation-editor-note" aria-label="本站編輯校註"><h4>本站編輯校註</h4>'+(s.editorNotesZh||[]).map(t=>'<p>'+E(t)+'</p>').join('')+'</aside>':'';

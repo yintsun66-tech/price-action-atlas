@@ -1,5 +1,147 @@
 [
   {
+    "id": "b15616c1aa695f0b51fa",
+    "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
+    "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
+    "titleZh": "選擇權社群討論如何記錄略過的候選",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。",
+    "readScope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-discretion-audit",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "source-b62-skipped-options"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b62-skipped-options",
+        "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
+        "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
+        "sourceTitleZh": "選擇權社群討論如何記錄略過的候選",
+        "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者",
+        "published": "2026-10-27",
+        "summaryZh": "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。",
+        "readScope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。",
+        "limitsZh": "公開社群經驗與提問。選擇權價差案例的成交細節不能直接套用到微台或 BTC，票數不作績效證據。",
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "dateNoteZh": "頁面未核實最後修訂日期。",
+        "keyPointsZh": [
+          "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/"
+          ],
+          "accessMethod": "讀取公開網頁正文",
+          "scope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-10-27",
+    "dateNoteZh": "頁面未核實最後修訂日期。",
+    "keyPointsZh": [
+      "發文者詢問如何在訊號出現時記錄因價差或成交條件而略過的候選。討論提到保存合約、買賣報價與理由，將報價中間值當參考，並把後續模擬與實際成交分開。"
+    ],
+    "limitsZh": "公開社群經驗與提問。選擇權價差案例的成交細節不能直接套用到微台或 BTC，票數不作績效證據。",
+    "evidence": {
+      "urls": [
+        "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/"
+      ],
+      "accessMethod": "讀取公開網頁正文",
+      "scope": "實讀公開首貼以及發文者與回覆者對原因、報價與成交欄的數段對話。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "u/Infamous_Food_3766（發文者）、u/nothanksluver 等回覆者"
+  },
+  {
+    "id": "b1b7b0189942077621e3",
+    "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
+    "sourceTitle": "Strategies",
+    "titleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
+    "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-target-trailing",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b71-pine-trailing-faq"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b71-pine-trailing-faq",
+        "url": "https://www.tradingview.com/pine-script-docs/faq/strategies/",
+        "sourceTitle": "Strategies",
+        "sourceTitleZh": "Pine Script 策略問答：內建與收線更新的追蹤停損",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "選讀追蹤停損一節，包含內建模式與自訂收線更新的說明。",
+        "summaryZh": "內建追蹤停損在即時棒可用即時價格更新，在歷史棒則依模擬價格路徑。文件的自訂範例等收線才改價，當棒沿用上一棒的停損。兩種做法對盤中變化的反應時點不同。",
+        "keyPointsZh": [
+          "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
+        ],
+        "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
+        "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "Pine Script v6 文件，未核實本節發布或修訂日期。",
+    "keyPointsZh": [
+      "內建版本還要指定啟動條件與追蹤距離。比較成交前，先確認使用哪一個更新規則。"
+    ],
+    "limitsZh": "Pine Script 官方範例和本站公式分開。未實測帳戶成交，也未將收線更新等同為實盤可成交價格。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/faq/strategies/#how-do-i-place-a-trailing-stop-loss"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "追蹤停損總說明、內建參數與自訂範例的收線限制。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "b1d5eded254b7ade51d4",
     "url": "https://www.brookstradingcourse.com/support-forum/37-how-to-trade/video-37a-how-to-trade-slide-9-2-questions/",
     "sourceTitle": "Video 37A - How To Trade - Slide 9 - 2 Questions",
@@ -6720,7 +6862,7 @@
     "titleCoverage": "existing-label",
     "status": "excerpt-summary",
     "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
-    "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查本批任何腳本實際程式。",
+    "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查任何相關腳本的實際程式。",
     "checked": "2026-10-29",
     "inventoried": "2026-10-30",
     "locations": [
@@ -6743,7 +6885,7 @@
     ],
     "existingExcerpt": {
       "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
-      "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查本批任何腳本實際程式。",
+      "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查任何相關腳本的實際程式。",
       "checked": "2026-10-29",
       "translationScope": "短句與繁中摘要，不轉載完整文件或程式碼。",
       "cardId": "tv-repainting-definition"
@@ -7341,79 +7483,6 @@
         "license": "CC BY-SA 4.0",
         "revision": "2026-10-31"
       }
-    ]
-  },
-  {
-    "id": "00abbdd08b2ec448c201",
-    "url": "https://www.youtube.com/watch?v=62fbo9zT5Ms",
-    "sourceTitle": "Signal Bar and Depth of Pullback",
-    "titleZh": "訊號棒與回檔深度",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-62fbo9zT5Ms"
-      }
-    ],
-    "resourceIds": [
-      "yt-62fbo9zT5Ms"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-62fbo9zT5Ms",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "0544d69da503c16d63c1",
-    "url": "https://www.tradingsetupsreview.com/",
-    "sourceTitle": "免費價格行為圖文索引",
-    "titleZh": "免費價格行為圖文索引",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-galen-woods-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "galen-woods",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-galen-woods-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-galen-woods-1",
-        "scope": "已核對官方公開頁面與入口；未完整觀看全部影片或付費課程。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Galen Woods／Trading Setups Review"
     ]
   }
 ]

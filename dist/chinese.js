@@ -13,7 +13,7 @@
   if(!keys.length)return source;
   const folded=Object.fromEntries(keys.map(k=>[k.toLocaleLowerCase(),d[k]]));
   // Keep complete product labels searchable even when their component words are translated.
-  const productLabels=['Bar Replay','Replay Trading','Paper Trading'];
+  const productLabels=['Bar Replay','Replay Trading','Paper Trading','CME Group','CME Globex'];
   for(const label of productLabels)folded[label.toLowerCase()]=label;
   keys.unshift(...productLabels);
   return source.replace(new RegExp('(^|[^A-Za-z0-9])('+keys.map(rx).join('|')+')(?=$|[^A-Za-z0-9])','gi'),(_,pre,key,offset)=>key.toLowerCase()==='price action'&&source.slice(offset+pre.length+key.length).startsWith(' Atlas')?pre+key:pre+folded[key.toLocaleLowerCase()]).replace(/^([^｜]+)\s*｜\s*\1$/, '$1').replace(/主課程版（主課程）/g,'主課程版').replace(/三棒失衡區間\s*三棒失衡/g,'三棒失衡區間').replace(/三棒\s*三棒失衡區間/g,'三棒失衡區間');

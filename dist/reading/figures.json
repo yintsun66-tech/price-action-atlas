@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "original": true,
   "figures": [
     {
@@ -1577,6 +1577,36 @@
       "alt": "09:00 至 09:05，今天 60 對同窗口歷史均量 40，為 1.50 倍。09:00 至 09:10，今天 90 對同窗口均量 100，為 0.90 倍。只看後五分鐘是 30 對 60，為 0.50 倍。歷史甲日累積 36、96，乙日 44、104。",
       "caption": "本站合成成交量。每列分子及分母使用相同起點與截止點；前半、後半與整根是三個可分開核對的窗口。",
       "afterSection": 9
+    },
+    {
+      "id": "candidate-expiry-vs-order-tif",
+      "width": 640,
+      "height": 900,
+      "title": "候選到期，委託不一定跟著到期",
+      "alt": "候選 C 在 10:05 收 100.8 時條件成立，研究期限到 10:15 前。10:05:01 紙上模擬買進限價 101、2 口，賣方 101 只有 1 口、102 有 3 口。IOC 成交 1 口後取消 1 口；FOK 整筆取消、0 口；ROD 先成交 1 口，剩 1 口掛在 101，10:20 才成交，屬候選到期後的計畫外部位。",
+      "caption": "本站合成練習，紙上模擬，不是真實委託或期貨商介面。三列使用同一個委託簿與時間，只改委託條件。",
+      "article": "louie-wait-cancel",
+      "src": "images/study/candidate-expiry-vs-order-tif.svg",
+      "mobileSrc": "images/study/candidate-expiry-vs-order-tif.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 900,
+      "synthetic": true,
+      "afterSection": 5
+    },
+    {
+      "id": "louie-notes-append-version",
+      "width": 640,
+      "height": 770,
+      "title": "同一份筆記：10:05 原版保留，10:15 追加",
+      "alt": "事前上緣 100。10:05 收 100.8 高於上緣，10:15 收 99.7 低於上緣。第 1 版在 10:05 寫事實、推論與下一步，之後不改；第 2 版在 10:15 收線後追加事實與更新，沒有成交。",
+      "caption": "本站合成資料，只標收盤與事前上緣，與上方四欄表及自測共用同一組數字。不是方方土影片畫面或時間戳。",
+      "article": "louie-chart-notes",
+      "src": "images/study/louie-notes-append-version.svg",
+      "mobileSrc": "images/study/louie-notes-append-version.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 770,
+      "synthetic": true,
+      "afterSection": 5
     }
   ]
 }

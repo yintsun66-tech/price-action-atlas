@@ -708,3 +708,65 @@ test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
     assert.ok(svg.includes(entry),entry);
   }
 });
+
+test('候選期限與委託效期分開，筆記追加版本沿用同一組數字', () => {
+  const asks = [{price:101, qty:1}, {price:102, qty:3}];
+  const fillable = asks.filter(level => level.price <= 101).reduce((sum, level) => sum + level.qty, 0);
+  const order = 2;
+  const ioc = Math.min(order, fillable), fok = fillable >= order ? order : 0, rodNow = Math.min(order, fillable);
+  assert.deepEqual([ioc, fok, rodNow, order - rodNow], [1, 0, 1, 1]);
+  assert.equal('10:20' > '10:15', true);
+  const wait = articles.find(article => article.id === 'louie-wait-cancel');
+  const notes = articles.find(article => article.id === 'louie-chart-notes');
+  assert.match(wait.sections.at(-2).paragraphs[1], /IOC.*成交 1 口.*FOK.*成交 0 口.*ROD/);
+  assert.match(wait.sections.at(-2).paragraphs[2], /ROD 只在委託申報的交易時段有效/);
+  assert.match(wait.caseQuiz.at(-3).explanation, /整筆取消/);
+  assert.match(wait.caseQuiz.at(-2).explanation, /晚於 10:15/);
+  assert.match(wait.sections.at(-1).paragraphs[0], /2018-01-11/);
+  assert.equal(guides['louie-wait-cancel'].advancedFrom, 5);
+  assert.equal(guides['louie-chart-notes'].advancedFrom, 5);
+  assert.match(guides['louie-chart-notes'].check.question, /99\.7/);
+  assert.match(notes.sections.at(-1).paragraphs[0], /100.*100\.8.*99\.7/);
+  assert.equal(notes.caseQuiz.at(-2).answerIndex, 0);
+  assert.equal(notes.caseQuiz.at(-1).answerIndex, 1);
+  const figures = JSON.parse(read('reading/figures.json')).figures;
+  for (const [id, article] of [['candidate-expiry-vs-order-tif', wait], ['louie-notes-append-version', notes]]) {
+    const figure = figures.find(item => item.id === id);
+    assert.equal(article.sections[figure.afterSection].heading, article.sections.at(id.startsWith('candidate') ? -2 : -1).heading);
+  }
+  const tif = read('images/study/candidate-expiry-vs-order-tif.svg');
+  for (const value of ['101 有 1 口、102 有 3 口', '成交 1 口，剩 1 口立即取消', '整筆取消，0 口', '10:20 第 2 口成交']) assert.ok(tif.includes(value), value);
+  const notesSvg = read('images/study/louie-notes-append-version.svg');
+  for (const value of ['事前上緣 100', '10:05 收 100.8', '10:15 收 99.7', '第 2 版｜10:15 收線後追加']) assert.ok(notesSvg.includes(value), value);
+});
+
+test('歷史批次用語改為確切日期，社群區標出最近收錄日', () => {
+  for (const article of articles) assert.ok(!JSON.stringify(article).includes('本批'), article.id);
+  const community = JSON.parse(read('reading/community.json'));
+  assert.ok(!JSON.stringify(community).includes('本批'));
+  const html = read('index.html');
+  assert.match(html, /累積 56 篇選讀；最近一次收錄於 2026-12-16，新增 1 篇。/);
+  assert.ok(!/<summary>前批：/.test(html));
+  const older = html.slice(html.indexOf('<summary>早期教材入口</summary>'));
+  const days = [...older.slice(0, older.indexOf('</details>')).matchAll(/<span>(2026-\d{2}-\d{2}) /g)].map(match => match[1]);
+  assert.ok(days.length > 20);
+  assert.deepEqual(days, [...days].sort().reverse());
+  assert.ok(!read('translation.js').includes('本批術語選讀'));
+});
+
+test('機構品牌保留原名，單獨的 CME 仍附中文', () => {
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  assert.equal(c.AtlasZh.text('CME Group Client Systems Wiki'), 'CME Group Client Systems Wiki');
+  assert.equal(c.AtlasZh.text('CME Globex｜委託效期'), 'CME Globex｜委託效期');
+  assert.equal(c.AtlasZh.text('CME'), '芝加哥商業交易所');
+  // 中文段落裡單獨的 CME 會被換字並另附一份「英文原版」，等於同段中文重複一次。
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-91.json'), 'utf8'));
+  const prose = [
+    ...reviews.map(review => review.summaryZh),
+    ...['louie-wait-cancel', 'louie-chart-notes'].flatMap(id => JSON.parse(read(`reading/articles/${id}.json`)).sections
+      .filter(section => section.heading.startsWith('進階｜')).flatMap(section => section.paragraphs || [])),
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text), text, text.slice(0, 40));
+});

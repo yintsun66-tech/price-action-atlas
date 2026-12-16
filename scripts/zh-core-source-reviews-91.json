@@ -1,0 +1,74 @@
+[
+  {
+    "resourceId": "cme-order-qualifiers",
+    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218264/Order+Qualifiers",
+    "sourceTitle": "Order Qualifiers",
+    "sourceTitleZh": "CME Globex｜委託效期與最小成交量條件",
+    "authorConfirmed": "CME Group Client Systems Wiki（頁面未列個人作者）",
+    "published": null,
+    "dateNoteZh": "頁首的更新標示只寫 Mar 11，未列年份；頁尾著作權年為 2024。本站不推定修訂年。",
+    "readScope": "實讀主文：效期種類表（Day、GTC、GTD、FAK、FOK）、最小成交量與揭示數量兩節及排除商品表。未讀連結的 iLink 範例頁。",
+    "summaryZh": "CME Globex 把委託條件分成必填的效期、可選的最小成交量與揭示數量。未指定時視為當日委託（Day），到交易日結束自動失效，不帶到下一個交易日；取消前有效（GTC）會留到全數成交、取消或契約到期。FAK 立即與委託簿成交，未成交部分取消；FOK 必須一次全數成交，否則整筆取消。",
+    "keyPointsZh": [
+      "Day 是未指定條件時的預設效期。",
+      "GTC 與 GTD 在契約到期時也會結束。",
+      "FOK 以最小成交量等於全部數量的 FAK 構成；FAK、FOK 只在開市狀態接受，其他市場狀態會被拒絕。"
+    ],
+    "limitsZh": "這是 CME Globex 的系統說明，不能直接套用到期交所或台灣期貨商。頁面未定義交易日的起訖時刻；Day 與期交所「當盤有效（ROD）」的有效範圍不同，不能互相替換。",
+    "status": "body-summary",
+    "checked": "2026-12-16",
+    "inventoried": "2026-12-16",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "CME Globex assumes that all orders are day orders unless otherwise specified.",
+      "zh": "除非另有指定，CME Globex 會把所有委託視為當日委託。",
+      "scope": "效期種類表中 Day 一列的說明。"
+    },
+    "termNotes": [
+      {"en": "Day", "zh": "當日委託", "note": "只在該交易日有效；與期交所的當盤有效分開。"},
+      {"en": "GTC (Good Till Cancel)", "zh": "取消前有效", "note": "留到全數成交、取消或契約到期。"},
+      {"en": "FAK (Fill and Kill)", "zh": "立即成交，剩餘取消", "note": "與台灣常見的 IOC 語意相近；名稱依平台核對。"},
+      {"en": "FOK (Fill or Kill)", "zh": "立即全部成交否則取消", "note": "不能部分成交。"}
+    ],
+    "evidence": {
+      "urls": [
+        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457218264/Order+Qualifiers"
+      ],
+      "accessMethod": "實讀公開英文官方文件正文",
+      "scope": "主文效期表、Minimum Quantity、Display Quantity 與排除商品表。"
+    }
+  },
+  {
+    "resourceId": "sierra-stop-day-expiry-32022",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
+    "sourceTitle": "stop order disappeared",
+    "sourceTitleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
+    "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering",
+    "published": "2018-01-11",
+    "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
+    "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
+    "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
+    "keyPointsZh": [
+      "主單與附掛的停利、停損可以各有自己的效期設定。",
+      "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
+      "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
+    ],
+    "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
+    "status": "body-summary",
+    "checked": "2026-12-16",
+    "inventoried": "2026-12-16",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "target and stop orders were set to TIF: DAY",
+      "zh": "停利與停損單的效期被設成 DAY。",
+      "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
+    },
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
+      ],
+      "accessMethod": "實讀公開支援討論串全部貼文",
+      "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
+    }
+  }
+]
