@@ -4,6 +4,51 @@
   "policy": "編輯選讀順序依本專案學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brooks-forum-signal-bar-vs-better-buy",
+      "platform": "Brooks Trading Course 公開支援論壇",
+      "kind": "community",
+      "language": "en",
+      "author": "發問者 Ronnie；回覆者為會員 TraderG、Julian、Zunquan、Aswini Pradhan（頁面只標示會員，未見 Al Brooks、版主或課程團隊）",
+      "title": "好買點不一定是好訊號棒：會員怎麼分開棒形與背景",
+      "originalTitle": "Signal Bars",
+      "url": "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/signal-bars-2/",
+      "published": "2026-09-03",
+      "dateNote": "首帖 03/09/2026 6:39 pm，末帖 08/09/2026 9:23 am（頁面日期為日/月/年，同站其他帖的 22/07、21/07 可佐證；時區未標）；共 8 則，單頁。",
+      "summary": "發問者問一根收在高點附近的陽線為什麼不算訊號棒。會員回覆：它在下跌後的窄幅區間高處，背景不好；被標出的那根在區間較低處，是較好的買點。另一位會員說訊號棒與背景是兩件事，好買點不一定是好訊號棒；也有人補充，突破棒需要後續確認。",
+      "quote": {
+        "en": "A better buy is not necessarily a better signal bar.",
+        "zh": "比較好的買點，不一定是比較好的訊號棒。",
+        "context": "會員 Zunquan 於 05/09/2026 的回覆。"
+      },
+      "access": "實讀全部 8 則公開貼文；附圖未取得數值，課程 08D 的引述未能核對。",
+      "translation": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "review": {
+        "basis": "公開論壇可逐則核對；回覆者都是會員，頁面沒有 Al Brooks 或課程團隊的回覆。",
+        "learning": "搭配 K 棒證據一篇的兩張身分證：先分開寫單棒欄與背景欄，再說明「好買點」是兩欄合起來的判斷。",
+        "limits": "會員意見，不是課程定義；討論沒有標示已解決，原帖圖片的價格無法核對。",
+        "engagement": "按讚數不當作評分或獲利證據。"
+      },
+      "figure": {
+        "src": "images/study/candle-two-backgrounds.svg",
+        "alt": "站內合成練習：同一根開 100、高 110、低 98、收 108 的棒，放在區間上半部與剛離開區間兩種背景。",
+        "caption": "數字為站內合成練習，不是論壇原帖的圖。"
+      },
+      "related": [
+        "brooks-candle-evidence",
+        "brooks-context-first"
+      ],
+      "tags": [
+        "Brooks",
+        "訊號棒",
+        "背景",
+        "後續確認"
+      ],
+      "batch": 122,
+      "collected": "2026-12-17",
+      "checked": "2026-12-17",
+      "status": "body-summary"
+    },
+    {
       "id": "sierra-tick-chart-cross-platform",
       "platform": "Sierra Chart 公開支援區",
       "kind": "community",
@@ -2707,6 +2752,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 122,
+      "title": "第一百二十二批｜2026-12-17 訊號棒與背景"
+    },
+    {
       "batch": 121,
       "title": "第一百二十一批｜2026-12-17 成交筆數圖的跨平台差異"
     },
@@ -2816,16 +2865,16 @@
     }
   ],
   "intro": {
-    "heading": "同樣叫 2000 筆一棒，先確認資料怎麼數",
-    "text": "2026-12-17 新增兩篇：Sierra Chart 支援串裡，同樣 2000 筆一棒的圖在兩個平台畫出不同的棒，工程支援說要完全一致非常困難；PTT 舊文作者自己收逐筆資料，提到內外盤分不清與快市併筆。",
+    "heading": "好買點不一定是好訊號棒",
+    "text": "2026-12-17 新增 Brooks 公開支援論壇一串會員討論：同一根收在高點附近的陽線，放在下跌後的窄幅區間高處就不算好買點；會員把棒形和背景分開評。",
     "links": [
       {
-        "id": "practice-tick-time-transfer",
-        "label": "用同六筆成交比較兩種切棒"
+        "id": "brooks-candle-evidence",
+        "label": "把同一根棒放進兩種背景"
       },
       {
-        "id": "pa3-session-contract",
-        "label": "先固定交易時段與切棒起點"
+        "id": "brooks-context-first",
+        "label": "先讀背景，再讀訊號"
       }
     ]
   }

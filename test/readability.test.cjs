@@ -745,7 +745,11 @@ test('歷史批次用語改為確切日期，社群區標出最近收錄日', ()
   const community = JSON.parse(read('reading/community.json'));
   assert.ok(!JSON.stringify(community).includes('本批'));
   const html = read('index.html');
-  assert.match(html, /累積 62 篇選讀；最近一次收錄於 2026-12-17，新增 2 篇。/);
+  // 數量跟著社群區資料走：總數、最近一批的收錄日與篇數都由資料算出。
+  const latestItems = community.items.filter(item => item.batch === community.batches[0].batch);
+  const latestDay = latestItems.map(item => item.collected || item.checked).sort().at(-1);
+  assert.equal(latestDay, '2026-12-17');
+  assert.ok(html.includes('累積 ' + community.items.length + ' 篇選讀；最近一次收錄於 ' + latestDay + '，新增 ' + latestItems.length + ' 篇。'));
   assert.ok(!/<summary>前批：/.test(html));
   const older = html.slice(html.indexOf('<summary>早期教材入口</summary>'));
   const days = [...older.slice(0, older.indexOf('</details>')).matchAll(/<span>(2026-\d{2}-\d{2}) /g)].map(match => match[1]);
@@ -833,7 +837,7 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
 
   const html = read('index.html');
   assert.doesNotMatch(html, /張原創向量圖/);
-  assert.match(html, /<strong>123<\/strong><span>張原創整理圖<\/span>/);
+  assert.ok(html.includes('<strong>' + JSON.parse(read('reading/figures.json')).figures.length + '</strong><span>張原創整理圖</span>'));
   assert.match(html, /篇 2026-10-28 新增導讀/);
   assert.doesNotMatch(html, /translation-coverage-note">(?:<summary>[^<]*<\/summary>)?<strong>\d{2}\.\d{2} /);
   assert.match(html, /<strong>2026-11-14 主線例題補齊：/);
@@ -973,6 +977,81 @@ test('切棒移植：正文用導讀表的六筆，成本圖、正文與自測�
     ...article.caseQuiz.flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
     ...article.sources.flatMap(source => [source.title, source.author, source.scope]),
     guide.advancedLabel, costFigure.alt, costFigure.caption,
+    ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
+    ...cards.flatMap(card => [card.title, card.summary, card.author, card.dateNote, card.access, ...Object.values(card.review)]),
+    community.intro.heading, community.intro.text,
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
+});
+
+test('K 棒證據：同一根 100／110／98／108 放在兩種背景，正文、圖與自測共用數字；帶底線的識別碼不被拆開', () => {
+  const article = JSON.parse(read('reading/articles/brooks-candle-evidence.json'));
+  const guide = guides['brooks-candle-evidence'];
+  assert.equal(guide.editorialUpdated, '2026-12-17');
+  assert.equal(guide.advancedFrom, 5);
+  assert.deepEqual(guide.table.rows.map(row => row[1]), ['110 − 98 = 12', '108 − 100 = 8', '110 − 108 = 2', '100 − 98 = 2']);
+  assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階', '進階']);
+
+  // 第二節與第五節沿用導讀表的同一根棒。
+  const two = article.sections[1].paragraphs.join('');
+  for (const fact of ['開 100、高 110、低 98、收 108', '96 到 112', '離上緣 112 只差 2 點', '90 到 100', '從上緣 100 出發、收在 108']) assert.ok(two.includes(fact), fact);
+  const five = article.sections[4].paragraphs.join('');
+  for (const fact of ['收在 108 以上', '收回 100 以下', '收破上緣 112', '中點 104', '開 108、高 109、低 101、收 102', '兩個版本都沒有成立']) assert.ok(five.includes(fact), fact);
+  // 甲的中點與乙的下一根：收 102 介於 100 與 108 之間，兩條都未成立。
+  assert.equal((96 + 112) / 2, 104);
+  const nextClose = 102;
+  assert.ok(!(nextClose >= 108) && !(nextClose < 100));
+
+  const figures = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.article === article.id);
+  const two_bg = figures.find(figure => figure.id === 'candle-two-backgrounds');
+  assert.equal(two_bg.afterSection, 1);
+  assert.equal(two_bg.mobileSrc, two_bg.src);
+  assert.equal(figures.find(figure => figure.id === 'brooks-candle-evidence-shape').afterSection, 0);
+  assert.equal(figures.find(figure => figure.id === 'candle-equal-display-raw-high').afterSection, 6);
+  const svg = read(two_bg.src);
+  assert.match(svg, new RegExp('<title id="t">' + two_bg.title + '</title>'));
+  for (const fact of ['開 100、高 110、低 98、收 108', '前 20 根在 96–112 來回', '延續：下一根收破 112', '失敗：收回中點 104 以下', '延續：下一根收在 108 以上', '失敗：下一根收回 100 以下', '低 101、收 102', '兩條都未成立']) assert.ok(svg.includes(fact), fact);
+  // 圖中價位刻度一致：每 1 點 10 px，甲的區間 112→96 高 160 px，乙的 100→90 高 100 px。
+  assert.ok(svg.includes('height="160"') && svg.includes('height="100"'));
+  const renderer = {AtlasFigureData:JSON.parse(read('reading/figures.json')), AtlasReadingGuideData:guides};
+  vm.runInNewContext(read('reader-figures.js'), renderer);
+  assert.match(renderer.AtlasFigures.render(article, 1), /candle-two-backgrounds\.svg/);
+
+  assert.equal(article.caseQuiz.length, 6);
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 0, 2, 1, 1, 0]);
+  assert.match(article.caseQuiz[2].explanation, /陰線不等於失敗/);
+  const advanced = article.sections.at(-1);
+  assert.match(advanced.heading, /好買點不一定是好訊號棒/);
+  assert.match(advanced.paragraphs.at(-1), /^限制｜.*沒有 Al Brooks、版主或課程團隊的回覆/);
+  const urls = article.sources.map(source => source.url);
+  for (const url of ['https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/signal-bars-2/', 'https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-08a-weak-signal-bar-still-can-be-good/']) assert.ok(urls.includes(url), url);
+  assert.deepEqual(article.courseRefs.map(ref => ref.unit).sort(), ['08A', '08B']);
+  assert.match(article.courseRefs.find(ref => ref.unit === '08A').relation, /本站未觀看內容/);
+
+  const community = JSON.parse(read('reading/community.json'));
+  const cards = community.items.filter(item => item.batch === 122);
+  assert.deepEqual(cards.map(card => card.id), ['brooks-forum-signal-bar-vs-better-buy']);
+  assert.equal(community.batches[0].batch, 122);
+
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  for (const label of ['PA_BREAKOUT_V1', 'Mayfair_Ventures', 'Session Volume Profile', 'Volume Profile', 'CME Group']) assert.equal(c.AtlasZh.text(label), label);
+  assert.equal(c.AtlasZh.text('不把 CME 交易所細則移植'), '不把 芝加哥商業交易所細則移植');
+  assert.equal(c.AtlasZh.text('Price action'), '價格行為');
+  assert.equal(c.AtlasZh.text('breakout_test'), 'breakout_test');
+  const stop = JSON.parse(read('reading/articles/pa3-stop-execution.json'));
+  assert.equal(c.AtlasZh.text(stop.sourceSummary), stop.sourceSummary);
+  assert.doesNotMatch(stop.sourceSummary, /CME 交易所/);
+  const register = JSON.parse(read('reading/articles/pa3-research-register.json'));
+  assert.ok(register.sections[2].paragraphs[0].startsWith('本站建議每次記錄：版本編號、'));
+  assert.ok(!JSON.stringify(register).includes('版本 ID'));
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-95.json'), 'utf8'));
+  const prose = [
+    article.provenance, guide.advancedLabel, guide.counterexample, two_bg.alt, two_bg.caption,
+    ...article.sections.flatMap(section => [section.heading, ...section.paragraphs]),
+    ...article.caseQuiz.flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
+    ...article.sources.filter(source => reviews.some(review => review.url === source.url)).flatMap(source => [source.title, source.author, source.scope]),
     ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
     ...cards.flatMap(card => [card.title, card.summary, card.author, card.dateNote, card.access, ...Object.values(card.review)]),
     community.intro.heading, community.intro.text,

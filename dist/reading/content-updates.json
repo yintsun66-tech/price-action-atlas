@@ -2,6 +2,28 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch122-20261217",
+      "collected": "2026-12-17",
+      "updated": "2026-12-17",
+      "timezone": "Asia/Taipei",
+      "description": "K 棒證據一篇補上同一根棒放在兩種背景的合成例與新圖；中文呈現層不再拆開帶底線的識別碼與 Volume Profile；社群區新增 Brooks 公開論壇一篇。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-candle-evidence",
+        "brooks-context-first"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/signal-bars-2/",
+        "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-08a-weak-signal-bar-still-can-be-good/"
+      ],
+      "notes": [
+        "全站：中文呈現層原本把底線兩側當成字詞邊界，PA_BREAKOUT_V1 被拆成「價格行為_突破_V1」，使用者名稱也可能被拆；現在帶底線的識別碼保持原樣。Session Volume Profile 原本顯示成「Session 成交總量 Profile」，改為保留 Volume Profile。停損執行一篇的來源摘要原本顯示「芝加哥商業交易所 交易所」，改寫為 CME Group；研究登記一篇的「版本 識別碼」改為「版本編號」。",
+        "K 棒證據：第二節補上同一根棒（開 100、高 110、低 98、收 108）放在區間上半部與剛離開區間的合成例與新圖，第五節寫出兩案的延續與失敗條件，乙的下一根收 102、兩條都未成立。",
+        "K 棒證據：新增論壇訊號棒爭論的進階一節，自測由 2 題增為 6 題；課程對照補上 08A（官方頁面只公開標題，本站未觀看內容）。",
+        "2026-12-17 實讀並新增 Brooks 公開支援論壇兩串會員討論；社群區新增一張選讀卡。略過與取得失敗見 docs/content-batch122.md。"
+      ]
+    },
+    {
       "id": "content-batch121-20261217",
       "collected": "2026-12-17",
       "updated": "2026-12-17",
