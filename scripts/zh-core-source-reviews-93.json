@@ -1,0 +1,115 @@
+[
+  {
+    "resourceId": "tv-mayfair-wyckoff-schematics-2022",
+    "url": "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/",
+    "sourceTitle": "Wyckoff Schematics broken down",
+    "sourceTitleZh": "TradingView 社群文章｜威科夫累積圖逐段拆解",
+    "authorConfirmed": "Mayfair_Ventures（TradingView 使用者名稱）",
+    "published": "2022-08-18",
+    "dateNoteZh": "頁面日期寫 Aug 18, 2022；未見修訂日。",
+    "readScope": "實讀正文：前言、累積圖 A 到 E 各階段說明、結語與免責聲明。附圖只見圖片，讀不到數值；文末連到作者其他貼文與社群帳號，未讀。題目寫各種圖式，正文只談累積，派發的分辨線索作者註明不在本文。",
+    "summaryZh": "作者逐段介紹威科夫累積圖：A 階段賣壓減緩，賣出高潮後的自動反彈畫出區間上緣；二次測試的量與波動通常較低，低點常比賣出高潮高，但不一定。B 階段可能有多次測試，向上或向下短暫越界。C 階段的典型事件是彈簧（跌破支撐後收回），作者也寫明支撐有時守住、彈簧根本沒出現，整個圖式仍然成立。D 階段量與波動明顯增加，常有最後支撐點，之後越過壓力出現強勢訊號；E 階段離開區間。",
+    "keyPointsZh": [
+      "累積圖各階段的事件順序是教學整理，作者也承認某些事件可能缺席。",
+      "作者寫彈簧沒出現時圖式仍然成立；本站據此提醒：缺少事件要記成未出現，並另寫可核對的撤回條件。",
+      "前言提到作者早先在比特幣約 60k 處看出派發、隨後喊單成功，這是作者自述，文中沒有紀錄或數據。"
+    ],
+    "limitsZh": "社群作者的教學整理，不是威科夫原典或威科夫教學機構的說法。正文只談累積，題目所說的派發分辨線索沒有寫出。「綜合人累積最多籌碼」等句子沒有提出證據；喊單成功屬作者自述。附圖未取得數值，本站不重建。按讚與觀看數不當作教學評分或獲利證明。",
+    "status": "body-summary",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "In some cases, however, the support levels manage to hold, and the Spring simply does not occur.",
+      "zh": "不過在某些情況下，支撐守住了，彈簧根本沒有出現。",
+      "scope": "C 階段段落；作者接著寫，此時整個圖式仍然成立。"
+    },
+    "termNotes": [
+      {"en": "Spring", "zh": "彈簧（區間下緣假突破回收）", "note": "跌破區間下緣後又收回的事件；作者認為它可能缺席。"},
+      {"en": "Last Point of Support (LPS)", "zh": "最後支撐點", "note": "作者放在 D 階段，可能出現不只一次。"},
+      {"en": "Sign of Strength (SOS)", "zh": "強勢訊號", "note": "作者描述為越過壓力的向上推進。"}
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/"
+      ],
+      "accessMethod": "實讀 TradingView 公開社群文章正文",
+      "scope": "文章正文與免責聲明；不含附圖數值、留言與作者其他貼文。"
+    }
+  },
+  {
+    "resourceId": "sierra-thread-5246-diagonal-imbalance",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246",
+    "sourceTitle": "Diagonal footprint/Volume imbalance & diagonal Delta",
+    "sourceTitleZh": "Sierra Chart 公開支援區｜足跡圖的對角比較、失衡與對角量差",
+    "authorConfirmed": "發問者 Dom7364；回覆者含 Sierra Chart Engineering（版上標示為工程支援）、Al SC Developer（頁面未標身分）與多位使用者",
+    "published": "2014-01-22",
+    "dateNoteZh": "首帖 2014-01-22 09:38:37，末帖 2015-04-14 00:11:24（頁面格式為年-月-日，時區未標）；共 14 則，單頁。",
+    "readScope": "實讀全部 14 則公開貼文。文中連到的官方說明頁未重讀；討論提到的版本 1093 與「下一版」功能，本站未安裝軟體核對。",
+    "summaryZh": "使用者在 2014 年問：足跡圖能否把某價位的買價成交和高一檔的賣價成交斜著比較，量差能否改用斜向配對計算。署名 Al SC Developer 的回覆者（頁面未標身分）說，文字標色已能用名稱含「Auction」的方法做斜向比較，背景標色另行開發；以整根棒計算的量差只有一個數字，斜向配對沒有意義。之後有使用者認為設定看起來仍是同列比較。2015 年另一位使用者指出，只用百分比門檻時，3 比 1 與 300 比 100 都算 300%，差別卻很大；同一位回覆者說下一版會加入最小量門檻，買或賣其中一側至少達到設定值，比較才算數。",
+    "keyPointsZh": [
+      "斜向比較要先講清楚哪一檔的哪一欄除以哪一檔的哪一欄；版上就有使用者以為設定是同列比較。",
+      "只看比值會把 3 比 1 和 300 比 100 當成同樣的 300%；最小量門檻是使用者提出、回覆者答應在下一版加入的補充條件。",
+      "以整根棒計算的量差只有一個數字，與逐價位的斜向配對是不同的計算。"
+    ],
+    "limitsZh": "2014–2015 年的支援串，介面名稱與功能可能已改；「下一版會加入」只是當時的回覆，本站未核對後續版本。只說明軟體怎麼標色，不證明任何失衡門檻有交易優勢。版上的檢視數不當作評分。",
+    "status": "body-summary",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "3 x 1 is a lot different the 300 x 100 if comparing 300%",
+      "zh": "比較 300% 時，3 比 1 和 300 比 100 差很多。",
+      "scope": "使用者 SgtJ 2015-04-12 的貼文，原文照錄（含原文的用字）。"
+    },
+    "termNotes": [
+      {"en": "Diagonal comparison", "zh": "對角比較", "note": "某價位的一側成交量與相鄰價位另一側相比；先寫明配對方向。"},
+      {"en": "Minimum volume compare threshold", "zh": "最小比較量門檻", "note": "比值之外再要求成交量下限；本站練習用的「5」是自訂值。"}
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246"
+      ],
+      "accessMethod": "實讀 Sierra Chart 公開支援區討論串",
+      "scope": "全部 14 則貼文；不含軟體實測與官方說明頁全文。"
+    }
+  },
+  {
+    "resourceId": "tv-gbb-silver-bullet-hours",
+    "url": "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/",
+    "sourceTitle": "Silver Bullet [GBB]",
+    "sourceTitleZh": "TradingView 開源腳本說明｜ICT 銀彈時段的十六年回測",
+    "authorConfirmed": "GoodBadBitcoin（TradingView 使用者名稱）",
+    "published": "",
+    "dateNoteZh": "腳本頁只寫 Oct 13，沒有年份，也未見更新日；本站不推定年份。說明寫測試資料涵蓋 2011 到 2026 年。",
+    "readScope": "實讀腳本說明全文：模型規則、畫面說明、時段掃描、十六年測試結果、設定與注意事項。未讀程式碼，未在圖表上執行，也看不到統計面板的輸出。",
+    "summaryZh": "作者把 ICT 的銀彈模型寫成固定規則：紐約時間 03:00–04:00、10:00–11:00、14:00–15:00 三個一小時時段內，先掃過一個未被碰過的高低點，再出現夠大的跳空缺口，於缺口近端掛限價單；停損放在掃點極值外一檔，目標為另一側最近的未觸及價位，不足 1.5 倍風險就略過。以 Sierra Chart 一分鐘資料測 ES、NQ、YM、GC 期貨，計入每趟 2 檔滑價與 4.5 美元手續費。作者寫：扣成本後，92 個時段與市場組合全部虧損，扣成本前大致持平到負；成交的單約四筆只有一筆達標，約 73% 碰到停損。銀彈時段看起來比平均時段好，只是因為這些時段交易熱絡；與波動相近的時段相比，在 ES、NQ、YM 上沒有比較好。作者另列出：從未成交的掛單裡，有 70–76% 先到目標。",
+    "keyPointsZh": [
+      "比較時段要找波動或成交相近的對照時段；直接和全天平均比，熱絡時段自然看起來較好。",
+      "作者列出未成交的掛單有七成以上先到目標。本站提醒：這些單沒有成交，算進勝率會高估模型。",
+      "作者把圖上統計面板定位為已載入歷史的描述，不是回測；面板上的正數不代表十六年結果。"
+    ],
+    "limitsZh": "作者自行測試與自述的結果，頁面沒有交易筆數、勝率數字、獲利因子或回撤；「保留年份」的年份與選法未說明，預設停損又是依此挑選，樣本外檢驗不算乾淨。對照時段如何配對也沒有定義。腳本發布年份未標。這是對一組特定規則的負面結果，不代表所有 ICT 用法都無效，也不代表其他規則有效。頁面上的數字標籤無法辨識，熱門度不作評分。",
+    "status": "body-summary",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "The Silver Bullet hours look better than the average hour only because they are busy hours.",
+      "zh": "銀彈時段看起來比平均時段好，只是因為這些時段交易熱絡。",
+      "scope": "「十六年測試結果」段落。"
+    },
+    "termNotes": [
+      {"en": "Silver Bullet", "zh": "銀彈模型", "note": "ICT 社群對特定一小時時段內交易設定的稱呼；本頁指作者寫成固定規則的版本。"},
+      {"en": "Liquidity sweep", "zh": "掃過流動性", "note": "作者定義為至少一檔越過未被碰過的高低點，影線也算。"},
+      {"en": "Held-out years", "zh": "保留年份", "note": "作者用來檢查參數的年份；頁面未列出是哪些年。"}
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/"
+      ],
+      "accessMethod": "實讀 TradingView 公開腳本說明",
+      "scope": "說明全文；不含程式碼、圖表輸出與作者其他頻道。"
+    }
+  }
+]

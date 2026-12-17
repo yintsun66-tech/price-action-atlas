@@ -6549,6 +6549,132 @@
     "authorConfirmed": "Sierra Chart 文件團隊"
   },
   {
+    "id": "32895b2dabb649a989c4",
+    "url": "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/",
+    "sourceTitle": "Silver Bullet [GBB]",
+    "titleZh": "TradingView 開源腳本說明｜ICT 銀彈時段的十六年回測",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者把 ICT 的銀彈模型寫成固定規則：紐約時間 03:00–04:00、10:00–11:00、14:00–15:00 三個一小時時段內，先掃過一個未被碰過的高低點，再出現夠大的跳空缺口，於缺口近端掛限價單；停損放在掃點極值外一檔，目標為另一側最近的未觸及價位，不足 1.5 倍風險就略過。以 Sierra Chart 一分鐘資料測 ES、NQ、YM、GC 期貨，計入每趟 2 檔滑價與 4.5 美元手續費。作者寫：扣成本後，92 個時段與市場組合全部虧損，扣成本前大致持平到負；成交的單約四筆只有一筆達標，約 73% 碰到停損。銀彈時段看起來比平均時段好，只是因為這些時段交易熱絡；與波動相近的時段相比，在 ES、NQ、YM 上沒有比較好。作者另列出：從未成交的掛單裡，有 70–76% 先到目標。",
+    "readScope": "實讀腳本說明全文：模型規則、畫面說明、時段掃描、十六年測試結果、設定與注意事項。未讀程式碼，未在圖表上執行，也看不到統計面板的輸出。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "tradingview-gbb-silver-bullet-hours"
+      },
+      {
+        "kind": "review",
+        "id": "tv-gbb-silver-bullet-hours"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-gbb-silver-bullet-hours",
+        "url": "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/",
+        "sourceTitle": "Silver Bullet [GBB]",
+        "sourceTitleZh": "TradingView 開源腳本說明｜ICT 銀彈時段的十六年回測",
+        "authorConfirmed": "GoodBadBitcoin（TradingView 使用者名稱）",
+        "published": "",
+        "dateNoteZh": "腳本頁只寫 Oct 13，沒有年份，也未見更新日；本站不推定年份。說明寫測試資料涵蓋 2011 到 2026 年。",
+        "readScope": "實讀腳本說明全文：模型規則、畫面說明、時段掃描、十六年測試結果、設定與注意事項。未讀程式碼，未在圖表上執行，也看不到統計面板的輸出。",
+        "summaryZh": "作者把 ICT 的銀彈模型寫成固定規則：紐約時間 03:00–04:00、10:00–11:00、14:00–15:00 三個一小時時段內，先掃過一個未被碰過的高低點，再出現夠大的跳空缺口，於缺口近端掛限價單；停損放在掃點極值外一檔，目標為另一側最近的未觸及價位，不足 1.5 倍風險就略過。以 Sierra Chart 一分鐘資料測 ES、NQ、YM、GC 期貨，計入每趟 2 檔滑價與 4.5 美元手續費。作者寫：扣成本後，92 個時段與市場組合全部虧損，扣成本前大致持平到負；成交的單約四筆只有一筆達標，約 73% 碰到停損。銀彈時段看起來比平均時段好，只是因為這些時段交易熱絡；與波動相近的時段相比，在 ES、NQ、YM 上沒有比較好。作者另列出：從未成交的掛單裡，有 70–76% 先到目標。",
+        "keyPointsZh": [
+          "比較時段要找波動或成交相近的對照時段；直接和全天平均比，熱絡時段自然看起來較好。",
+          "作者列出未成交的掛單有七成以上先到目標。本站提醒：這些單沒有成交，算進勝率會高估模型。",
+          "作者把圖上統計面板定位為已載入歷史的描述，不是回測；面板上的正數不代表十六年結果。"
+        ],
+        "limitsZh": "作者自行測試與自述的結果，頁面沒有交易筆數、勝率數字、獲利因子或回撤；「保留年份」的年份與選法未說明，預設停損又是依此挑選，樣本外檢驗不算乾淨。對照時段如何配對也沒有定義。腳本發布年份未標。這是對一組特定規則的負面結果，不代表所有 ICT 用法都無效，也不代表其他規則有效。頁面上的數字標籤無法辨識，熱門度不作評分。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "The Silver Bullet hours look better than the average hour only because they are busy hours.",
+          "zh": "銀彈時段看起來比平均時段好，只是因為這些時段交易熱絡。",
+          "scope": "「十六年測試結果」段落。"
+        },
+        "termNotes": [
+          {
+            "en": "Silver Bullet",
+            "zh": "銀彈模型",
+            "note": "ICT 社群對特定一小時時段內交易設定的稱呼；本頁指作者寫成固定規則的版本。"
+          },
+          {
+            "en": "Liquidity sweep",
+            "zh": "掃過流動性",
+            "note": "作者定義為至少一檔越過未被碰過的高低點，影線也算。"
+          },
+          {
+            "en": "Held-out years",
+            "zh": "保留年份",
+            "note": "作者用來檢查參數的年份；頁面未列出是哪些年。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/"
+          ],
+          "accessMethod": "實讀 TradingView 公開腳本說明",
+          "scope": "說明全文；不含程式碼、圖表輸出與作者其他頻道。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "GoodBadBitcoin（TradingView 使用者名稱）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者把銀彈模型寫成固定規則，以 2011 到 2026 年的一分鐘期貨資料測 ES、NQ、YM、GC，計入滑價與手續費。作者寫：扣成本後 92 個時段與市場組合全部虧損；銀彈時段勝過平均時段，只因為交易熱絡，和波動相近的時段相比沒有比較好；未成交的掛單有 70–76% 先到目標。",
+      "readScope": "實讀腳本說明全文；未讀程式碼，未在圖表上執行。",
+      "checked": "2026-12-17",
+      "translationScope": "繁中摘要與一則短句對照；不翻譯全文。",
+      "cardId": "tradingview-gbb-silver-bullet-hours"
+    },
+    "published": "",
+    "dateNoteZh": "腳本頁只寫 Oct 13，沒有年份，也未見更新日；本站不推定年份。說明寫測試資料涵蓋 2011 到 2026 年。",
+    "keyPointsZh": [
+      "比較時段要找波動或成交相近的對照時段；直接和全天平均比，熱絡時段自然看起來較好。",
+      "作者列出未成交的掛單有七成以上先到目標。本站提醒：這些單沒有成交，算進勝率會高估模型。",
+      "作者把圖上統計面板定位為已載入歷史的描述，不是回測；面板上的正數不代表十六年結果。"
+    ],
+    "limitsZh": "作者自行測試與自述的結果，頁面沒有交易筆數、勝率數字、獲利因子或回撤；「保留年份」的年份與選法未說明，預設停損又是依此挑選，樣本外檢驗不算乾淨。對照時段如何配對也沒有定義。腳本發布年份未標。這是對一組特定規則的負面結果，不代表所有 ICT 用法都無效，也不代表其他規則有效。頁面上的數字標籤無法辨識，熱門度不作評分。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/"
+      ],
+      "accessMethod": "實讀 TradingView 公開腳本說明",
+      "scope": "說明全文；不含程式碼、圖表輸出與作者其他頻道。"
+    },
+    "shortExcerpt": {
+      "en": "The Silver Bullet hours look better than the average hour only because they are busy hours.",
+      "zh": "銀彈時段看起來比平均時段好，只是因為這些時段交易熱絡。",
+      "scope": "「十六年測試結果」段落。"
+    },
+    "termNotes": [
+      {
+        "en": "Silver Bullet",
+        "zh": "銀彈模型",
+        "note": "ICT 社群對特定一小時時段內交易設定的稱呼；本頁指作者寫成固定規則的版本。"
+      },
+      {
+        "en": "Liquidity sweep",
+        "zh": "掃過流動性",
+        "note": "作者定義為至少一檔越過未被碰過的高低點，影線也算。"
+      },
+      {
+        "en": "Held-out years",
+        "zh": "保留年份",
+        "note": "作者用來檢查參數的年份；頁面未列出是哪些年。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "GoodBadBitcoin（TradingView 使用者名稱）"
+  },
+  {
     "id": "33b2ec745f8f76d1e800",
     "url": "https://www.brookstradingcourse.com/analysis/failed-breakout-below-wedge-bottom/",
     "sourceTitle": "Emini bulls want failed breakout below wedge bottom",
@@ -8452,98 +8578,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Joseph Capo（刊於 Brooks Trading Course）"
-  },
-  {
-    "id": "4cf5819717e6fbeab173",
-    "url": "https://www.adamhgrimes.com/a-few-trading-rules/",
-    "sourceTitle": "A Few Trading Rules",
-    "titleZh": "預期行情沒有發展：時間退出與風險責任",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Grimes 談預期情境未發展時的時間退出，也提醒相關部位可能集中風險。這是管理原則，未指定等待棒數。",
-    "readScope": "實讀完整公開正文的交易管理與其他想法兩組規則；未讀付費教材，正文已刪去原系統的特定參數。",
-    "checked": "2026-11-01",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-time-exit",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "grimes-time-stop-rules"
-      },
-      {
-        "kind": "review",
-        "id": "source-b23-grimes-time-stop-rules"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b23-grimes-time-stop-rules",
-        "url": "https://www.adamhgrimes.com/a-few-trading-rules/",
-        "sourceTitle": "A Few Trading Rules",
-        "sourceTitleZh": "預期行情沒有發展：時間退出與風險責任",
-        "authorConfirmed": "Adam H. Grimes",
-        "published": "2011-10-25",
-        "dateNoteZh": "原頁列 25 Oct 2011；本批續讀既有歷史來源，不當作今日行情。",
-        "checked": "2026-11-01",
-        "status": "body-summary",
-        "readScope": "實讀完整公開正文的交易管理與其他想法兩組規則；未讀付費教材，正文已刪去原系統的特定參數。",
-        "summaryZh": "Grimes 談預期情境未發展時的時間退出，也提醒相關部位可能集中風險。這是管理原則，未指定等待棒數。",
-        "keyPointsZh": [
-          "將等待條件、失效事件與成交時點事前分欄。"
-        ],
-        "shortExcerpt": {
-          "en": "the anticipated scenario does not develop",
-          "zh": "預期的情境沒有發展。",
-          "scope": "時間退出那一條的條件短句；作者未在此定義幾根棒或幾分鐘。"
-        },
-        "limitsZh": "作者分享個人管理原則，不是微台／BTC 的績效證據；網站連向其商業教育服務。 未取得可比較互動數，不補造熱門排行。",
-        "evidence": {
-          "urls": [
-            "https://www.adamhgrimes.com/a-few-trading-rules/"
-          ],
-          "accessMethod": "實際讀取原作者或官方公開文字",
-          "scope": "實讀完整公開正文的交易管理與其他想法兩組規則；未讀付費教材，正文已刪去原系統的特定參數。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Adam H. Grimes"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Grimes 談預期情境未發展時的時間退出，也提醒相關部位可能集中風險。這是管理原則，未指定等待棒數。",
-      "readScope": "實讀完整公開正文的交易管理與其他想法兩組規則；未讀付費教材，正文已刪去原系統的特定參數。",
-      "checked": "2026-11-01",
-      "translationScope": "繁中精簡摘要及必要短句；非逐條全文翻譯。",
-      "cardId": "grimes-time-stop-rules"
-    },
-    "published": "2011-10-25",
-    "dateNoteZh": "原頁列 25 Oct 2011；本批續讀既有歷史來源，不當作今日行情。",
-    "keyPointsZh": [
-      "將等待條件、失效事件與成交時點事前分欄。"
-    ],
-    "limitsZh": "作者分享個人管理原則，不是微台／BTC 的績效證據；網站連向其商業教育服務。 未取得可比較互動數，不補造熱門排行。",
-    "evidence": {
-      "urls": [
-        "https://www.adamhgrimes.com/a-few-trading-rules/"
-      ],
-      "accessMethod": "實際讀取原作者或官方公開文字",
-      "scope": "實讀完整公開正文的交易管理與其他想法兩組規則；未讀付費教材，正文已刪去原系統的特定參數。"
-    },
-    "shortExcerpt": {
-      "en": "the anticipated scenario does not develop",
-      "zh": "預期的情境沒有發展。",
-      "scope": "時間退出那一條的條件短句；作者未在此定義幾根棒或幾分鐘。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Adam H. Grimes"
   }
 ]

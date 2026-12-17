@@ -745,7 +745,7 @@ test('歷史批次用語改為確切日期，社群區標出最近收錄日', ()
   const community = JSON.parse(read('reading/community.json'));
   assert.ok(!JSON.stringify(community).includes('本批'));
   const html = read('index.html');
-  assert.match(html, /累積 57 篇選讀；最近一次收錄於 2026-12-16，新增 1 篇。/);
+  assert.match(html, /累積 60 篇選讀；最近一次收錄於 2026-12-17，新增 3 篇。/);
   assert.ok(!/<summary>前批：/.test(html));
   const older = html.slice(html.indexOf('<summary>早期教材入口</summary>'));
   const days = [...older.slice(0, older.indexOf('</details>')).matchAll(/<span>(2026-\d{2}-\d{2}) /g)].map(match => match[1]);
@@ -837,4 +837,63 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   assert.match(html, /篇 2026-10-28 新增導讀/);
   assert.doesNotMatch(html, /translation-coverage-note">(?:<summary>[^<]*<\/summary>)?<strong>\d{2}\.\d{2} /);
   assert.match(html, /<strong>2026-11-14 主線例題補齊：/);
+});
+
+test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測共用 120／100／110／112／111', () => {
+  const figures = JSON.parse(read('reading/figures.json'));
+  const article = articles.find(item => item.id === 'wyckoff-cycle');
+  const guide = guides['wyckoff-cycle'];
+  const pathFigure = figures.figures.find(item => item.id === 'wyckoff-cycle-path');
+  const relative = figures.figures.find(item => item.id === 'wyckoff-relative-performance');
+  assert.equal(guide.figure.src, pathFigure.src);
+  assert.match(guide.question, /100–110/);
+  const svg = read(pathFigure.src);
+  assert.ok(svg.includes('font-weight="700">' + pathFigure.title + '</text>'));
+  for (const text of ['上緣 110', '下緣 100', '>120<', '第 30 根收 112', '第 31 根收 111', '之後到 130', '第 12 根收線']) assert.ok(svg.includes(text), text);
+  assert.deepEqual(guide.table.rows.map(row => row[0]), ['第 12 根', '第 30 根', '第 31 根']);
+  assert.match(guide.table.rows[0][2], /收在 100 以下、下一根仍收不回→撤回累積/);
+  assert.equal(article.sections[pathFigure.afterSection].heading, '二、本站應用推論：同一區間保留兩條路');
+  assert.match(article.sections[relative.afterSection].heading, /^六、原創練習/);
+  const example = article.sections[pathFigure.afterSection].paragraphs.join('');
+  for (const text of ['從 120 跌至 100', '收在 100 以下、下一根仍收不回', '收在 110 以上、下一根仍守住', '第 31 根收 111', '漲到 130']) assert.ok(example.includes(text), text);
+  assert.doesNotMatch(example + JSON.stringify(article.caseQuiz), /一百/);
+  assert.equal(article.caseQuiz.length, 7);
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 1, 1, 2, 0, 1, 1]);
+  assert.equal(article.sections.at(-1).heading, '進階｜缺了彈簧還算累積嗎？讓標籤留下撤回條件');
+  assert.equal(guide.advancedFrom, 5);
+  assert.ok(article.sources.some(source => source.url.includes('CGbQ6dWK') && source.published === '2022-08-18'));
+  assert.ok(article.sources.some(source => source.url.includes('M.1344903360.A.6C1') && source.language === '繁體中文'));
+  assert.match(article.provenance, /只用來對照記錄方式，不當作證據/);
+
+  // 開頭已顯示的區間圖，在第二節改為回到上方的連結。
+  const renderer = {AtlasFigureData:figures, AtlasReadingGuideData:guides};
+  vm.runInNewContext(read('reader-figures.js'), renderer);
+  assert.match(renderer.AtlasFigures.render(article, pathFigure.afterSection), /atlas-figure-ref/);
+  assert.match(renderer.AtlasFigures.render(article, relative.afterSection), /<img/);
+
+  const community = JSON.parse(read('reading/community.json'));
+  const cards = community.items.filter(item => item.batch === 120);
+  assert.deepEqual(cards.map(card => card.id).sort(), ['ptt-option-volume-price-2012', 'sierra-diagonal-imbalance-threshold', 'tradingview-gbb-silver-bullet-hours']);
+  assert.equal(community.items.length, 60);
+  const gbbCard = cards.find(card => card.id === 'tradingview-gbb-silver-bullet-hours');
+  assert.equal(gbbCard.published, '');
+  assert.match(gbbCard.dateNote, /沒有年份/);
+  assert.match(read('index.html'), /累積 60 篇選讀；最近一次收錄於 2026-12-17，新增 3 篇。/);
+
+  // 新寫的中文經中文呈現層後不變。
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-93.json'), 'utf8'));
+  const prose = [
+    ...reviews.flatMap(review => [review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
+    ...article.sections[pathFigure.afterSection].paragraphs,
+    ...article.sections.at(-1).paragraphs,
+    ...article.caseQuiz.slice(0, 3).concat(article.caseQuiz.slice(5)).flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
+    guide.question, guide.takeaway, guide.example, guide.counterexample, guide.check.question, guide.check.answer,
+    guide.figure.alt, guide.figure.caption, ...guide.table.rows.flat(),
+    article.provenance,
+    ...cards.flatMap(card => [card.title, card.summary, card.dateNote, card.access, ...Object.values(card.review)]),
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text), text, text.slice(0, 40));
 });

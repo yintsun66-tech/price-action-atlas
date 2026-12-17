@@ -2,6 +2,31 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch120-20261217",
+      "collected": "2026-12-17",
+      "updated": "2026-12-17",
+      "timezone": "Asia/Taipei",
+      "description": "威科夫循環一篇的開頭改回本篇核心問題，圖、表與例題共用同一組數字；社群區新增威科夫、訂單流與 ICT 各一篇。",
+      "articles": [],
+      "referencedArticles": [
+        "wyckoff-cycle",
+        "flow-footprint",
+        "ict-event-rates"
+      ],
+      "sources": [
+        "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246",
+        "https://www.tradingview.com/script/teL2dDvS-Silver-Bullet-GBB/",
+        "https://www.ptt.cc/bbs/Option/M.1344903360.A.6C1.html"
+      ],
+      "notes": [
+        "威科夫循環：導讀原本以進階的相對強弱開場，改為本篇核心問題「下跌後停在 100–110，現在能說是累積嗎」；區間圖重畫並移到導讀表旁，第二節例題改用阿拉伯數字並補上兩條候選的撤回條件。",
+        "威科夫循環：新增「缺了彈簧還算累積嗎」進階一節，自測由 3 題增為 7 題；來源說明補上兩篇社群文章只作記錄方式的對照。",
+        "2026-12-17 實讀並新增三筆英文來源（TradingView 威科夫累積圖文章、Sierra Chart 對角比較支援串、TradingView ICT 銀彈時段回測腳本說明）與一篇 PTT 繁中舊文；社群區新增三張選讀卡。",
+        "StockCharts 上 Bruce Fraser 的兩篇再累積文章回傳 403，記為取得失敗；略過、未讀與取得失敗見 docs/content-batch120.md。"
+      ]
+    },
+    {
       "id": "content-batch119-20261217",
       "collected": "2026-12-16",
       "updated": "2026-12-17",
