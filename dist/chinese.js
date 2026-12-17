@@ -12,11 +12,12 @@
   const source=String(value??''),d=dictionary(glossary),keys=Object.keys(d).filter(k=>k.length>1&&d[k]&&d[k]!==k).sort((a,b)=>b.length-a.length);
   if(!keys.length)return source;
   const folded=Object.fromEntries(keys.map(k=>[k.toLocaleLowerCase(),d[k]]));
+  const mark=(pre,v,key,offset)=>(/[（(]/.test(pre)&&source.slice(0,offset).endsWith(v))||source.includes('「'+v+'」')||source.includes('譯為'+v)||source.includes('譯「'+v)||(source.lastIndexOf('原文：',offset)>=0&&source.indexOf('。',source.lastIndexOf('原文：',offset))>offset)?pre+key:/[㐀-鿿]/.test(v)?pre+'\u0001'+v+'\u0002':pre+v;
   // Keep complete product labels searchable even when their component words are translated.
-  const productLabels=['Bar Replay','Replay Trading','Paper Trading','Volume Profile','CME Group','CME Globex','Sierra Chart Support Board','Sierra Chart Support','SC Support','Support Board','Price Action Trading System'];
+  const productLabels=['Bar Replay','Replay Trading','Paper Trading','First Steps in Trading','Volume Profile','CME Group','CME Globex','Sierra Chart Support Board','Sierra Chart Support','SC Support','Support Board','Price Action Trading System'];
   for(const label of productLabels)folded[label.toLowerCase()]=label;
   keys.unshift(...productLabels);
-  return source.replace(new RegExp('(^|[^A-Za-z0-9_])('+keys.map(rx).join('|')+')(?=$|[^A-Za-z0-9_])','gi'),(_,pre,key,offset)=>key.toLowerCase()==='price action'&&source.slice(offset+pre.length+key.length).startsWith(' Atlas')?pre+key:pre+folded[key.toLocaleLowerCase()]).replace(/^([^｜]+)\s*｜\s*\1$/, '$1').replace(/主課程版（主課程）/g,'主課程版').replace(/芝加哥商業交易所\s*交易所/g,'芝加哥商業交易所').replace(/三棒失衡區間\s*三棒失衡/g,'三棒失衡區間').replace(/三棒\s*三棒失衡區間/g,'三棒失衡區間');
+  return source.replace(new RegExp('(^|[^A-Za-z0-9_])('+keys.map(rx).join('|')+')(?=$|[^A-Za-z0-9_])','gi'),(_,pre,key,offset)=>key.toLowerCase()==='price action'&&source.slice(offset+pre.length+key.length).startsWith(' Atlas')?pre+key:mark(pre,folded[key.toLocaleLowerCase()],key,offset)).replace(/([㐀-鿿　-〿＀-￯])[ \t]+\u0001/g,'$1\u0001').replace(/\u0002[ \t]+(?=[㐀-鿿　-〿＀-￯])/g,'\u0002').replace(/[\u0001\u0002]/g,'').replace(/^([^｜]+)\s*｜\s*\1$/, '$1').replace(/主課程版（主課程）/g,'主課程版').replace(/芝加哥商業交易所\s*交易所/g,'芝加哥商業交易所').replace(/三棒失衡區間\s*三棒失衡/g,'三棒失衡區間').replace(/三棒\s*三棒失衡區間/g,'三棒失衡區間');
  }
  function original(value,label='展開英文用語與原版文字') {return '<details class="zh-original"><summary>'+E(label)+'</summary><div lang="en">'+E(value)+'</div></details>';}
  function paragraph(value,glossary=[]){const translated=text(value,glossary);return '<p lang="zh-Hant">'+E(translated)+'</p>'+(translated!==String(value)?original(value):'');}

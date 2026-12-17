@@ -2603,6 +2603,141 @@
     "authorConfirmed": "Bruce Fraser"
   },
   {
+    "id": "0974ba90523bf8545bc1",
+    "url": "https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/",
+    "sourceTitle": "33 protective stop determines position size.",
+    "titleZh": "Brooks Trading Course 公開支援論壇｜保護停損決定部位大小？",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者 J C 說，課程裡平常的風險是 20 點（外匯的 pip），若價格行為停損要放在 40 點外，就把部位減半；他問停損只要 10 點時，是加大部位，還是維持部位、把停損收近。版主 ludopuig 回答減半是對的，並說平常維持固定部位比較容易，價格行為停損本身不能硬收近。2022 年另一位會員 HOLLIS VOSSEKUIL 問：帳戶 10 萬美元、每筆風險 1%（1,000 美元），停損 1 美元就買 1,000 股、停損 2 美元就買 500 股嗎？版主回答是，兩種情況都只冒 1,000 美元的風險；會員追問停損 0.5 美元是否就買 2,000 股，版主說理論上正確，先前「維持固定部位」的說法是為了在實務上減少變數。",
+    "readScope": "實讀全部 9 則公開貼文（閱讀不需登入）。論壇分區為「33 保護停損」；發問者引述課程內容，本站未觀看課程影片，無法核對引述。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-risk-in-r",
+        "index": 3
+      },
+      {
+        "kind": "community",
+        "id": "brooks-forum-stop-sets-position-size"
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-33-stop-sets-size"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-33-stop-sets-size",
+        "url": "https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/",
+        "sourceTitle": "33 protective stop determines position size.",
+        "sourceTitleZh": "Brooks Trading Course 公開支援論壇｜保護停損決定部位大小？",
+        "authorConfirmed": "發問者 J C（會員）；回覆者為會員兼版主 ludopuig、會員 HOLLIS VOSSEKUIL（未見 Al Brooks 或課程團隊）",
+        "published": "2020-11-17",
+        "dateNoteZh": "首帖 17/11/2020 5:47 am，末帖 19/07/2022 8:19 am（頁面日期為日/月/年；時區未標）；共 9 則，單頁。",
+        "readScope": "實讀全部 9 則公開貼文（閱讀不需登入）。論壇分區為「33 保護停損」；發問者引述課程內容，本站未觀看課程影片，無法核對引述。",
+        "summaryZh": "發問者 J C 說，課程裡平常的風險是 20 點（外匯的 pip），若價格行為停損要放在 40 點外，就把部位減半；他問停損只要 10 點時，是加大部位，還是維持部位、把停損收近。版主 ludopuig 回答減半是對的，並說平常維持固定部位比較容易，價格行為停損本身不能硬收近。2022 年另一位會員 HOLLIS VOSSEKUIL 問：帳戶 10 萬美元、每筆風險 1%（1,000 美元），停損 1 美元就買 1,000 股、停損 2 美元就買 500 股嗎？版主回答是，兩種情況都只冒 1,000 美元的風險；會員追問停損 0.5 美元是否就買 2,000 股，版主說理論上正確，先前「維持固定部位」的說法是為了在實務上減少變數。",
+        "keyPointsZh": [
+          "停損距離決定部位大小：固定每筆冒險的金額，停損越寬，股數或口數越少。",
+          "股票可以買到剛好的股數；換成微台這類最小單位是一口的契約，常常除不盡，只能向下取整。",
+          "版主也提醒，實務上變數越少越不容易出錯；理論上的等額風險和日常執行要分開看。"
+        ],
+        "limitsZh": "版主是論壇管理者，不代表 Al Brooks 本人；發問者引述的課程內容本站未能核對。股數算例不含手續費與滑價。討論沒有標示已解決。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "33A",
+            "topic": "保護停損",
+            "relation": "論壇分區編號為 33；相關主題補讀，本站未觀看付費影片。"
+          }
+        ],
+        "shortExcerpt": {
+          "en": "You are risking 1000 USD in both situations so you are ok with the 1% rule.",
+          "zh": "兩種情況你都只冒 1,000 美元的風險，所以符合 1% 的規則。",
+          "scope": "版主 ludopuig 於 18/07/2022 的回覆。"
+        },
+        "termNotes": [
+          {
+            "en": "Price action stop",
+            "zh": "價格行為停損",
+            "note": "依結構放的停損；論壇版主認為不能為了部位大小硬收近。"
+          },
+          {
+            "en": "Position size",
+            "zh": "部位大小",
+            "note": "股數或口數；固定每筆風險金額時，隨停損距離反向變動。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/"
+          ],
+          "accessMethod": "實讀 Brooks Trading Course 公開支援論壇（閱讀不需登入）",
+          "scope": "全部 9 則貼文；不含課程影片。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "33A",
+        "topic": "保護停損",
+        "relation": "論壇分區編號為 33；相關主題補讀，本站未觀看付費影片。"
+      }
+    ],
+    "authors": [
+      "發問者 J C（會員）；回覆者為會員兼版主 ludopuig、會員 HOLLIS VOSSEKUIL（未見 Al Brooks 或課程團隊）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "會員問：帳戶 10 萬美元、每筆冒 1%（1,000 美元），停損 1 美元就買 1,000 股、停損 2 美元就買 500 股嗎？版主回答是，兩種情況都只冒 1,000 美元。較早的發問者引述課程：平常冒 20 點，停損要放 40 點外就把部位減半；版主也提醒，依價格行為放的停損不能為了部位硬收近。",
+      "readScope": "實讀全部 9 則公開貼文；發問者引述的課程內容未能核對。",
+      "checked": "2026-12-17",
+      "translationScope": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "cardId": "brooks-forum-stop-sets-position-size"
+    },
+    "published": "2020-11-17",
+    "dateNoteZh": "首帖 17/11/2020 5:47 am，末帖 19/07/2022 8:19 am（頁面日期為日/月/年；時區未標）；共 9 則，單頁。",
+    "keyPointsZh": [
+      "停損距離決定部位大小：固定每筆冒險的金額，停損越寬，股數或口數越少。",
+      "股票可以買到剛好的股數；換成微台這類最小單位是一口的契約，常常除不盡，只能向下取整。",
+      "版主也提醒，實務上變數越少越不容易出錯；理論上的等額風險和日常執行要分開看。"
+    ],
+    "limitsZh": "版主是論壇管理者，不代表 Al Brooks 本人；發問者引述的課程內容本站未能核對。股數算例不含手續費與滑價。討論沒有標示已解決。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/"
+      ],
+      "accessMethod": "實讀 Brooks Trading Course 公開支援論壇（閱讀不需登入）",
+      "scope": "全部 9 則貼文；不含課程影片。"
+    },
+    "shortExcerpt": {
+      "en": "You are risking 1000 USD in both situations so you are ok with the 1% rule.",
+      "zh": "兩種情況你都只冒 1,000 美元的風險，所以符合 1% 的規則。",
+      "scope": "版主 ludopuig 於 18/07/2022 的回覆。"
+    },
+    "termNotes": [
+      {
+        "en": "Price action stop",
+        "zh": "價格行為停損",
+        "note": "依結構放的停損；論壇版主認為不能為了部位大小硬收近。"
+      },
+      {
+        "en": "Position size",
+        "zh": "部位大小",
+        "note": "股數或口數；固定每筆風險金額時，隨停損距離反向變動。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 J C（會員）；回覆者為會員兼版主 ludopuig、會員 HOLLIS VOSSEKUIL（未見 Al Brooks 或課程團隊）"
+  },
+  {
     "id": "09cde57b644873f7b581",
     "url": "https://www.brookstradingcourse.com/analysis/emini-odds-favor-2nd-leg-up/",
     "sourceTitle": "Emini Odds Favor 2nd Leg Up to February High",
@@ -5067,6 +5202,117 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "232db50367256f64ce80",
+    "url": "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size",
+    "sourceTitle": "How to calculate position size ?",
+    "titleZh": "TradingView 教育文章｜部位大小怎麼算（以 BTC 為例）",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者以帳戶 10,000 美元、每筆風險 1%（100 美元）為例：BTC 在 7,000 美元做多，停損放在支撐下方的 6,000 美元，價格距離是 (7,000 − 6,000) ÷ 7,000 ≈ 14.29%，部位大小是 100 ÷ 0.1429 ≈ 700 美元；停損在 6,000 被打到時，虧損就是 100 美元。作者也說槓桿不會改變部位大小，只改變需要的保證金，並提醒停損必須在強制平倉之前觸發。",
+    "readScope": "實讀公開正文（標示為教育類文章）。文中的公式只以圖片呈現，本站讀不到圖片文字；計數欄位沒有標示意義，不記錄熱門度。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-risk-in-r",
+        "index": 5
+      },
+      {
+        "kind": "community",
+        "id": "tradingview-btc-position-size-700"
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-taiwan-bear-position-size"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tradingview-taiwan-bear-position-size",
+        "url": "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size",
+        "sourceTitle": "How to calculate position size ?",
+        "sourceTitleZh": "TradingView 教育文章｜部位大小怎麼算（以 BTC 為例）",
+        "authorConfirmed": "Taiwan_Bear（TradingView 使用者）",
+        "published": "2020-04-29",
+        "dateNoteZh": "頁面發布日 2020-04-29，未見修訂日；本站 2026-12-17 實讀的是 TradingView 印度子網域上的同一篇文章。",
+        "readScope": "實讀公開正文（標示為教育類文章）。文中的公式只以圖片呈現，本站讀不到圖片文字；計數欄位沒有標示意義，不記錄熱門度。",
+        "summaryZh": "作者以帳戶 10,000 美元、每筆風險 1%（100 美元）為例：BTC 在 7,000 美元做多，停損放在支撐下方的 6,000 美元，價格距離是 (7,000 − 6,000) ÷ 7,000 ≈ 14.29%，部位大小是 100 ÷ 0.1429 ≈ 700 美元；停損在 6,000 被打到時，虧損就是 100 美元。作者也說槓桿不會改變部位大小，只改變需要的保證金，並提醒停損必須在強制平倉之前觸發。",
+        "keyPointsZh": [
+          "算法與本站相同：先定每筆風險金額，再除以每單位的風險。",
+          "加密貨幣現貨可以買 700 美元（不到一顆）；微台只能買整數口，同樣的算法常常得到 0 口。",
+          "文中沒有計入手續費、滑價或跳空，100 美元是計畫風險，不是實際虧損上限。"
+        ],
+        "limitsZh": "使用者自撰的教育文章，不是交易所或券商文件；未計成本與滑價，公式圖片未能讀取。內文的 700 美元由 0.1429 四捨五入算得，精確值為 700 美元整。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "leverage does NOT have an impact on the position size.",
+          "zh": "槓桿不會影響部位大小。",
+          "scope": "Taiwan_Bear 正文。"
+        },
+        "termNotes": [
+          {
+            "en": "Leverage",
+            "zh": "槓桿",
+            "note": "改變所需保證金，不改變依停損算出的部位大小。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size"
+          ],
+          "accessMethod": "實讀 TradingView 公開教育文章",
+          "scope": "正文文字；不含公式圖片。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Taiwan_Bear（TradingView 使用者）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者以 BTC 舉例：7,000 美元做多、停損 6,000 美元，距離約 14.29%，每筆冒 100 美元時，部位是 700 美元，不到一顆也能買。作者也說槓桿只改變需要的保證金，不改變部位大小。文中沒有計入手續費與滑價。",
+      "readScope": "實讀公開正文；公式只以圖片呈現，未能讀取。",
+      "checked": "2026-12-17",
+      "translationScope": "繁中摘要與一則短句對照；不翻譯全文。",
+      "cardId": "tradingview-btc-position-size-700"
+    },
+    "published": "2020-04-29",
+    "dateNoteZh": "頁面發布日 2020-04-29，未見修訂日；本站 2026-12-17 實讀的是 TradingView 印度子網域上的同一篇文章。",
+    "keyPointsZh": [
+      "算法與本站相同：先定每筆風險金額，再除以每單位的風險。",
+      "加密貨幣現貨可以買 700 美元（不到一顆）；微台只能買整數口，同樣的算法常常得到 0 口。",
+      "文中沒有計入手續費、滑價或跳空，100 美元是計畫風險，不是實際虧損上限。"
+    ],
+    "limitsZh": "使用者自撰的教育文章，不是交易所或券商文件；未計成本與滑價，公式圖片未能讀取。內文的 700 美元由 0.1429 四捨五入算得，精確值為 700 美元整。",
+    "evidence": {
+      "urls": [
+        "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size"
+      ],
+      "accessMethod": "實讀 TradingView 公開教育文章",
+      "scope": "正文文字；不含公式圖片。"
+    },
+    "shortExcerpt": {
+      "en": "leverage does NOT have an impact on the position size.",
+      "zh": "槓桿不會影響部位大小。",
+      "scope": "Taiwan_Bear 正文。"
+    },
+    "termNotes": [
+      {
+        "en": "Leverage",
+        "zh": "槓桿",
+        "note": "改變所需保證金，不改變依停損算出的部位大小。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "Taiwan_Bear（TradingView 使用者）"
+  },
+  {
     "id": "2336d48eb1d5ca4e3c46",
     "url": "https://www.brookstradingcourse.com/how-to-trade-manual/stop-orders/",
     "sourceTitle": "Beginners should enter with stop orders",
@@ -5661,6 +5907,115 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
+  },
+  {
+    "id": "2adc50984a9ddfd91865",
+    "url": "https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/",
+    "sourceTitle": "Tight stops vs wide stops",
+    "titleZh": "Brooks Trading Course 公開支援論壇｜停損放近或放遠，每筆該冒多少？",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者問：課程要每筆冒同樣的金額，所以停損距離決定部位；但影片也說寬停損比較少被打到、被打到時損失較大，那麼停損放近時，是否該冒較少的錢？會員 Garrett 回答，同樣部位下寬停損被打到會虧更多，所以風險太大就縮小部位，這正是發問者已經在做的事。會員 Woody 補充，外匯可以用很小的單位按帳戶比例調整部位，期貨則受帳戶大小限制，例如 500 美元的帳戶連 MES 都很難做。",
+    "readScope": "實讀全部 4 則公開貼文（閱讀不需登入）。發問者沒有給金額或商品，也沒有指出是哪一支影片。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-risk-in-r",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-33-tight-vs-wide"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-33-tight-vs-wide",
+        "url": "https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/",
+        "sourceTitle": "Tight stops vs wide stops",
+        "sourceTitleZh": "Brooks Trading Course 公開支援論壇｜停損放近或放遠，每筆該冒多少？",
+        "authorConfirmed": "發問者 Javier；回覆者為會員 Garrett、Woody（頁面只標示會員，未見 Al Brooks、版主或課程團隊）",
+        "published": "2023-11-01",
+        "dateNoteZh": "首帖 01/11/2023 11:37 pm，末帖 06/11/2023 5:45 pm（頁面日期為日/月/年；時區未標）；共 4 則，單頁。",
+        "readScope": "實讀全部 4 則公開貼文（閱讀不需登入）。發問者沒有給金額或商品，也沒有指出是哪一支影片。",
+        "summaryZh": "發問者問：課程要每筆冒同樣的金額，所以停損距離決定部位；但影片也說寬停損比較少被打到、被打到時損失較大，那麼停損放近時，是否該冒較少的錢？會員 Garrett 回答，同樣部位下寬停損被打到會虧更多，所以風險太大就縮小部位，這正是發問者已經在做的事。會員 Woody 補充，外匯可以用很小的單位按帳戶比例調整部位，期貨則受帳戶大小限制，例如 500 美元的帳戶連 MES 都很難做。",
+        "keyPointsZh": [
+          "等額風險的前提是部位可以細分；期貨的最小單位是一口，小帳戶可能連一口都超過預算。",
+          "這和本站微台例題「預算 250 元、一口 600 元、0 口」是同一件事。"
+        ],
+        "limitsZh": "會員之間的討論，沒有版主或課程團隊回覆；沒有具體金額之外的算例。按讚數不當作評分。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "33A",
+            "topic": "保護停損",
+            "relation": "論壇分區編號為 33；相關主題補讀，本站未觀看付費影片。"
+          }
+        ],
+        "shortExcerpt": {
+          "en": "You pretty much can't trade a $500 account for example even in the MES.",
+          "zh": "舉例來說，500 美元的帳戶，就算做 MES 也幾乎做不了。",
+          "scope": "會員 Woody 於 06/11/2023 的回覆。"
+        },
+        "termNotes": [
+          {
+            "en": "MES",
+            "zh": "微型 E-mini S&P 500 期貨",
+            "note": "CME 的微型契約代號；本站只用來說明最小交易單位的限制。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/"
+          ],
+          "accessMethod": "實讀 Brooks Trading Course 公開支援論壇（閱讀不需登入）",
+          "scope": "全部 4 則貼文。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "33A",
+        "topic": "保護停損",
+        "relation": "論壇分區編號為 33；相關主題補讀，本站未觀看付費影片。"
+      }
+    ],
+    "published": "2023-11-01",
+    "dateNoteZh": "首帖 01/11/2023 11:37 pm，末帖 06/11/2023 5:45 pm（頁面日期為日/月/年；時區未標）；共 4 則，單頁。",
+    "keyPointsZh": [
+      "等額風險的前提是部位可以細分；期貨的最小單位是一口，小帳戶可能連一口都超過預算。",
+      "這和本站微台例題「預算 250 元、一口 600 元、0 口」是同一件事。"
+    ],
+    "limitsZh": "會員之間的討論，沒有版主或課程團隊回覆；沒有具體金額之外的算例。按讚數不當作評分。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/"
+      ],
+      "accessMethod": "實讀 Brooks Trading Course 公開支援論壇（閱讀不需登入）",
+      "scope": "全部 4 則貼文。"
+    },
+    "shortExcerpt": {
+      "en": "You pretty much can't trade a $500 account for example even in the MES.",
+      "zh": "舉例來說，500 美元的帳戶，就算做 MES 也幾乎做不了。",
+      "scope": "會員 Woody 於 06/11/2023 的回覆。"
+    },
+    "termNotes": [
+      {
+        "en": "MES",
+        "zh": "微型 E-mini S&P 500 期貨",
+        "note": "CME 的微型契約代號；本站只用來說明最小交易單位的限制。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 Javier；回覆者為會員 Garrett、Woody（頁面只標示會員，未見 Al Brooks、版主或課程團隊）"
   },
   {
     "id": "2b6d5fc053adac846a26",
@@ -8366,267 +8721,5 @@
       "原文以 O>C or C<O 詢問多空棒，但兩個不等式方向相同，疑有筆誤。本站不把它當成多空對稱規則；依一般開收關係，多頭為 C>O、空頭為 C<O，這是本站校註。"
     ],
     "authorConfirmed": "Galen Woods"
-  },
-  {
-    "id": "488503003c54d0266d67",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-bears-see-failed-breakout/",
-    "sourceTitle": "Emini Bears See Failed Breakout",
-    "titleZh": "E-mini 歷史日報｜同一根收跌棒，空方讀失敗，多方讀回檔",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "空方把前一日收在自身中點的下跌棒看成週一多方內包棒向上突破失敗；多方則看成回檔。作者認為窄幅上升通道讓放空的判斷較不利，除非後續連出收近低點的強空棒。盤中更新另記跳空低開後的上行，以及第 6、7 棒的向上突破和跟進。",
-    "readScope": "實讀盤前日線、5 分鐘預期，以及公開盤中更新段落。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-176219"
-      },
-      {
-        "kind": "article-source",
-        "id": "bp2-failed-breakout",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "brad-20230419-emini-bears-see-failed-breakout"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-176219"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-176219",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-20230419-emini-bears-see-failed-breakout",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-bears-see-failed-breakout/",
-        "sourceTitle": "Emini Bears See Failed Breakout",
-        "sourceTitleZh": "E-mini 歷史日報｜同一根收跌棒，空方讀失敗，多方讀回檔",
-        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
-        "published": "2023-04-19",
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "原頁有發布日，未見可查的修訂日。盤中更新有明列觀察時點。",
-        "readScope": "實讀盤前日線、5 分鐘預期，以及公開盤中更新段落。",
-        "summaryZh": "空方把前一日收在自身中點的下跌棒看成週一多方內包棒向上突破失敗；多方則看成回檔。作者認為窄幅上升通道讓放空的判斷較不利，除非後續連出收近低點的強空棒。盤中更新另記跳空低開後的上行，以及第 6、7 棒的向上突破和跟進。",
-        "keyPointsZh": [
-          "日線的兩種解讀與盤中後來出現的價格證據分欄保存。",
-          "原文兩個 60% 指不同條件下的區間化估計：盤前假設空方從開盤形成趨勢，另一次為 09:10 太平洋時間看到小回檔多頭趨勢後。兩句都屬作者當時的判讀。"
-        ],
-        "limitsZh": "原文未交代數字的抽樣期間、樣本數或結算方式。一次是盤前情境、一次是盤中更新；都無法當成樣本統計、獲利機率或當前行情。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-bears-see-failed-breakout/"
-          ],
-          "accessMethod": "公開報告原文",
-          "scope": "日線、5 分鐘盤前與盤中更新文字；未重建行情或逐一核驗交易。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用基礎",
-            "unit": "15F",
-            "topic": "突破失敗後的趨勢延續或反轉",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15f-breakouts/",
-            "relation": "相關主題補讀"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用基礎",
-        "unit": "15F",
-        "topic": "突破失敗後的趨勢延續或反轉",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15f-breakouts/",
-        "relation": "相關主題補讀"
-      }
-    ],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2023-04-19",
-    "dateNoteZh": "原頁有發布日，未見可查的修訂日。盤中更新有明列觀察時點。",
-    "keyPointsZh": [
-      "日線的兩種解讀與盤中後來出現的價格證據分欄保存。",
-      "原文兩個 60% 指不同條件下的區間化估計：盤前假設空方從開盤形成趨勢，另一次為 09:10 太平洋時間看到小回檔多頭趨勢後。兩句都屬作者當時的判讀。"
-    ],
-    "limitsZh": "原文未交代數字的抽樣期間、樣本數或結算方式。一次是盤前情境、一次是盤中更新；都無法當成樣本統計、獲利機率或當前行情。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-bears-see-failed-breakout/"
-      ],
-      "accessMethod": "公開報告原文",
-      "scope": "日線、5 分鐘盤前與盤中更新文字；未重建行情或逐一核驗交易。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
-  },
-  {
-    "id": "4acd9108241ee2eff46f",
-    "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-market-analysis",
-    "sourceTitle": "Wyckoff Market Analysis",
-    "titleZh": "StockCharts｜放量的下破後收回案例",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者用 2011 年 10 月初的 S&P 500 描述一個放量案例。指數一度跌破支撐，當日收盤回到支撐上方。文章將該事件歸於大盤賣壓高潮及 Spring 類型。本教材以它對照較晚的回測時點，讓讀者先分辨在比較哪一段量。",
-    "readScope": "實讀 Major Tops and Bottoms 的下破後收回案例及相鄰量能解讀，對照文章對大盤分析的背景。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-spring",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "stockcharts-wyckoff-high-volume-reversal"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "stockcharts-wyckoff-high-volume-reversal",
-        "url": "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-market-analysis",
-        "sourceTitle": "Wyckoff Market Analysis",
-        "sourceTitleZh": "StockCharts｜放量的下破後收回案例",
-        "authorConfirmed": "StockCharts ChartSchool 編輯團隊",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "頁面未見署名或發布、修訂確日。2011 年 10 月初為文中行情日期。",
-        "readScope": "實讀 Major Tops and Bottoms 的下破後收回案例及相鄰量能解讀，對照文章對大盤分析的背景。",
-        "summaryZh": "作者用 2011 年 10 月初的 S&P 500 描述一個放量案例。指數一度跌破支撐，當日收盤回到支撐上方。文章將該事件歸於大盤賣壓高潮及 Spring 類型。本教材以它對照較晚的回測時點，讓讀者先分辨在比較哪一段量。",
-        "keyPointsZh": [
-          "留存原始下破後回區間的量，也另記之後回測的量。引用一個放量事件不會提供通用的成功門檻。"
-        ],
-        "limitsZh": "這是編輯團隊的歷史個案解讀。未獨立重算當時的行情、成交量來源或後續績效。",
-        "evidence": {
-          "urls": [
-            "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-market-analysis#major_tops_and_bottoms"
-          ],
-          "accessMethod": "直接讀取公開原文",
-          "scope": "大盤的主要頂底及文中歷史案例。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁面未見署名或發布、修訂確日。2011 年 10 月初為文中行情日期。",
-    "keyPointsZh": [
-      "留存原始下破後回區間的量，也另記之後回測的量。引用一個放量事件不會提供通用的成功門檻。"
-    ],
-    "limitsZh": "這是編輯團隊的歷史個案解讀。未獨立重算當時的行情、成交量來源或後續績效。",
-    "evidence": {
-      "urls": [
-        "https://chartschool.stockcharts.com/table-of-contents/market-analysis/wyckoff-analysis-articles/wyckoff-market-analysis#major_tops_and_bottoms"
-      ],
-      "accessMethod": "直接讀取公開原文",
-      "scope": "大盤的主要頂底及文中歷史案例。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "StockCharts ChartSchool 編輯團隊"
-  },
-  {
-    "id": "4ba10bbb9b554adabcdd",
-    "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-    "sourceTitle": "7.4.7.3. Bonferroni's method",
-    "titleZh": "多次比較：單一區間與整體涵蓋率要分開",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "本頁以事前選定、有限個ANOVA平均數對比說明多重比較：不能把每個區間的涵蓋率當作全部同時涵蓋率。以各區間失準機率總和作界線，分配α／g可使整體信賴係數至少為1−α；方法的抽樣模型與比較集合仍須先成立。",
-    "readScope": "實讀該頁公開正文：有限對比、一般不等式、同時區間、兩個對比的例子與方法比較至結尾；未追讀外鏈例題、程式或完整手冊。",
-    "checked": "2026-11-14",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "nist-bonferroni-family"
-      },
-      {
-        "kind": "review",
-        "id": "source-b38-nist-bonferroni-family"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b38-nist-bonferroni-family",
-        "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-        "sourceTitle": "7.4.7.3. Bonferroni's method",
-        "sourceTitleZh": "多次比較：單一區間與整體涵蓋率要分開",
-        "authorConfirmed": "NIST／SEMATECH",
-        "published": "確切日期未核對",
-        "dateNoteZh": "公開手冊該頁未列初版及最後修訂確日；2026-11-14為實讀查核日，不當作新發布文章。",
-        "checked": "2026-11-14",
-        "status": "body-summary",
-        "readScope": "實讀該頁公開正文：有限對比、一般不等式、同時區間、兩個對比的例子與方法比較至結尾；未追讀外鏈例題、程式或完整手冊。",
-        "summaryZh": "本頁以事前選定、有限個ANOVA平均數對比說明多重比較：不能把每個區間的涵蓋率當作全部同時涵蓋率。以各區間失準機率總和作界線，分配α／g可使整體信賴係數至少為1−α；方法的抽樣模型與比較集合仍須先成立。",
-        "keyPointsZh": [
-          "分清單一比較與一組比較；對照研究登記簿，保留曾經試過的選擇。"
-        ],
-        "shortExcerpt": {
-          "en": "at least",
-          "zh": "至少。",
-          "scope": "修飾整組區間同時涵蓋的信賴係數下界；不是策略至少會賺錢，也不是這次固定真值的事後機率。"
-        },
-        "limitsZh": "原頁為ANOVA線性對比，不是交易相依報酬或PBO估計器；一般不等式不要求事件獨立，但各個區間本身仍須有效。它不能修復保留集已用於改規則的歷史，也不宜盤後挑最有利的校正方法宣稱通過。 沒有以社群票數或獲利排名評價；文件可核對數學，不構成市場優勢證據。",
-        "evidence": {
-          "urls": [
-            "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm"
-          ],
-          "accessMethod": "實讀該頁公開正文至方法比較結尾；未追讀外鏈或執行程式",
-          "scope": "實讀該頁公開正文：有限對比、一般不等式、同時區間、兩個對比的例子與方法比較至結尾；未追讀外鏈例題、程式或完整手冊。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "NIST／SEMATECH"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "本頁以事前選定、有限個ANOVA平均數對比說明多重比較：不能把每個區間的涵蓋率當作全部同時涵蓋率。以各區間失準機率總和作界線，分配α／g可使整體信賴係數至少為1−α；方法的抽樣模型與比較集合仍須先成立。",
-      "readScope": "實讀該頁公開正文：有限對比、一般不等式、同時區間、兩個對比的例子與方法比較至結尾；未追讀外鏈例題、程式或完整手冊。",
-      "checked": "2026-11-14",
-      "translationScope": "精簡繁中正文摘要及兩詞必要對照；沒有完整翻譯或重刊原表。",
-      "cardId": "nist-bonferroni-family"
-    },
-    "published": "確切日期未核對",
-    "dateNoteZh": "公開手冊該頁未列初版及最後修訂確日；2026-11-14為實讀查核日，不當作新發布文章。",
-    "keyPointsZh": [
-      "分清單一比較與一組比較；對照研究登記簿，保留曾經試過的選擇。"
-    ],
-    "limitsZh": "原頁為ANOVA線性對比，不是交易相依報酬或PBO估計器；一般不等式不要求事件獨立，但各個區間本身仍須有效。它不能修復保留集已用於改規則的歷史，也不宜盤後挑最有利的校正方法宣稱通過。 沒有以社群票數或獲利排名評價；文件可核對數學，不構成市場優勢證據。",
-    "evidence": {
-      "urls": [
-        "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm"
-      ],
-      "accessMethod": "實讀該頁公開正文至方法比較結尾；未追讀外鏈或執行程式",
-      "scope": "實讀該頁公開正文：有限對比、一般不等式、同時區間、兩個對比的例子與方法比較至結尾；未追讀外鏈例題、程式或完整手冊。"
-    },
-    "shortExcerpt": {
-      "en": "at least",
-      "zh": "至少。",
-      "scope": "修飾整組區間同時涵蓋的信賴係數下界；不是策略至少會賺錢，也不是這次固定真值的事後機率。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "NIST／SEMATECH"
   }
 ]

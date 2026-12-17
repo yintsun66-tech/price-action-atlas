@@ -2,6 +2,31 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch123-20261217",
+      "collected": "2026-12-17",
+      "updated": "2026-12-17",
+      "timezone": "Asia/Taipei",
+      "description": "R 與部位大小一篇補上練習答案、預算變化題、反向檢查與新圖；中文呈現層不再留下多餘空格、不再錯譯譯註；社群區新增 Brooks 公開論壇與 TradingView 各一篇。",
+      "articles": [],
+      "referencedArticles": [
+        "practice-risk-in-r",
+        "pp2-structural-stop"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/",
+        "https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/",
+        "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size"
+      ],
+      "notes": [
+        "全站：中文呈現層替換英文詞後，不再在中文之間留下多餘空格（例如「另希望 播客／音訊節目 更新」）；譯註已寫出中文時保留英文原詞（例如「good market structure 譯為「良好的市場結構」」不再顯示成「良好的市場結構 譯為…」）；括號裡的英文原詞與「原文：」後的授權歸屬保留原樣。教材與社群區共 252 處顯示文字因此改變。",
+        "全站：MarketLife 的課程名 First Steps in Trading 原本被譯成「交易入門第一步」，讀者無法對回原網站；現在保留原名。",
+        "R 與部位大小：五節基礎正文改為編號標題，第一節依期交所規格寫明微台每點 10 元並說明成本 100 元是本篇假設；第三節補上目標 24,100 的毛利 1,000 元、淨利 900 元與 1.8R／1.5 倍。",
+        "R 與部位大小：第四節的 30／50／80 點練習補上答案（一口 400／600／900 元，預算 250 元都是 0 口）與預算 1,000 元的變化題（2／1／1 口），並新增圖；第五節補上成交差 15 點的反向檢查（2 口 1,100 元超過預算）。",
+        "R 與部位大小：新增論壇與 TradingView 算法對照的進階一節，自測由 2 題增為 6 題；課程對照補上 33A（本站未觀看內容）。",
+        "2026-12-17 實讀並新增 Brooks 公開支援論壇兩串討論與 TradingView 一篇教育文章；社群區新增兩張選讀卡。略過與取得失敗見 docs/content-batch123.md。"
+      ]
+    },
+    {
       "id": "content-batch122-20261217",
       "collected": "2026-12-17",
       "updated": "2026-12-17",

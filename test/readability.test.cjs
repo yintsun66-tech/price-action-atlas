@@ -283,7 +283,10 @@ test('共用的停損逐步例保留原計畫，退出回報到時才揭露',()=
  const replay=sandbox.AtlasPractice.render(risk);
  assert.doesNotMatch(replay,/95\.4|淨損 68 元/);
  assert.match(sandbox.AtlasPractice.chartHTML(risk.chartCase,4),/模擬退出回報：整口成交 95\.4/);
- assert.match(sandbox.AtlasPractice.quizHTML(risk,{visible:4,answers:{1:1}}),/原計畫維持 62 元，偏差 6 元/);
+ // 自測答案只存在記憶體；題序可能因前面加入基礎題而改變，用 afterBar 找退出回報題。
+ const exitQuiz=risk.caseQuiz.findIndex(q=>q.afterBar===4);
+ assert.ok(exitQuiz>=0);
+ assert.match(sandbox.AtlasPractice.quizHTML(risk,{visible:4,answers:{[exitQuiz]:1}}),/原計畫維持 62 元，偏差 6 元/);
 });
 
 test('同時間戳的兩組事件產生同一 OHLC，逐步回放仍依給定列序',()=>{
@@ -1031,13 +1034,13 @@ test('K 棒證據：同一根 100／110／98／108 放在兩種背景，正文�
   const community = JSON.parse(read('reading/community.json'));
   const cards = community.items.filter(item => item.batch === 122);
   assert.deepEqual(cards.map(card => card.id), ['brooks-forum-signal-bar-vs-better-buy']);
-  assert.equal(community.batches[0].batch, 122);
+  assert.ok(community.batches.some(batch => batch.batch === 122));
 
   const c = {};
   vm.runInNewContext(read('chinese-data.js'), c);
   vm.runInNewContext(read('chinese.js'), c);
   for (const label of ['PA_BREAKOUT_V1', 'Mayfair_Ventures', 'Session Volume Profile', 'Volume Profile', 'CME Group']) assert.equal(c.AtlasZh.text(label), label);
-  assert.equal(c.AtlasZh.text('不把 CME 交易所細則移植'), '不把 芝加哥商業交易所細則移植');
+  assert.equal(c.AtlasZh.text('不把 CME 交易所細則移植'), '不把芝加哥商業交易所細則移植');
   assert.equal(c.AtlasZh.text('Price action'), '價格行為');
   assert.equal(c.AtlasZh.text('breakout_test'), 'breakout_test');
   const stop = JSON.parse(read('reading/articles/pa3-stop-execution.json'));
@@ -1052,6 +1055,91 @@ test('K 棒證據：同一根 100／110／98／108 放在兩種背景，正文�
     ...article.sections.flatMap(section => [section.heading, ...section.paragraphs]),
     ...article.caseQuiz.flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
     ...article.sources.filter(source => reviews.some(review => review.url === source.url)).flatMap(source => [source.title, source.author, source.scope]),
+    ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
+    ...cards.flatMap(card => [card.title, card.summary, card.author, card.dateNote, card.access, ...Object.values(card.review)]),
+    community.intro.heading, community.intro.text,
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
+});
+
+test('R 與部位大小：練習有答案，三種停損、兩份預算與反向檢查的數字在正文、圖與自測一致', () => {
+  const article = JSON.parse(read('reading/articles/practice-risk-in-r.json'));
+  const guide = guides['practice-risk-in-r'];
+  assert.equal(guide.editorialUpdated, '2026-12-17');
+  assert.equal(guide.advancedFrom, 5);
+  assert.match(guide.check.answer, /1\.8R/);
+  assert.match(guide.check.answer, /1\.5 倍/);
+  assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階']);
+  assert.ok(!article.sections.some(section => section.heading.startsWith('原創導讀')));
+  assert.ok(!JSON.stringify(article).includes('每日決策台'));
+
+  // 一口計畫風險＝停損點數 × 10 ＋ 100；口數向下取整。
+  const perLot = points => points * 10 + 100;
+  const lots = (budget, points) => Math.floor(budget / perLot(points));
+  assert.deepEqual([30, 50, 80].map(perLot), [400, 600, 900]);
+  assert.deepEqual([30, 50, 80].map(points => lots(250, points)), [0, 0, 0]);
+  assert.deepEqual([30, 50, 80].map(points => lots(1000, points)), [2, 1, 1]);
+  assert.equal(2 * perLot(45), 1100);
+  assert.equal((24100 - 24000) * 10 - 100, 900);
+  const text = index => article.sections[index].paragraphs.join('');
+  for (const fact of ['24,000', '23,950', '50 點', '每點新臺幣 10 元', '600 元', '60 元']) assert.ok(text(0).includes(fact), fact);
+  for (const fact of ['24,100', '1,000 元', '淨利 900 元', '1.8R', '1.5 倍', '「淨 2R」']) assert.ok(text(2).includes(fact), fact);
+  for (const fact of ['400 元', '600 元', '900 元', '三種都是 0 口', '可做 2 口', '800、600、900 元', '1,000 股', '500 股']) assert.ok(text(3).includes(fact), fact);
+  for (const fact of ['差 15 點', '23,970', '45 點', '550 元', '1,100 元', '改成 1 口']) assert.ok(text(4).includes(fact), fact);
+
+  const figures = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.article === article.id);
+  const sizing = figures.find(figure => figure.id === 'practice-risk-sizing-budgets');
+  assert.equal(sizing.afterSection, 3);
+  assert.equal(sizing.mobileSrc, sizing.src);
+  const svg = read(sizing.src);
+  assert.match(svg, new RegExp('<title id="t">' + sizing.title + '</title>'));
+  for (const fact of ['300＋100＝400 元', '500＋100＝600 元', '800＋100＝900 元', '2 口（800 元）', '1 口（600 元）', '1 口（900 元）', '45×10＋100＝550 元', '2 口共 1,100 元']) assert.ok(svg.includes(fact), fact);
+  // 長條與金額同比例：每 100 元 30 px。
+  for (const width of [90, 150, 240, 30]) assert.ok(svg.includes('width="' + width + '"'), String(width));
+  const table = figures.find(figure => figure.id === 'practice-risk-in-r-table');
+  assert.match(table.caption, /預算 250 元/);
+  assert.doesNotMatch(table.caption, /圖中路徑、標記及數字由本站自編/);
+
+  assert.equal(article.caseQuiz.length, 6);
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 0, 2, 0, 1, 1]);
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.afterBar ?? null), [null, null, null, 3, 4, null]);
+  assert.match(article.caseQuiz[2].explanation, /550 元/);
+  const advanced = article.sections.at(-1);
+  assert.match(advanced.heading, /論壇與 TradingView/);
+  assert.match(advanced.paragraphs.at(-1), /^限制｜論壇版主是管理者，不代表 Al Brooks 本人/);
+  const urls = article.sources.map(source => source.url);
+  for (const url of ['https://www.taifex.com.tw/cht/2/tMF?menuid1=12', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/', 'https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size']) assert.ok(urls.includes(url), url);
+  assert.equal(article.courseRefs.find(ref => ref.unit === '33A').topic, '保護停損');
+
+  const community = JSON.parse(read('reading/community.json'));
+  const cards = community.items.filter(item => item.batch === 123);
+  assert.deepEqual(cards.map(card => card.id).sort(), ['brooks-forum-stop-sets-position-size', 'tradingview-btc-position-size-700']);
+  const html = read('index.html');
+  assert.ok(html.includes('累積 ' + community.items.length + ' 篇選讀'));
+
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  assert.equal(c.AtlasZh.text('First Steps in Trading｜公開課綱'), 'First Steps in Trading｜公開課綱');
+  // 替換後的中文詞與相鄰中文之間不留空格；括號裡緊接在同義中文後的英文原詞保留英文。
+  assert.equal(c.AtlasZh.text('另希望 podcast 更新更多'), '另希望播客／音訊節目更新更多');
+  assert.equal(c.AtlasZh.text('2026 年 Price action 課程'), '2026 年價格行為課程');
+  assert.equal(c.AtlasZh.text('由 CME Group 公布'), '由 CME Group 公布');
+  assert.equal(c.AtlasZh.text('Support and Resistance zones'), '支撐與壓力 zones');
+  assert.equal(c.AtlasZh.text('突破（breakout）'), '突破（breakout）');
+  const effort = JSON.parse(read('reading/articles/wyckoff-effort.json'));
+  assert.equal(c.AtlasZh.text('買賣報價差（bid–ask spread）來自同一時點', effort.glossary), '買賣報價差（bid–ask spread）來自同一時點');
+  // 譯註已寫出中文時保留英文原詞；「原文：」後的授權歸屬保留原標題到下一個句號。
+  assert.equal(c.AtlasZh.text('good market structure 譯為「良好的市場結構」'), 'good market structure 譯為「良好的市場結構」');
+  assert.equal(c.AtlasZh.text('impulse 在此譯為推動'), 'impulse 在此譯為推動');
+  assert.equal(c.AtlasZh.text('原文：Wikibooks contributors，Technical Analysis／Patterns，固定版本 4351762。'), '原文：Wikibooks contributors，Technical Analysis／Patterns，固定版本 4351762。');
+  assert.equal(c.AtlasZh.text('原文：A。Support and Resistance'), '原文：A。支撐與壓力');
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-96.json'), 'utf8'));
+  const prose = [
+    article.sourceSummary, article.provenance, guide.example, guide.check.answer, guide.advancedLabel, sizing.alt, sizing.caption, table.alt, table.caption,
+    ...article.sections.flatMap(section => [section.heading, ...section.paragraphs]),
+    ...article.caseQuiz.flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
+    ...article.sources.flatMap(source => [source.title, source.author, source.scope]),
     ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
     ...cards.flatMap(card => [card.title, card.summary, card.author, card.dateNote, card.access, ...Object.values(card.review)]),
     community.intro.heading, community.intro.text,

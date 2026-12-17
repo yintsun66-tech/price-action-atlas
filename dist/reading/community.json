@@ -4,6 +4,104 @@
   "policy": "編輯選讀順序依本專案學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brooks-forum-stop-sets-position-size",
+      "platform": "Brooks Trading Course 公開支援論壇",
+      "kind": "community",
+      "language": "en",
+      "author": "發問者 J C（會員）；回覆者為會員兼版主 ludopuig、會員 HOLLIS VOSSEKUIL（未見 Al Brooks 或課程團隊）",
+      "title": "停損 1 美元買 1,000 股、2 美元買 500 股：版主怎麼回答等額風險",
+      "originalTitle": "33 protective stop determines position size.",
+      "url": "https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/",
+      "published": "2020-11-17",
+      "dateNote": "首帖 17/11/2020 5:47 am，末帖 19/07/2022 8:19 am（頁面日期為日/月/年；時區未標）；共 9 則，單頁。",
+      "summary": "會員問：帳戶 10 萬美元、每筆冒 1%（1,000 美元），停損 1 美元就買 1,000 股、停損 2 美元就買 500 股嗎？版主回答是，兩種情況都只冒 1,000 美元。較早的發問者引述課程：平常冒 20 點，停損要放 40 點外就把部位減半；版主也提醒，依價格行為放的停損不能為了部位硬收近。",
+      "quote": {
+        "en": "You are risking 1000 USD in both situations so you are ok with the 1% rule.",
+        "zh": "兩種情況你都只冒 1,000 美元的風險，所以符合 1% 的規則。",
+        "context": "版主 ludopuig 於 18/07/2022 的回覆。"
+      },
+      "access": "實讀全部 9 則公開貼文；發問者引述的課程內容未能核對。",
+      "translation": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "review": {
+        "basis": "公開論壇可逐則核對；回答者是論壇版主，頁面沒有 Al Brooks 或課程團隊的回覆。",
+        "learning": "搭配風險一篇的第四節：股票可以買到剛好的股數，微台一口是最小單位，口數只能向下取整。",
+        "limits": "版主不代表 Al Brooks 本人；股數算例不含手續費與滑價；討論沒有標示已解決。",
+        "engagement": "按讚數不當作評分或獲利證據。"
+      },
+      "figure": {
+        "src": "images/study/practice-risk-sizing-budgets.svg",
+        "alt": "站內合成練習：停損 30、50、80 點，一口 400、600、900 元；預算 250 元都是 0 口，預算 1,000 元分別 2、1、1 口。",
+        "caption": "數字為站內合成練習，不是論壇原帖的例子。"
+      },
+      "courseRefs": [
+        {
+          "version": "Main（主課程）／共用價格行為基礎",
+          "unit": "33A",
+          "topic": "保護停損",
+          "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
+          "relation": "相關主題補讀。論壇分區編號為 33；本站未觀看付費影片，不宣稱論壇討論取自該單元。"
+        }
+      ],
+      "related": [
+        "practice-risk-in-r",
+        "pp2-structural-stop"
+      ],
+      "tags": [
+        "Brooks",
+        "部位大小",
+        "保護停損",
+        "等額風險"
+      ],
+      "batch": 123,
+      "collected": "2026-12-17",
+      "checked": "2026-12-17",
+      "status": "body-summary"
+    },
+    {
+      "id": "tradingview-btc-position-size-700",
+      "platform": "TradingView",
+      "kind": "community",
+      "language": "en",
+      "author": "Taiwan_Bear（TradingView 使用者）",
+      "title": "帳戶 1 萬美元、每筆冒 1%：BTC 部位 700 美元，搬到微台會變幾口？",
+      "originalTitle": "How to calculate position size ?",
+      "url": "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size",
+      "published": "2020-04-29",
+      "dateNote": "頁面發布日 2020-04-29，未見修訂日；本站 2026-12-17 實讀的是 TradingView 印度子網域上的同一篇文章。",
+      "summary": "作者以 BTC 舉例：7,000 美元做多、停損 6,000 美元，距離約 14.29%，每筆冒 100 美元時，部位是 700 美元，不到一顆也能買。作者也說槓桿只改變需要的保證金，不改變部位大小。文中沒有計入手續費與滑價。",
+      "quote": {
+        "en": "leverage does NOT have an impact on the position size.",
+        "zh": "槓桿不會影響部位大小。",
+        "context": "Taiwan_Bear 正文。"
+      },
+      "access": "實讀公開正文；公式只以圖片呈現，未能讀取。",
+      "translation": "繁中摘要與一則短句對照；不翻譯全文。",
+      "review": {
+        "basis": "算式可用文中數字回算：100 ÷ (1,000 ÷ 7,000)＝700 美元。",
+        "learning": "和風險一篇對照：加密貨幣現貨可以細分部位，微台要先加上每口的來回成本，再向下取整。",
+        "limits": "使用者自撰的教育文章；未計成本、滑價與跳空，100 美元是計畫風險，不是虧損上限。",
+        "engagement": "頁面計數沒有標示意義，不當作評分或獲利證據。"
+      },
+      "figure": {
+        "src": "images/study/practice-risk-sizing-budgets.svg",
+        "alt": "站內合成練習：微台每口的計畫風險要加上成本，口數向下取整。",
+        "caption": "數字為站內合成練習，不是原文的例子。"
+      },
+      "related": [
+        "practice-risk-in-r"
+      ],
+      "tags": [
+        "TradingView",
+        "部位大小",
+        "加密貨幣",
+        "成本"
+      ],
+      "batch": 123,
+      "collected": "2026-12-17",
+      "checked": "2026-12-17",
+      "status": "body-summary"
+    },
+    {
       "id": "brooks-forum-signal-bar-vs-better-buy",
       "platform": "Brooks Trading Course 公開支援論壇",
       "kind": "community",
@@ -2752,6 +2850,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 123,
+      "title": "第一百二十三批｜2026-12-17 停損距離與部位大小"
+    },
+    {
       "batch": 122,
       "title": "第一百二十二批｜2026-12-17 訊號棒與背景"
     },
@@ -2865,16 +2967,16 @@
     }
   ],
   "intro": {
-    "heading": "好買點不一定是好訊號棒",
-    "text": "2026-12-17 新增 Brooks 公開支援論壇一串會員討論：同一根收在高點附近的陽線，放在下跌後的窄幅區間高處就不算好買點；會員把棒形和背景分開評。",
+    "heading": "停損距離決定部位大小，但微台只能整口下",
+    "text": "2026-12-17 新增 Brooks 公開論壇版主談等額風險的討論，以及 TradingView 一篇用 BTC 算部位大小的教育文章；兩者都能細分部位，搬到微台要先加成本、再向下取整。",
     "links": [
       {
-        "id": "brooks-candle-evidence",
-        "label": "把同一根棒放進兩種背景"
+        "id": "practice-risk-in-r",
+        "label": "三種停損，兩份預算"
       },
       {
-        "id": "brooks-context-first",
-        "label": "先讀背景，再讀訊號"
+        "id": "pp2-structural-stop",
+        "label": "停損位置先由結構決定"
       }
     ]
   }
