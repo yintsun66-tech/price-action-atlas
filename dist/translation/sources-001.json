@@ -1,5 +1,76 @@
 [
   {
+    "id": "4caf6f03fb05c1b274e5",
+    "url": "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/",
+    "sourceTitle": "Bitcoin Suffers 20% Weekly Decline",
+    "titleZh": "Joseph Capo｜楔形頂的反轉估計如何隨背景變動",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者先以 70%–75% 描述理想背景下楔形頂後的反轉可能，再因圖中的長期多頭慣性，將這次估計降為約 50%–60%。",
+    "readScope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-bayes-evidence",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "capo-june2026-btc-wedge-context-probability"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "capo-june2026-btc-wedge-context-probability",
+        "url": "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/",
+        "sourceTitle": "Bitcoin Suffers 20% Weekly Decline",
+        "sourceTitleZh": "Joseph Capo｜楔形頂的反轉估計如何隨背景變動",
+        "authorConfirmed": "Joseph Capo（刊於 Brooks Trading Course）",
+        "published": "2026-06-07",
+        "dateNoteZh": "原頁署名 Josep；逐字稿開頭自述全名。頁面未核對到修訂日。",
+        "readScope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。",
+        "summaryZh": "作者先以 70%–75% 描述理想背景下楔形頂後的反轉可能，再因圖中的長期多頭慣性，將這次估計降為約 50%–60%。",
+        "limitsZh": "沒有公開這兩個範圍所用的樣本、獨立結果或可計分的反轉期限。屬作者當次行情判讀。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "標註原作者、事件與背景，保留原範圍，並寫下能否形成可驗證標籤。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/"
+          ],
+          "accessMethod": "實讀英文官方文件或原作者公開頁",
+          "scope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-06-07",
+    "dateNoteZh": "原頁署名 Josep；逐字稿開頭自述全名。頁面未核對到修訂日。",
+    "keyPointsZh": [
+      "標註原作者、事件與背景，保留原範圍，並寫下能否形成可驗證標籤。"
+    ],
+    "limitsZh": "沒有公開這兩個範圍所用的樣本、獨立結果或可計分的反轉期限。屬作者當次行情判讀。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/bitcoin-suffers-20-weekly-decline/"
+      ],
+      "accessMethod": "實讀英文官方文件或原作者公開頁",
+      "scope": "實讀週線背景與楔形頂機率段落的公開逐字稿，未播放影片。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Joseph Capo（刊於 Brooks Trading Course）"
+  },
+  {
     "id": "4cf5819717e6fbeab173",
     "url": "https://www.adamhgrimes.com/a-few-trading-rules/",
     "sourceTitle": "A Few Trading Rules",
@@ -512,6 +583,101 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "LenderDevTest；Sierra Chart Engineering"
+  },
+  {
+    "id": "4f2247a40fc288b4131c",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=65558",
+    "sourceTitle": "Denali data feed - Tick chart issue (number of candles)",
+    "titleZh": "Sierra Chart 公開支援區｜Denali 資料的成交筆數圖棒數偏少",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者說，三年前用 CQG 資料時，Sierra Chart 的 2000 筆圖和 NinjaTrader（CQG）幾乎一致；改用 Denali 資料後，同一段回檔在 NinjaTrader 有 5 根、在 Sierra Chart 只有 2 根，棒數差很多，不只形狀不同。Sierra Chart 支援人員 John 回覆，最可能是開了圖表設定中的「Combine Trades Into Original Summary Trade」，這個選項會把原本分開的成交合併，棒的性質因此改變。",
+    "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀；發問者沒有回報設定改後的結果。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "sierra-thread-65558-combine-trades"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-thread-65558-combine-trades",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=65558",
+        "sourceTitle": "Denali data feed - Tick chart issue (number of candles)",
+        "sourceTitleZh": "Sierra Chart 公開支援區｜Denali 資料的成交筆數圖棒數偏少",
+        "authorConfirmed": "發問者 User252279；回覆者為 Sierra Chart 支援人員 John",
+        "published": "2021-07-07",
+        "dateNoteZh": "首帖 2021-07-07 13:13:10，回覆 2021-07-07 14:45:45（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
+        "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀；發問者沒有回報設定改後的結果。",
+        "summaryZh": "發問者說，三年前用 CQG 資料時，Sierra Chart 的 2000 筆圖和 NinjaTrader（CQG）幾乎一致；改用 Denali 資料後，同一段回檔在 NinjaTrader 有 5 根、在 Sierra Chart 只有 2 根，棒數差很多，不只形狀不同。Sierra Chart 支援人員 John 回覆，最可能是開了圖表設定中的「Combine Trades Into Original Summary Trade」，這個選項會把原本分開的成交合併，棒的性質因此改變。",
+        "keyPointsZh": [
+          "把原本分開的成交合併成一筆，成交筆數就變少，同樣 2000 筆一棒，棒數也跟著變少。",
+          "比較兩張成交筆數圖前，要先確認雙方是否合併成交，這和本站切棒移植一篇「一列包含幾筆」的練習是同一件事。"
+        ],
+        "limitsZh": "只有一問一答，回覆說的是「最可能」的原因，發問者沒有回報結果。設定名稱與位置可能隨版本改變；本站未在軟體實測。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "There is a major difference in the number of candles (not just the shapes) when compared with Ninjatrader (CQG).",
+          "zh": "和 NinjaTrader（CQG）相比，棒的數量差很多，不只是形狀不同。",
+          "scope": "發問者 User252279 的首帖。"
+        },
+        "termNotes": [
+          {
+            "en": "Combine Trades Into Original Summary Trade",
+            "zh": "把成交合併回原始彙總成交",
+            "note": "Sierra Chart 圖表設定的選項名稱；開啟後原本分開的成交會合併計算。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=65558"
+          ],
+          "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
+          "scope": "全部 2 則貼文；不含連結的說明頁。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2021-07-07",
+    "dateNoteZh": "首帖 2021-07-07 13:13:10，回覆 2021-07-07 14:45:45（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
+    "keyPointsZh": [
+      "把原本分開的成交合併成一筆，成交筆數就變少，同樣 2000 筆一棒，棒數也跟著變少。",
+      "比較兩張成交筆數圖前，要先確認雙方是否合併成交，這和本站切棒移植一篇「一列包含幾筆」的練習是同一件事。"
+    ],
+    "limitsZh": "只有一問一答，回覆說的是「最可能」的原因，發問者沒有回報結果。設定名稱與位置可能隨版本改變；本站未在軟體實測。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=65558"
+      ],
+      "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
+      "scope": "全部 2 則貼文；不含連結的說明頁。"
+    },
+    "shortExcerpt": {
+      "en": "There is a major difference in the number of candles (not just the shapes) when compared with Ninjatrader (CQG).",
+      "zh": "和 NinjaTrader（CQG）相比，棒的數量差很多，不只是形狀不同。",
+      "scope": "發問者 User252279 的首帖。"
+    },
+    "termNotes": [
+      {
+        "en": "Combine Trades Into Original Summary Trade",
+        "zh": "把成交合併回原始彙總成交",
+        "note": "Sierra Chart 圖表設定的選項名稱；開啟後原本分開的成交會合併計算。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 User252279；回覆者為 Sierra Chart 支援人員 John"
   },
   {
     "id": "4f301708d0f7f088f4f8",
@@ -8901,152 +9067,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "CME Group Client Systems Wiki"
-  },
-  {
-    "id": "adcbb3d41652316034fb",
-    "url": "https://www.sierrachart.com/index.php?ID=140&page=doc%2FStudiesReference.php",
-    "sourceTitle": "Point and Figure Chart",
-    "titleZh": "Sierra Chart｜點數圖的跳動、格值與資料來源",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "文件把格值表示為跳數乘每跳價格，並說明反向走夠指定格數才新增相反方向的欄。若依有開高低收的原始棒建立點數圖，文件描述依開收推定高低的處理次序。格值、來源與次序都應保存。",
-    "readScope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "sierra-point-figure-chart-construction"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "courseRefs": [],
-        "resourceId": "sierra-point-figure-chart-construction",
-        "url": "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php",
-        "sourceTitle": "Point and Figure Chart",
-        "sourceTitleZh": "Sierra Chart｜點數圖的跳動、格值與資料來源",
-        "authorConfirmed": "Sierra Chart",
-        "published": "",
-        "inventoried": "2026-12-13",
-        "dateNoteZh": "原頁未見明確發布或修訂年月日。",
-        "readScope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。",
-        "summaryZh": "文件把格值表示為跳數乘每跳價格，並說明反向走夠指定格數才新增相反方向的欄。若依有開高低收的原始棒建立點數圖，文件描述依開收推定高低的處理次序。格值、來源與次序都應保存。",
-        "keyPointsZh": [
-          "最小跳動是價格單位；一格可由多跳組成。",
-          "以原始棒推定棒內順序時，結果受資料及平台規則影響。"
-        ],
-        "limitsZh": "這是產品文件。未執行平台實例，也未把其順序推定當成真實逐筆紀錄。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php"
-          ],
-          "accessMethod": "原作者或官方公開英文正文",
-          "scope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
-    "keyPointsZh": [
-      "最小跳動是價格單位；一格可由多跳組成。",
-      "以原始棒推定棒內順序時，結果受資料及平台規則影響。"
-    ],
-    "limitsZh": "這是產品文件。未執行平台實例，也未把其順序推定當成真實逐筆紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php"
-      ],
-      "accessMethod": "原作者或官方公開英文正文",
-      "scope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "b03916999b1ca2ea4a2b",
-    "url": "https://tradingwyckoff.com/en/secondary-test/",
-    "sourceTitle": "Secondary Test",
-    "titleZh": "威科夫測試的結構位置與來源差異",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "繁中摘要、必要短句與原創搭配圖集中於新文選讀；正文摘要完成不代表方法已驗證或內部用語差異已解決。",
-    "readScope": "已讀英文公開正文、問答及書籍推廣說明；未核驗圖像、影片或商業書籍，正文與問答用語差異另註。",
-    "checked": "2026-10-31",
-    "inventoried": "2026-10-31",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "ruben-test-location"
-      },
-      {
-        "kind": "review",
-        "id": "source-ruben-test-location"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-ruben-test-location",
-        "url": "https://tradingwyckoff.com/en/secondary-test/",
-        "sourceTitle": "Secondary Test",
-        "sourceTitleZh": "威科夫測試的結構位置與來源差異",
-        "authorConfirmed": "Ruben Villahermosa",
-        "published": null,
-        "checked": "2026-10-31",
-        "status": "body-summary",
-        "readScope": "已讀英文公開正文、問答及書籍推廣說明；未核驗圖像、影片或商業書籍，正文與問答用語差異另註。",
-        "summaryZh": "繁中摘要、必要短句與原創搭配圖集中於新文選讀；正文摘要完成不代表方法已驗證或內部用語差異已解決。",
-        "keyPointsZh": [],
-        "limitsZh": "來源自身用語與商業推廣分列；未取得全文翻譯授權，不把書籍宣傳當策略績效。",
-        "evidence": {
-          "urls": [
-            "https://tradingwyckoff.com/en/secondary-test/"
-          ],
-          "accessMethod": "實際讀取英文原作者公開文章與問答",
-          "scope": "次級測試、B 階段、一般測試、位置與問答；未重製原圖、觀看影片或閱讀完整書籍。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Ruben Villahermosa"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "Villahermosa 區分 A 階段的次級測試與可出現在不同位置的一般測試，重視相對量能與棒幅，也承認區間結局未確認時，標記帶有判斷。正文與問答對位置強弱有用語差異，不能直接合併成固定進場規則。",
-      "readScope": "已讀英文公開正文、問答與書籍推廣說明；未核驗原圖、播放西語影片或閱讀完整商業書籍。",
-      "checked": "2026-10-31",
-      "translationScope": "繁中短摘要與必要短句，非書籍或全文翻譯。",
-      "cardId": "ruben-test-location"
-    },
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "來源自身用語與商業推廣分列；未取得全文翻譯授權，不把書籍宣傳當策略績效。",
-    "evidence": {
-      "urls": [
-        "https://tradingwyckoff.com/en/secondary-test/"
-      ],
-      "accessMethod": "實際讀取英文原作者公開文章與問答",
-      "scope": "次級測試、B 階段、一般測試、位置與問答；未重製原圖、觀看影片或閱讀完整書籍。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Ruben Villahermosa"
   }
 ]

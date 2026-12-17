@@ -313,7 +313,10 @@
       "afterSection": 0,
       "caption": "本站合成資料，與開頭的三欄表及「圖例與測驗」共用 110／112／109。右側淺色區的 10:20 收 111 要等收線後才知道。只標最高與收盤，未補造開盤與最低。",
       "alt": "事前上緣 110。10:10 收線的棒盤中最高 112、收在 109；第 1 版寫事實、解讀、行動與改判條件。10:20 收 111 後，第 2 版依事前條件追加，改為偏向延續，第 1 版不改。",
-      "synthetic": true
+      "synthetic": true,
+      "mobileSrc": "images/study/brooks-context-first-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 900
     },
     {
       "id": "louie-chart-notes-map",
@@ -493,19 +496,25 @@
       "afterSection": 2,
       "caption": "本站合成資料，與開頭表格及「圖例與測驗」共用同一個識別碼與 100／100.8／99.7。不是 Galen Woods 原文範例或真實帳戶紀錄。",
       "alt": "同一個識別碼 DEMO:X:10:05:LONG:v1。A：10:05 收 100.8 高於上緣 100，只觀察。B：10:15 收 99.7 回到 100 以下，追加更新、A 不改。盤後：重新整理看到兩次仍是一個候選，沒有成交，交易損益不適用。週末：只挑一項流程問題。",
-      "synthetic": true
+      "synthetic": true,
+      "mobileSrc": "images/study/practice-journal-before-after-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 860
     },
     {
       "id": "practice-tick-time-transfer-map",
       "article": "practice-tick-time-transfer",
-      "title": "兩種切棒方式，不等於同一時長",
+      "title": "同一筆成本，目標越短占比越高",
       "src": "images/study/practice-tick-time-transfer-map.svg",
-      "width": 960,
-      "height": 530,
-      "afterSection": 0,
-      "caption": "圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "alt": "兩種切棒方式，不等於同一時長。圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "synthetic": true
+      "width": 640,
+      "height": 880,
+      "afterSection": 2,
+      "caption": "每點金額取自期交所契約規格；來回成本 NT$60 為本站假設，與第三節及自測共用 8／20／40 點與 75%／30%／15%。",
+      "alt": "微台每點 NT$10、1 跳等於 1 點；假設來回成本 NT$60 等於 6 點。目標 8 點成本占 75%，20 點占 30%，40 點占 15%。另列「2000 tick」的圖是筆數、「目標 8 tick」是 8 個最小跳動。",
+      "synthetic": true,
+      "mobileSrc": "images/study/practice-tick-time-transfer-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 880
     },
     {
       "id": "practice-replay-evidence-map",
@@ -565,7 +574,10 @@
       "afterSection": 1,
       "caption": "本站合成資料，與導讀表及「圖例與測驗」共用 120／100／110／112／111；只畫收盤示意，不是真實行情或威科夫原圖。",
       "alt": "本站合成收盤示意：從 120 跌到 100 後，在下緣 100、上緣 110 之間來回。第 12 根收線時寫下累積與續跌兩條候選及各自的撤回條件；第 30 根收 112、第 31 根收 111，撤回續跌。之後到 130 是事後才知道的資訊。",
-      "synthetic": true
+      "synthetic": true,
+      "mobileSrc": "images/study/wyckoff-cycle-path.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 900
     },
     {
       "id": "wyckoff-spring-path",

@@ -4,6 +4,85 @@
   "policy": "編輯選讀順序依本專案學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "sierra-tick-chart-cross-platform",
+      "platform": "Sierra Chart 公開支援區",
+      "kind": "community",
+      "language": "en",
+      "author": "發問者 anbtwb；回覆者含 Sierra Chart 支援人員 John、工程支援（版上署名 Sierra Chart Engineering 與 Sierra_Chart Engineering），以及使用者 fried4104",
+      "title": "同樣 2000 筆一棒，兩個平台畫出不同的棒",
+      "originalTitle": "Tick chart does not match other platform",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=73714",
+      "published": "2022-05-04",
+      "dateNote": "首帖 2022-05-04 18:53:04，末帖 2023-09-01 13:51:39（頁面格式為年-月-日，時區未標）；共 6 則，單頁。",
+      "summary": "發問者用 Sierra Chart 的 2000 筆一棒對照群組的 NinjaTrader 圖，得到完全不同的棒。工程支援說，以成交筆數切棒的圖要和其他系統一致非常困難，甚至不可能；一位使用者回報取消夜盤選項、改設交易時段後接近一致。",
+      "quote": {
+        "en": "This is very difficult or impossible to achieve with charts using a Number of Trades per Bar",
+        "zh": "以每棒成交筆數切棒的圖，要做到一致非常困難，甚至不可能。",
+        "context": "Sierra_Chart Engineering 於 2023-09-01 的回覆。"
+      },
+      "access": "實讀全部 6 則公開貼文；連結的官方說明頁未重讀，未在軟體實測。",
+      "translation": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "review": {
+        "basis": "公開支援串可逐則核對；有工程支援的明確答覆，也有使用者的實作回報。",
+        "learning": "搭配切棒移植一篇：比較兩張成交筆數圖前，先對交易時段起訖、是否合併成交、資料是否缺筆。",
+        "limits": "只談圖表外觀能否一致，不談交易結果；「對上約 99%」是使用者自述，沒有說明算法。",
+        "engagement": "檢視數不當作評分或獲利證據。"
+      },
+      "figure": {
+        "src": "images/study/tick-time-same-trades.svg",
+        "alt": "站內合成練習：同六筆成交，每 3 筆一棒與每十分鐘一棒，第一根分別收 99 與 102。",
+        "caption": "數字為站內合成練習，不是支援串裡的圖。"
+      },
+      "related": [
+        "practice-tick-time-transfer",
+        "pa3-session-contract"
+      ],
+      "tags": [
+        "成交筆數圖",
+        "跨平台",
+        "交易時段",
+        "合併成交"
+      ],
+      "batch": 121,
+      "collected": "2026-12-17",
+      "checked": "2026-12-17",
+      "status": "body-summary"
+    },
+    {
+      "id": "ptt-option-tick-data-2018",
+      "platform": "PTT Option",
+      "kind": "community",
+      "language": "zh-Hant",
+      "author": "cory8249",
+      "title": "自己收逐筆資料：內外盤分不清，快市還會併筆",
+      "url": "https://www.ptt.cc/bbs/Option/M.1524907995.A.39F.html",
+      "published": "2018-04-28",
+      "dateNote": "原頁時間 2018-04-28 17:33:12；舊文新收錄。",
+      "summary": "作者分享自建資料系統收集的台指期與選擇權逐筆資料，寫到 MultiCharts 的資料無法精確分出每筆是內盤或外盤成交，快市時逐筆報價還會併筆。推文中有人建議先分析期交所的成交檔與委託檔，也有人提醒成交筆數或量可視為波動程度的量化指標。",
+      "quote": null,
+      "access": "實讀繁體中文正文、作者補充與 37 則推文；資料下載連結與附圖未開啟。",
+      "translation": "原文已為繁體中文，提供摘要與資料檢查的對照。",
+      "review": {
+        "basis": "本地公開社群文章，作者描述自己收集與清理逐筆資料時遇到的限制。",
+        "learning": "回測成交筆數棒前，先確認資料是否併筆、能否分出內外盤，並寫進資料限制。",
+        "limits": "2018 年的個人研究分享，作者自言資料不完整、可能有錯；文中的交易密集區觀察沒有驗證。本站不轉載作者分享的資料。",
+        "engagement": "推文數只是互動，不當作教學評分或獲利證明。"
+      },
+      "related": [
+        "practice-tick-time-transfer",
+        "flow-footprint"
+      ],
+      "tags": [
+        "台灣",
+        "逐筆資料",
+        "併筆",
+        "內外盤"
+      ],
+      "batch": 121,
+      "collected": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
       "id": "ptt-option-volume-price-2012",
       "platform": "PTT Option",
       "kind": "community",
@@ -2628,6 +2707,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 121,
+      "title": "第一百二十一批｜2026-12-17 成交筆數圖的跨平台差異"
+    },
+    {
       "batch": 120,
       "title": "第一百二十批｜2026-12-17 量價、足跡比值與時段回測"
     },
@@ -2733,20 +2816,16 @@
     }
   ],
   "intro": {
-    "heading": "同一個量價事件，先寫兩種後續",
-    "text": "2026-12-17 新增三篇：PTT 舊文談量價時，作者自己也寫了爆量棒的兩種後續；Sierra Chart 支援串說明足跡圖的比值要加最小量；一位 TradingView 作者公開 ICT 銀彈時段的十六年回測結果與限制。",
+    "heading": "同樣叫 2000 筆一棒，先確認資料怎麼數",
+    "text": "2026-12-17 新增兩篇：Sierra Chart 支援串裡，同樣 2000 筆一棒的圖在兩個平台畫出不同的棒，工程支援說要完全一致非常困難；PTT 舊文作者自己收逐筆資料，提到內外盤分不清與快市併筆。",
     "links": [
       {
-        "id": "wyckoff-cycle",
-        "label": "練習替區間寫兩條候選"
+        "id": "practice-tick-time-transfer",
+        "label": "用同六筆成交比較兩種切棒"
       },
       {
-        "id": "flow-footprint",
-        "label": "核對對角比的分子與分母"
-      },
-      {
-        "id": "ict-event-rates",
-        "label": "分清事件比率與交易結果"
+        "id": "pa3-session-contract",
+        "label": "先固定交易時段與切棒起點"
       }
     ]
   }

@@ -745,7 +745,7 @@ test('歷史批次用語改為確切日期，社群區標出最近收錄日', ()
   const community = JSON.parse(read('reading/community.json'));
   assert.ok(!JSON.stringify(community).includes('本批'));
   const html = read('index.html');
-  assert.match(html, /累積 60 篇選讀；最近一次收錄於 2026-12-17，新增 3 篇。/);
+  assert.match(html, /累積 62 篇選讀；最近一次收錄於 2026-12-17，新增 2 篇。/);
   assert.ok(!/<summary>前批：/.test(html));
   const older = html.slice(html.indexOf('<summary>早期教材入口</summary>'));
   const days = [...older.slice(0, older.indexOf('</details>')).matchAll(/<span>(2026-\d{2}-\d{2}) /g)].map(match => match[1]);
@@ -874,11 +874,11 @@ test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測�
   const community = JSON.parse(read('reading/community.json'));
   const cards = community.items.filter(item => item.batch === 120);
   assert.deepEqual(cards.map(card => card.id).sort(), ['ptt-option-volume-price-2012', 'sierra-diagonal-imbalance-threshold', 'tradingview-gbb-silver-bullet-hours']);
-  assert.equal(community.items.length, 60);
+  assert.ok(community.items.length >= 60);
   const gbbCard = cards.find(card => card.id === 'tradingview-gbb-silver-bullet-hours');
   assert.equal(gbbCard.published, '');
   assert.match(gbbCard.dateNote, /沒有年份/);
-  assert.match(read('index.html'), /累積 60 篇選讀；最近一次收錄於 2026-12-17，新增 3 篇。/);
+  assert.match(read('index.html'), /累積 \d+ 篇選讀；最近一次收錄於 2026-12-17/);
 
   // 新寫的中文經中文呈現層後不變。
   const c = {};
@@ -896,4 +896,86 @@ test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測�
     ...cards.flatMap(card => [card.title, card.summary, card.dateNote, card.access, ...Object.values(card.review)]),
   ];
   for (const text of prose) assert.equal(c.AtlasZh.text(text), text, text.slice(0, 40));
+});
+
+test('切棒移植：正文用導讀表的六筆，成本圖、正文與自測共用 8／20／40 點；支援人員署名不譯成支撐', () => {
+  const article = JSON.parse(read('reading/articles/practice-tick-time-transfer.json'));
+  const guide = guides['practice-tick-time-transfer'];
+  assert.equal(article.title, 'ES 的成交筆數圖，為什麼不能直接搬成微台十分鐘規則');
+  assert.doesNotMatch(article.title + article.summary + article.sourceSummary, /tick 圖|FAQ/);
+  assert.deepEqual(article.sections.map(section => section.heading.split('｜')[0].slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階']);
+  assert.ok(!article.sections.some(section => section.heading.startsWith('原創導讀')));
+  assert.equal(guide.advancedFrom, 5);
+  assert.equal(guide.editorialUpdated, '2026-12-17');
+
+  // 第一節沿用導讀表：每 3 筆一棒，第一根 08:45:01–08:45:03、第二根 08:46:00–09:04:59。
+  const rows = guide.table.rows;
+  assert.deepEqual([rows[0][0], rows[2][0], rows[3][0], rows[5][0]], ['08:45:01', '08:45:03', '08:46:00', '09:04:59']);
+  const first = article.sections[0].paragraphs.join('');
+  for (const fact of ['08:45:01', '08:45:03', '2 秒', '08:46:00', '09:04:59', '18 分 59 秒', '10 分鐘']) assert.ok(first.includes(fact), fact);
+  assert.match(read(guide.figure.src), /2秒 ／ 18分59秒/);
+
+  // 第三節的成本算例：每點 NT$10（期交所規格），假設來回 NT$60＝6 點。
+  const cost = 60 / 10;
+  const share = target => Math.round(cost / target * 100);
+  assert.deepEqual([8, 20, 40].map(share), [75, 30, 15]);
+  const third = article.sections[2].paragraphs.join('');
+  for (const fact of ['NT$10', 'NT$60', '6 點', '60÷80＝75%', '20 點時占 30%', '40 點時占 15%', '「2000 tick」', '「目標 8 tick」']) assert.ok(third.includes(fact), fact);
+  const figures = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.article === article.id);
+  const costFigure = figures.find(figure => figure.id === 'practice-tick-time-transfer-map');
+  assert.equal(costFigure.afterSection, 2);
+  const svg = read(costFigure.src);
+  assert.match(svg, new RegExp('<title id="t">' + costFigure.title + '</title>'));
+  assert.ok(svg.includes('>' + costFigure.title + '</text>'));
+  for (const fact of ['成本占 75%', '成本占 30%', '成本占 15%', 'NT$60＝6 點', '8 跳＝8 點＝NT$80']) assert.ok(svg.includes(fact), fact);
+  // 長條寬度與比例一致：每點 13 px。
+  for (const width of [104, 260, 520, 78]) assert.ok(svg.includes('width="' + width + '"'), String(width));
+  assert.equal(figures.find(figure => figure.id === 'tick-time-same-trades').afterSection, 0);
+  assert.equal(figures.find(figure => figure.id === 'tick-rows-vs-trades').afterSection, 5);
+  assert.equal(figures.length, 3);
+  // 直式整理圖在手機上縮放，不被 680px 的最小寬度裁切。
+  const portrait = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.width === 640);
+  for (const figureId of ['brooks-context-first-map', 'practice-journal-before-after-map', 'practice-tick-time-transfer-map', 'wyckoff-cycle-path']) assert.ok(portrait.some(figure => figure.id === figureId), figureId);
+  for (const figure of portrait) assert.equal(figure.mobileSrc, figure.src, figure.id);
+
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 2, 0, 2, 2, 0]);
+  assert.match(article.caseQuiz[1].explanation, /60÷200＝30%/);
+  assert.match(article.caseQuiz[0].choices[1], /2 秒與 18 分 59 秒/);
+  assert.equal(article.caseQuiz[4].question.startsWith('原圖的 101／8'), true);
+  const advanced = article.sections.at(-1);
+  assert.match(advanced.heading, /兩個平台卻對不上/);
+  assert.match(advanced.paragraphs.join(''), /Combine Trades Into Original Summary Trade/);
+  assert.ok(!article.glossary.some(item => item.en === 'Combine trades'));
+  const urls = article.sources.map(source => source.url);
+  for (const url of ['https://www.taifex.com.tw/cht/2/tMF?menuid1=12', 'https://www.sierrachart.com/SupportBoard.php?ThreadID=73714', 'https://www.sierrachart.com/SupportBoard.php?ThreadID=65558', 'https://www.sierrachart.com/SupportBoard.php?ThreadID=99131', 'https://www.ptt.cc/bbs/Option/M.1524907995.A.39F.html']) assert.ok(urls.includes(url), url);
+  assert.match(article.provenance, /NT\$60 為本站假設/);
+  for (const file of ['reading/index.json', 'reading/probabilities.js', 'school-titles.js', 'translation/index.json', 'index.html']) assert.ok(!read(file).includes('ES 的 tick 圖'), file);
+
+  const renderer = {AtlasFigureData:JSON.parse(read('reading/figures.json')), AtlasReadingGuideData:guides};
+  vm.runInNewContext(read('reader-figures.js'), renderer);
+  assert.match(renderer.AtlasFigures.render(article, 0), /atlas-figure-ref/);
+  assert.match(renderer.AtlasFigures.render(article, 2), /<img/);
+
+  const community = JSON.parse(read('reading/community.json'));
+  const cards = community.items.filter(item => item.batch === 121);
+  assert.deepEqual(cards.map(card => card.id).sort(), ['ptt-option-tick-data-2018', 'sierra-tick-chart-cross-platform']);
+  assert.ok(community.items.length >= 62);
+
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  for (const label of ['John - SC Support', 'John（SC Support）；提問者 User740709', 'Sierra Chart Support Board', 'Mack／Price Action Trading System']) assert.equal(c.AtlasZh.text(label), label);
+  assert.equal(c.AtlasZh.text('Support and Resistance'), '支撐與壓力');
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-94.json'), 'utf8'));
+  const prose = [
+    article.title, article.summary, article.sourceSummary, article.provenance,
+    ...article.sections.flatMap(section => [section.heading, ...section.paragraphs]),
+    ...article.caseQuiz.flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
+    ...article.sources.flatMap(source => [source.title, source.author, source.scope]),
+    guide.advancedLabel, costFigure.alt, costFigure.caption,
+    ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
+    ...cards.flatMap(card => [card.title, card.summary, card.author, card.dateNote, card.access, ...Object.values(card.review)]),
+    community.intro.heading, community.intro.text,
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
 });

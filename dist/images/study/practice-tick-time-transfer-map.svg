@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" role="img" aria-labelledby="t d"><title id="t">兩種切棒方式，不等於同一時長</title><desc id="d">本站原創整理 · 每格是一個可核對的問題。本站原創合成教學圖；不是即時行情、原作者圖表或績效證據。</desc><rect width="960" height="530" rx="22" fill="#fff"/><g font-family="-apple-system,BlinkMacSystemFont,'Microsoft JhengHei',sans-serif"><text x="40" y="49" fill="#1d1d1f" font-size="28" font-weight="760" text-anchor="start">兩種切棒方式，不等於同一時長</text><text x="40" y="85" fill="#586272" font-size="21" font-weight="450" text-anchor="start">本站原創整理 · 每格是一個可核對的問題</text><rect x="40" y="118" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">01  時間棒</text><text x="62" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">固定十分鐘完成一棒</text><rect x="500" y="118" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">02  成交筆數棒</text><text x="522" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">固定筆數，所需時間改變</text><rect x="40" y="278" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">03  相同逐筆</text><text x="62" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">可能形成不同圖形</text><rect x="500" y="278" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">04  資料不足</text><text x="522" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">只有OHLC時不宣稱精確移植</text><text x="40" y="454" fill="#586272" font-size="21" font-weight="450" text-anchor="start">每次更新都保存當時資料，不以後來結果回填原判斷。</text><path d="M40 482H920" stroke="#dce3ed"/><text x="40" y="510" fill="#586272" font-size="19" font-weight="450" text-anchor="start">原創合成示意 · 非真實行情／交易訊號 · 價格、量與事件均須另行驗證</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="880" viewBox="0 0 640 880" role="img" aria-labelledby="t d">
+<title id="t">同一筆成本，目標越短占比越高</title>
+<desc id="d">本站合成計算：微型臺指期貨每點新臺幣 10 元、最小升降單位 1 點（期交所契約規格），所以 1 跳等於 1 點、NT$10。假設手續費、期交稅與滑價來回合計 NT$60，等於 6 點。目標 8 點時毛利 NT$80，成本占 75%；目標 20 點時毛利 NT$200，成本占 30%；目標 40 點時毛利 NT$400，成本占 15%。另提醒「2000 tick」的圖指每 2000 筆成交收一棒，是筆數；「目標 8 tick」指 8 個最小跳動，是價格距離。成本為本站假設，不是券商報價或交易訊號。</desc>
+<rect width="640" height="880" rx="24" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+  <text x="30" y="52" font-size="30" font-weight="700">同一筆成本，目標越短占比越高</text>
+  <text x="30" y="88" font-size="20" fill="#4b5d6e">微台每點 NT$10，1 跳＝1 點（期交所規格）</text>
+  <text x="30" y="116" font-size="20" fill="#4b5d6e">來回成本 NT$60＝6 點，為本站假設</text>
+
+  <rect x="22" y="138" width="596" height="196" rx="18" fill="#fff"/>
+  <text x="42" y="176" font-size="24" font-weight="700">先換單位：tick 有兩種意思</text>
+  <text x="42" y="216" font-size="21">「2000 tick」的圖</text>
+  <text x="250" y="216" font-size="21" fill="#4b5d6e">每 2000 筆成交收一棒（筆數）</text>
+  <text x="42" y="256" font-size="21">「目標 8 tick」</text>
+  <text x="250" y="256" font-size="21" fill="#4b5d6e">8 個最小跳動（價格距離）</text>
+  <line x1="42" y1="278" x2="598" y2="278" stroke="#dce3ed"/>
+  <text x="42" y="312" font-size="21">微台：8 跳＝8 點＝NT$80</text>
+
+  <rect x="22" y="356" width="596" height="352" rx="18" fill="#fff"/>
+  <text x="42" y="394" font-size="24" font-weight="700">成本 6 點，占毛利多少？</text>
+
+  <text x="42" y="440" font-size="21">目標 8 點・毛利 NT$80・<tspan font-weight="700" fill="#9b4a12">成本占 75%</tspan></text>
+  <rect x="60" y="454" width="104" height="36" rx="4" fill="#e6eef5" stroke="#8aa4ba"/>
+  <rect x="60" y="454" width="78" height="36" rx="4" fill="#c9773a"/>
+
+  <text x="42" y="536" font-size="21">目標 20 點・毛利 NT$200・<tspan font-weight="700" fill="#9b4a12">成本占 30%</tspan></text>
+  <rect x="60" y="550" width="260" height="36" rx="4" fill="#e6eef5" stroke="#8aa4ba"/>
+  <rect x="60" y="550" width="78" height="36" rx="4" fill="#c9773a"/>
+
+  <text x="42" y="632" font-size="21">目標 40 點・毛利 NT$400・<tspan font-weight="700" fill="#9b4a12">成本占 15%</tspan></text>
+  <rect x="60" y="646" width="520" height="36" rx="4" fill="#e6eef5" stroke="#8aa4ba"/>
+  <rect x="60" y="646" width="78" height="36" rx="4" fill="#c9773a"/>
+
+  <rect x="42" y="728" width="22" height="18" rx="3" fill="#c9773a"/>
+  <text x="72" y="744" font-size="19" fill="#4b5d6e">成本 6 點</text>
+  <rect x="182" y="728" width="22" height="18" rx="3" fill="#e6eef5" stroke="#8aa4ba"/>
+  <text x="212" y="744" font-size="19" fill="#4b5d6e">目標距離（每格同比例）</text>
+
+  <text x="30" y="786" font-size="20">毛勝率相同時，目標越短，成本吃掉越多。</text>
+  <text x="30" y="814" font-size="20">換商品要重查每跳金額與費用，再重算比例。</text>
+  <line x1="30" y1="836" x2="610" y2="836" stroke="#c7d3de"/>
+  <text x="30" y="862" font-size="18" fill="#4b5d6e">原創合成示意 · 成本為假設，不是券商報價或交易訊號</text>
+</g>
+</svg>

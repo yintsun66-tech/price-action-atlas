@@ -2,6 +2,32 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch121-20261217",
+      "collected": "2026-12-17",
+      "updated": "2026-12-17",
+      "timezone": "Asia/Taipei",
+      "description": "切棒移植一篇的正文改用導讀表的數字，補上微台成本算例與 tick 兩種意思的反例；修正 Sierra Chart 支援人員署名被譯成「支撐」；社群區新增成交筆數圖跨平台差異兩篇。",
+      "articles": [],
+      "referencedArticles": [
+        "practice-tick-time-transfer",
+        "pa3-session-contract"
+      ],
+      "sources": [
+        "https://www.taifex.com.tw/cht/2/tMF?menuid1=12",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=73714",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=65558",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
+        "https://www.ptt.cc/bbs/Option/M.1524907995.A.39F.html"
+      ],
+      "notes": [
+        "切棒移植：五節基礎正文去掉重複的「原創導讀」標籤並編號；第一節改用導讀表的 2 秒與 18 分 59 秒，第三節補上微台成本算例（每點 NT$10 取自期交所規格，成本 NT$60 為本站假設）與 tick 兩種意思的反例。",
+        "切棒移植：原本的四格示意圖改畫成本占比，與第三節、自測共用 8／20／40 點；新增「兩個平台卻對不上」進階一節，自測由 1 題增為 6 題。",
+        "全站：Sierra Chart 支援人員的署名「SC Support」與看板名「Support Board」原本被逐字譯成「支撐」，8 篇教材與社群區共 16 處，改為保留原名；PATs 的產品名 Price Action Trading System 也保留原名。切棒移植一篇的標題改為「ES 的成交筆數圖，為什麼不能直接搬成微台十分鐘規則」。",
+        "2026-12-17 實讀並新增三筆 Sierra Chart 公開支援串（跨平台對不上、合併成交、2000 改 2002）與一篇 PTT 繁中舊文；社群區新增兩張選讀卡。",
+        "Reddit 與 NinjaTrader 舊論壇取得失敗，CME 規格頁逾時；略過、未讀與取得失敗見 docs/content-batch121.md。"
+      ]
+    },
+    {
       "id": "content-batch120-20261217",
       "collected": "2026-12-17",
       "updated": "2026-12-17",

@@ -1,5 +1,152 @@
 [
   {
+    "id": "adcbb3d41652316034fb",
+    "url": "https://www.sierrachart.com/index.php?ID=140&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Point and Figure Chart",
+    "titleZh": "Sierra Chart｜點數圖的跳動、格值與資料來源",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件把格值表示為跳數乘每跳價格，並說明反向走夠指定格數才新增相反方向的欄。若依有開高低收的原始棒建立點數圖，文件描述依開收推定高低的處理次序。格值、來源與次序都應保存。",
+    "readScope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "sierra-point-figure-chart-construction"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "sierra-point-figure-chart-construction",
+        "url": "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php",
+        "sourceTitle": "Point and Figure Chart",
+        "sourceTitleZh": "Sierra Chart｜點數圖的跳動、格值與資料來源",
+        "authorConfirmed": "Sierra Chart",
+        "published": "",
+        "inventoried": "2026-12-13",
+        "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+        "readScope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。",
+        "summaryZh": "文件把格值表示為跳數乘每跳價格，並說明反向走夠指定格數才新增相反方向的欄。若依有開高低收的原始棒建立點數圖，文件描述依開收推定高低的處理次序。格值、來源與次序都應保存。",
+        "keyPointsZh": [
+          "最小跳動是價格單位；一格可由多跳組成。",
+          "以原始棒推定棒內順序時，結果受資料及平台規則影響。"
+        ],
+        "limitsZh": "這是產品文件。未執行平台實例，也未把其順序推定當成真實逐筆紀錄。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php"
+          ],
+          "accessMethod": "原作者或官方公開英文正文",
+          "scope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+    "keyPointsZh": [
+      "最小跳動是價格單位；一格可由多跳組成。",
+      "以原始棒推定棒內順序時，結果受資料及平台規則影響。"
+    ],
+    "limitsZh": "這是產品文件。未執行平台實例，也未把其順序推定當成真實逐筆紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?ID=140&page=doc/StudiesReference.php"
+      ],
+      "accessMethod": "原作者或官方公開英文正文",
+      "scope": "實讀說明、輸入與點數欄高低與原始棒不同的指定段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
+    "id": "b03916999b1ca2ea4a2b",
+    "url": "https://tradingwyckoff.com/en/secondary-test/",
+    "sourceTitle": "Secondary Test",
+    "titleZh": "威科夫測試的結構位置與來源差異",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "繁中摘要、必要短句與原創搭配圖集中於新文選讀；正文摘要完成不代表方法已驗證或內部用語差異已解決。",
+    "readScope": "已讀英文公開正文、問答及書籍推廣說明；未核驗圖像、影片或商業書籍，正文與問答用語差異另註。",
+    "checked": "2026-10-31",
+    "inventoried": "2026-10-31",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "ruben-test-location"
+      },
+      {
+        "kind": "review",
+        "id": "source-ruben-test-location"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-ruben-test-location",
+        "url": "https://tradingwyckoff.com/en/secondary-test/",
+        "sourceTitle": "Secondary Test",
+        "sourceTitleZh": "威科夫測試的結構位置與來源差異",
+        "authorConfirmed": "Ruben Villahermosa",
+        "published": null,
+        "checked": "2026-10-31",
+        "status": "body-summary",
+        "readScope": "已讀英文公開正文、問答及書籍推廣說明；未核驗圖像、影片或商業書籍，正文與問答用語差異另註。",
+        "summaryZh": "繁中摘要、必要短句與原創搭配圖集中於新文選讀；正文摘要完成不代表方法已驗證或內部用語差異已解決。",
+        "keyPointsZh": [],
+        "limitsZh": "來源自身用語與商業推廣分列；未取得全文翻譯授權，不把書籍宣傳當策略績效。",
+        "evidence": {
+          "urls": [
+            "https://tradingwyckoff.com/en/secondary-test/"
+          ],
+          "accessMethod": "實際讀取英文原作者公開文章與問答",
+          "scope": "次級測試、B 階段、一般測試、位置與問答；未重製原圖、觀看影片或閱讀完整書籍。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ruben Villahermosa"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "Villahermosa 區分 A 階段的次級測試與可出現在不同位置的一般測試，重視相對量能與棒幅，也承認區間結局未確認時，標記帶有判斷。正文與問答對位置強弱有用語差異，不能直接合併成固定進場規則。",
+      "readScope": "已讀英文公開正文、問答與書籍推廣說明；未核驗原圖、播放西語影片或閱讀完整商業書籍。",
+      "checked": "2026-10-31",
+      "translationScope": "繁中短摘要與必要短句，非書籍或全文翻譯。",
+      "cardId": "ruben-test-location"
+    },
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [],
+    "limitsZh": "來源自身用語與商業推廣分列；未取得全文翻譯授權，不把書籍宣傳當策略績效。",
+    "evidence": {
+      "urls": [
+        "https://tradingwyckoff.com/en/secondary-test/"
+      ],
+      "accessMethod": "實際讀取英文原作者公開文章與問答",
+      "scope": "次級測試、B 階段、一般測試、位置與問答；未重製原圖、觀看影片或閱讀完整書籍。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ruben Villahermosa"
+  },
+  {
     "id": "b0aa4de2c08dea73fc36",
     "url": "https://www.brookstradingcourse.com/ask-al/always-in-major-trend-reversal-analysis/",
     "sourceTitle": "Ask Al: Always In and Major Trend Reversal trading analysis",
@@ -7283,6 +7430,89 @@
     "authorConfirmed": "Al Brooks（依 Brooks 官網交叉連結）"
   },
   {
+    "id": "ffa2a347ae824ba155ac",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
+    "sourceTitle": "2000 Tic chart different from Ninja Trader Tic chart",
+    "titleZh": "Sierra Chart 公開支援區｜2000 筆圖和 NinjaTrader 不同，改成 2002 後看似一樣",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者跟著一位用 NinjaTrader 2000 筆圖的交易者學習，對方資料來源不明。兩邊的高低點價位相同，到達高低點的棒卻不同；發問者說，以 2025-03-27 的資料，把 Sierra Chart 改成 2002 筆後看起來幾乎一樣，問能否完全對齊。工程支援回覆，最可能的原因是每根棒開始計數的時刻不同，也可能是其中一方的資料缺筆，並說 Sierra Chart 自己的資料不缺筆；結論是要完全一致大概非常困難。",
+    "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "sierra-thread-99131-2000-vs-2002"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-thread-99131-2000-vs-2002",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
+        "sourceTitle": "2000 Tic chart different from Ninja Trader Tic chart",
+        "sourceTitleZh": "Sierra Chart 公開支援區｜2000 筆圖和 NinjaTrader 不同，改成 2002 後看似一樣",
+        "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）",
+        "published": "2025-03-28",
+        "dateNoteZh": "首帖 2025-03-28 00:13:09，回覆 2025-03-28 01:38:02（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
+        "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀。",
+        "summaryZh": "發問者跟著一位用 NinjaTrader 2000 筆圖的交易者學習，對方資料來源不明。兩邊的高低點價位相同，到達高低點的棒卻不同；發問者說，以 2025-03-27 的資料，把 Sierra Chart 改成 2002 筆後看起來幾乎一樣，問能否完全對齊。工程支援回覆，最可能的原因是每根棒開始計數的時刻不同，也可能是其中一方的資料缺筆，並說 Sierra Chart 自己的資料不缺筆；結論是要完全一致大概非常困難。",
+        "keyPointsZh": [
+          "把設定從 2000 改成 2002 讓外觀接近，只在發問者看的那一天成立，不代表兩邊成交資料相同。",
+          "工程支援提出兩個原因：計數起點不同、某一方資料缺筆。"
+        ],
+        "limitsZh": "改成 2002 的效果只是發問者對一天資料的觀察；「Sierra Chart 資料不缺筆」是廠商對自家產品的說法，本站未驗證。問題沒有解決紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "I would think this is technically related as to when the count of tics for a bar is initiated.",
+          "zh": "我猜這在技術上和每根棒從什麼時候開始計數有關。",
+          "scope": "發問者 User153286 的首帖；工程支援的回覆也指向計數起點。"
+        },
+        "termNotes": [],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131"
+          ],
+          "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
+          "scope": "全部 2 則貼文；不含連結的說明頁。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2025-03-28",
+    "dateNoteZh": "首帖 2025-03-28 00:13:09，回覆 2025-03-28 01:38:02（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
+    "keyPointsZh": [
+      "把設定從 2000 改成 2002 讓外觀接近，只在發問者看的那一天成立，不代表兩邊成交資料相同。",
+      "工程支援提出兩個原因：計數起點不同、某一方資料缺筆。"
+    ],
+    "limitsZh": "改成 2002 的效果只是發問者對一天資料的觀察；「Sierra Chart 資料不缺筆」是廠商對自家產品的說法，本站未驗證。問題沒有解決紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131"
+      ],
+      "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
+      "scope": "全部 2 則貼文；不含連結的說明頁。"
+    },
+    "shortExcerpt": {
+      "en": "I would think this is technically related as to when the count of tics for a bar is initiated.",
+      "zh": "我猜這在技術上和每根棒從什麼時候開始計數有關。",
+      "scope": "發問者 User153286 的首帖；工程支援的回覆也指向計數起點。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）"
+  },
+  {
     "id": "1d596485e1eff3e7a57f",
     "url": "https://www.tradingview.com/pine-script-docs/concepts/repainting/",
     "sourceTitle": "重繪有不同種類：即時更新與偷看未來分開檢查",
@@ -7574,107 +7804,5 @@
     },
     "published": null,
     "dateNoteZh": "頁面顯示 4 月 6 日、更新 6 月 13 日；年份未可靠核對，不補造完整日期。"
-  },
-  {
-    "id": "7c42076ddc983d88797a",
-    "url": "https://www.reddit.com/r/Daytrading/comments/1osewll/price_action_al_brooks_high_win_rate/",
-    "sourceTitle": "社群自報 68% 勝率：先讀適用範圍與缺項",
-    "titleZh": "社群自報 68% 勝率：先讀適用範圍與缺項",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "留言者自報當年自訂 Brooks 風格系統勝率 68%，僅交易 MES，並有風險篩選、限價未成交及保本退出；未提供本站可對帳的完整紀錄。",
-    "readScope": "已讀提問、該留言的限制及後續回覆；未取得原始交易資料。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "reddit-winrate"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "r/Daytrading；重點留言 T3RCX"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "留言者自報當年自訂 Brooks 風格系統勝率 68%，僅交易 MES，並有風險篩選、限價未成交及保本退出；未提供本站可對帳的完整紀錄。",
-      "readScope": "已讀提問、該留言的限制及後續回覆；未取得原始交易資料。",
-      "checked": "2026-10-28",
-      "translationScope": "短句對照與繁中摘要；不整篇搬運討論串。",
-      "cardId": "reddit-winrate"
-    },
-    "published": null,
-    "dateNoteZh": "正文僅顯示相對日期；精確發帖日期未核對。"
-  },
-  {
-    "id": "7dadb93f6cae6c0032f1",
-    "url": "https://bookmap.com/learning-center/en/order-flow-phenomena/order-flow-education/amzn-absorption-and-exhaustion",
-    "sourceTitle": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
-    "titleZh": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
-    "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "bookmap-absorption-faq"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Bookmap（公開課程頁）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
-      "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
-      "checked": "2026-10-29",
-      "translationScope": "公開短答翻譯與摘要；不是五分鐘影片的完整翻譯。",
-      "cardId": "bookmap-absorption-faq"
-    },
-    "published": null,
-    "dateNoteZh": "原頁未列可核對的發布日；AMZN 是案例商品，沒有視為當日行情。"
-  },
-  {
-    "id": "91c65725042121b361d3",
-    "url": "https://www.sierrachart.com/SupportBoard.php?PostID=222357",
-    "sourceTitle": "吸收怎麼寫成條件：大 Delta 與價格進展",
-    "titleZh": "吸收怎麼寫成條件：大 Delta 與價格進展",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "留言者以較大 Delta 卻沒有相應價格進展討論吸收，並建議把價位成交量與價格條件一起用於提醒。",
-    "readScope": "已讀指定貼文文字，沒有重製其他回覆或原圖。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "sierra-absorption"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "binaryduke（自述為工具開發者與訂單流講師）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "留言者以較大 Delta 卻沒有相應價格進展討論吸收，並建議把價位成交量與價格條件一起用於提醒。",
-      "readScope": "已讀指定貼文文字，沒有重製其他回覆或原圖。",
-      "checked": "2026-10-28",
-      "translationScope": "短句翻譯與摘要；留言不等於 Sierra 官方定義。",
-      "cardId": "sierra-absorption"
-    },
-    "published": "2020-06-07",
-    "dateNoteZh": "貼文時間 2020-06-07 14:12:25；原頁未明確標示該貼文時區。"
   }
 ]
