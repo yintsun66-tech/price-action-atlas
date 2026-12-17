@@ -1,5 +1,155 @@
 [
   {
+    "id": "b0d44132ff85309e83e3",
+    "url": "https://www.tradingview.com/support/solutions/43000772907-max-drawdown-as-of-initial-capital-intrabar/",
+    "sourceTitle": "Max drawdown as % of initial capital (intrabar)",
+    "titleZh": "TradingView｜盤中最大回撤占初始資金",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "此欄位把盤中最大回撤金額換算成占初始本金的比例。讀報告時，要一起核對名稱內的盤中取樣與初始本金分母。",
+    "readScope": "實讀指定績效欄位的公式定義，並對照平台另外兩個最大回撤欄。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-plan-not-stop-only",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-intrabar-drawdown-initial-base"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tradingview-intrabar-drawdown-initial-base",
+        "url": "https://www.tradingview.com/support/solutions/43000772907-max-drawdown-as-of-initial-capital-intrabar/",
+        "sourceTitle": "Max drawdown as % of initial capital (intrabar)",
+        "sourceTitleZh": "TradingView｜盤中最大回撤占初始資金",
+        "authorConfirmed": "TradingView 支援中心",
+        "published": "",
+        "dateNoteZh": "來源未核對到首次發布或修訂確日。",
+        "readScope": "實讀指定績效欄位的公式定義，並對照平台另外兩個最大回撤欄。",
+        "summaryZh": "此欄位把盤中最大回撤金額換算成占初始本金的比例。讀報告時，要一起核對名稱內的盤中取樣與初始本金分母。",
+        "limitsZh": "本練習的兩條曲線取逐筆平倉快照，無法復原平台的盤中金額。未執行平台或比對任何券商資料。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "keyPointsZh": [
+          "比例有差異時，先核對分母與取樣時點。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000772907-max-drawdown-as-of-initial-capital-intrabar/"
+          ],
+          "accessMethod": "原始英文公開文件或作者論文",
+          "scope": "實讀指定績效欄位的公式定義，並對照平台另外兩個最大回撤欄。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "來源未核對到首次發布或修訂確日。",
+    "keyPointsZh": [
+      "比例有差異時，先核對分母與取樣時點。"
+    ],
+    "limitsZh": "本練習的兩條曲線取逐筆平倉快照，無法復原平台的盤中金額。未執行平台或比對任何券商資料。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000772907-max-drawdown-as-of-initial-capital-intrabar/"
+      ],
+      "accessMethod": "原始英文公開文件或作者論文",
+      "scope": "實讀指定績效欄位的公式定義，並對照平台另外兩個最大回撤欄。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView 支援中心"
+  },
+  {
+    "id": "b10ac85beeea7332c1fa",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "sourceTitle": "7.2.4.1. Confidence intervals",
+    "titleZh": "NIST 比例信賴區間：Wilson 與二項分布精確區間",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "本頁用二項比例說明 Wilson 信賴區間，再比較用二項分布求端點的精確方法。原頁標題沿用早期用語，文末明確區分 Wilson 與 Agresti–Coull 的 adjusted Wald 方法。",
+    "readScope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b66-nist-wilson"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b66-nist-wilson",
+        "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+        "sourceTitle": "7.2.4.1. Confidence intervals",
+        "sourceTitleZh": "NIST 比例信賴區間：Wilson 與二項分布精確區間",
+        "authorConfirmed": "NIST／SEMATECH",
+        "published": null,
+        "status": "body-summary",
+        "readScope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。",
+        "summaryZh": "本頁用二項比例說明 Wilson 信賴區間，再比較用二項分布求端點的精確方法。原頁標題沿用早期用語，文末明確區分 Wilson 與 Agresti–Coull 的 adjusted Wald 方法。",
+        "keyPointsZh": [
+          "先核對樣本數與事件數。原例為製程缺陷比例，本站以合成交易清單練習抄算區間。"
+        ],
+        "limitsZh": "二項抽樣的計算說明。存在相依性、期間改變或事後挑樣本時，涵蓋率需另行評估。區間描述比例估計的精度，不能直接換成下一筆勝率。",
+        "shortExcerpt": {
+          "en": "not symmetric about the observed proportion",
+          "zh": "不以觀察到的樣本比例為對稱中心。",
+          "scope": "原例在說明二項分布精確區間。"
+        },
+        "dateNoteZh": "頁面未列章節初版或更正日期。",
+        "checked": "2026-12-11",
+        "evidence": {
+          "urls": [
+            "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          ],
+          "accessMethod": "原始網站公開正文",
+          "scope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面未列章節初版或更正日期。",
+    "keyPointsZh": [
+      "先核對樣本數與事件數。原例為製程缺陷比例，本站以合成交易清單練習抄算區間。"
+    ],
+    "limitsZh": "二項抽樣的計算說明。存在相依性、期間改變或事後挑樣本時，涵蓋率需另行評估。區間描述比例估計的精度，不能直接換成下一筆勝率。",
+    "evidence": {
+      "urls": [
+        "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+      ],
+      "accessMethod": "原始網站公開正文",
+      "scope": "實讀 Wilson 雙側與單側區間、二項分布精確區間、例題與文末術語註。"
+    },
+    "shortExcerpt": {
+      "en": "not symmetric about the observed proportion",
+      "zh": "不以觀察到的樣本比例為對稱中心。",
+      "scope": "原例在說明二項分布精確區間。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "NIST／SEMATECH"
+  },
+  {
     "id": "b15616c1aa695f0b51fa",
     "url": "https://www.reddit.com/r/optionstrading/comments/1xgxv6d/do_you_journal_the_option_trades_you_skip_or_only/",
     "sourceTitle": "do you journal the option trades you skip, or only the ones you take?",
@@ -7355,134 +7505,5 @@
     },
     "published": null,
     "dateNoteZh": "刊物明列 Issue 55、2006 年 3 月；不以 2019 年下載路徑當成發表日期。"
-  },
-  {
-    "id": "fc5f102a8f296ec9cd48",
-    "url": "https://www.reddit.com/r/Daytrading/comments/1xebtgu/price_action_recommendations/",
-    "sourceTitle": "看完 Brooks 仍想找更基礎教材：先確認學習缺口",
-    "titleZh": "看完 Brooks 仍想找更基礎教材：先確認學習缺口",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "提問者覺得解讀常有兩種方向；回覆一方建議增加觀察練習，另一方談其他確認方法。分歧是學習感受，不能決定方法是否有效。",
-    "readScope": "已讀公開提問與可見回覆，沒有加入私群或聯絡作者。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "reddit-first-principles"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "提問 hello_diddy；短句回覆 OffbeatConcur_109"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "提問者覺得解讀常有兩種方向；回覆一方建議增加觀察練習，另一方談其他確認方法。分歧是學習感受，不能決定方法是否有效。",
-      "readScope": "已讀公開提問與可見回覆，沒有加入私群或聯絡作者。",
-      "checked": "2026-10-28",
-      "translationScope": "必要短句翻譯與來源摘要；不同回覆不合併成社群共識。",
-      "cardId": "reddit-first-principles"
-    },
-    "published": null,
-    "dateNoteZh": "頁面只見相對時間，精確發布日未核對，不稱為今天新帖。"
-  },
-  {
-    "id": "fcf8997c72866e681dbd",
-    "url": "https://en.wikibooks.org/w/index.php?oldid=4351762&title=Technical_Analysis%2FPatterns",
-    "sourceTitle": "Technical Analysis／Patterns — Targets 指定選段",
-    "titleZh": "Technical Analysis／Patterns — Targets 指定選段",
-    "titleCoverage": "existing-label",
-    "status": "licensed-excerpt",
-    "summaryZh": "原文以整理前的價格移動幅度作為突破後目標的參考，並以股票先漲5的例子說明；沒有給出回補或目標達成率。",
-    "readScope": "Targets 完整小節的四段正文與兩行製圖占位文字；第三、第四段採逐句對照。不含其他小節、導覽或來源圖片，也不是整章翻譯。",
-    "checked": "2026-10-31",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "licensed-measured-move",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "licensed-trends",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "licensed-range-consolidation",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "licensed-continuation-reversal",
-        "index": 0
-      },
-      {
-        "kind": "article-source",
-        "id": "licensed-support-resistance",
-        "index": 0
-      },
-      {
-        "kind": "licensed-excerpt",
-        "id": "licensed-measured-move"
-      },
-      {
-        "kind": "licensed-excerpt",
-        "id": "licensed-trends"
-      },
-      {
-        "kind": "licensed-excerpt",
-        "id": "licensed-range-consolidation"
-      },
-      {
-        "kind": "licensed-excerpt",
-        "id": "licensed-continuation-reversal"
-      },
-      {
-        "kind": "licensed-excerpt",
-        "id": "licensed-support-resistance"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "existingLicensed": [
-      {
-        "articleId": "licensed-measured-move",
-        "scope": "Targets 完整小節的四段正文與兩行製圖占位文字；第三、第四段採逐句對照。不含其他小節、導覽或來源圖片，也不是整章翻譯。",
-        "license": "CC BY-SA 4.0",
-        "revision": "2026-12-13"
-      },
-      {
-        "articleId": "licensed-trends",
-        "scope": "Trends 主標題下的三段正文與一行製圖占位文字，加上完整 Up-Trend 子小節的一段正文（拆為三句對照）；不含 Range-bound / Oscillating 或其他小節。",
-        "license": "CC BY-SA 4.0",
-        "revision": "2026-10-31"
-      },
-      {
-        "articleId": "licensed-range-consolidation",
-        "scope": "完整 Range-bound / Oscillating 子小節的三段正文與一行製圖占位文字；不含前面的 Up-Trend 或後面的 Patterns。",
-        "license": "CC BY-SA 4.0",
-        "revision": "2026-10-28"
-      },
-      {
-        "articleId": "licensed-continuation-reversal",
-        "scope": "章首三段導言（第三段為原表引介）及含十一列的上／下趨勢型態原表，加上 Patterns 父節七段正文、一行占位文字與延續、反轉、K 線三個完整子小節。依各部分原順序對照；不含其餘主節、導覽或來源圖片，不宣稱整章全文核對完成。",
-        "license": "CC BY-SA 4.0",
-        "revision": "2026-11-01"
-      },
-      {
-        "articleId": "licensed-support-resistance",
-        "scope": "原章兩個 Support and Resistance 同名小節：第一節三段正文，第二節四段正文與兩行製圖占位文字，依各節原順序完整對照。不含其餘小節、導覽或來源圖片；不是整章。",
-        "license": "CC BY-SA 4.0",
-        "revision": "2026-10-31"
-      }
-    ]
   }
 ]

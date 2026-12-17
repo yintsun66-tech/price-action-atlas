@@ -191,9 +191,9 @@ test('內外區間共用同一組收盤，較高週期不回填到較早時點',
 
   const range = articles.find(article => article.id === 'bp2-range-location');
   const contextArticle = articles.find(article => article.id === 'brooks-context-first');
-  assert.equal(range.sections.find(section=>section.heading.includes('突破小區間後')).paragraphs[0], contextArticle.sections.at(-1).paragraphs[0]);
+  assert.equal(range.sections.find(section=>section.heading.includes('突破小區間後')).paragraphs[0], contextArticle.sections.find(section=>section.heading.includes('十分鐘收在外側')).paragraphs[0]);
   assert.match(range.caseQuiz.find(quiz=>quiz.question.startsWith('小區間上緣 25,100')).explanation, /25,100 ＜ 25,110 ＜ 25,120/);
-  assert.match(contextArticle.caseQuiz.at(-1).explanation, /10:30:03.*25,130/);
+  assert.match(contextArticle.caseQuiz.find(quiz=>quiz.question.includes('10:30:03')).explanation, /10:30:03.*25,130/);
   assert.match(read('images/study/range-inner-and-outer-close.svg'), /外框上緣 10 點/);
   assert.match(read('images/study/context-event-time-nested-range.svg'), /三十分鐘未完成/);
 });
@@ -745,7 +745,7 @@ test('歷史批次用語改為確切日期，社群區標出最近收錄日', ()
   const community = JSON.parse(read('reading/community.json'));
   assert.ok(!JSON.stringify(community).includes('本批'));
   const html = read('index.html');
-  assert.match(html, /累積 56 篇選讀；最近一次收錄於 2026-12-16，新增 1 篇。/);
+  assert.match(html, /累積 57 篇選讀；最近一次收錄於 2026-12-16，新增 1 篇。/);
   assert.ok(!/<summary>前批：/.test(html));
   const older = html.slice(html.indexOf('<summary>早期教材入口</summary>'));
   const days = [...older.slice(0, older.indexOf('</details>')).matchAll(/<span>(2026-\d{2}-\d{2}) /g)].map(match => match[1]);
@@ -769,4 +769,72 @@ test('機構品牌保留原名，單獨的 CME 仍附中文', () => {
       .filter(section => section.heading.startsWith('進階｜')).flatMap(section => section.paragraphs || [])),
   ];
   for (const text of prose) assert.equal(c.AtlasZh.text(text), text, text.slice(0, 40));
+});
+
+test('主線第一篇與交易日誌：圖、表與自測共用同一組數字，例題旁的圖不重複', () => {
+  const figures = JSON.parse(read('reading/figures.json'));
+  const context = articles.find(article => article.id === 'brooks-context-first');
+  const journal = articles.find(article => article.id === 'practice-journal-before-after');
+  const contextFigure = figures.figures.find(item => item.id === 'brooks-context-first-map');
+  const journalFigure = figures.figures.find(item => item.id === 'practice-journal-before-after-map');
+  // 同一組數字：上緣 110、最高 112、收 109；10:20 收 111 才追加。
+  const contextSvg = read(contextFigure.src);
+  for (const text of ['事前上緣 110', '最高 112', '收 109', '收 111', '第 1 版原文保留']) assert.ok(contextSvg.includes(text), text);
+  assert.deepEqual(guides['brooks-context-first'].table.rows[0], ['事實', '最高 112 超過 110；收盤 109 回到上緣內。']);
+  assert.equal(guides['brooks-context-first'].figure.src, contextFigure.src);
+  assert.equal(context.sections[contextFigure.afterSection].heading, '一、把一句判斷拆成三個欄位');
+  assert.deepEqual(context.caseQuiz.slice(0, 3).map(quiz => quiz.answerIndex), [1, 1, 1]);
+  assert.match(context.caseQuiz[0].explanation, /收盤 109 要到 10:10 收線才知道/);
+  assert.ok(context.caseQuiz.some(quiz => quiz.question.includes('10:30:03')));
+  assert.ok(context.courseRefs.some(ref => ref.unit === '08A' && /未觀看付費影片/.test(ref.relation)));
+  assert.match(context.provenance, /五節基礎正文、兩節進階延伸/);
+  assert.equal(context.sections.filter(section => !section.heading.startsWith('進階')).length, 5);
+  assert.equal(context.sections.filter(section => section.heading.startsWith('進階')).length, 2);
+  for (const unit of context.courseRefs.map(ref => ref.unit)) assert.ok(context.provenance.includes(unit), unit);
+  const journalSvg = read(journalFigure.src);
+  for (const text of ['DEMO:X:10:05:LONG:v1', '收 100.8', '收 99.7', '交易損益：不適用', '仍是 1']) assert.ok(journalSvg.includes(text), text);
+  assert.equal(journal.sections[journalFigure.afterSection].heading, '原創導讀｜資訊更新不等於刪除舊判斷');
+  // 章節中的連結引用圖名，圖上第一行就要是同一個標題。
+  for (const [figure, svg] of [[contextFigure, contextSvg], [journalFigure, journalSvg]]) assert.ok(svg.includes('font-weight="700">' + figure.title + '</text>'), figure.id);
+  const nested = figures.figures.find(item => item.id === 'context-event-time-nested-range');
+  assert.match(context.sections[nested.afterSection].heading, /^進階｜十分鐘收在外側/);
+  assert.match(journal.caseQuiz[2].explanation, /不能證明這套規則有優勢/);
+  assert.ok(journal.caseQuiz.at(-1).question.includes('10:06'));
+
+  // 開頭例題旁已有的圖，在章節中改為回到上方的連結；「整理圖」分頁仍顯示完整圖。
+  const renderer = {AtlasFigureData:figures, AtlasReadingGuideData:guides};
+  vm.runInNewContext(read('reader-figures.js'), renderer);
+  const inline = renderer.AtlasFigures.render(context, contextFigure.afterSection);
+  assert.match(inline, /atlas-figure-ref/);
+  assert.doesNotMatch(inline, /<img/);
+  assert.match(renderer.AtlasFigures.renderAll(context), new RegExp('<img src="' + contextFigure.src));
+  // 有逐步練習的文章，例題圖收在摺疊區，章節圖照常顯示。
+  const replay = articles.find(article => article.caseQuiz?.some(quiz => quiz.afterBar != null) && guides[article.id]?.figure);
+  const replayFigure = figures.figures.find(item => item.article === replay.id && item.src === guides[replay.id].figure.src);
+  assert.match(renderer.AtlasFigures.render(replay, replayFigure.afterSection), /<img/);
+
+  // 新寫的中文段落與自測，經中文呈現層後不變（不另附重複的「英文原版」）。
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-92.json'), 'utf8'));
+  const prose = [
+    ...reviews.flatMap(review => [review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
+    ...context.sections.find(section => section.heading.includes('事後標出的訊號棒')).paragraphs,
+    context.provenance,
+    ...[...context.caseQuiz, ...journal.caseQuiz].flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text), text, text.slice(0, 40));
+
+  const community = JSON.parse(read('reading/community.json'));
+  const card = community.items.find(item => item.id === 'brooks-forum-08a-signal-bar-hindsight');
+  assert.equal(card.batch, 119);
+  assert.match(card.review.limits, /不是 Al 或課程團隊的說法/);
+
+  const html = read('index.html');
+  assert.doesNotMatch(html, /張原創向量圖/);
+  assert.match(html, /<strong>123<\/strong><span>張原創整理圖<\/span>/);
+  assert.match(html, /篇 2026-10-28 新增導讀/);
+  assert.doesNotMatch(html, /translation-coverage-note">(?:<summary>[^<]*<\/summary>)?<strong>\d{2}\.\d{2} /);
+  assert.match(html, /<strong>2026-11-14 主線例題補齊：/);
 });

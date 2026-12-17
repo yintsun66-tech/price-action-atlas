@@ -41,3 +41,6 @@
 .atlas-recent-updates p{margin:4px 0 0}
 .atlas-older-updates>summary{cursor:pointer;font-weight:650;padding:12px 0}
 @media(max-width:600px){.atlas-recent-updates li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.atlas-figure-ref{margin:22px 0;padding:14px 18px;border-left:4px solid #9fb3c8;background:#f6f8fb;border-radius:0 12px 12px 0;font-size:17px;line-height:1.9;color:#3f4b5a}
+.atlas-figure-ref a{font-weight:750;white-space:nowrap}
+.reader-guide-figure{scroll-margin-top:84px}

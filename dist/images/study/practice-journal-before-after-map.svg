@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" role="img" aria-labelledby="t d"><title id="t">盤中筆記與盤後結果分開保存</title><desc id="d">本站原創整理 · 每格是一個可核對的問題。本站原創合成教學圖；不是即時行情、原作者圖表或績效證據。</desc><rect width="960" height="530" rx="22" fill="#fff"/><g font-family="-apple-system,BlinkMacSystemFont,'Microsoft JhengHei',sans-serif"><text x="40" y="49" fill="#1d1d1f" font-size="28" font-weight="760" text-anchor="start">盤中筆記與盤後結果分開保存</text><text x="40" y="85" fill="#586272" font-size="21" font-weight="450" text-anchor="start">本站原創整理 · 每格是一個可核對的問題</text><rect x="40" y="118" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">01  時點A</text><text x="62" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">只記可見結構與下一步</text><rect x="500" y="118" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">02  時點B</text><text x="522" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">收到新資料追加修正</text><rect x="40" y="278" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">03  盤後</text><text x="62" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">另列結果，不擦舊文字</text><rect x="500" y="278" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">04  週末</text><text x="522" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">只挑一個可檢查問題</text><text x="40" y="454" fill="#586272" font-size="21" font-weight="450" text-anchor="start">每次更新都保存當時資料，不以後來結果回填原判斷。</text><path d="M40 482H920" stroke="#dce3ed"/><text x="40" y="510" fill="#586272" font-size="19" font-weight="450" text-anchor="start">原創合成示意 · 非真實行情／交易訊號 · 價格、量與事件均須另行驗證</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="860" viewBox="0 0 640 860" role="img" aria-labelledby="t d">
+<title id="t">同一個識別碼：一列紀錄，按時點追加</title>
+<desc id="d">本站合成回放候選 DEMO:X:10:05:LONG:v1，只觀察、未送單。A：10:05 收 100.8，高於事前上緣 100，寫下可能延續並只觀察。B：10:15 收 99.7，回到 100 以下，追加更新並保留 A 原文。盤後：重新整理後看到兩次仍是一個候選；沒有成交，交易損益填不適用，不寫成避開虧損。週末：只挑一項流程問題改善。</desc>
+<rect width="640" height="860" rx="24" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+  <text x="30" y="52" font-size="30" font-weight="700">同一個識別碼：一列紀錄，按時點追加</text>
+  <text x="30" y="90" font-size="21" fill="#4b5d6e">DEMO:X:10:05:LONG:v1｜合成回放，只觀察未送單</text>
+  <rect x="22" y="112" width="596" height="176" rx="18" fill="#fff" stroke="#20758c" stroke-width="3"/>
+  <text x="42" y="152" font-size="25" font-weight="700" fill="#20758c">A｜10:05 收線時的原稿</text>
+  <text x="42" y="192" font-size="23">事實：收 100.8，高於事前上緣 100</text>
+  <text x="42" y="230" font-size="23">假說：可能延續，尚未確認</text>
+  <text x="42" y="268" font-size="23">動作：只觀察，等 10:15 收線</text>
+  <rect x="22" y="304" width="596" height="138" rx="18" fill="#fff" stroke="#9d4f51" stroke-width="3"/>
+  <text x="42" y="344" font-size="25" font-weight="700" fill="#9d4f51">B｜10:15 追加，不改 A</text>
+  <text x="42" y="384" font-size="23">事實：收 99.7，回到 100 以下</text>
+  <text x="42" y="422" font-size="23">更新：延續假說依事前條件降級</text>
+  <rect x="22" y="458" width="596" height="176" rx="18" fill="#fff" stroke="#46617e" stroke-width="3"/>
+  <text x="42" y="498" font-size="25" font-weight="700" fill="#46617e">盤後｜同一個識別碼的結果欄</text>
+  <text x="42" y="538" font-size="23">候選數：1（重新整理看到 2 次，仍是 1）</text>
+  <text x="42" y="576" font-size="23">成交：無；交易損益：不適用</text>
+  <text x="42" y="614" font-size="23">不寫成「避開虧損」或「少賺多少」</text>
+  <rect x="22" y="650" width="596" height="138" rx="18" fill="#fff" stroke="#9b671d" stroke-width="3"/>
+  <text x="42" y="690" font-size="25" font-weight="700" fill="#9b671d">週末｜只挑一項流程問題</text>
+  <text x="42" y="730" font-size="23">例：下週候選一出現就先存時間</text>
+  <text x="42" y="768" font-size="23">不同時改突破條件、停損與口數</text>
+  <text x="30" y="830" font-size="19" fill="#4b5d6e">原創合成示意 · 非 Galen Woods 原文範例或真實帳戶紀錄</text>
+</g>
+</svg>

@@ -4,6 +4,59 @@
   "policy": "編輯選讀順序依本專案學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brooks-forum-08a-signal-bar-hindsight",
+      "platform": "Brooks Trading Course 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "David（發問者）；回覆者 Hunter、Daniel、Steven，版上身分皆為 Member",
+      "title": "投影片上的訊號棒，當時看得出來嗎？",
+      "originalTitle": "Video 8A – Slide 10 Signal Bars",
+      "url": "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-8a-slide-10-signal-bars/",
+      "published": "2025-06-30",
+      "dateNote": "首帖 2025-06-30（頁面為日／月／年，時區未標）；2025-07-01 有回覆，2026-01-13 另有兩則。未見 Al 或管理員回覆。",
+      "summary": "會員認為 08A 投影片上的買進訊號棒是事後才標的。另一位會員回覆：每根棒都可能成為訊號棒，差別在位置——發問者指的強陽棒在壓力附近，投影片那根是空方突破失敗後、靠近支撐的回測。之後也有會員部分不同意。",
+      "quote": {
+        "en": "Context is what made it the better entry and therefore the better signal to take.",
+        "zh": "讓它成為較好的進場、因而較值得採用的訊號，是背景。",
+        "context": "Hunter 2025-07-01 的回覆；版上身分為一般會員。"
+      },
+      "access": "實讀全部 9 則公開貼文；附圖與付費投影片未取得，未讀其他投影片或 08B。",
+      "translation": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "review": {
+        "basis": "討論串文字與回覆者的版上身分可核對；投影片內容無法核對。",
+        "learning": "練習時先遮住右側，只用收線當下看得到的棒寫理由；同一根強陽棒在壓力或支撐附近，意義不同。",
+        "limits": "一般會員的意見，彼此也不一致，不是 Al 或課程團隊的說法；附圖未見，本站不重建該圖，也不判定誰對。",
+        "engagement": "反應數與檢視數不當作教學評分或獲利證據。"
+      },
+      "figure": {
+        "src": "images/study/brooks-context-first-map.svg",
+        "alt": "站內合成練習：事前上緣 110，10:10 收線的棒最高 112、收 109；10:20 收 111 後才追加第 2 版。",
+        "caption": "數字為站內合成練習，不是投影片或討論串裡的價格。"
+      },
+      "related": [
+        "brooks-context-first",
+        "louie-context-pairs"
+      ],
+      "tags": [
+        "訊號棒",
+        "事後標記",
+        "背景與位置"
+      ],
+      "batch": 119,
+      "collected": "2026-12-16",
+      "checked": "2026-12-16",
+      "courseRefs": [
+        {
+          "version": "Main／Forex 共用基礎",
+          "unit": "08A",
+          "topic": "K 棒、交易設定與訊號棒",
+          "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
+          "relation": "相關主題補讀；公開討論區的會員討論以此單元第 10 張投影片為題。公開頁標題與兩門課會員限定說明已核對，未觀看付費影片或投影片。"
+        }
+      ],
+      "status": "body-summary"
+    },
+    {
       "id": "sierra-attached-stop-day-expiry",
       "platform": "Sierra Chart 公開支援區",
       "kind": "community",
@@ -2457,6 +2510,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 119,
+      "title": "第一百一十九批｜2026-12-16 訊號棒與事後標記"
+    },
+    {
       "batch": 118,
       "title": "第一百一十八批｜2026-12-16 委託效期與保護停損"
     },
@@ -2554,16 +2611,16 @@
     }
   ],
   "intro": {
-    "heading": "候選到期了，掛著的委託不一定跟著取消",
-    "text": "2026-12-16 新增 Sierra Chart 公開討論：附掛停損的效期設成 DAY，休市後到期。可搭配主線練習比較 IOC、FOK 與 ROD。",
+    "heading": "投影片上的訊號棒，當時看得出來嗎？",
+    "text": "2026-12-16 新增 Brooks 公開討論區的會員討論：同一根強陽棒在壓力或支撐附近，意義不同。可搭配主線第一篇，練習只用收線當下看得到的資訊寫理由。",
     "links": [
       {
-        "id": "louie-wait-cancel",
-        "label": "練習候選期限與委託效期"
+        "id": "brooks-context-first",
+        "label": "練習先分事實、解讀與行動"
       },
       {
-        "id": "brooks-order-intent",
-        "label": "核對保護單是否真的存在"
+        "id": "louie-context-pairs",
+        "label": "比較同一形態在不同位置"
       }
     ]
   }
