@@ -68,7 +68,7 @@
 ## 編輯、驗證與發布
 
 1. 確認工作目錄及 GitHub main 為最新。核對 [最新發布版本](https://yintsun66-tech.github.io/price-action-atlas/version.json)，查 CHANGELOG.md、release.json 與最近的教材紀錄。不依歷史段落中的「最新」字樣決定重建入口。
-2. 先選既有文章校讀。新增數字算例時，用同一組資料同步正文、圖、表及答案。圖解標明合成資料；保留既有文章 ID、來源日期、筆記格式及原文。新增或續讀英文來源時，詳列實讀範圍及授權，更新來源清冊。
+2. 先選既有文章校讀。新增數字算例時，用同一組資料同步正文、圖、表及答案。股價例子用台積電真實日線，取自 `dist/reading/tsmc-2330-daily.json`；沒有公開資料的委託、張數與成交回報標明是假設；保留既有文章 ID、來源日期、筆記格式及原文。新增或續讀英文來源時，詳列實讀範圍及授權，更新來源清冊。
 3. 每批更新 `reading/content-updates.json` 並保留採用、略過、取得失敗紀錄。同步必要的閱讀目錄及圖解索引。最新教材生成器以 release.json 的 contentBuild 為準；翻譯、中文優先與閱讀版面由 `scripts/build-current.cjs` 接續生成。
 4. 依 [版本規則](versioning.md) 升版，完成 npm run build、npm test、重建穩定、子路徑資產與桌面／窄版閱讀器檢查。備份、筆記及帳戶憑證不得上傳 GitHub。
 5. 推送 main 通過 GitHub Actions 後，推送不可覆寫的版本標籤。確認標籤的建置、GitHub Pages 線上版號、修改的教材與同版本 GitHub Release 均成功。歷史 Sites 流程保留於遷移前紀錄。

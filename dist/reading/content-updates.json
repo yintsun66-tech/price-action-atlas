@@ -2,6 +2,33 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch126-20261222",
+      "collected": "2026-12-22",
+      "updated": "2026-12-22",
+      "timezone": "Asia/Taipei",
+      "description": "交易例子開始換成台積電（2330）真實股價。第一組五篇：讀 K 棒、訂單卡、小賺多次、R 與部位大小、結構停損，用 2026-12-21 與 12-22 兩根日線和台股費率重算。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-candle-evidence",
+        "brooks-order-intent",
+        "brooks-scalp-math",
+        "practice-risk-in-r",
+        "pp2-structural-stop"
+      ],
+      "sources": [
+        "https://www.twse.com.tw/en/products/system/trading.html",
+        "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E",
+        "https://www.brookstradingcourse.com/analysis/e-mini-weak-follow-through-for-bears/",
+        "https://www.brookstradingcourse.com/analysis/emini-high-1-buy-signal-bar-at-resistance/"
+      ],
+      "notes": [
+        "股價來自臺灣證券交易所「上市個股日成交資訊」，依政府資料開放授權條款第 1 版使用；資料檔為 reading/tsmc-2330-daily.json。",
+        "委託、張數、帳戶金額、盤中時間與成交回報沒有公開資料，仍是假設，文中逐處標明。",
+        "需要連續多根棒的例子還沒有換，等取得可公開使用的歷史日線再處理。",
+        "新增證交所交易制度英文頁與證券交易稅條例英譯兩筆英文來源，另實讀 Brad Wolff 兩篇日報。略過與限制見 docs/content-batch126.md。"
+      ]
+    },
+    {
       "id": "content-batch125-20261222",
       "collected": "2026-12-22",
       "updated": "2026-12-22",

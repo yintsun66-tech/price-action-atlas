@@ -24,14 +24,14 @@
       "translation": "繁中摘要與一則短句對照；不翻譯整串討論。",
       "review": {
         "basis": "公開論壇可逐則核對；回答者是論壇版主，頁面沒有 Al Brooks 或課程團隊的回覆。",
-        "learning": "搭配風險一篇的第四節：股票可以買到剛好的股數，微台一口是最小單位，口數只能向下取整。",
+        "learning": "搭配風險一篇的第四節：論壇的例子沒有計入成本，股數剛好整除；台積電的練習加上成本後，股數要向下取整。",
         "limits": "版主不代表 Al Brooks 本人；股數算例不含手續費與滑價；討論沒有標示已解決。",
         "engagement": "按讚數不當作評分或獲利證據。"
       },
       "figure": {
         "src": "images/study/practice-risk-sizing-budgets.svg",
-        "alt": "站內合成練習：停損 30、50、80 點，一口 400、600、900 元；預算 250 元都是 0 口，預算 1,000 元分別 2、1、1 口。",
-        "caption": "數字為站內合成練習，不是論壇原帖的例子。"
+        "alt": "台積電練習：進場 2,195，停損 2,140、2,120、1,965，每股風險 67.84、87.84、242.84 元；預算 250 元可買 3、2、1 股，預算 1,000 元可買 14、11、4 股。",
+        "caption": "股價是台積電真實日線，帳戶與委託是假設；不是論壇原帖的例子。"
       },
       "courseRefs": [
         {
@@ -63,7 +63,7 @@
       "kind": "community",
       "language": "en",
       "author": "Taiwan_Bear（TradingView 使用者）",
-      "title": "帳戶 1 萬美元、每筆冒 1%：BTC 部位 700 美元，搬到微台會變幾口？",
+      "title": "帳戶 1 萬美元、每筆冒 1%：BTC 部位 700 美元，搬到台股要多算什麼？",
       "originalTitle": "How to calculate position size ?",
       "url": "https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size",
       "published": "2020-04-29",
@@ -78,14 +78,14 @@
       "translation": "繁中摘要與一則短句對照；不翻譯全文。",
       "review": {
         "basis": "算式可用文中數字回算：100 ÷ (1,000 ÷ 7,000)＝700 美元。",
-        "learning": "和風險一篇對照：加密貨幣現貨可以細分部位，微台要先加上每口的來回成本，再向下取整。",
+        "learning": "和風險一篇對照：加密貨幣現貨可以細分部位，台股要先加上每股的來回成本，再向下取整到整股或整張。",
         "limits": "使用者自撰的教育文章；未計成本、滑價與跳空，100 美元是計畫風險，不是虧損上限。",
         "engagement": "頁面計數沒有標示意義，不當作評分或獲利證據。"
       },
       "figure": {
         "src": "images/study/practice-risk-sizing-budgets.svg",
-        "alt": "站內合成練習：微台每口的計畫風險要加上成本，口數向下取整。",
-        "caption": "數字為站內合成練習，不是原文的例子。"
+        "alt": "台積電練習：每股計畫風險要加上成本，股數向下取整。",
+        "caption": "股價是台積電真實日線，帳戶與委託是假設；不是原文的例子。"
       },
       "related": [
         "practice-risk-in-r"
@@ -128,8 +128,8 @@
       },
       "figure": {
         "src": "images/study/candle-two-backgrounds.svg",
-        "alt": "站內合成練習：同一根開 100、高 110、低 98、收 108 的棒，放在區間上半部與剛離開區間兩種背景。",
-        "caption": "數字為站內合成練習，不是論壇原帖的圖。"
+        "alt": "台積電 2026-12-21 同一根日線，分別放在上個月的高低區間與前一日收盤兩種背景。",
+        "caption": "K 棒是台積電真實日線，背景與條件由本站編寫；不是論壇原帖的圖。"
       },
       "related": [
         "brooks-candle-evidence",

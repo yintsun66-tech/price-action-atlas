@@ -1,0 +1,31 @@
+{
+  "code": "2330",
+  "name": "台積電",
+  "market": "臺灣證券交易所上市",
+  "currency": "TWD",
+  "unit": "元／股；成交股數為股，成交金額為元",
+  "priceBasis": "原始成交價，未還原除權息",
+  "source": {
+    "provider": "臺灣證券交易所",
+    "dataset": "上市個股日成交資訊",
+    "page": "https://data.gov.tw/dataset/11549",
+    "license": "政府資料開放授權條款－第1版",
+    "licenseUrl": "https://data.gov.tw/license",
+    "endpoints": {
+      "daily": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
+      "dailyCsv": "https://www.twse.com.tw/exchangeReport/STOCK_DAY_ALL?response=open_data",
+      "monthly": "https://openapi.twse.com.tw/v1/exchangeReport/FMSRFK_ALL"
+    }
+  },
+  "checked": "2026-12-22",
+  "bars": [
+    {"date": "2026-12-21", "o": 2160, "h": 2200, "l": 2145, "c": 2195, "change": 70, "shares": 28841692, "value": 62875317915, "trades": 84807},
+    {"date": "2026-12-22", "o": 2165, "h": 2180, "l": 2135, "c": 2145, "change": -50, "shares": 23081444, "value": 49799225785, "trades": 82768}
+  ],
+  "months": [
+    {"month": "2026-11", "h": 2395, "l": 1970, "vwap": 2188.71}
+  ],
+  "derived": {
+    "2026-12-18": {"c": 2125, "from": "2026-12-21 收盤 2,195 減漲跌價差 70"}
+  }
+}

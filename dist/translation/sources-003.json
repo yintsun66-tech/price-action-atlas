@@ -1,5 +1,266 @@
 [
   {
+    "id": "febf783068f48566709c",
+    "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
+    "sourceTitle": "Trader Training Call With Price Action Trader Al Brooks",
+    "titleZh": "Brooks 訓練訪談：原始播放頁本次未取得",
+    "titleCoverage": "reviewed-title",
+    "status": "unavailable",
+    "summaryZh": "本次未取得原始播放頁與字幕；官方文章仍可核對播放入口。本站另提供該官網介紹摘要，沒有將影片正文列為完成。",
+    "readScope": "YouTube watch 與 embed 直接頁面取得失敗，未取得字幕或觀看影片；入口與介紹僅由 Brooks 官方文章核對。",
+    "checked": "2026-11-01",
+    "inventoried": "2026-11-01",
+    "locations": [
+      {
+        "kind": "media",
+        "id": "v07"
+      },
+      {
+        "kind": "review",
+        "id": "source-b21-brooks-youtube"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b21-brooks-youtube",
+        "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
+        "sourceTitle": "Trader Training Call With Price Action Trader Al Brooks",
+        "sourceTitleZh": "Brooks 訓練訪談：原始播放頁本次未取得",
+        "authorConfirmed": "Al Brooks（依 Brooks 官網交叉連結）",
+        "published": null,
+        "checked": "2026-11-01",
+        "status": "unavailable",
+        "readScope": "YouTube watch 與 embed 直接頁面取得失敗，未取得字幕或觀看影片；入口與介紹僅由 Brooks 官方文章核對。",
+        "summaryZh": "本次未取得原始播放頁與字幕；官方文章仍可核對播放入口。本站另提供該官網介紹摘要，沒有將影片正文列為完成。",
+        "keyPointsZh": [
+          "播放入口可辨識，不等於字幕或影片內容已讀。"
+        ],
+        "limitsZh": "YouTube 上架日期、目前片長、觀看數及內容細節未核對，不能由第三方摘要補成已完成。",
+        "evidence": {
+          "urls": [
+            "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
+            "https://www.brookstradingcourse.com/price-action/ukspreadbetting-webinar-al-brooks/"
+          ],
+          "accessMethod": "直接讀取失敗，改核對官方交叉連結作入口證據",
+          "scope": "失敗來源保留；官網介紹另列實讀紀錄。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（共用基礎）",
+            "unit": "15A",
+            "topic": "突破",
+            "relation": "相關主題補讀；不是本訪談的原始課程出處，未觀看付費影片。",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/"
+          },
+          {
+            "version": "Main（共用基礎）",
+            "unit": "33A",
+            "topic": "保護停損",
+            "relation": "相關主題補讀；依公開課綱核對主題，不表示已讀本訪談細節。",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（共用基礎）",
+        "unit": "15A",
+        "topic": "突破",
+        "relation": "相關主題補讀；不是本訪談的原始課程出處，未觀看付費影片。",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/"
+      },
+      {
+        "version": "Main（共用基礎）",
+        "unit": "33A",
+        "topic": "保護停損",
+        "relation": "相關主題補讀；依公開課綱核對主題，不表示已讀本訪談細節。",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/"
+      }
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "播放入口可辨識，不等於字幕或影片內容已讀。"
+    ],
+    "limitsZh": "YouTube 上架日期、目前片長、觀看數及內容細節未核對，不能由第三方摘要補成已完成。",
+    "evidence": {
+      "urls": [
+        "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
+        "https://www.brookstradingcourse.com/price-action/ukspreadbetting-webinar-al-brooks/"
+      ],
+      "accessMethod": "直接讀取失敗，改核對官方交叉連結作入口證據",
+      "scope": "失敗來源保留；官網介紹另列實讀紀錄。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Al Brooks（依 Brooks 官網交叉連結）"
+  },
+  {
+    "id": "ffa2a347ae824ba155ac",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
+    "sourceTitle": "2000 Tic chart different from Ninja Trader Tic chart",
+    "titleZh": "Sierra Chart 公開支援區｜2000 筆圖和 NinjaTrader 不同，改成 2002 後看似一樣",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者跟著一位用 NinjaTrader 2000 筆圖的交易者學習，對方資料來源不明。兩邊的高低點價位相同，到達高低點的棒卻不同；發問者說，以 2025-03-27 的資料，把 Sierra Chart 改成 2002 筆後看起來幾乎一樣，問能否完全對齊。工程支援回覆，最可能的原因是每根棒開始計數的時刻不同，也可能是其中一方的資料缺筆，並說 Sierra Chart 自己的資料不缺筆；結論是要完全一致大概非常困難。",
+    "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "sierra-thread-99131-2000-vs-2002"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-thread-99131-2000-vs-2002",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
+        "sourceTitle": "2000 Tic chart different from Ninja Trader Tic chart",
+        "sourceTitleZh": "Sierra Chart 公開支援區｜2000 筆圖和 NinjaTrader 不同，改成 2002 後看似一樣",
+        "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）",
+        "published": "2025-03-28",
+        "dateNoteZh": "首帖 2025-03-28 00:13:09，回覆 2025-03-28 01:38:02（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
+        "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀。",
+        "summaryZh": "發問者跟著一位用 NinjaTrader 2000 筆圖的交易者學習，對方資料來源不明。兩邊的高低點價位相同，到達高低點的棒卻不同；發問者說，以 2025-03-27 的資料，把 Sierra Chart 改成 2002 筆後看起來幾乎一樣，問能否完全對齊。工程支援回覆，最可能的原因是每根棒開始計數的時刻不同，也可能是其中一方的資料缺筆，並說 Sierra Chart 自己的資料不缺筆；結論是要完全一致大概非常困難。",
+        "keyPointsZh": [
+          "把設定從 2000 改成 2002 讓外觀接近，只在發問者看的那一天成立，不代表兩邊成交資料相同。",
+          "工程支援提出兩個原因：計數起點不同、某一方資料缺筆。"
+        ],
+        "limitsZh": "改成 2002 的效果只是發問者對一天資料的觀察；「Sierra Chart 資料不缺筆」是廠商對自家產品的說法，本站未驗證。問題沒有解決紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "I would think this is technically related as to when the count of tics for a bar is initiated.",
+          "zh": "我猜這在技術上和每根棒從什麼時候開始計數有關。",
+          "scope": "發問者 User153286 的首帖；工程支援的回覆也指向計數起點。"
+        },
+        "termNotes": [],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131"
+          ],
+          "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
+          "scope": "全部 2 則貼文；不含連結的說明頁。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2025-03-28",
+    "dateNoteZh": "首帖 2025-03-28 00:13:09，回覆 2025-03-28 01:38:02（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
+    "keyPointsZh": [
+      "把設定從 2000 改成 2002 讓外觀接近，只在發問者看的那一天成立，不代表兩邊成交資料相同。",
+      "工程支援提出兩個原因：計數起點不同、某一方資料缺筆。"
+    ],
+    "limitsZh": "改成 2002 的效果只是發問者對一天資料的觀察；「Sierra Chart 資料不缺筆」是廠商對自家產品的說法，本站未驗證。問題沒有解決紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131"
+      ],
+      "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
+      "scope": "全部 2 則貼文；不含連結的說明頁。"
+    },
+    "shortExcerpt": {
+      "en": "I would think this is technically related as to when the count of tics for a bar is initiated.",
+      "zh": "我猜這在技術上和每根棒從什麼時候開始計數有關。",
+      "scope": "發問者 User153286 的首帖；工程支援的回覆也指向計數起點。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）"
+  },
+  {
+    "id": "1d596485e1eff3e7a57f",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/repainting/",
+    "sourceTitle": "重繪有不同種類：即時更新與偷看未來分開檢查",
+    "titleZh": "重繪有不同種類：即時更新與偷看未來分開檢查",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
+    "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查任何相關腳本的實際程式。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 1
+      },
+      {
+        "kind": "community",
+        "id": "tv-repainting-definition"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "TradingView"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
+      "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查任何相關腳本的實際程式。",
+      "checked": "2026-10-29",
+      "translationScope": "短句與繁中摘要，不轉載完整文件或程式碼。",
+      "cardId": "tv-repainting-definition"
+    },
+    "published": null,
+    "dateNoteZh": "文件未提供本輪可核對的發布日；查核的是目前可讀的 v6 文件。"
+  },
+  {
+    "id": "223ed9e47d26a4e68640",
+    "url": "https://www.adamhgrimes.com/breakouts-and-breakout-failures-real-world-trading/",
+    "sourceTitle": "突破失敗後沒有續跌：重新檢查大背景",
+    "titleZh": "突破失敗後沒有續跌：重新檢查大背景",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "作者以玉米案例提醒：短期型態未如預期發展時，要重看較大結構，空手也可以是有效選擇。",
+    "readScope": "已讀公開文字；未重用原文圖表。",
+    "checked": "2026-10-28",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "community-failed-followthrough",
+        "index": 0
+      },
+      {
+        "kind": "community",
+        "id": "grimes-failure"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Adam H. Grimes"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者以玉米案例提醒：短期型態未如預期發展時，要重看較大結構，空手也可以是有效選擇。",
+      "readScope": "已讀公開文字；未重用原文圖表。",
+      "checked": "2026-10-28",
+      "translationScope": "來源短摘要與必要短句翻譯；非全文譯文。",
+      "cardId": "grimes-failure"
+    },
+    "published": "2021-04-09",
+    "dateNoteZh": "原頁明列發布日；本輪新收錄，不是新發布。"
+  },
+  {
     "id": "2617ab025c0fe09d104e",
     "url": "https://www.tradingsetupsreview.com/beginners-guide-reading-price-action/",
     "sourceTitle": "從一根到三根棒：把預期與結果分開",
@@ -3329,138 +3590,6 @@
     "courseRefs": [],
     "authors": [
       "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "04e34d09613bafebfdfa",
-    "url": "https://www.youtube.com/watch?v=l00CXLvxRbs",
-    "sourceTitle": "S&P500 E-mini Bear Stair Step Trending Trading Range Day - August 11, 2026",
-    "titleZh": "Brooks 共享影片｜區間與通道",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-l00CXLvxRbs"
-      }
-    ],
-    "resourceIds": [
-      "yt-l00CXLvxRbs"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-l00CXLvxRbs",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "04f0d7b74caa5cfc2f8f",
-    "url": "https://www.youtube.com/watch?v=DPCyojTDM5Q",
-    "sourceTitle": "Systematic Trading for Price Action Traders",
-    "titleZh": "價格行為交易者的系統化方法",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-DPCyojTDM5Q"
-      }
-    ],
-    "resourceIds": [
-      "yt-DPCyojTDM5Q"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-DPCyojTDM5Q",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "04f13acd07092601c5f9",
-    "url": "https://www.youtube.com/watch?v=ZKOUEuQv5V0",
-    "sourceTitle": "Emini End of Day Review - Tuesday, June 10, 2025 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-ZKOUEuQv5V0"
-      }
-    ],
-    "resourceIds": [
-      "yt-ZKOUEuQv5V0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-ZKOUEuQv5V0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "05019bd3ce05b6431a81",
-    "url": "https://www.youtube.com/watch?v=1GJUHfBHlbE",
-    "sourceTitle": "CAD Updates and Initial User Feedback",
-    "titleZh": "CAD 更新與初期使用回饋",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-1GJUHfBHlbE"
-      }
-    ],
-    "resourceIds": [
-      "yt-1GJUHfBHlbE"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-1GJUHfBHlbE",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali／Quant Systems 頻道"
     ]
   }
 ]

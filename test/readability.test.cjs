@@ -2,6 +2,11 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const dist=path.resolve(__dirname,'../dist'),read=f=>fs.readFileSync(path.join(dist,f),'utf8'),guides=JSON.parse(read('reading/reading-guides.json'));
 const context={AtlasReadingGuideData:guides};vm.runInNewContext(read('reading-guide.js'),context);
 const articles=JSON.parse(read('reading/index.json')).articles.map(a=>JSON.parse(read('reading/articles/'+a.id+'.json')));
+// Real 2330 daily bars; the lessons' worked numbers are recomputed from this file, not copied.
+const tsmc=JSON.parse(read('reading/tsmc-2330-daily.json')),[bar21,bar22]=tsmc.bars,priorClose=bar21.c-bar21.change;
+const FEE=0.001425,TAX=0.003,fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const roundTrip=(price,tax=TAX)=>price*(2*FEE+tax),perShare=(entry,stop)=>entry-stop+roundTrip(entry);
+const lotNet=(entry,exit)=>1000*((exit-entry)-entry*FEE-exit*(FEE+TAX));
 const E=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 test('條件機率的四格、分母與資訊時點一致',()=>{
  const g=guides['pa3-bayes-evidence'];assert.equal(18+12+14+56,100);assert.equal(18/(18+14),0.5625);assert.equal(18/(18+12),0.6);assert.deepEqual(g.table.rows,[['續行','18／12','30'],['未續行','14／56','70'],['合計','32／68','100']]);assert.ok(g.check.answer.includes('資料可用後'));assert.ok(g.example.includes('未決或缺資料'));assert.ok(g.counterexample.includes('14個'));assert.ok(read(g.figure.src).includes('56.25%'));
@@ -36,11 +41,18 @@ test('FVG 自測只在收線後確認，圖表使用同一組邊界',()=>{
  const g=guides['ict-fvg'];assert.ok(g.example.includes('H1 = 101'));assert.ok(g.example.includes('L3 = 102.5'));assert.equal(102.5-101,1.5);assert.equal(100.8>101,false);assert.ok(g.check.answer.includes('不符合'));assert.ok(g.check.answer.includes('100.8'));assert.match(read(g.figure.src),/L3 102.5 &gt; H1 101/);assert.ok(g.counterexample.includes('中央棒'));
 });
 test('風險表的金額、分母及圖中完整數字一致',()=>{
- const g=guides['practice-risk-in-r'];assert.equal((24000-23950)*10+100,600);assert.equal(Math.floor(250/600),0);assert.equal(((24100-24000)*10-100)/500,1.8);assert.equal(900/600,1.5);assert.ok(g.check.answer.includes('原先 250 元預算不允許此單'));
- const svg=read(g.figure.src);assert.ok(svg.includes('24,000 ／ 23,950'));assert.ok(svg.includes('500 + 100 = 600 元'));assert.ok(!/<script|<image|https?:/.test(svg.replace('http://www.w3.org/2000/svg','')));
+ const g=guides['practice-risk-in-r'],stop=bar21.l-5,lot=perShare(bar21.c,stop)*1000;
+ assert.equal(stop,2140);assert.equal(Math.round(lot),67841);assert.equal(Math.floor(250/lot),0);assert.equal(Math.floor(250/perShare(bar21.c,stop)),3);
+ const net=lotNet(2195,2305);assert.equal(Math.floor(net),96672);assert.equal((net/55000).toFixed(2),'1.76');assert.equal((net/lot).toFixed(2),'1.42');
+ for(const fact of ['96,672 元','1.76R','1.42 倍','原先 250 元預算不允許買一張'])assert.ok(g.check.answer.includes(fact),fact);
+ assert.deepEqual(g.table.rows.map(row=>row[1]),['2,195 − 2,140 = 55 元','2,195 × 0.585% ≈ 12.84 元','55,000 + 12,841 = 67,841 元','100,000 × 0.25% = 250 元','整張 0 張；零股 250 ÷ 67.84 向下取整 = 3 股']);
+ const svg=read(g.figure.src);assert.ok(svg.includes('2,195 ／ 2,140 元'));assert.ok(svg.includes('55,000 + 12,841 = 67,841 元'));assert.ok(!/<script|<image|https?:/.test(svg.replace('http://www.w3.org/2000/svg','')));
 });
 test('單棒兩種路徑具有相同OHLC，實體比例與結果機率分開',()=>{
- const shape=xs=>({o:xs[0],h:Math.max(...xs),l:Math.min(...xs),c:xs.at(-1)});assert.deepEqual(shape([100,110,98,108]),shape([100,98,110,108]));assert.equal(110-98,12);assert.equal(108-100,8);assert.equal(110-108,2);assert.equal(100-98,2);assert.ok(guides['brooks-candle-evidence'].check.answer.includes('外觀比例不是勝率'));
+ const shape=xs=>({o:xs[0],h:Math.max(...xs),l:Math.min(...xs),c:xs.at(-1)}),{o,h,l,c}=bar21;
+ assert.deepEqual(shape([o,h,l,c]),{o,h,l,c});assert.deepEqual(shape([o,l,h,c]),{o,h,l,c});
+ assert.deepEqual([h-l,c-o,h-c,o-l],[55,35,5,15]);assert.equal(Math.round((c-o)/(h-l)*100),64);
+ assert.ok(guides['brooks-candle-evidence'].check.answer.includes('外觀比例不是勝率'));
 });
 test('通道與位置例題沿用原正文價位，而非混入另一組回放',()=>{
  const channel=guides['bp2-trend-channel'],range=guides['bp2-range-location'];assert.equal(24980-24910,70);assert.equal(25000-24925,75);assert.ok(channel.table.rows[0][2].includes('70'));assert.equal(25060-25018,42);assert.equal(25060-25063,-3);assert.equal(25120-25063,57);assert.equal(57/20,2.85);assert.ok(range.check.answer.includes('沒有證明會到價或能成交'));assert.ok(guides['louie-chart-notes'].check.answer.includes('不能把 99.7 填回 10:05'));
@@ -86,8 +98,15 @@ test('後續創高不等於外側收盤，新成交後風險及空間重算',()=
 test('第二次計數保留候選、觸發及成交差別，圖片價格不拆字',()=>{
  const g=guides['bp2-second-entry'];assert.equal(g.table.rows.length,6);assert.ok(25035>25034&&25025>25024);assert.ok(g.check.answer.includes('E 只是候選參考棒'));assert.ok(g.check.answer.includes('不是帳戶成交回報'));assert.equal(25025-24993,32);assert.equal(25050-25025,25);const svg=read(g.figure.src);assert.ok(svg.includes('>→ 25,035</text>'));assert.ok(svg.includes('>→ 25,025</text>'));assert.ok(!svg.includes('>035</text>'));assert.ok(!svg.includes('>025</text>'));
 });
-test('價格取整、口數下捨及跳空損失對帳，既有初始風險不回填',()=>{
- const risk=p=>(p-96)*10+20;assert.equal(risk(100),60);assert.equal(risk(102),80);assert.ok(Math.abs(risk(100.2)-62)<1e-10);assert.equal(Math.floor(120/62),1);assert.equal(Math.floor(50/60),0);assert.ok(Math.abs(((100-95.4)*10+20)*2-132)<1e-10);const g=guides['pp2-structural-stop'];assert.ok(g.check.answer.includes('132'));assert.ok(g.check.answer.includes('費用 20 只計一次'));assert.ok(g.counterexample.includes('保證金'));const article=articles.find(a=>a.id==='pp2-structural-stop');const splitFill=article.caseQuiz.at(-1);assert.ok(Math.abs((100-95.4)*10+20+(100-94)*10+20-146)<1e-10);assert.ok(splitFill.choices[splitFill.answerIndex].includes('仍剩一口'));assert.ok(splitFill.explanation.includes('合計 146'));
+test('價格取整、張數下捨及停損後損失對帳，既有初始風險不回填',()=>{
+ const lot=entry=>perShare(entry,2140)*1000,budget=140000,lots=entry=>Math.min(2,Math.floor(budget/lot(entry)));
+ assert.deepEqual([2195,2215,2200].map(entry=>Math.round(lot(entry))),[67841,87958,72870]);assert.deepEqual([2195,2215,2200].map(lots),[2,1,1]);assert.equal(Math.floor(60000/lot(2195)),0);
+ // 未取整的參考價會誤算成兩張。
+ const rawEntry=bar21.c*1.001,rawStop=bar21.l*0.998;assert.equal(rawStop.toFixed(2),'2140.71');assert.equal(Math.ceil(rawEntry/5)*5,2200);assert.equal(Math.floor(rawStop/5)*5,2140);assert.equal(Math.floor(budget/(1000*perShare(rawEntry,rawStop))),2);
+ const first=-lotNet(2195,bar22.l),second=-lotNet(2195,bar22.c);
+ assert.equal(Math.round(first),72575);assert.equal(Math.floor(second),62619);assert.equal(Math.round(first+second),135195);
+ const g=guides['pp2-structural-stop'];assert.ok(g.check.answer.includes('145,150'));assert.ok(g.check.answer.includes('來回成本只計一次'));assert.ok(g.counterexample.includes('買得起'));
+ const article=articles.find(a=>a.id==='pp2-structural-stop');const splitFill=article.caseQuiz.at(-1);assert.ok(splitFill.choices[splitFill.answerIndex].includes('仍剩一張'));assert.ok(splitFill.explanation.includes('合計約 135,195'));
 });
 test('候選A的取消與B的期限分開，期限不含結束點且不回填成交',()=>{
  const g=guides['louie-wait-cancel'];assert.ok(g.example.includes('A 與 B 不混為同一條歷史'));const valid=t=>t>=9*60+55&&t<10*60+15;assert.equal(valid(10*60+5),true);assert.equal(valid(10*60+15),false);assert.equal(valid(10*60+16),false);assert.ok(g.check.answer.includes('另建新候選'));assert.ok(g.check.answer.includes('沒有任何已成交紀錄'));
@@ -273,20 +292,20 @@ test('共用的停損逐步例保留原計畫，退出回報到時才揭露',()=
  const risk=articles.find(a=>a.id==='practice-risk-in-r');
  assert.deepEqual(structure.chartCase.bars,risk.chartCase.bars);
  assert.deepEqual(structure.chartCase.levels,risk.chartCase.levels);
- const entry=1002,protect=960,exit=954; // Prices in tenths, one synthetic unit of cash per tenth.
- const plan=entry-protect+20,actual=entry-exit+20;
- assert.equal(plan,62);
- assert.equal(actual,68);
- assert.equal(Math.floor(120/plan),1);
+ const plan=Math.round(perShare(2195,2140)*1000),actual=Math.round(-lotNet(2195,2135));
+ assert.equal(plan,67841);
+ assert.equal(actual,72575);
+ assert.equal(actual-plan,4734);
  const sandbox={};
  vm.runInNewContext(read('reader-practice.js'),sandbox);
  const replay=sandbox.AtlasPractice.render(risk);
- assert.doesNotMatch(replay,/95\.4|淨損 68 元/);
- assert.match(sandbox.AtlasPractice.chartHTML(risk.chartCase,4),/模擬退出回報：整口成交 95\.4/);
+ assert.match(replay,/真實日線與測驗/);
+ assert.doesNotMatch(replay,/2,135|72,575 元，保留|2026-12-22/);
+ assert.match(sandbox.AtlasPractice.chartHTML(risk.chartCase,2),/模擬賣出回報：一張成交 2,135/);
  // 自測答案只存在記憶體；題序可能因前面加入基礎題而改變，用 afterBar 找退出回報題。
- const exitQuiz=risk.caseQuiz.findIndex(q=>q.afterBar===4);
+ const exitQuiz=risk.caseQuiz.findIndex(q=>q.afterBar===2);
  assert.ok(exitQuiz>=0);
- assert.match(sandbox.AtlasPractice.quizHTML(risk,{visible:4,answers:{[exitQuiz]:1}}),/原計畫維持 62 元，偏差 6 元/);
+ assert.match(sandbox.AtlasPractice.quizHTML(risk,{visible:2,answers:{[exitQuiz]:1}}),/原計畫維持 67,841 元，偏差 4,734 元/);
 });
 
 test('同時間戳的兩組事件產生同一 OHLC，逐步回放仍依給定列序',()=>{
@@ -440,16 +459,17 @@ test('兩次同價掛量淨變動相同，撤單順位決定模擬部分成交',
   const cancellation = depth.sections.find(section => section.heading.includes("撤單排在哪裡"));
   assert.deepEqual(order.sections.at(-1).paragraphs.slice(0,2),cancellation.paragraphs.slice(0,2));
   assert.match(order.caseQuiz.at(-1).explanation,/3 − 2＝1/);
-  const depthQuiz = depth.caseQuiz.find(item => item.explanation.includes("2 口、0 口"));
-  assert.match(depthQuiz.explanation,/2 口、0 口/);
+  const depthQuiz = depth.caseQuiz.find(item => item.explanation.includes("2 張、0 張"));
+  assert.match(depthQuiz.explanation,/2 張、0 張/);
   const figures=JSON.parse(read('reading/figures.json'));
   const figure=figures.figures.find(item=>item.id==='queue-cancel-order-priority');
   assert.equal(figure.afterSection,depth.sections.indexOf(cancellation));
   assert.match(depth.sections[figures.figures.find(item=>item.id==='flow-depth-replenishment').afterSection].heading,/成交後又多出 20/);
   assert.match(depth.sections[figures.figures.find(item=>item.id==='depth-small-orders-filter').afterSection].heading,/逐單欄空白時/);
-  const png=fs.readFileSync(path.join(dist,figure.src));
-  assert.equal(png.toString('ascii',12,16),'IHDR');
-  assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[figure.width,figure.height]);
+  // 價格是 12/22 的最低價；張數與正文相同。
+  const queueSvg=read(figure.src);
+  assert.ok(queueSvg.includes('width="'+figure.width+'" height="'+figure.height+'"'));
+  for(const fact of ['買進限價 '+fmt(bar22.l),'前方 4','自己 3','後方 5','自己剩 1 張；總掛量剩 6 張','自己剩 3 張；總掛量剩 6 張'])assert.ok(queueSvg.includes(fact),fact);
   const renderer={AtlasFigureData:figures};
   vm.runInNewContext(read('reader-figures.js'),renderer);
   assert.ok(renderer.AtlasFigures.render(depth,figure.afterSection).includes(figure.src));
@@ -987,23 +1007,29 @@ test('切棒移植：正文用導讀表的六筆，成本圖、正文與自測�
   for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
 });
 
-test('K 棒證據：同一根 100／110／98／108 放在兩種背景，正文、圖與自測共用數字；帶底線的識別碼不被拆開', () => {
+test('K 棒證據：台積電 12/21 同一根日線放在兩種背景，正文、圖與自測共用數字；帶底線的識別碼不被拆開', () => {
   const article = JSON.parse(read('reading/articles/brooks-candle-evidence.json'));
   const guide = guides['brooks-candle-evidence'];
-  assert.equal(guide.editorialUpdated, '2026-12-17');
+  const nov = tsmc.months.find(month => month.month === '2026-11'), middle = (nov.h + nov.l) / 2;
+  assert.equal(guide.editorialUpdated, '2026-12-22');
   assert.equal(guide.advancedFrom, 5);
-  assert.deepEqual(guide.table.rows.map(row => row[1]), ['110 − 98 = 12', '108 − 100 = 8', '110 − 108 = 2', '100 − 98 = 2']);
+  assert.deepEqual(guide.table.rows.map(row => row[1]), ['2,200 − 2,145 = 55', '2,195 − 2,160 = 35', '2,200 − 2,195 = 5', '2,160 − 2,145 = 15']);
   assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階', '進階']);
 
   // 第二節與第五節沿用導讀表的同一根棒。
   const two = article.sections[1].paragraphs.join('');
-  for (const fact of ['開 100、高 110、低 98、收 108', '96 到 112', '離上緣 112 只差 2 點', '90 到 100', '從上緣 100 出發、收在 108']) assert.ok(two.includes(fact), fact);
+  for (const fact of ['開 2,160、高 2,200、低 2,145、收 2,195', '最高 ' + fmt(nov.h) + '、最低 ' + fmt(nov.l), '中點 ' + fmt(middle, 1), '中點上方 ' + (bar21.c - middle) + ' 元', '離上緣還有 ' + (nov.h - bar21.c) + ' 元', '收 ' + fmt(priorClose), '開盤就高出 ' + (bar21.o - priorClose) + ' 元']) assert.ok(two.includes(fact), fact);
   const five = article.sections[4].paragraphs.join('');
-  for (const fact of ['收在 108 以上', '收回 100 以下', '收破上緣 112', '中點 104', '開 108、高 109、低 101、收 102', '兩個版本都沒有成立']) assert.ok(five.includes(fact), fact);
-  // 甲的中點與乙的下一根：收 102 介於 100 與 108 之間，兩條都未成立。
-  assert.equal((96 + 112) / 2, 104);
-  const nextClose = 102;
-  assert.ok(!(nextClose >= 108) && !(nextClose < 100));
+  for (const fact of ['收破 11 月高點 2,395', '中點 2,182.5 以下', '收在 2,195 以上', '收回 2,125 以下', '開 2,165、高 2,180、低 2,135、收 2,145', '甲的失敗條件成立', '乙的兩個條件都沒有成立', '不是事前預測']) assert.ok(five.includes(fact), fact);
+  // 用隔天收盤核對：甲跌回月區間中點以下；乙介於前收與 12/21 收盤之間，兩條都未成立。
+  assert.ok(bar22.c < middle && !(bar22.c > nov.h));
+  assert.ok(!(bar22.c >= bar21.c) && !(bar22.c < priorClose));
+  // 內包棒與均價兩個進階例。
+  assert.ok(bar22.h < bar21.h && bar22.l < bar21.l);
+  const vwap = bar21.value / bar21.shares;
+  assert.equal(vwap.toFixed(2), '2180.01');
+  assert.ok(bar22.h < vwap && Math.round(vwap) === bar22.h);
+  assert.equal((bar22.h + bar22.l) / 2, 2157.5);
 
   const figures = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.article === article.id);
   const two_bg = figures.find(figure => figure.id === 'candle-two-backgrounds');
@@ -1013,9 +1039,9 @@ test('K 棒證據：同一根 100／110／98／108 放在兩種背景，正文�
   assert.equal(figures.find(figure => figure.id === 'candle-equal-display-raw-high').afterSection, 6);
   const svg = read(two_bg.src);
   assert.match(svg, new RegExp('<title id="t">' + two_bg.title + '</title>'));
-  for (const fact of ['開 100、高 110、低 98、收 108', '前 20 根在 96–112 來回', '延續：下一根收破 112', '失敗：收回中點 104 以下', '延續：下一根收在 108 以上', '失敗：下一根收回 100 以下', '低 101、收 102', '兩條都未成立']) assert.ok(svg.includes(fact), fact);
-  // 圖中價位刻度一致：每 1 點 10 px，甲的區間 112→96 高 160 px，乙的 100→90 高 100 px。
-  assert.ok(svg.includes('height="160"') && svg.includes('height="100"'));
+  for (const fact of ['開 2,160、高 2,200、低 2,145、收 2,195', '背景是上個月的高低區間', '延續：下一根收破 2,395', '失敗：收回 2,182.5 以下', '延續：下一根收在 2,195 以上', '失敗：下一根收回 2,125 以下', '12/22 收 2,145', '失敗條件成立', '兩條都未成立']) assert.ok(svg.includes(fact), fact);
+  // 甲的月區間每 1 元 0.6 px，425 元高 255 px。
+  assert.ok(svg.includes('height="' + (nov.h - nov.l) * 0.6 + '"'));
   const renderer = {AtlasFigureData:JSON.parse(read('reading/figures.json')), AtlasReadingGuideData:guides};
   vm.runInNewContext(read('reader-figures.js'), renderer);
   assert.match(renderer.AtlasFigures.render(article, 1), /candle-two-backgrounds\.svg/);
@@ -1065,27 +1091,32 @@ test('K 棒證據：同一根 100／110／98／108 放在兩種背景，正文�
 test('R 與部位大小：練習有答案，三種停損、兩份預算與反向檢查的數字在正文、圖與自測一致', () => {
   const article = JSON.parse(read('reading/articles/practice-risk-in-r.json'));
   const guide = guides['practice-risk-in-r'];
-  assert.equal(guide.editorialUpdated, '2026-12-17');
+  assert.equal(guide.editorialUpdated, '2026-12-22');
   assert.equal(guide.advancedFrom, 5);
-  assert.match(guide.check.answer, /1\.8R/);
-  assert.match(guide.check.answer, /1\.5 倍/);
   assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階']);
   assert.ok(!article.sections.some(section => section.heading.startsWith('原創導讀')));
   assert.ok(!JSON.stringify(article).includes('每日決策台'));
 
-  // 一口計畫風險＝停損點數 × 10 ＋ 100；口數向下取整。
-  const perLot = points => points * 10 + 100;
-  const lots = (budget, points) => Math.floor(budget / perLot(points));
-  assert.deepEqual([30, 50, 80].map(perLot), [400, 600, 900]);
-  assert.deepEqual([30, 50, 80].map(points => lots(250, points)), [0, 0, 0]);
-  assert.deepEqual([30, 50, 80].map(points => lots(1000, points)), [2, 1, 1]);
-  assert.equal(2 * perLot(45), 1100);
-  assert.equal((24100 - 24000) * 10 - 100, 900);
+  // 每股計畫風險＝價差＋來回成本 0.585%；股數向下取整。
+  const stops = [bar21.l - 5, priorClose - 5, tsmc.months[0].l - 5];
+  assert.deepEqual(stops, [2140, 2120, 1965]);
+  const risks = stops.map(stop => perShare(bar21.c, stop));
+  assert.deepEqual(risks.map(risk => fmt(risk, 2)), ['67.84', '87.84', '242.84']);
+  const sized = budget => risks.map(risk => Math.floor(budget / risk));
+  assert.deepEqual(sized(250), [3, 2, 1]);
+  assert.deepEqual(sized(1000), [14, 11, 4]);
+  assert.deepEqual(sized(250).map((shares, i) => fmt(shares * risks[i], 1)), ['203.5', '175.7', '242.8']);
+  assert.deepEqual(sized(1000).map((shares, i) => fmt(shares * risks[i], 1)), ['949.8', '966.2', '971.4']);
+  const worse = perShare(2205, 2140);
+  assert.equal(fmt(worse, 2), '77.90');
+  assert.equal(fmt(14 * worse, 1), '1,090.6');
+  assert.equal(Math.floor(1000 / worse), 12);
+  assert.equal(fmt(12 * worse, 1), '934.8');
   const text = index => article.sections[index].paragraphs.join('');
-  for (const fact of ['24,000', '23,950', '50 點', '每點新臺幣 10 元', '600 元', '60 元']) assert.ok(text(0).includes(fact), fact);
-  for (const fact of ['24,100', '1,000 元', '淨利 900 元', '1.8R', '1.5 倍', '「淨 2R」']) assert.ok(text(2).includes(fact), fact);
-  for (const fact of ['400 元', '600 元', '900 元', '三種都是 0 口', '可做 2 口', '800、600、900 元', '1,000 股', '500 股']) assert.ok(text(3).includes(fact), fact);
-  for (const fact of ['差 15 點', '23,970', '45 點', '550 元', '1,100 元', '改成 1 口']) assert.ok(text(4).includes(fact), fact);
+  for (const fact of ['2,195', '2,140', '55 元', '每檔 5 元', '0.585%', '12.84 元', '67,841 元']) assert.ok(text(0).includes(fact), fact);
+  for (const fact of ['2,305', '最高只到 2,180', '110,000 元', '淨利約 96,672 元', '1.76R', '1.42 倍', '「淨 2R」']) assert.ok(text(2).includes(fact), fact);
+  for (const fact of ['67.84 元', '87.84 元', '242.84 元', '三種都是 0 張', '14、11、4 股', '949.8、966.2、971.4 元', '1,000 股', '500 股']) assert.ok(text(3).includes(fact), fact);
+  for (const fact of ['2,205', '差 10 元', '65 元', '77.90 元', '1,090.6 元', '改成 12 股']) assert.ok(text(4).includes(fact), fact);
 
   const figures = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.article === article.id);
   const sizing = figures.find(figure => figure.id === 'practice-risk-sizing-budgets');
@@ -1093,22 +1124,22 @@ test('R 與部位大小：練習有答案，三種停損、兩份預算與反向
   assert.equal(sizing.mobileSrc, sizing.src);
   const svg = read(sizing.src);
   assert.match(svg, new RegExp('<title id="t">' + sizing.title + '</title>'));
-  for (const fact of ['300＋100＝400 元', '500＋100＝600 元', '800＋100＝900 元', '2 口（800 元）', '1 口（600 元）', '1 口（900 元）', '45×10＋100＝550 元', '2 口共 1,100 元']) assert.ok(svg.includes(fact), fact);
-  // 長條與金額同比例：每 100 元 30 px。
-  for (const width of [90, 150, 240, 30]) assert.ok(svg.includes('width="' + width + '"'), String(width));
+  for (const fact of ['55＋12.84＝67.84', '75＋12.84＝87.84', '230＋12.84＝242.84', '14 股（約 949.8 元）', '11 股（約 966.2 元）', '4 股（約 971.4 元）', '65＋12.90＝77.90 元', '14 股約 1,090.6 元']) assert.ok(svg.includes(fact), fact);
+  // 長條與金額同比例：每 1 元 1.6 px。
+  for (const width of [88, 120, 368, 20.5]) assert.ok(svg.includes('width="' + width + '"'), String(width));
   const table = figures.find(figure => figure.id === 'practice-risk-in-r-table');
   assert.match(table.caption, /預算 250 元/);
   assert.doesNotMatch(table.caption, /圖中路徑、標記及數字由本站自編/);
 
   assert.equal(article.caseQuiz.length, 6);
   assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 0, 2, 0, 1, 1]);
-  assert.deepEqual(article.caseQuiz.map(quiz => quiz.afterBar ?? null), [null, null, null, 3, 4, null]);
-  assert.match(article.caseQuiz[2].explanation, /550 元/);
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.afterBar ?? null), [null, null, null, 1, 2, null]);
+  assert.match(article.caseQuiz[2].explanation, /1,090\.6 元/);
   const advanced = article.sections.at(-1);
   assert.match(advanced.heading, /論壇與 TradingView/);
   assert.match(advanced.paragraphs.at(-1), /^限制｜論壇版主是管理者，不代表 Al Brooks 本人/);
   const urls = article.sources.map(source => source.url);
-  for (const url of ['https://www.taifex.com.tw/cht/2/tMF?menuid1=12', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/', 'https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size']) assert.ok(urls.includes(url), url);
+  for (const url of ['https://data.gov.tw/dataset/11549', 'https://www.twse.com.tw/en/products/system/trading.html', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/', 'https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size']) assert.ok(urls.includes(url), url);
   assert.equal(article.courseRefs.find(ref => ref.unit === '33A').topic, '保護停損');
 
   const community = JSON.parse(read('reading/community.json'));
@@ -1187,4 +1218,67 @@ test('停損觸發之後：限價至少 95 的取捨用逐根圖第 5、6 根算
     ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
   ];
   for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
+});
+
+test('標日期的台積電 K 棒與證交所資料檔逐欄相同，來源與授權有標示', () => {
+  assert.equal(tsmc.code, '2330');
+  assert.match(tsmc.source.license, /政府資料開放授權條款/);
+  const byDate = new Map(tsmc.bars.map(bar => [bar.date, bar]));
+  for (const bar of tsmc.bars) {
+    assert.ok(bar.l <= Math.min(bar.o, bar.c) && bar.h >= Math.max(bar.o, bar.c), bar.date);
+    // 1,000 元以上每檔 5 元。
+    for (const key of ['o', 'h', 'l', 'c']) assert.equal(bar[key] % 5, 0, bar.date + key);
+    const average = bar.value / bar.shares;
+    assert.ok(average >= bar.l && average <= bar.h, bar.date);
+  }
+  assert.equal(bar22.c - bar22.change, bar21.c);
+  const real = articles.filter(article => article.chartCase?.dataKind === 'twse-daily');
+  assert.ok(real.length >= 2);
+  for (const article of real) {
+    for (const bar of article.chartCase.bars) {
+      const {o, h, l, c} = byDate.get(bar.date) ?? {};
+      assert.deepEqual({o:bar.o, h:bar.h, l:bar.l, c:bar.c}, {o, h, l, c}, article.id + bar.date);
+    }
+    assert.ok(article.sources.some(source => source.url === tsmc.source.page), article.id);
+  }
+  const figures = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.priceData === 'twse-2330');
+  assert.equal(figures.length, 10);
+  for (const figure of figures) assert.match(read(figure.src), /臺灣證券交易所|台積電/, figure.id);
+});
+
+test('小賺多次：成本與兩平勝率由股價和費率算出，訂單卡的觸發與真實日線相符', () => {
+  const guide = guides['brooks-scalp-math'], article = articles.find(item => item.id === 'brooks-scalp-math');
+  const cost = +roundTrip(bar22.o, 0.0015).toFixed(2);
+  assert.equal(cost, 9.42);
+  const net = wins => +(wins * 20 - (20 - wins) * 100 - 20 * cost).toFixed(1);
+  assert.deepEqual([16, 17, 18, 19].map(net), [-268.4, -148.4, -28.4, 91.6]);
+  assert.deepEqual(guide.table.rows.map(row => row[2]), ['＋320', '−400', '−80', '188.4', '−268.4']);
+  const nextDay = +roundTrip(bar22.o).toFixed(2);
+  assert.equal(nextDay, 12.67);
+  assert.equal((-80 - 20 * nextDay).toFixed(1), '-333.4');
+  for (const fact of ['−333.4 元', '−16.67 元']) assert.ok(guide.check.answer.includes(fact), fact);
+  assert.match(article.caseQuiz[0].choices[article.caseQuiz[0].answerIndex], /148\.4/);
+
+  const order = guides['brooks-order-intent'];
+  const buy = bar21.h + 5, sell = bar21.l - 5;
+  assert.deepEqual([buy, sell], [2205, 2140]);
+  assert.ok(bar22.h < buy && bar22.l <= sell);
+  assert.ok(order.example.includes(fmt(buy)) && order.example.includes(fmt(sell)));
+  const limit = articles.find(item => item.id === 'brooks-order-intent').caseQuiz[0];
+  assert.equal(limit.choices[limit.answerIndex], fmt(bar22.l - 5) + ' 或更低');
+});
+
+test('改寫成台積電例子的五篇，中文經呈現層後不變，也不再沿用舊的虛構價格', () => {
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-98.json'), 'utf8'));
+  for (const id of ['brooks-candle-evidence', 'brooks-order-intent', 'brooks-scalp-math', 'practice-risk-in-r', 'pp2-structural-stop']) {
+    const article = articles.find(item => item.id === id), guide = guides[id];
+    const prose = [article.title, article.subtitle, article.summary, guide.example, guide.takeaway, guide.counterexample, guide.check.question, guide.check.answer, guide.figure.alt, guide.figure.caption, ...guide.table.rows.flat(),
+      ...article.sections.flatMap(section => section.paragraphs.filter(text => /台積電|2,1\d\d|證交所/.test(text)))];
+    for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, id + String(text).slice(0, 40));
+    assert.doesNotMatch(JSON.stringify([article.sections, article.caseQuiz, guide]), /24,000|25,025|開 100、高 110|一口 600|乘數 10/, id);
+  }
+  for (const review of reviews) for (const text of [review.summaryZh, review.readScope, review.limitsZh, ...review.keyPointsZh]) assert.equal(c.AtlasZh.text(text), text, String(text).slice(0, 40));
 });

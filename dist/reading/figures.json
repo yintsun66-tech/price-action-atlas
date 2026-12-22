@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "original": true,
   "figures": [
     {
@@ -222,14 +222,18 @@
     {
       "id": "pp2-structural-stop-table",
       "article": "pp2-structural-stop",
-      "title": "先有結構價，再計算可承擔口數",
+      "title": "先有停損價，再算可承擔張數",
       "src": "images/study/pp2-structural-stop-table.svg",
-      "width": 960,
-      "height": 579,
+      "width": 640,
+      "height": 478,
       "afterSection": 1,
-      "caption": "圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "alt": "先有結構價，再計算可承擔口數。圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "synthetic": true
+      "caption": "停損取自台積電 12/21 真實低點外一檔；委託、預算與最多兩張是假設。",
+      "alt": "停損固定 2,140 元。進場 2,195、2,215、2,200 時，一張風險約 67,841、87,958、72,870 元；預算 140,000 元分別可做 2、1、1 張。",
+      "synthetic": false,
+      "mobileSrc": "images/study/pp2-structural-stop-table.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 478,
+      "priceData": "twse-2330"
     },
     {
       "id": "pp2-target-trailing-path",
@@ -333,26 +337,34 @@
     {
       "id": "practice-risk-in-r-table",
       "article": "practice-risk-in-r",
-      "title": "先算可負擔的風險，再算口數",
+      "title": "先換成金額，再看買得起幾股",
       "src": "images/study/practice-risk-in-r-table.svg",
-      "width": 960,
-      "height": 650,
+      "width": 640,
+      "height": 622,
       "afterSection": 1,
-      "caption": "與導讀表、正文相同的合成數字：進場 24,000、停損 23,950、每點 10 元、成本 100 元、預算 250 元。計畫金額不保證實際虧損上限。",
-      "alt": "進場 24,000、停損 23,950；50 點乘每點 10 元加成本 100 元，單口 600 元超過 250 元預算，因此為 0 口。",
-      "synthetic": true
+      "caption": "股價是台積電真實日線，與導讀表、正文相同；帳戶 100,000 元、預算 250 元與委託是假設。計畫金額不保證實際虧損上限。",
+      "alt": "進場 2,195、停損 2,140；每股 55 元加來回成本 12.84 元，一張約 67,841 元。預算 250 元，整張 0 張，零股 3 股。",
+      "synthetic": false,
+      "mobileSrc": "images/study/practice-risk-in-r-table.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 622,
+      "priceData": "twse-2330"
     },
     {
       "id": "brooks-candle-evidence-shape",
       "article": "brooks-candle-evidence",
-      "title": "單棒外觀可以量測，路徑仍未知",
+      "title": "台積電 12/21 日線：外觀可以量，路徑看不出來",
       "src": "images/study/brooks-candle-evidence-shape.svg",
-      "width": 960,
-      "height": 650,
+      "width": 640,
+      "height": 520,
       "afterSection": 0,
-      "caption": "圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "alt": "單棒外觀可以量測，路徑仍未知。圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "synthetic": true
+      "caption": "K 棒是台積電真實日線，與導讀表同一組數字。",
+      "alt": "台積電 2026-12-21 真實日線：開 2,160、高 2,200、低 2,145、收 2,195。實體 35 元、上影線 5 元、下影線 15 元；看不出先到高點還是低點。",
+      "synthetic": false,
+      "mobileSrc": "images/study/brooks-candle-evidence-shape.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 520,
+      "priceData": "twse-2330"
     },
     {
       "id": "brooks-breakout-test-accept-reject",
@@ -381,26 +393,34 @@
     {
       "id": "brooks-order-intent-map",
       "article": "brooks-order-intent",
-      "title": "同一張訂單卡，從 101 觸發到 102 成交",
+      "title": "同一天，兩張停止單：一張沒觸發，一張觸發",
       "src": "images/study/brooks-order-intent-map.svg",
-      "width": 960,
-      "height": 530,
+      "width": 640,
+      "height": 620,
       "afterSection": 0,
-      "caption": "同一張訂單卡，從 101 觸發到 102 成交",
-      "alt": "同一張訂單卡，從 101 觸發到 102 成交",
-      "synthetic": true
+      "caption": "兩根日線是真實資料；兩張委託與成交回報是假設。",
+      "alt": "台積電 12/22 最高 2,180，沒到甲的買進觸發 2,205；最低 2,135，低於乙的賣出觸發 2,140，條件成立過。",
+      "synthetic": false,
+      "mobileSrc": "images/study/brooks-order-intent-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 620,
+      "priceData": "twse-2330"
     },
     {
       "id": "brooks-scalp-math-table",
       "article": "brooks-scalp-math",
-      "title": "二十筆合成交易的毛損益與淨損益",
+      "title": "二十筆台積電當沖：贏 16 筆仍然虧損",
       "src": "images/study/brooks-scalp-math-table.svg",
-      "width": 960,
-      "height": 751,
+      "width": 640,
+      "height": 536,
       "afterSection": 1,
-      "caption": "二十筆合成交易的毛損益與淨損益",
-      "alt": "二十筆合成交易的毛損益與淨損益",
-      "synthetic": true
+      "caption": "股價與費率是真實資料，二十筆損益是假設，不是績效。",
+      "alt": "每股元：毛損益負 80，來回成本 188.4，淨損益負 268.4。17 勝負 148.4、18 勝負 28.4、19 勝正 91.6。",
+      "synthetic": false,
+      "mobileSrc": "images/study/brooks-scalp-math-table.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 536,
+      "priceData": "twse-2330"
     },
     {
       "id": "brooks-workspace-routine-map",
@@ -1325,15 +1345,16 @@
       "title": "取消請求、價格觸發與成交回報的三個時點",
       "src": "images/study/cancel-request-before-fill.svg",
       "width": 360,
-      "height": 302,
-      "caption": "本站合成例。10:00:03 時乙的成交尚未核實；10:00:04 收到一口成交回報才更新。",
-      "alt": "10:00:02 兩案都送出取消。甲在 10:00:02.500 確認取消且成交零口。10:00:03 越價時乙仍在等確認，10:00:04 收到一口成交回報。",
+      "height": 320,
+      "caption": "時間全是題目假設。10:00:03 時乙的成交尚未核實；10:00:04 收到一張成交回報才更新。",
+      "alt": "10:00:02 兩案都送出取消。甲在 10:00:02.500 確認取消且成交零張。10:00:03 價格跌到 2,140 時乙仍在等確認，10:00:04 收到一張成交回報。",
       "article": "brooks-order-intent",
       "afterSection": 7,
-      "synthetic": true,
+      "synthetic": false,
       "mobileSrc": "images/study/cancel-request-before-fill.svg",
       "mobileWidth": 360,
-      "mobileHeight": 302
+      "mobileHeight": 320,
+      "priceData": "twse-2330"
     },
     {
       "id": "projection-same-price-two-rules",
@@ -1367,18 +1388,19 @@
     },
     {
       "id": "candle-equal-display-raw-high",
-      "title": "同樣顯示 110，最高價相差一跳",
+      "title": "畫面都寫 2,180，原始值差約 0.01 元",
       "src": "images/study/candle-equal-display-raw-high.svg",
       "width": 360,
-      "height": 298,
-      "caption": "合成行情。第 3 棒高 110.00、低 98。兩個第 4 棒低點皆為 102，只有乙的原始高點多 0.25。",
-      "alt": "第 4 棒甲真等高 110.00，符合 Brooks 詞表的內包條件。乙顯示 110，但原始高 110.25，不符合。",
+      "height": 330,
+      "caption": "均價＝12/21 成交金額 ÷ 成交股數。整數標籤是本站假設。",
+      "alt": "12/22 最高價 2,180.00 元，12/21 均價約 2,180.01 元。用原始值比沒有碰到，用整數標籤比會誤記成碰到。",
       "article": "brooks-candle-evidence",
       "afterSection": 6,
-      "synthetic": true,
+      "synthetic": false,
       "mobileSrc": "images/study/candle-equal-display-raw-high.svg",
       "mobileWidth": 360,
-      "mobileHeight": 298
+      "mobileHeight": 330,
+      "priceData": "twse-2330"
     },
     {
       "id": "pivot-real-vs-display-tie",
@@ -1458,17 +1480,18 @@
     {
       "id": "queue-cancel-order-priority",
       "article": "flow-depth",
-      "src": "images/study/queue-cancel-order-priority.png",
-      "mobileSrc": "images/study/queue-cancel-order-priority.png",
+      "src": "images/study/queue-cancel-order-priority.svg",
+      "mobileSrc": "images/study/queue-cancel-order-priority.svg",
       "width": 720,
-      "height": 760,
+      "height": 790,
       "mobileWidth": 720,
-      "mobileHeight": 760,
-      "synthetic": true,
+      "mobileHeight": 790,
+      "synthetic": false,
       "title": "撤單在前或在後，成交分配會改變",
-      "alt": "兩案起初前方 4 口、自己 3 口、後方 5 口，都先撤 2 口，再在 101 成交 4 口。撤前方時自己成交 2 口、剩 1 口；撤後方時自己成交 0 口、剩 3 口；總掛量皆剩 6 口。",
-      "caption": "本站合成圖。色塊按同價口數及先後順序排列，圖表之外仍要核對個別成交回報。",
-      "afterSection": 10
+      "alt": "買進限價 2,135，起始前方 4 張、自己 3 張、後方 5 張。甲的前方撤 2 張，市場成交 4 張後自己成交 2 張、剩 1 張；乙的後方撤 2 張，自己沒有成交、仍剩 3 張。兩案按價掛量都是 12、10、6 張。",
+      "caption": "2,135 是台積電 12/22 的最低價；張數、撤單與排隊順序是題目假設，公開日線沒有逐單資料。",
+      "afterSection": 10,
+      "priceData": "twse-2330"
     },
     {
       "id": "forecast-calibration-eight-candidates",
@@ -1631,24 +1654,26 @@
       "mobileWidth": 640,
       "mobileHeight": 900,
       "afterSection": 1,
-      "alt": "本站合成資料：兩案的棒都是開 100、高 110、低 98、收 108。甲在 96–112 區間上半部，延續是收破 112、失敗是收回 104 以下；乙剛離開 90–100 區間，延續是收在 108 以上、失敗是收回 100 以下。乙的下一根收 102，兩條都未成立。",
-      "caption": "本站合成資料，與導讀表共用開 100、高 110、低 98、收 108；前面的棒只畫 6 根示意，不是 Brooks 課程圖或交易訊號。",
-      "synthetic": true
+      "alt": "台積電 12/21 日線放在兩種背景。甲用 11 月高低 2,395／1,970：失敗條件是收回 2,182.5 以下。乙用前一日收盤 2,125：失敗條件是收回 2,125 以下。12/22 收 2,145，甲的失敗成立，乙兩條都未成立。",
+      "caption": "兩根日線與 11 月高低價是真實資料；背景的寫法與條件由本站在事後編寫，不是事前預測，也不是 Brooks 課程圖。",
+      "synthetic": false,
+      "priceData": "twse-2330"
     },
     {
       "id": "practice-risk-sizing-budgets",
       "article": "practice-risk-in-r",
-      "title": "三種停損，兩份預算：各能做幾口？",
+      "title": "三種停損，兩份預算：各能買幾股？",
       "src": "images/study/practice-risk-sizing-budgets.svg",
       "width": 640,
-      "height": 960,
+      "height": 950,
       "mobileSrc": "images/study/practice-risk-sizing-budgets.svg",
       "mobileWidth": 640,
-      "mobileHeight": 960,
+      "mobileHeight": 950,
       "afterSection": 3,
-      "alt": "本站合成資料：進場 24,000、每點 10 元、來回成本 100 元。停損 30、50、80 點時一口分別是 400、600、900 元；預算 250 元時都是 0 口，預算 1,000 元時分別可做 2、1、1 口，計畫風險 800、600、900 元。30 點停損若成交差 15 點，一口 550 元，2 口 1,100 元超過預算，改 1 口或取消。",
-      "caption": "本站合成資料，與正文第四、五節共用數字；長條長度與金額同比例（每 100 元 30 px）。成本 100 元為本篇假設，不是交易訊號。",
-      "synthetic": true
+      "alt": "台積電 2,195 進場。停損 2,140、2,120、1,965 時每股風險 67.84、87.84、242.84 元；預算 250 元可買 3、2、1 股，預算 1,000 元可買 14、11、4 股。成交在 2,205 時，14 股約 1,090.6 元超過預算，改 12 股或取消。",
+      "caption": "與正文第四、五節共用數字；長條長度與金額同比例（每 1 元 1.6 px）。帳戶與委託是假設，不是交易訊號。",
+      "synthetic": false,
+      "priceData": "twse-2330"
     }
   ]
 }

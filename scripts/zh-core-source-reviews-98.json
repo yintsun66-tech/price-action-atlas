@@ -1,0 +1,114 @@
+[
+  {
+    "resourceId": "twse-trading-mechanism-en",
+    "url": "https://www.twse.com.tw/en/products/system/trading.html",
+    "sourceTitle": "Trading Mechanism Introduction",
+    "sourceTitleZh": "臺灣證券交易所｜台股的交易單位、升降單位、委託種類與費用",
+    "authorConfirmed": "臺灣證券交易所（英文網站，未列個人作者）",
+    "published": null,
+    "dateNoteZh": "頁面未標發布日或更新日。",
+    "readScope": "實讀一般交易的時間、交易單位、升降單位、委託種類、撮合方式、費用與稅，以及盤後定價與盤中零股兩節。權證、鉅額、拍賣與標購等節未讀。",
+    "summaryZh": "股票一張是 1,000 股，不到一張算零股；股價 1,000 元以上，每檔 5 元；漲跌幅限制 10%。盤中委託分限價與市價，各配上當日有效、立即成交否則取消、全部成交否則取消，共六種，沒有停損單這一種。標準手續費率 0.1425%，賣出股票收證券交易稅 0.3%。盤後定價在 14:30 以當天收盤價撮合；盤中零股只收當日有效的限價委託，不能當沖，零股的成交價也不列入當天的開高低收。",
+    "keyPointsZh": [
+      "一張 1,000 股；1,000 元以上每檔 5 元。",
+      "證交所列出的是限價與市價委託，沒有停損單；觸價單要看券商的說明。",
+      "標準手續費率 0.1425%，賣出股票的證券交易稅 0.3%。"
+    ],
+    "limitsZh": "頁面的當沖減半稅率仍寫到 2024-12-31，和 2025-01-02 修正後的證券交易稅條例不同，本站採用條例的 2027-12-31。各券商的折扣與最低手續費要另外查。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-22",
+    "inventoried": "2026-12-22",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://www.twse.com.tw/en/products/system/trading.html"
+      ],
+      "accessMethod": "實讀證交所公開英文網頁（閱讀不需登入）",
+      "scope": "一般交易、盤後定價與盤中零股三節。"
+    }
+  },
+  {
+    "resourceId": "mof-securities-transaction-tax-act-en",
+    "url": "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E",
+    "sourceTitle": "Securities Transaction Tax Act",
+    "sourceTitleZh": "財政部｜證券交易稅條例（英譯）",
+    "authorConfirmed": "財政部法令英譯網站",
+    "published": "2025-01-02",
+    "dateNoteZh": "頁面所列的修正日期為 2025-01-02，修正第 2-2、12 條。",
+    "readScope": "經網頁擷取讀取第 2、2-2、3、4 條的英譯，只採用股票賣出稅率與當沖稅率。未讀完整部條例。",
+    "summaryZh": "賣出公司股票的證券交易稅率是成交金額的 0.3%，由賣方負擔。同一帳戶在同一天買進和賣出同一檔股票，數量相同的部分，賣出時的稅率是 0.15%，適用期間從 2017-04-28 到 2027-12-31。",
+    "keyPointsZh": [
+      "賣出股票的稅率 0.3%。",
+      "同日買賣同一檔股票，賣出時 0.15%，適用到 2027-12-31。"
+    ],
+    "limitsZh": "英譯只供參考，以中文條文為準；沒有核對 2025-01-02 以後是否再修正。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-22",
+    "inventoried": "2026-12-22",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E"
+      ],
+      "accessMethod": "網頁擷取讀取財政部公開英譯頁",
+      "scope": "第 2、2-2、3、4 條。"
+    }
+  },
+  {
+    "resourceId": "brad-post-257461",
+    "url": "https://www.brookstradingcourse.com/analysis/e-mini-weak-follow-through-for-bears/",
+    "sourceTitle": "E-mini Weak Follow-Through for Bears",
+    "sourceTitleZh": "Brad Wolff｜棒對空方有利，背景卻不利：2025-12-19 日報",
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+    "published": "2025-12-19",
+    "dateNoteZh": "依原頁標示日期。",
+    "readScope": "實讀公開日報的日線與五分鐘兩節文字；圖上的進場標記與留言未採用。",
+    "summaryZh": "作者把棒和背景分開評：12/17 的向下突破棒對空方有利，背景卻不利，因為價格在 11 月底漲勢的中點附近，又跌到 6,800 以下、多方可能承接的位置；隔天的後續棒偏弱，下方有買方的機會因此提高。五分鐘圖上，第 1、3 根大陽線之後的後續棒也都令人失望。",
+    "keyPointsZh": [
+      "好的突破棒，放在不利的背景，結論可以是等待。",
+      "突破之後先看後續棒，再決定要不要改變判斷。"
+    ],
+    "limitsZh": "E-mini 當天的盤前看法。文中另有「開盤趨勢約 60% 變成區間、20% 走完整天」的說法，沒有附樣本，本站不當作台積電的機率。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-22",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "the context is bad for the bears",
+      "zh": "背景對空方不利。",
+      "scope": "日線一節對 12/17 突破棒的評語。"
+    },
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/e-mini-weak-follow-through-for-bears/"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "日線與五分鐘兩節。"
+    }
+  },
+  {
+    "resourceId": "brad-post-194979",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-high-1-buy-signal-bar-at-resistance/",
+    "sourceTitle": "Emini High 1 Buy Signal Bar at Resistance",
+    "sourceTitleZh": "Brad Wolff｜訊號棒收在高點附近，位置卻在壓力處：2023-12-01 日報",
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+    "published": "2023-12-01",
+    "dateNoteZh": "依原頁標示日期。",
+    "readScope": "實讀公開日報的 E-mini 日線與五分鐘兩節文字；圖上的進場標記未採用。",
+    "summaryZh": "前一天的買進訊號棒收在高點附近，但位置在壓力處，又在一段漲勢的第三次推升之後，作者認為這種位置的訊號常會失敗。價格離均線遠時，許多多方會等到接近均線才買。",
+    "keyPointsZh": [
+      "棒形強，不代表位置好。",
+      "離均線遠時，追價和等回檔是兩個不同的決定。"
+    ],
+    "limitsZh": "E-mini 當天的盤前看法，沒有附失敗比例的樣本，也沒有寫進場與停損價。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-22",
+    "courseRefs": [],
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-high-1-buy-signal-bar-at-resistance/"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "E-mini 日線與五分鐘兩節。"
+    }
+  }
+]

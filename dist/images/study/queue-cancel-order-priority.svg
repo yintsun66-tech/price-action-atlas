@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="790" viewBox="0 0 720 790" role="img" aria-labelledby="t d">
+<title id="t">同價掛單：撤在前面，還是後面？</title>
+<desc id="d">買進限價 2,135 元，按時間先後撮合。起始前方 4 張、自己 3 張、後方 5 張。甲的前方撤 2 張，市場成交 4 張後自己成交 2 張、剩 1 張。乙的後方撤 2 張，成交全分給前方，自己剩 3 張。兩案的按價掛量都是 12、10、6 張。張數全是假設。</desc>
+<rect width="720" height="790" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="42" y="60" font-size="33" font-weight="700">同價掛單：撤在前面，還是後面？</text>
+<text x="42" y="104" font-size="25" fill="#4b5d6e">買進限價 2,135 · 按時間先後撮合</text>
+<text x="42" y="158" font-size="25" font-weight="700">起始共同隊列（共 12 張）</text>
+<rect x="42" y="180" width="201" height="42" fill="#dfe7f0"/><text x="53" y="208" font-size="21">前方 4</text><rect x="246" y="180" width="150" height="42" fill="#c8e1fd"/><text x="257" y="208" font-size="21">自己 3</text><rect x="399" y="180" width="252" height="42" fill="#dfe7f0"/><text x="410" y="208" font-size="21">後方 5</text>
+<rect x="24" y="252" width="672" height="192" rx="16" fill="#fff"/>
+<text x="42" y="298" font-size="29" font-weight="700">甲｜前方撤 2 張</text>
+<rect x="42" y="316" width="99" height="42" fill="#dfe7f0"/><text x="53" y="344" font-size="21">前方 2</text><rect x="144" y="316" width="150" height="42" fill="#c8e1fd"/><text x="155" y="344" font-size="21">自己 3</text><rect x="297" y="316" width="252" height="42" fill="#dfe7f0"/><text x="308" y="344" font-size="21">後方 5</text>
+<text x="42" y="392" font-size="25">市場成交 4 張 → 前方 2 張、自己 2 張</text>
+<text x="42" y="428" font-size="25" fill="#1f5d99">自己剩 1 張；總掛量剩 6 張</text>
+<rect x="24" y="468" width="672" height="192" rx="16" fill="#fff"/>
+<text x="42" y="514" font-size="29" font-weight="700">乙｜後方撤 2 張</text>
+<rect x="42" y="532" width="201" height="42" fill="#dfe7f0"/><text x="53" y="560" font-size="21">前方 4</text><rect x="246" y="532" width="150" height="42" fill="#c8e1fd"/><text x="257" y="560" font-size="21">自己 3</text><rect x="399" y="532" width="150" height="42" fill="#dfe7f0"/><text x="410" y="560" font-size="21">後方 3</text>
+<text x="42" y="608" font-size="25">市場成交 4 張 → 全分給前方</text>
+<text x="42" y="644" font-size="25" fill="#1f5d99">自己剩 3 張；總掛量剩 6 張</text>
+<text x="42" y="708" font-size="26" font-weight="700">按價掛量兩案都為 12 → 10 → 6 張</text>
+<text x="42" y="756" font-size="17" fill="#4b5d6e">2,135 是台積電 12/22 的最低價（證交所公開資料）；張數與順序是題目假設。</text>
+</g>
+</svg>
