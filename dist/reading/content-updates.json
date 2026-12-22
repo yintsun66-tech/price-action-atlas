@@ -2,6 +2,45 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch125-20261222",
+      "collected": "2026-12-22",
+      "updated": "2026-12-22",
+      "timezone": "Asia/Taipei",
+      "description": "全部 62 篇教材與導讀校讀一輪，把口號式標題、比喻、對仗句與段尾格言改成平鋪直敘的說法；數字、例題、答案與來源不變。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-context-first",
+        "practice-risk-in-r",
+        "practice-journal-before-after"
+      ],
+      "sources": [],
+      "notes": [
+        "44 篇教材換了標題，文章 ID、網址、筆記與已讀紀錄都不變；新舊標題對照見 scripts/title-changes-batch125.json。",
+        "授權節譯的英文原文與中文譯文沒有改動；只改本站自己寫的導讀、校註與練習。",
+        "社群選讀、圖說與首頁區塊標題裡同類的寫法一併改掉。沒有新增或重新查核來源，來源查核日不變。"
+      ]
+    },
+    {
+      "id": "content-batch124-20261221",
+      "collected": "2026-12-21",
+      "updated": "2026-12-21",
+      "timezone": "Asia/Taipei",
+      "description": "〈停損觸發之後〉用逐根圖的同一組數字補上限價至少 95 的取捨算例與兩題自測，逐根整理圖說明改為與正文共用數字；新增美國金融業監管局的停損單說明。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-stop-execution"
+      ],
+      "sources": [
+        "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets"
+      ],
+      "notes": [
+        "停損觸發之後：逐根整理圖原本寫著「正文另組數字與這份案例分開使用」，實際上圖與正文共用持倉 100、觸發 96、跳空到 94；說明與替代文字改寫成本篇的數字。",
+        "停損觸發之後：第三節補上算例。第 5 根最高 94，至少 95 的限價沒有機會成交，收盤 92 時帳面虧損 8 點（2R）；第 6 根先到 90 或 97 看不出來，最深可到 10 點（2.5R），若在 95 整筆成交是 1.25R；和 94 整筆退出的 1.5R 對照。",
+        "停損觸發之後：自測由 4 題增為 6 題，兩題新題分別在揭露第 5、6 根後出現；原有標記價格一題仍在最後。",
+        "2026-12-21 實讀並新增美國金融業監管局〈Stop Orders: Factors to Consider During Volatile Markets〉（2025-03-26），寫入第一節。略過與取得失敗見 docs/content-batch124.md。"
+      ]
+    },
+    {
       "id": "content-batch123-20261217",
       "collected": "2026-12-17",
       "updated": "2026-12-17",

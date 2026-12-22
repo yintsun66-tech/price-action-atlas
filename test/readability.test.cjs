@@ -120,7 +120,7 @@ test('Wilson同勝率區間用未取整數值計寬度，成本例不重複扣�
  const g=guides['pa3-winrate-uncertainty'];assert.ok(g.check.answer.includes('成本另扣一次'));assert.ok(g.counterexample.includes('95%機率'));assert.ok(read(g.figure.src).includes('圓點是觀察比例'));
 });
 test('至少一個誤報與PBO分開，改名不清除保留資料使用歷史',()=>{
- assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作PBO或CSCV'));assert.ok(g.check.answer.includes('污染的H'));
+ assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作PBO或CSCV'));assert.ok(g.check.answer.includes('已看過的H'));
 });
 
 test('首頁近期教材與資料紀錄一致，舊入口可展開',()=>{
@@ -800,7 +800,7 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   for (const unit of context.courseRefs.map(ref => ref.unit)) assert.ok(context.provenance.includes(unit), unit);
   const journalSvg = read(journalFigure.src);
   for (const text of ['DEMO:X:10:05:LONG:v1', '收 100.8', '收 99.7', '交易損益：不適用', '仍是 1']) assert.ok(journalSvg.includes(text), text);
-  assert.equal(journal.sections[journalFigure.afterSection].heading, '原創導讀｜資訊更新不等於刪除舊判斷');
+  assert.equal(journal.sections[journalFigure.afterSection].heading, '三、有新資訊時追加，不刪舊判斷');
   // 章節中的連結引用圖名，圖上第一行就要是同一個標題。
   for (const [figure, svg] of [[contextFigure, contextSvg], [journalFigure, journalSvg]]) assert.ok(svg.includes('font-weight="700">' + figure.title + '</text>'), figure.id);
   const nested = figures.figures.find(item => item.id === 'context-event-time-nested-range');
@@ -859,14 +859,14 @@ test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測�
   for (const text of ['上緣 110', '下緣 100', '>120<', '第 30 根收 112', '第 31 根收 111', '之後到 130', '第 12 根收線']) assert.ok(svg.includes(text), text);
   assert.deepEqual(guide.table.rows.map(row => row[0]), ['第 12 根', '第 30 根', '第 31 根']);
   assert.match(guide.table.rows[0][2], /收在 100 以下、下一根仍收不回→撤回累積/);
-  assert.equal(article.sections[pathFigure.afterSection].heading, '二、本站應用推論：同一區間保留兩條路');
+  assert.equal(article.sections[pathFigure.afterSection].heading, '二、本站應用推論：同一區間列出兩條候選');
   assert.match(article.sections[relative.afterSection].heading, /^六、原創練習/);
   const example = article.sections[pathFigure.afterSection].paragraphs.join('');
   for (const text of ['從 120 跌至 100', '收在 100 以下、下一根仍收不回', '收在 110 以上、下一根仍守住', '第 31 根收 111', '漲到 130']) assert.ok(example.includes(text), text);
   assert.doesNotMatch(example + JSON.stringify(article.caseQuiz), /一百/);
   assert.equal(article.caseQuiz.length, 7);
   assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 1, 1, 2, 0, 1, 1]);
-  assert.equal(article.sections.at(-1).heading, '進階｜缺了彈簧還算累積嗎？讓標籤留下撤回條件');
+  assert.equal(article.sections.at(-1).heading, '進階｜缺了彈簧還算累積嗎？');
   assert.equal(guide.advancedFrom, 5);
   assert.ok(article.sources.some(source => source.url.includes('CGbQ6dWK') && source.published === '2022-08-18'));
   assert.ok(article.sources.some(source => source.url.includes('M.1344903360.A.6C1') && source.language === '繁體中文'));
@@ -1143,6 +1143,48 @@ test('R 與部位大小：練習有答案，三種停損、兩份預算與反向
     ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
     ...cards.flatMap(card => [card.title, card.summary, card.author, card.dateNote, card.access, ...Object.values(card.review)]),
     community.intro.heading, community.intro.text,
+  ];
+  for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
+});
+
+test('停損觸發之後：限價至少 95 的取捨用逐根圖第 5、6 根算，圖說、正文與自測共用數字', () => {
+  const article = JSON.parse(read('reading/articles/pa3-stop-execution.json'));
+  const [bar5, bar6] = article.chartCase.bars.slice(4, 6);
+  assert.deepEqual([bar5.o, bar5.h, bar5.l, bar5.c], [94, 94, 91, 92]);
+  assert.deepEqual([bar6.o, bar6.h, bar6.l, bar6.c], [92, 97, 90, 96]);
+  const risk = 100 - 96;
+  assert.ok(bar5.h < 95);
+  assert.equal((100 - bar5.c) / risk, 2);
+  assert.equal((100 - bar5.l) / risk, 2.25);
+  assert.equal((100 - bar6.l) / risk, 2.5);
+  assert.equal((100 - 95) / risk, 1.25);
+  assert.equal((100 - 94) / risk, 1.5);
+  const third = article.sections.find(section => section.heading === '三、改成限價，仍有未成交的風險');
+  assert.equal(third.paragraphs.length, 4);
+  assert.match(third.paragraphs[1], /帳面虧損 8 點，是原價格風險的 2R/);
+  assert.match(third.paragraphs[2], /10 點、2\.5R/);
+  assert.match(third.paragraphs[3], /1\.5R/);
+  assert.match(article.sections[0].paragraphs[0], /CME Group 的教材/);
+  assert.match(article.sections[0].paragraphs[2], /美國金融業監管局/);
+  assert.equal(article.caseQuiz.length, 6);
+  assert.match(article.caseQuiz.at(-1).question, /標記價格/);
+  const staged = article.caseQuiz.filter(quiz => quiz.afterBar != null);
+  assert.deepEqual(staged.map(quiz => quiz.afterBar), [5, 6]);
+  assert.match(staged[0].choices[staged[0].answerIndex], /8 點、2R/);
+  assert.match(staged[1].choices[staged[1].answerIndex], /看不出先到 90 還是 97/);
+  assert.ok(article.sources.some(source => source.url === 'https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets'));
+  const overview = JSON.parse(read('reading/figures.json')).figures.find(figure => figure.id === 'pa3-stop-execution-replay-overview');
+  assert.doesNotMatch(overview.caption, /正文另組數字/);
+  assert.match(overview.caption, /與正文第二、三節共用數字/);
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-97.json'), 'utf8'));
+  const prose = [
+    overview.caption, overview.alt,
+    ...article.sections.slice(0, 3).flatMap(section => [section.heading, ...section.paragraphs]),
+    ...article.caseQuiz.flatMap(quiz => [quiz.question, ...quiz.choices, quiz.explanation]),
+    ...reviews.flatMap(review => [review.sourceTitleZh, review.authorConfirmed, review.summaryZh, review.readScope, review.dateNoteZh, review.limitsZh, ...review.keyPointsZh]),
   ];
   for (const text of prose) assert.equal(c.AtlasZh.text(text, article.glossary), text, String(text).slice(0, 40));
 });

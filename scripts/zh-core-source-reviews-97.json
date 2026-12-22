@@ -1,0 +1,41 @@
+[
+  {
+    "resourceId": "finra-stop-orders-volatile-markets",
+    "url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+    "sourceTitle": "Stop Orders: Factors to Consider During Volatile Markets",
+    "sourceTitleZh": "美國金融業監管局｜行情劇烈波動時，使用停損單要考慮什麼",
+    "authorConfirmed": "美國金融業監管局（FINRA）投資人教育專欄；頁面未列個人作者",
+    "published": "2025-03-26",
+    "dateNoteZh": "頁面標示 March 26, 2025；未見另外的更新日。",
+    "readScope": "實讀全文正文（網站選單與頁尾連結未列入）。頁面標示版權所有並附使用條款，本站只做繁中摘要與一則短句對照。",
+    "summaryZh": "文章用股票說明：停損單在價格到達停損價（觸發價）後變成市價單。以設在 50 美元的賣出停損為例，行情快速時，每股可能拿到少於 50 美元、甚至少很多；文中沒有給出跳空後的成交價算例。短暫的價格急跌也可能觸發停損，之後價格回升，已成交的交易無法撤回。停損限價單只有在券商能取得指定限價或更好的價格時才成交，文章寫明不保證會成交。文中另提到有些交易所已不再接受停損單，券商仍可能接受。",
+    "keyPointsZh": [
+      "觸發後變成市價單：價格保護沒有，成交速度優先，快市時成交價可能比停損價差很多。",
+      "加上限價：成交價受保護，但可能完全不成交，部位繼續暴露。",
+      "短暫急跌觸發後即使價格回升，已成交的交易也無法撤回。"
+    ],
+    "limitsZh": "這是美國股票的投資人說明，不是微台、期交所或 Binance 的規格；文中沒有跳空的數字算例，也沒有談不同券商採用哪一種觸發價格。本站只用來對照本篇第二、三節的兩種風險。",
+    "status": "body-summary",
+    "checked": "2026-12-21",
+    "inventoried": "2026-12-21",
+    "shortExcerpt": {
+      "en": "there's no guarantee that your order will be executed.",
+      "zh": "不保證你的委託會成交。",
+      "scope": "停損限價單一節（Placing a \"Limit Price\" on a Stop Order）。"
+    },
+    "termNotes": [
+      {
+        "en": "Stop-limit order",
+        "zh": "停損限價單",
+        "note": "觸發後送出限價單；本站正文稱為觸發後限價委託。"
+      }
+    ],
+    "evidence": {
+      "urls": [
+        "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets"
+      ],
+      "accessMethod": "實讀美國金融業監管局公開網頁（閱讀不需登入）",
+      "scope": "全文正文。"
+    }
+  }
+]

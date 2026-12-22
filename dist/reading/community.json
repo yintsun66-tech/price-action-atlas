@@ -122,7 +122,7 @@
       "translation": "繁中摘要與一則短句對照；不翻譯整串討論。",
       "review": {
         "basis": "公開論壇可逐則核對；回覆者都是會員，頁面沒有 Al Brooks 或課程團隊的回覆。",
-        "learning": "搭配 K 棒證據一篇的兩張身分證：先分開寫單棒欄與背景欄，再說明「好買點」是兩欄合起來的判斷。",
+        "learning": "搭配〈讀 K 棒〉一篇的兩欄記法：先分開寫單棒欄與背景欄，再說明「好買點」是兩欄合起來的判斷。",
         "limits": "會員意見，不是課程定義；討論沒有標示已解決，原帖圖片的價格無法核對。",
         "engagement": "按讚數不當作評分或獲利證據。"
       },
@@ -762,7 +762,7 @@
       "kind": "author",
       "language": "en",
       "author": "TradingView",
-      "title": "合成圖表上的漂亮成交，可能無法在市場重現",
+      "title": "合成圖表上的成交價，實際市場可能沒有出現過",
       "originalTitle": "Strategy produces unrealistic results on non-standard chart types (Heikin Ashi, Renko, etc.)",
       "url": "https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/",
       "published": null,
@@ -1085,7 +1085,7 @@
       "review": {
         "basis": "帶日期、作者及事件窗口的原始文字。",
         "learning": "將數字連回事件及期限，保留定性判斷，不自行補造第二段下跌的百分比。",
-        "limits": "未取得可鎖定盤前版本及結果對帳；沒有用事後頁面證明預測命中，日內機率也不能替日線或別的市場背書。",
+        "limits": "未取得可鎖定盤前版本及結果對帳；沒有用事後頁面證明預測命中，日內機率也不能套用到日線或別的市場。",
         "engagement": "官網評論與付費課程分開歸屬；未取得可比獨立評分或帳戶績效。"
       },
       "figure": {
@@ -1122,7 +1122,7 @@
       "kind": "author",
       "language": "en",
       "author": "TradingView",
-      "title": "圖上高點的時間，不是你知道高點的時間",
+      "title": "圖上標出的高點，要等後面幾根收線才能確認",
       "originalTitle": "Zigzag indicator",
       "url": "https://www.tradingview.com/support/solutions/43000591664-zigzag-indicator/",
       "published": "發布日未核對",
@@ -1138,7 +1138,7 @@
       "review": {
         "basis": "指標發布者的直接定義與限制。",
         "learning": "分別保存轉折點所在時間、確認時間與決策時點。",
-        "limits": "左右比較及相等價格的處理有具體定義；本站嚴格兩左兩右例題另立規則，不冒充相同算法或可獲利策略。",
+        "limits": "左右比較及相等價格的處理有具體定義；本站嚴格兩左兩右的例題另立規則，與原文的算法不同，也不是可獲利策略。",
         "engagement": "官方文件不是獨立績效驗證；沒有可比教學評分，不補造星等。"
       },
       "figure": {
@@ -1172,7 +1172,7 @@
       "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=68957",
       "published": "2021-11-25",
       "dateNote": "發問日為 2021-11-25，採用答覆涵蓋 11-26 至 11-29；頁面時區未標。",
-      "summary": "會員質疑對照圖設定不同，工程團隊建議收線計算；發問者仍自述各設定均會發生。保留分歧，不宣稱問題已證實或已解決。",
+      "summary": "會員質疑對照圖設定不同，工程團隊建議收線計算；發問者仍自述各設定均會發生。兩方說法不同，問題是否證實或解決都沒有定論。",
       "quote": {
         "en": "Did you try using calculate on close?",
         "zh": "你試過用收線時計算嗎？",
@@ -1183,7 +1183,7 @@
       "review": {
         "basis": "可核對發問、會員回覆及工程團隊答覆的順序與角色。",
         "learning": "比較前先固定計算模式、輸入價、版本與時間快照。",
-        "limits": "會員對截圖設定的判讀及發問者反駁，均未經本站實驗核驗；收線計算不被泛化為消除所有回溯變動。",
+        "limits": "會員對截圖設定的判讀及發問者反駁，均未經本站實驗核驗；收線計算不代表能消除所有回溯變動。",
         "engagement": "沒有可比教學評分或帳戶對帳；討論串互動不作獲利證明。"
       },
       "related": [
@@ -1212,7 +1212,7 @@
       "url": "https://static.ninjatrader.com/support/helpGuides/nt8/isfilllimitontouch.htm",
       "published": "發布日未核對",
       "dateNote": "官方動態文件，未確認發布或修訂確日。",
-      "summary": "此屬性僅用於回測。預設 false 要求價格穿越限價；設為 true 則可在到達限價時算成交。這是模擬算法選擇，不是實盤成交承諾。",
+      "summary": "此屬性僅用於回測。預設 false 要求價格穿越限價；設為 true 則可在到達限價時算成交。這是模擬時的算法選擇，不保證實盤會成交。",
       "quote": {
         "en": "for back-testing purposes only",
         "zh": "僅供回測用途。",
@@ -1382,7 +1382,7 @@
       "kind": "author",
       "language": "en",
       "author": "Sierra Chart",
-      "title": "同一個 300%，先問比較了哪兩格",
+      "title": "同一個 300%，要看比較的是哪兩格",
       "originalTitle": "Numbers Bars",
       "url": "https://www.sierrachart.com/index.php?l=doc/NumbersBars.php",
       "published": "發布日未核對",
@@ -1572,7 +1572,7 @@
       "kind": "author",
       "language": "en",
       "author": "Galen Woods",
-      "title": "雙週期不只找進場：也保留取消與不交易的紀錄",
+      "title": "雙週期找進場，取消與不交易也要記錄",
       "originalTitle": "Swing Trading Strategy with Multiple Time-Frames",
       "url": "https://www.tradingsetupsreview.com/swing-trading-multiple-time-frames/",
       "published": "2015-01-06",
@@ -2040,12 +2040,12 @@
       "kind": "author",
       "language": "en",
       "author": "Adam H. Grimes",
-      "title": "看法錯了，觸發條件仍能讓你保持空手",
+      "title": "看法錯了，但觸發條件沒有出現，所以沒有進場",
       "originalTitle": "Being Right Being Wrong",
       "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
       "published": "2022-10-07",
       "dateNote": "新收錄的歷史文章，非今日市場分析。",
-      "summary": "Grimes 回顧 XLE 看空想法卻遇到向上跳空；他說因未出現向下突破而沒有下單。重點是事前觸發、持有條件，以及願意放下原先看法。",
+      "summary": "Grimes 回顧 XLE 看空想法卻遇到向上跳空；他說因未出現向下突破而沒有下單。他談的是事前寫好觸發與持有條件，並願意放下原先看法。",
       "quote": {
         "en": "no trades were entered",
         "zh": "未發生任何交易。",
@@ -2128,7 +2128,7 @@
       "kind": "author",
       "language": "en",
       "author": "Galen Woods",
-      "title": "內包縮幅訊號：型態不替你決定方向",
+      "title": "內包縮幅訊號：方向要由背景決定",
       "originalTitle": "Inside Day NR4 (ID/NR4) Pattern Trading Guide",
       "url": "https://www.tradingsetupsreview.com/inside-daynr4/",
       "published": "2013-01-31",
@@ -2173,12 +2173,12 @@
       "kind": "author",
       "language": "en",
       "author": "Galen Woods",
-      "title": "被套與踏空：先讀背景，再談交易者故事",
+      "title": "被套與踏空：先讀背景，再推測交易者的處境",
       "originalTitle": "3 Price Action Examples Of Trapped Traders",
       "url": "https://www.tradingsetupsreview.com/3-price-action-examples-trapped-traders/",
       "published": null,
       "dateNote": "正文未列確切發布日；不把搜尋引擎的相對年齡換算為發表日期。",
-      "summary": "Woods 區分持有不利部位的被套者，以及提早退出後踏空的交易者，用期貨、外匯與股票例子比較。重點是前段背景、重要位置與後續反應，不是看見外包棒失敗就直接進場。",
+      "summary": "Woods 區分持有不利部位的被套者，以及提早退出後踏空的交易者，用期貨、外匯與股票例子比較。他看的是前段背景、重要位置與後續反應，不會看見外包棒失敗就直接進場。",
       "quote": {
         "en": "It is not a trading strategy per se.",
         "zh": "這個概念本身並不是一套交易策略。",
@@ -2311,7 +2311,7 @@
       "access": "已讀公開說明的辨識、追蹤、老化、回補、評分、提醒及限制；未讀程式碼、執行指標或驗證非重繪與績效。",
       "translation": "第三方工具說明的短摘要與短句翻譯；不是 ICT 原課、程式全文或策略驗證。",
       "review": {
-        "basis": "作者主動揭露評分屬模型，而非未來價格的客觀真理；這個界線有助於閱讀工具宣傳。",
+        "basis": "作者主動揭露評分來自模型，不代表未來價格會怎麼走；讀工具的宣傳文字時，可以記得這一點。",
         "learning": "先問分數的輸入、計算時點及是否使用後來資訊，再區分評分、事件比例與交易勝率。",
         "limits": "屬第三方自有 ICT 風格工具；開放原始碼標籤不等於本站已審查程式，沒有獨立績效證據。",
         "engagement": "圖示數字口徑未清楚核對，未填喜歡數、使用者數或好評率。"
@@ -2377,7 +2377,7 @@
       "kind": "author",
       "language": "en",
       "author": "Hank Pruden、Max von Lichtenstein",
-      "title": "威科夫圖式是視覺範本：不要強迫每段區間照圖演出",
+      "title": "威科夫圖式是視覺範本，實際區間不一定照圖走",
       "url": "https://www.wyckoffanalytics.com/wp-content/uploads/2019/09/WyckoffSchematics-VisualTemplatesForMarketTimingDecisions.pdf",
       "published": null,
       "dateNote": "刊物明列 Issue 55、2006 年 3 月；不以 2019 年下載路徑當成發表日期。",
@@ -2392,7 +2392,7 @@
       "review": {
         "basis": "原作者文章，由威科夫教育機構公開提供；模型出處可追溯。",
         "learning": "適合比較圖式與實際觀察，練習保留未決及反例。",
-        "limits": "示意模型及歷史案例不是微台／BTC 的樣本外回測；沒有把複合操盤者敘事當成可識別身份。",
+        "limits": "示意模型及歷史案例不是微台／BTC 的樣本外回測；複合操盤者只是模型，不代表能辨識出誰在交易。",
         "engagement": "沒有取得獨立成效評分；不以刊物身分取代交易驗證。"
       },
       "related": [
@@ -2637,7 +2637,7 @@
       "kind": "community",
       "language": "en",
       "author": "PineIndicators；頁面致謝 Zeiierman",
-      "title": "歷史標籤很漂亮，卻不能在標籤當下成交",
+      "title": "歷史標籤的位置，當時還看不到",
       "url": "https://www.tradingview.com/script/gjFSGRCo-Dynamic-Swing-Anchored-VWAP-STRAT-Zeiierman-PineIndicators/",
       "published": "2025-09-09",
       "dateNote": "原頁發布日；本輪只讀作者說明，未審查或執行程式碼。",
@@ -2720,7 +2720,7 @@
       "access": "已讀公開提問及所列回答；官方詞彙表另以可見索引核對，直接頁面本輪回應 403。",
       "translation": "會員短句翻譯與摘要；不代表已觀看付費課。",
       "review": {
-        "basis": "原站公開社群，有回覆日期與會員身分；平台身分不等於原作者背書。",
+        "basis": "原站公開社群，有回覆日期與會員身分；平台上的身分不代表原作者認可。",
         "learning": "練習保留未量化語氣，回到官方來源核對。",
         "limits": "不將會員的 minority 解讀當作 Brooks 定義；本卡不提供新的型態機率。",
         "engagement": "查核頁顯示 1 則回答、1 次反應、1,915 次瀏覽；只是 2026-10-28 可見快照。"
@@ -2786,7 +2786,7 @@
       "kind": "community",
       "language": "zh-Hant",
       "author": "FoRTuNaTeR",
-      "title": "盤感與「不對稱」：把經驗敘事變成可檢查問題",
+      "title": "盤感與「不對稱」：把經驗寫成可以檢查的問題",
       "url": "https://www.ptt.cc/bbs/Option/M.1678840721.A.D4D.html",
       "published": "2023-03-15",
       "dateNote": "原頁時間 2023-03-15 08:38:39；舊文新收錄。",

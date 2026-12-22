@@ -51,7 +51,7 @@ globalThis.AtlasMapData = {
     },
     {
       "title": "圖解與判讀",
-      "note": "讓不同觀點回到相同證據。",
+      "note": "用同一份證據比較不同觀點。",
       "items": [
         {
           "title": "流派比較與圖解",
@@ -99,7 +99,7 @@ globalThis.AtlasMapData = {
     },
     {
       "title": "研究與自己的紀錄",
-      "note": "把理解變成能重播的練習。",
+      "note": "練習、筆記與資料需求。",
       "items": [
         {
           "title": "微台驗證",
