@@ -24,6 +24,7 @@ const rust = 'fill="#9b4a12"';
 const box = (x, y, w, h, fill = '#fff') => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="16" fill="' + fill + '"/>';
 const line = (x1, y1, x2, y2, stroke, extra = '') => '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '"' + (extra ? ' ' + extra : '') + '/>';
 const source = '資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）';
+const shownSource = '資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）';
 
 function frame(width, height, title, desc, body) {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + ' ' + height + '" role="img" aria-labelledby="t d">\n' +
@@ -59,7 +60,7 @@ function candleShape() {
       t(286, 350, '先到 2,200 還是先到 2,145？', 19, rust),
       t(286, 380, '四個價格答不出來。', 19, rust),
       t(30, 452, '實體占振幅 35 ÷ 55，約 64%。這是外觀，不是勝率。', 20),
-      t(30, 494, source, 14.5, muted),
+      t(30, 494, shownSource, 17, muted),
     ]);
 }
 
@@ -100,7 +101,7 @@ function twoBackgrounds() {
       t(30, 810, '在兩張紀錄上得到不同結論。', 20),
       line(30, 834, 610, 834, '#c7d3de'),
       t(30, 860, '兩張圖的價格比例不同；條件由本站編寫，不是買賣建議。', 16, muted),
-      t(30, 884, source, 14.5, muted),
+      t(30, 884, shownSource, 17, muted),
     ]);
 }
 
@@ -140,7 +141,7 @@ function orderCards() {
       t(42, 494, '乙：收到「賣出 2,135 一張」的回報，持股才歸零。', 19),
       t(42, 519, '日線看不出到價的時間，也不是成交回報。', 16.5, muted),
       t(30, 568, '觸發價放在 12/21 高低點外一檔（5 元），不是買賣建議。', 16, muted),
-      t(30, 596, source, 14.5, muted),
+      t(30, 596, shownSource, 17, muted),
     ]);
 }
 
@@ -196,7 +197,7 @@ function table(width, title, subtitle, rows, notes, desc) {
   });
   const after = top + rows.length * rowHeight + 38;
   notes.forEach((note, i) => body.push(t(30, after + i * 30, note, 18.5)));
-  body.push(t(30, height - 18, source, 14.5, muted));
+  body.push(t(30, height - 18, shownSource, 17, muted));
   return {svg:frame(width, height, title, desc, body), width, height};
 }
 
@@ -246,7 +247,7 @@ function sizingBudgets() {
   body.push(t(44, 702, '股數一律向下取整；三種都不到一張（1,000 股）。', 17.5, muted),
     box(22, 738, 596, 124), t(44, 774, '反向檢查｜停損 2,140、預算 1,000 元買 14 股', 19, bold),
     t(44, 806, '成交在 2,205：每股 65＋12.90＝' + n(worse, 2) + ' 元', 19), t(44, 838, '14 股約 ' + n(14 * worse, 1) + ' 元，超過 → 改 ' + Math.floor(1000 / worse) + ' 股或取消', 19, rust),
-    line(30, 880, 610, 880, '#c7d3de'), t(30, 906, '費率為標準手續費與證交稅，未計折扣、最低手續費與滑價。', 15.5, muted), t(30, 932, source, 14.5, muted));
+    line(30, 880, 610, 880, '#c7d3de'), t(30, 906, '費率為標準手續費與證交稅，未計折扣、最低手續費與滑價。', 15.5, muted), t(30, 932, shownSource, 17, muted));
   return frame(640, 950, '三種停損，兩份預算：各能買幾股？',
     '台積電 2026-12-21 收盤 2,195 進場。停損 2,140、2,120、1,965 時，每股計畫風險是 67.84、87.84、242.84 元。預算 250 元可買 3、2、1 股；預算 1,000 元可買 14、11、4 股。若成交在 2,205，每股風險變 77.90 元，14 股約 1,090.6 元超過預算，要改 12 股或取消。' + source + '。', body);
 }

@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" role="img" aria-labelledby="t d"><title id="t">十分鐘的起點不同，切出來的棒也不同</title><desc id="d">本站原創整理 · 每格是一個可核對的問題。本站原創合成教學圖；不是即時行情、原作者圖表或績效證據。</desc><rect width="960" height="530" rx="22" fill="#fff"/><g font-family="-apple-system,BlinkMacSystemFont,'Microsoft JhengHei',sans-serif"><text x="40" y="49" fill="#1d1d1f" font-size="28" font-weight="760" text-anchor="start">十分鐘的起點不同，切出來的棒也不同</text><text x="40" y="85" fill="#586272" font-size="21" font-weight="450" text-anchor="start">本站原創整理 · 每格是一個可核對的問題</text><rect x="40" y="118" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">01  微台日盤例</text><text x="62" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">08:45–08:55 第一棒</text><rect x="500" y="118" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">02  微台下一棒</text><text x="522" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">08:55–09:05 第二棒</text><rect x="40" y="278" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">03  BTC 同時段例</text><text x="62" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">08:40–08:50 為整十分鐘</text><rect x="500" y="278" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">04  到期月日盤</text><text x="522" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">13:25–13:30 尾棒僅五分</text><text x="522" y="387" fill="#586272" font-size="21" font-weight="450" text-anchor="start">鐘</text><text x="40" y="454" fill="#586272" font-size="21" font-weight="450" text-anchor="start">每次更新都保存當時資料，不以後來結果回填原判斷。</text><path d="M40 482H920" stroke="#dce3ed"/><text x="40" y="510" fill="#586272" font-size="19" font-weight="450" text-anchor="start">原創合成示意 · 非真實行情／交易訊號 · 價格、量與事件均須另行驗證</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="600" viewBox="0 0 640 600" role="img" aria-labelledby="t d">
+<title id="t">同一個 13:30，兩個月份的棒不同</title>
+<desc id="d">微台從 08:45 起每十分鐘一棒。一般月份的 13:25 棒到 13:35 才收；到期月份在最後交易日 13:30 收盤，13:25 起只有五分鐘。下方比較微台 08:45 起切與 BTC 整十分鐘切。</desc>
+<rect width="640" height="600" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="27" font-weight="700">同一個 13:30，兩個月份的棒不同</text>
+<text x="30" y="82" font-size="19" fill="#4b5d6e">微台從 08:45 起，每十分鐘一棒</text>
+<rect x="22" y="104" width="596" height="300" rx="16" fill="#fff"/>
+<text x="177" y="146" font-size="17" fill="#4b5d6e" text-anchor="middle">13:05</text>
+<text x="271" y="146" font-size="17" fill="#4b5d6e" text-anchor="middle">13:15</text>
+<text x="365" y="146" font-size="17" fill="#4b5d6e" text-anchor="middle">13:25</text>
+<text x="459" y="146" font-size="17" fill="#4b5d6e" text-anchor="middle">13:35</text>
+<text x="553" y="146" font-size="17" fill="#4b5d6e" text-anchor="middle">13:45</text>
+<text x="412" y="180" font-size="19" fill="#9b4a12" font-weight="700" text-anchor="middle">13:30</text>
+<line x1="412" y1="190" x2="412" y2="384" stroke="#9b4a12" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="38" y="247" font-size="19" font-weight="700">一般月份</text>
+<rect x="179" y="214" width="90" height="52" rx="8" fill="#dbe8f4"/>
+<text x="224" y="247" font-size="18" text-anchor="middle">收了</text>
+<rect x="273" y="214" width="90" height="52" rx="8" fill="#dbe8f4"/>
+<text x="318" y="247" font-size="18" text-anchor="middle">收了</text>
+<rect x="367" y="214" width="90" height="52" rx="8" fill="#f3dcc3"/>
+<text x="412" y="247" font-size="18" text-anchor="middle">還沒收</text>
+<rect x="461" y="214" width="90" height="52" rx="8" fill="#eef2f6"/>
+<text x="506" y="247" font-size="18" text-anchor="middle" fill="#4b5d6e">未開始</text>
+<text x="38" y="347" font-size="19" font-weight="700">到期月份</text>
+<rect x="179" y="314" width="90" height="52" rx="8" fill="#dbe8f4"/>
+<text x="224" y="347" font-size="18" text-anchor="middle">收了</text>
+<rect x="273" y="314" width="90" height="52" rx="8" fill="#dbe8f4"/>
+<text x="318" y="347" font-size="18" text-anchor="middle">收了</text>
+<rect x="367" y="314" width="43" height="52" rx="8" fill="#f3dcc3"/>
+<text x="388.5" y="347" font-size="18" text-anchor="middle">5 分</text>
+<text x="30" y="444" font-size="20" fill="#9b4a12">到期月份在最後交易日 13:30 收盤，尾段只有五分鐘。</text>
+<text x="30" y="480" font-size="20">一般月份那根要到 13:35 才收。</text>
+<text x="30" y="526" font-size="20">起點也會不同：微台 08:45–08:55，BTC 08:40–08:50。</text>
+<text x="30" y="572" font-size="17" fill="#4b5d6e">期交所微台規格；切棒起點是本站的研究設定</text>
+</g>
+</svg>

@@ -7,20 +7,20 @@
 <text x="30" y="78" font-size="18.5" fill="#4b5d6e">台積電 12/22：開 2,165、最低 2,135，每檔 5 元</text>
 <rect x="22" y="98" width="596" height="236" rx="16" fill="#fff"/>
 <text x="300" y="138" font-size="19" font-weight="700" text-anchor="middle">觸價模型</text>
-<text x="300" y="164" font-size="16" fill="#4b5d6e" text-anchor="middle">最低價 ≤ 限價</text>
+<text x="300" y="164" font-size="17" fill="#4b5d6e" text-anchor="middle">最低價 ≤ 限價</text>
 <text x="500" y="138" font-size="19" font-weight="700" text-anchor="middle">穿越一檔模型</text>
-<text x="500" y="164" font-size="16" fill="#4b5d6e" text-anchor="middle">最低價 ≤ 限價 − 5</text>
+<text x="500" y="164" font-size="17" fill="#4b5d6e" text-anchor="middle">最低價 ≤ 限價 − 5</text>
 <line x1="42" y1="184" x2="598" y2="184" stroke="#dce3ed"/>
 <text x="42" y="226" font-size="20" font-weight="700">甲｜限價 2,135</text>
 <text x="300" y="226" font-size="20" font-weight="700" text-anchor="middle" fill="#1f5d99">算成交</text>
 <text x="500" y="226" font-size="20" font-weight="700" text-anchor="middle" fill="#9b4a12">不算</text>
-<text x="500" y="250" font-size="16" fill="#4b5d6e" text-anchor="middle">要到 2,130</text>
+<text x="500" y="250" font-size="17" fill="#4b5d6e" text-anchor="middle">要到 2,130</text>
 <line x1="42" y1="268" x2="598" y2="268" stroke="#dce3ed"/>
 <text x="42" y="306" font-size="20" font-weight="700">乙｜限價 2,140</text>
 <text x="300" y="306" font-size="20" font-weight="700" text-anchor="middle" fill="#1f5d99">算成交</text>
 <text x="500" y="306" font-size="20" font-weight="700" text-anchor="middle" fill="#1f5d99">算成交</text>
 <text x="30" y="372" font-size="19">規則不同，模擬紀錄就不同；兩者都不是成交證據。</text>
 <text x="30" y="402" font-size="19" fill="#4b5d6e">日線沒有買賣報價、排隊順序與可成交量。</text>
-<text x="30" y="446" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+<text x="30" y="446" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

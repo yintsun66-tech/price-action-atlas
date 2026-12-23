@@ -47,13 +47,14 @@ function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, descript
   const figures = read('reading/figures.json');
   figures.checked = date;
   for (const [figureId, {svg, width, height, title, alt, caption, afterSection, article, basis = 'twse-2330'}] of Object.entries(drawn)) {
-    // `article` adds a new figure to that lesson; `basis:'notes'` marks figures drawn from a study, not from 2330 prices.
+    // `article` adds a new figure to that lesson; `basis:'notes'` marks figures drawn from a study, not from 2330 prices;
+    // `basis:'assumed'` marks times, counts and trades that were made up for the exercise.
     let figure = figures.figures.find(item => item.id === figureId);
     if (!figure && article) figures.figures.push(figure = {id:figureId, article});
     if (!figure) throw new Error('Missing figure ' + figureId);
     const src = 'images/study/' + figureId + '.svg';
     save(src, svg);
-    Object.assign(figure, {title, alt, caption, src, width, height, mobileSrc:src, mobileWidth:width, mobileHeight:height, synthetic:false, ...(basis === 'notes' ? {} : {priceData:basis})});
+    Object.assign(figure, {title, alt, caption, src, width, height, mobileSrc:src, mobileWidth:width, mobileHeight:height, synthetic:basis === 'assumed', ...(['notes', 'assumed'].includes(basis) ? {} : {priceData:basis})});
     if (Number.isInteger(afterSection)) figure.afterSection = afterSection;
   }
   for (const [figureId, section] of Object.entries(placements)) figures.figures.find(item => item.id === figureId).afterSection = section;

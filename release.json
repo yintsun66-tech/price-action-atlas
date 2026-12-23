@@ -1,14 +1,16 @@
 {
-  "version": "1.100.0",
-  "released": "2026-12-23",
+  "version": "1.101.0",
+  "released": "2026-12-24",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261223c135",
-  "contentBuild": "scripts/build-content-batch135.cjs",
+  "contentEdition": "20261224c136",
+  "contentBuild": "scripts/build-content-batch136.cjs",
   "notes": [
-    "更正：38 張選讀卡的圖片說明改和目前的圖一致，不再寫「合成」或舊的虛構數字；首頁「所有圖均為合成教學」也已改正",
-    "三篇補上附理由的測驗，三張導讀圖改成和旁邊表格相同的台積電價格",
-    "「本輪」「本批」改成確切日期或「查核時」"
+    "手機閱讀：例題、表格和圖放在一起，正文緊接在後；摘要、機率提醒與查核範圍收進「關於本篇」，重點整理移到文章最後。",
+    "更正：手機上表格第一欄會變成一字一行；有八篇的查核說明還寫著虛構或合成價格，實際上已是台積電真實股價。",
+    "15 張舊圖重畫成手機上看得清楚的大小，所有 K 線圖的日期與資料來源字體放大；勝率那篇的第二張圖改成同樣七成勝率在四種成本下的損益。",
+    "移除外部讀者看不懂的站內專案用語，「口徑」「協定」改成一般說法；「依手上的資料安排學習順序」前五節重寫。",
+    "主線 18 篇都看過手機與桌面畫面，全部 62 篇另用程式檢查破圖、超出畫面與文字重疊。"
   ]
 }

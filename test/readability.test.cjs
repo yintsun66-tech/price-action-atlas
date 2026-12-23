@@ -14,7 +14,7 @@ const roundTrip=(price,tax=TAX)=>price*(2*FEE+tax),perShare=(entry,stop)=>entry-
 const lotNet=(entry,exit)=>1000*((exit-entry)-entry*FEE-exit*(FEE+TAX));
 const E=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 test('條件機率的四格、分母與資訊時點一致',()=>{
- const g=guides['pa3-bayes-evidence'];assert.equal(18+12+14+56,100);assert.equal(18/(18+14),0.5625);assert.equal(18/(18+12),0.6);assert.deepEqual(g.table.rows,[['續行','18／12','30'],['未續行','14／56','70'],['合計','32／68','100']]);assert.ok(g.check.answer.includes('資料可用後'));assert.ok(g.example.includes('未決或缺資料'));assert.ok(g.counterexample.includes('14個'));assert.ok(read(g.figure.src).includes('56.25%'));
+ const g=guides['pa3-bayes-evidence'];assert.equal(18+12+14+56,100);assert.equal(18/(18+14),0.5625);assert.equal(18/(18+12),0.6);assert.deepEqual(g.table.rows,[['續行','18／12','30'],['未續行','14／56','70'],['合計','32／68','100']]);assert.ok(g.check.answer.includes('資料可用後'));assert.ok(g.example.includes('未決或缺資料'));assert.ok(g.counterexample.includes('14 個'));assert.ok(read(g.figure.src).includes('56.25%'));
 });
 test('訂單流兩條路徑同末量但不同成交，缺資料不當未決或零值',()=>{
  assert.equal(100-60,40);assert.equal(100+20-80,40);assert.notEqual(0,80);
@@ -218,10 +218,10 @@ test('相同六筆逐筆資料按筆數及分鐘分組，08:55邊界歸新棒且
  assert.deepEqual(timeBars,[{o:100,h:102,l:99,c:102,v:14},{o:98,h:103,l:98,c:103,v:5}]);
  assert.equal(countBars.reduce((n,b)=>n+b.v,0),timeBars.reduce((n,b)=>n+b.v,0));assert.notEqual(trades.length,19);
  const sec=t=>t.split(':').map(Number).reduce((n,v)=>n*60+v,0);assert.equal(sec(trades[2].time)-sec(trades[0].time),2);assert.equal(sec(trades[5].time)-sec(trades[3].time),1139);
- assert.ok(read(guides['practice-tick-time-transfer'].figure.src).includes('非平台可選設定'));
+ const shown=guides['practice-tick-time-transfer'].figure,drawn=read(shown.src);assert.match(shown.caption,/不是平台的選項/);for(const text of ['第 1 根收 99','第 1 根收 102','量 10','量 9','量 14','量 5'])assert.ok(drawn.includes(text),text);
 });
 test('四流派共用資料時不能把缺少的訂單流變成獨立確認',()=>{
- const g=guides['school-market-fit'];assert.equal(g.table.rows.length,4);assert.ok(g.check.answer.includes('Delta'));assert.ok(g.counterexample.includes('四份獨立證據'));assert.ok(g.example.includes('成交量口徑尚未釐清'));assert.ok(g.table.rows[1][1].includes('量能未核對'));
+ const g=guides['school-market-fit'];assert.equal(g.table.rows.length,4);assert.ok(g.check.answer.includes('Delta'));assert.ok(g.counterexample.includes('四份獨立證據'));assert.ok(g.example.includes('成交量的算法還沒核對'));assert.ok(g.table.rows[1][1].includes('量能未核對'));
 });
 test('同一候選日誌追加而不覆寫，無成交的損益不適用',()=>{
  const g=guides['practice-journal-before-after'];assert.ok(g.example.includes('2330:20261221:D:LONG:v1'));assert.ok(g.check.answer.includes('不適用'));assert.ok(g.counterexample.includes('重新整理'));assert.ok(g.example.includes('2,145'));assert.ok(g.check.answer.includes('成交'));
@@ -230,10 +230,10 @@ test('Wilson同勝率區間用未取整數值計寬度，成本例不重複扣�
  const {wilson,samples}=require('../scripts/wilson-figure.cjs');const [a,b]=samples;
  assert.equal(a.p,b.p);assert.equal((a.lower*100).toFixed(1),'48.1');assert.equal((a.upper*100).toFixed(1),'85.5');assert.equal((b.lower*100).toFixed(1),'63.3');assert.equal((b.upper*100).toFixed(1),'75.9');assert.equal((a.width*100).toFixed(1),'37.3');assert.equal((b.width*100).toFixed(1),'12.6');assert.ok(b.width<a.width);
  assert.ok(Math.abs(wilson(0,20).lower)<1e-12);assert.ok(Math.abs(wilson(20,20).upper-1)<1e-12);assert.throws(()=>wilson(21,20));assert.throws(()=>wilson(0,0));assert.ok(Math.abs(0.7*0.5-0.3-0.1+0.05)<1e-12);
- const g=guides['pa3-winrate-uncertainty'];assert.ok(g.check.answer.includes('成本另扣一次'));assert.ok(g.counterexample.includes('95%機率'));assert.ok(read(g.figure.src).includes('圓點是觀察比例'));
+ const g=guides['pa3-winrate-uncertainty'];assert.ok(g.check.answer.includes('成本另扣一次'));assert.ok(g.counterexample.includes('95% 機率'));assert.ok(read(g.figure.src).includes('圓點是觀察比例'));
 });
 test('至少一個誤報與PBO分開，改名不清除保留資料使用歷史',()=>{
- assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作回測過度配適機率（PBO）或CSCV'));assert.ok(g.check.answer.includes('已看過的H'));
+ assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作回測過度配適機率（PBO）或 CSCV'));assert.ok(g.check.answer.includes('已看過的 H'));
 });
 
 test('首頁近期教材與資料紀錄一致，舊入口可展開',()=>{
@@ -1054,14 +1054,14 @@ test('切棒移植：正文用導讀表的六筆，成本圖、正文與自測�
   assert.deepEqual(article.sections.map(section => section.heading.split('｜')[0].slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階']);
   assert.ok(!article.sections.some(section => section.heading.startsWith('原創導讀')));
   assert.equal(guide.advancedFrom, 5);
-  assert.equal(guide.editorialUpdated, '2026-12-17');
+  assert.match(guide.editorialUpdated, /^2026-12-(?:1[7-9]|2\d)$/);
 
   // 第一節沿用導讀表：每 3 筆一棒，第一根 08:45:01–08:45:03、第二根 08:46:00–09:04:59。
   const rows = guide.table.rows;
   assert.deepEqual([rows[0][0], rows[2][0], rows[3][0], rows[5][0]], ['08:45:01', '08:45:03', '08:46:00', '09:04:59']);
   const first = article.sections[0].paragraphs.join('');
   for (const fact of ['08:45:01', '08:45:03', '2 秒', '08:46:00', '09:04:59', '18 分 59 秒', '10 分鐘']) assert.ok(first.includes(fact), fact);
-  assert.match(read(guide.figure.src), /2秒 ／ 18分59秒/);
+  assert.match(read(guide.figure.src), /每 3 筆：第 1 根收 99，只花 2 秒/);
 
   // 第三節的成本算例：每點 NT$10（期交所規格），假設來回 NT$60＝6 點。
   const cost = 60 / 10;
@@ -1732,4 +1732,43 @@ test('62 篇都有附理由的測驗，新增題目的答案可以重算', () =>
   for (const value of ['2,165', '2,195']) assert.ok(svg('louie-chart-notes-map').includes(value));
   for (const value of ['2,180', '2,280', '2,340']) assert.ok(svg('louie-wait-cancel-map').includes(value));
   for (const value of ['2,205', '2,160', '2,095', '65 元', '2,010']) assert.ok(svg('practice-plan-not-stop-only-map').includes(value));
+});
+
+test('文章開頭：例題、表、圖、反例與自測相連，說明收進一塊，重點放在最後', () => {
+  const context = {};
+  vm.runInNewContext(read('reading-guide-data.js'), context);
+  vm.runInNewContext(read('reading-guide.js'), context);
+  const page = article => '<div class="reader-label">原創導讀</div><h2 id="reader-summary">本篇學習摘要</h2><p class="reader-lead">摘要文字</p><section class="reader-keypoints"><h3>先記住這幾點</h3><ul><li>重點一</li></ul></section><aside class="prob-article-banner"><strong>機率閱讀提醒</strong></aside><div class="reader-source-summary"><strong>來源短摘要／查核範圍</strong><p>來源文字</p></div>' +
+    article.sections.map((section, i) => '<section id="reader-section-' + i + '"><h2>' + section.heading + '</h2></section>').join('') + '<p class="reader-study-note">閱讀後</p>';
+  for (const article of articles) {
+    const html = context.AtlasReadingGuide.compose(page(article), article), at = text => html.indexOf(text), order = list => list.map(at);
+    for (const text of ['摘要文字', '來源文字', '重點一', '機率閱讀提醒']) assert.equal(html.split(text).length, 2, article.id + text);
+    const parts = order(['reader-lesson-table', 'reader-guide-figure', 'reader-counterexample', 'reader-selfcheck', 'reader-about', 'id="reader-section-0"', 'reader-keypoints', 'reader-study-note']);
+    assert.ok(parts.every(position => position >= 0), article.id + parts);
+    assert.deepEqual(parts, [...parts].sort((a, b) => a - b), article.id);
+  }
+});
+
+test('圖在手機上看得清楚：畫布不超過 720 寬，文字不用讀者看不懂的站內代號', () => {
+  const figures = JSON.parse(read('reading/figures.json')).figures;
+  for (const figure of figures) assert.ok((figure.mobileWidth ?? figure.width) <= 720, figure.id);
+  const {figures:redrawn} = require('../scripts/study-figures-batch136.cjs');
+  assert.equal(Object.keys(redrawn).length, 15);
+  // 640 寬的圖在 375 寬的手機上撐滿畫面，17 以上約等於 10 像素。
+  for (const [id, {svg}] of Object.entries(redrawn)) for (const [, value] of svg.matchAll(/font-size="([\d.]+)"/g)) assert.ok(Number(value) >= 17, id + value);
+  for (const text of [JSON.stringify(articles), JSON.stringify(guides), read('index.html'), read('reading/community.json')]) assert.doesNotMatch(text, /本專案|決策台|PA_BREAKOUT_V1/);
+  for (const text of [JSON.stringify(articles.map(({contentRevisions, ...rest}) => rest)), JSON.stringify(guides)]) assert.doesNotMatch(text, /口徑|新圖使用|原正文|本輪/);
+  // 用真實股價的文章，查核說明不能再寫虛構或合成。
+  for (const article of articles) if (article.sources.some(source => source.url === tsmc.source.page)) assert.doesNotMatch(article.provenance, /虛構價格|合成數字|不是實際行情/, article.id);
+  const nested = text => { let depth = 0; for (const ch of text) { if (ch === '「') depth++; else if (ch === '」') depth--; else if (ch === '『' && depth <= 0) return text; } };
+  for (const article of articles) for (const section of article.sections) for (const text of section.paragraphs) assert.equal(nested(text), undefined, article.id);
+});
+
+test('SVG 標籤沒有重複屬性：重複時內嵌看得到，用 img 載入卻是破圖', () => {
+  const folder = path.join(dist, 'images'), files = fs.readdirSync(folder, {recursive:true}).filter(name => name.endsWith('.svg'));
+  assert.ok(files.length > 100);
+  for (const name of files) for (const [tag, attributes] of fs.readFileSync(path.join(folder, name), 'utf8').matchAll(/<[a-zA-Z]+((?:\s+[\w:-]+="[^"]*")*)\s*\/?>/g)) {
+    const names = [...attributes.matchAll(/([\w:-]+)="/g)].map(match => match[1]);
+    assert.equal(new Set(names).size, names.length, name + ' ' + tag.slice(0, 120));
+  }
 });

@@ -10,9 +10,9 @@
   const terms=a.glossary?.length?'<details class="reader-term-preview"><summary>需要術語說明？先看 '+a.glossary.length+' 個關鍵詞</summary><dl>'+a.glossary.map(t=>'<dt><strong>'+E(t.zh)+'（<span lang="en">'+E(t.en)+'</span>）</strong></dt><dd>'+E(t.note)+'</dd>').join('')+'</dl></details>':'';
   const figure=g.figure&&/^images\/study\/[a-z0-9-]+\.svg$/.test(g.figure.src)?'<figure class="reader-guide-figure"><a href="'+E(g.figure.src)+'" target="_blank" rel="noopener noreferrer"><img src="'+E(g.figure.src)+'" alt="'+E(g.figure.alt)+'" loading="lazy"></a><figcaption>'+E(g.figure.caption)+'</figcaption></figure>':'';
   const practice=a.caseQuiz?.some(question=>question.afterBar!=null)?'<p><button type="button" class="btn secondary" data-open-replay>先做逐步練習 →</button></p>':"";
-  const example=g.example?'<p>'+E(g.example)+'</p>'+table+'<p class="reader-counterexample"><strong>反例與界線：</strong>'+E(g.counterexample)+'</p>':'<p class="reader-first-task"><strong>讀完做這一步：</strong>'+E(a.exercise.steps[0])+'</p>';
-  const recap=practice?'<details class="reader-overview"><summary>展開完整例題與圖解</summary>'+example+check+figure+'</details>':example;
-  const lead='<aside class="reader-compass" aria-label="本篇閱讀重點"><span class="reader-label">這篇先學會一件事</span><h2 id="reader-focus">'+E(g.question||a.title)+'</h2><p><strong>'+E(takeaway)+'</strong></p>'+practice+recap+terms+(practice?"":check)+(g.related?'<p class="reader-prerequisite">'+g.related.map(r=>'<a href="#read/'+E(r.id)+'">'+E(r.label)+' →</a>').join(' · ')+'</p>':'')+'</aside>';
+  const example=g.example?'<p>'+E(g.example)+'</p>'+table+figure+'<p class="reader-counterexample"><strong>反例與界線：</strong>'+E(g.counterexample)+'</p>':'<p class="reader-first-task"><strong>讀完做這一步：</strong>'+E(a.exercise.steps[0])+'</p>';
+  const recap=practice?'<details class="reader-overview"><summary>展開完整例題與圖解</summary>'+example+check+'</details>':example;
+  const lead='<aside class="reader-compass" aria-label="本篇閱讀重點"><span class="reader-label">這篇先學會一件事</span><h2 id="reader-focus">'+E(g.question||a.title)+'</h2><p><strong>'+E(takeaway)+'</strong></p>'+practice+recap+(practice?"":check)+terms+(g.related?.length?'<nav class="reader-prerequisite" aria-label="相關閱讀"><strong>相關閱讀</strong><ul>'+g.related.map(r=>'<li><a href="#read/'+E(r.id)+'">'+E(r.label)+' →</a></li>').join('')+'</ul></nav>':'')+'</aside>';
   if(Number.isInteger(g.advancedFrom)){
    for(let i=g.advancedFrom;i<a.sections.length;i++){
     const start='<section id="reader-section-'+i+'">', next=i+1<a.sections.length?'<section id="reader-section-'+(i+1)+'">':'<p class="reader-study-note">';
@@ -23,12 +23,17 @@
     }
    }
   }
-  // Keep all original wording and attribution available without repeating it before the lesson.
-  html=html.replace(/<div class="reader-source-summary"><strong>來源短摘要／查核範圍<\/strong>([\s\S]*?)<\/div>/,'<details class="reader-source-summary"><summary>來源短摘要與查核範圍</summary>$1</details>');
-  html=html.replace(/<h2 id="reader-summary">本篇學習摘要<\/h2><p class="reader-lead">([\s\S]*?)<\/p>/,'<details class="reader-overview"><summary>展開完整學習摘要</summary><p class="reader-lead">$1</p></details>');
+  // The lesson starts right after its worked example. Everything that describes the page itself (kind of text, summary,
+  // probability note, sources read, edit date) sits in one folded block, and the key points become the closing recap.
+  const take=pattern=>{const found=html.match(pattern);if(!found)return '';html=html.replace(found[0],()=>'');return found[1]??found[0];};
+  const label=take(/<div class="reader-label">([\s\S]*?)<\/div>/), summary=take(/<h2 id="reader-summary">本篇學習摘要<\/h2><p class="reader-lead">([\s\S]*?)<\/p>/);
+  const points=take(/<section class="reader-keypoints"><h3>先記住這幾點<\/h3>([\s\S]*?)<\/section>/), banner=take(/<aside class="prob-article-banner">[\s\S]*?<\/aside>/);
+  const read=take(/<div class="reader-source-summary"><strong>來源短摘要／查核範圍<\/strong>([\s\S]*?)<\/div>/);
   const sources=g.sourceCards?'<p class="reader-prerequisite"><strong>本次來源補讀：</strong>'+g.sourceCards.map(s=>'<a href="#community-'+E(s.id)+'">'+E(s.label)+' →</a>').join(' · ')+'</p>':'';
   const updated=g.editorialUpdated?'<p class="reader-editorial-date">閱讀編排更新 '+E(g.editorialUpdated)+'；原文查核日期仍依「來源與授權」各筆記錄。</p>':'';
-  return lead+(practice?"":figure)+sources+updated+html;
+  const about='<details class="reader-overview reader-about"><summary>關於本篇：摘要、機率註記與查核範圍</summary>'+(label?'<p>'+label+'</p>':'')+(summary?'<p class="reader-lead">'+summary+'</p>':'')+banner+(read?'<h3>來源短摘要與查核範圍</h3>'+read:'')+updated+'</details>';
+  if(points)html=html.replace('<p class="reader-study-note">',()=>'<section class="reader-keypoints"><h3>這篇的重點</h3>'+points+'</section><p class="reader-study-note">');
+  return lead+(g.example?'':figure)+sources+about+html;
  }
  globalThis.AtlasReadingGuide=Object.freeze({compose});
 })();

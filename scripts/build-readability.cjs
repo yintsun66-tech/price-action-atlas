@@ -8,6 +8,7 @@ const guides=Object.assign({},require('./reading-guides.json'),...guideBatches.m
 for(const id of Object.keys(guides))if(!manifest.articles.some(a=>a.id===id))throw Error('Unknown guide '+id);
 write('reading/reading-guides.json',guides);
 write('reading-guide-data.js','/* Original editorial examples; no new external source review. */\nglobalThis.AtlasReadingGuideData='+JSON.stringify(guides)+';\n');
+// Edit these two here in scripts/, not in dist/: every build copies them over the published files.
 fs.copyFileSync(path.join(__dirname,'reading-guide-runtime.js'),path.join(dist,'reading-guide.js'));
 fs.copyFileSync(path.join(__dirname,'readability.css'),path.join(dist,'readability.css'));
 let reader=read('reader.js');

@@ -16,11 +16,15 @@ const label = bar => bar.date.slice(5).replace('-', '/');
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const n = (v, digits = 0) => v.toLocaleString('en-US', {minimumFractionDigits:digits, maximumFractionDigits:digits});
-const t = (x, y, value, size = 19, extra = '') => '<text x="' + x + '" y="' + y + '" font-size="' + size + '"' + (extra ? ' ' + extra : '') + '>' + esc(value) + '</text>';
+// The drawings are 640 wide and a phone is about 375, so 17 here is 10 px there: nothing is drawn smaller.
+// The source line names the provider and licence; the full name of the data set is in <desc> and in the article's source list.
+const smallest = 17;
+const source = '資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）';
+const shownSource = '資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）';
+const t = (x, y, value, size = 19, extra = '') => '<text x="' + x + '" y="' + y + '" font-size="' + Math.max(size, smallest) + '"' + (extra ? ' ' + extra : '') + '>' + esc(value === source ? shownSource : value) + '</text>';
 const line = (x1, y1, x2, y2, stroke, extra = '') => '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '"' + (extra ? ' ' + extra : '') + '/>';
 const box = (x, y, w, h, fill = '#fff') => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="16" fill="' + fill + '"/>';
 const css = {muted:'fill="#4b5d6e"', bold:'font-weight="700"', blue:'fill="#1f5d99"', rust:'fill="#9b4a12"', mid:'text-anchor="middle"', end:'text-anchor="end"'};
-const source = '資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）';
 const ohlc = bar => '開 ' + n(bar.o) + '、高 ' + n(bar.h) + '、低 ' + n(bar.l) + '、收 ' + n(bar.c);
 const round1 = v => +v.toFixed(1);
 
@@ -41,7 +45,7 @@ function panel({x = 22, y, w = 596, h, bars, low, high, levels = [], zones = [],
   const dx = (x1 - x0) / bars.length;
   const px = i => round1(x0 + dx * (i + .5));
   const at = date => { const i = bars.findIndex(bar => bar.date === full(date)); if (i < 0) throw new Error('Bar not in panel ' + date); return i; };
-  const step = every || Math.max(1, Math.ceil(46 / dx));
+  const step = every || Math.max(1, Math.ceil(54 / dx));
   const cw = barWidth || Math.min(30, round1(dx * .56));
   const out = [box(x, y, w, h)];
   for (const z of zones) out.push('<rect x="' + (z.start ? px(at(z.start)) : x0) + '" y="' + py(z.to) + '" width="' + round1(x1 - (z.start ? px(at(z.start)) : x0)) + '" height="' + round1(py(z.from) - py(z.to)) + '" fill="' + (z.fill || '#e6eef5') + '"/>');
@@ -67,4 +71,4 @@ function chartFigure({title, sub, desc, chart, rows = [], width = 640, height = 
 }
 const size = svg => { const [, w, h] = svg.match(/width="(\d+(?:\.\d+)?)" height="(\d+(?:\.\d+)?)"/); return {width:+w, height:+h}; };
 
-module.exports = {data, day, span, label, esc, n, t, line, box, css, source, ohlc, frame, panel, chartFigure, size, round1};
+module.exports = {data, day, span, label, esc, n, t, line, box, css, source, shownSource, ohlc, frame, panel, chartFigure, size, round1};
