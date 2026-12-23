@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="t d">
+<title id="t">只看成交是 −20，加上掛單是 ＋40</title>
+<desc id="d">假設台積電最佳買價 2,140、賣價 2,145 都沒有變。主動賣出 30 張、買方新掛 50 張、賣方撤單 10 張、主動買進 10 張。成交量差負 20 張，委託流失衡正 40 張。論文中，委託流失衡平均解釋 65% 的 10 秒價格變動，成交失衡 32%。</desc>
+<rect width="640" height="560" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">只看成交是 −20，加上掛單是 ＋40</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">假設台積電買價 2,140、賣價 2,145，10 秒內沒有變</text>
+<rect x="22" y="98" width="596" height="282" rx="16" fill="#fff"/>
+<text x="46" y="134" font-size="19"  font-weight="700">事件</text>
+<text x="370" y="134" font-size="19" text-anchor="middle" font-weight="700">成交量差</text>
+<text x="530" y="134" font-size="19" text-anchor="middle" font-weight="700">委託流失衡</text>
+<text x="46" y="178" font-size="19"  >主動賣出 30 張</text>
+<text x="370" y="178" font-size="19" text-anchor="middle" >−30</text>
+<text x="530" y="178" font-size="19" text-anchor="middle" >−30</text>
+<rect x="30" y="195" width="580" height="40" rx="8" fill="#eef4f9"/>
+<text x="46" y="222" font-size="19"  >買方新掛 50 張</text>
+<text x="370" y="222" font-size="19" text-anchor="middle" >不計</text>
+<text x="530" y="222" font-size="19" text-anchor="middle" >＋50</text>
+<text x="46" y="266" font-size="19"  >賣方撤單 10 張</text>
+<text x="370" y="266" font-size="19" text-anchor="middle" >不計</text>
+<text x="530" y="266" font-size="19" text-anchor="middle" >＋10</text>
+<rect x="30" y="283" width="580" height="40" rx="8" fill="#eef4f9"/>
+<text x="46" y="310" font-size="19"  >主動買進 10 張</text>
+<text x="370" y="310" font-size="19" text-anchor="middle" >＋10</text>
+<text x="530" y="310" font-size="19" text-anchor="middle" >＋10</text>
+<text x="46" y="358" font-size="19"  font-weight="700">合計</text>
+<text x="370" y="358" font-size="19" text-anchor="middle" font-weight="700">−20 張</text>
+<text x="530" y="358" font-size="19" text-anchor="middle" font-weight="700">＋40 張</text>
+<text x="30" y="416" font-size="19">論文：50 檔美股、2010 年 4 月、每 10 秒一格</text>
+<text x="30" y="448" font-size="19" fill="#9b4a12">委託流失衡平均解釋 65% 的價格變動，成交失衡 32%。</text>
+<text x="30" y="480" font-size="19">同一個 10 秒內的關係，不是預測下一個 10 秒。</text>
+<text x="30" y="520" font-size="15" fill="#4b5d6e">研究：Cont、Kukanov、Stoikov，arXiv 1011.6402</text>
+<text x="30" y="544" font-size="15" fill="#4b5d6e">張數與報價是本站假設</text>
+</g>
+</svg>

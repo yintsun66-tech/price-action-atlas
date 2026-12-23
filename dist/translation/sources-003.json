@@ -1,5 +1,797 @@
 [
   {
+    "id": "f58a13640430982a34be",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
+    "sourceTitle": "The Laws of Wyckoff",
+    "titleZh": "Fraser 談威科夫法則：量、棒幅與收盤位置",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Fraser 的股票例子除了量，也看價格棒高到低的範圍與收盤在棒中的位置。剛離開盤整時，他用放量、棒幅較寬及收近高點描述買方推進。若其後量更大，棒幅與上漲進展卻縮小，他會提高對趨勢可能減弱的警覺。",
+    "readScope": "實讀努力與結果段落、作者與來源註記，瀏覽其他兩項法則以確認上下文。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b76-fraser-wyckoff-laws"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b76-fraser-wyckoff-laws",
+        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/",
+        "sourceTitle": "The Laws of Wyckoff",
+        "sourceTitleZh": "Fraser 談威科夫法則：量、棒幅與收盤位置",
+        "authorConfirmed": "Bruce Fraser",
+        "published": "2015-12-04",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀努力與結果段落、作者與來源註記，瀏覽其他兩項法則以確認上下文。",
+        "summaryZh": "Fraser 的股票例子除了量，也看價格棒高到低的範圍與收盤在棒中的位置。剛離開盤整時，他用放量、棒幅較寬及收近高點描述買方推進。若其後量更大，棒幅與上漲進展卻縮小，他會提高對趨勢可能減弱的警覺。",
+        "keyPointsZh": [
+          "此處的 price spread 指一根價格棒的高低幅度。同期量、棒幅及收盤位置應用一致的尺度對照。"
+        ],
+        "limitsZh": "作者以股票走勢解釋威科夫判讀方式，並註明改編自 Hank Pruden。例子未提供可直接移用的期貨勝率或量價門檻。",
+        "dateNoteZh": "頁首列 2015-12-04，未核實後續修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/"
+          ],
+          "accessMethod": "直接讀取作者公開文章",
+          "scope": "Effort and Result 小節及作者名與改編註記。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2015-12-04",
+    "dateNoteZh": "頁首列 2015-12-04，未核實後續修訂日期。",
+    "keyPointsZh": [
+      "此處的 price spread 指一根價格棒的高低幅度。同期量、棒幅及收盤位置應用一致的尺度對照。"
+    ],
+    "limitsZh": "作者以股票走勢解釋威科夫判讀方式，並註明改編自 Hank Pruden。例子未提供可直接移用的期貨勝率或量價門檻。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-12-the-laws-of-wyckoff/"
+      ],
+      "accessMethod": "直接讀取作者公開文章",
+      "scope": "Effort and Result 小節及作者名與改編註記。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Bruce Fraser"
+  },
+  {
+    "id": "f61db57bc33ad4914cdb",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-below-support/",
+    "sourceTitle": "Emini Inside Bar below Support",
+    "titleZh": "E-mini 歷史日報｜日線內包形態與小回檔多頭背景",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在上攻 5,000 整數關卡後，E-mini 日線於支撐下方形成內包棒。作者仍將大背景視為小回檔多頭趨勢，認為強趨勢通常先轉入區間，才可能反向。這根棒是多方的 High 1 候選，但收盤低於開盤，往上測試時可能先遇到賣壓；作者仍將後續再測 5,000 留在多方路徑。",
+    "readScope": "實讀原節 Emini daily chart 及 5-minute chart and what to expect today 的公開文字。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-199909"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-breakout-followthrough",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "brad-20240206-emini-inside-bar-below-support"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-199909"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-199909",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-20240206-emini-inside-bar-below-support",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-inside-bar-below-support/",
+        "sourceTitle": "Emini Inside Bar below Support",
+        "sourceTitleZh": "E-mini 歷史日報｜日線內包形態與小回檔多頭背景",
+        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+        "published": "2024-02-06",
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原頁有發布日，未見可查的修訂日。",
+        "readScope": "實讀原節 Emini daily chart 及 5-minute chart and what to expect today 的公開文字。",
+        "summaryZh": "在上攻 5,000 整數關卡後，E-mini 日線於支撐下方形成內包棒。作者仍將大背景視為小回檔多頭趨勢，認為強趨勢通常先轉入區間，才可能反向。這根棒是多方的 High 1 候選，但收盤低於開盤，往上測試時可能先遇到賣壓；作者仍將後續再測 5,000 留在多方路徑。",
+        "keyPointsZh": [
+          "內包形態、實體方向和原有趨勢背景分開記錄；後續再測在報告發表時仍屬預期。"
+        ],
+        "limitsZh": "只讀兩節歷史盤前文字，沒有核對後續行情或交易成效。High 1 依此段日線語境描述，未補造精確進場價。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-inside-bar-below-support/"
+          ],
+          "accessMethod": "公開報告原文",
+          "scope": "E-mini 日線及 5 分鐘盤前文字，未採外匯段或圖。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "18C",
+            "topic": "區間中的推進、趨勢延續與反轉",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18c-trading-ranges/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "18C",
+        "topic": "區間中的推進、趨勢延續與反轉",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18c-trading-ranges/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2024-02-06",
+    "dateNoteZh": "原頁有發布日，未見可查的修訂日。",
+    "keyPointsZh": [
+      "內包形態、實體方向和原有趨勢背景分開記錄；後續再測在報告發表時仍屬預期。"
+    ],
+    "limitsZh": "只讀兩節歷史盤前文字，沒有核對後續行情或交易成效。High 1 依此段日線語境描述，未補造精確進場價。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-inside-bar-below-support/"
+      ],
+      "accessMethod": "公開報告原文",
+      "scope": "E-mini 日線及 5 分鐘盤前文字，未採外匯段或圖。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
+  },
+  {
+    "id": "f6acf17535c54cbaa0ad",
+    "url": "https://web.stanford.edu/class/stats60/lectures/13-lecture-conditioning.html",
+    "sourceTitle": "Lecture 13: Conditional Probability",
+    "titleZh": "Stanford STATS60 第 13 講：條件事件與基準比例",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "給定條件後，把樣本範圍縮到符合條件的案例。交換問題與條件，也改變了分母。使用貝氏定理時，分母合計各組出現此證據的份額。",
+    "readScope": "選讀條件機率定義、交換條件的分母、獨立性及貝氏定理的全機率推導。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-bayes-evidence",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "source-b72-stanford-conditioning"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b72-stanford-conditioning",
+        "url": "https://web.stanford.edu/class/stats60/lectures/13-lecture-conditioning.html",
+        "sourceTitle": "Lecture 13: Conditional Probability",
+        "sourceTitleZh": "Stanford STATS60 第 13 講：條件事件與基準比例",
+        "authorConfirmed": "Tselil Schramm",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "選讀條件機率定義、交換條件的分母、獨立性及貝氏定理的全機率推導。",
+        "summaryZh": "給定條件後，把樣本範圍縮到符合條件的案例。交換問題與條件，也改變了分母。使用貝氏定理時，分母合計各組出現此證據的份額。",
+        "keyPointsZh": [
+          "課堂的診斷示例展示，陽性結果的解讀需要考慮原有群體比例。"
+        ],
+        "limitsZh": "僅使用數學定義與推導。診斷情境與圖例不作站內市場數據或操作規則。",
+        "dateNoteZh": "頁尾標示 2025 年版權，未以它填寫個別講次的發布日期。",
+        "evidence": {
+          "urls": [
+            "https://web.stanford.edu/class/stats60/lectures/13-lecture-conditioning.html"
+          ],
+          "accessMethod": "公開課堂文字",
+          "scope": "條件範圍、獨立性、總機率與貝氏公式相關段落。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示 2025 年版權，未以它填寫個別講次的發布日期。",
+    "keyPointsZh": [
+      "課堂的診斷示例展示，陽性結果的解讀需要考慮原有群體比例。"
+    ],
+    "limitsZh": "僅使用數學定義與推導。診斷情境與圖例不作站內市場數據或操作規則。",
+    "evidence": {
+      "urls": [
+        "https://web.stanford.edu/class/stats60/lectures/13-lecture-conditioning.html"
+      ],
+      "accessMethod": "公開課堂文字",
+      "scope": "條件範圍、獨立性、總機率與貝氏公式相關段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Tselil Schramm"
+  },
+  {
+    "id": "f73b6bee5471e032ee01",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+    "sourceTitle": "Emini Breakout below Bear Channel",
+    "titleZh": "Brad Wolff｜離開空頭通道後仍要查前波段低點",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Brad 分開記錄跌出日線空頭通道，以及跌勢到達更早的較高低點。他同時描述兩種可能：通道外的跌破若失敗，可能回測通道；先前跌勢仍緊密，也可能讓回升只形成盤整的一段。",
+    "readScope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-192906"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-trend-channel",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-192906"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-192906"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-192906",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-192906",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+        "sourceTitle": "Emini Breakout below Bear Channel",
+        "sourceTitleZh": "Brad Wolff｜離開空頭通道後仍要查前波段低點",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2023-10-27",
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。",
+        "summaryZh": "Brad 分開記錄跌出日線空頭通道，以及跌勢到達更早的較高低點。他同時描述兩種可能：通道外的跌破若失敗，可能回測通道；先前跌勢仍緊密，也可能讓回升只形成盤整的一段。",
+        "keyPointsZh": [
+          "通道的斜線、已形成的波段低點與後續收線可分欄保存。跌破其中一項並未確定其餘條件。"
+        ],
+        "limitsZh": "歷史圖表的文字解讀。本文未比對原作者使用的行情、重播進場或確認回測。",
+        "dateNoteZh": "文章標 2023-10-27。未核實修訂日。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+            "https://www.brookstradingcourse.com/trade-price-action/",
+            "https://www.brookstradingcourse.com/trade-forex-price-action/"
+          ],
+          "accessMethod": "直接讀取公開分析文字與官方課綱索引",
+          "scope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "16D",
+            "topic": "通道：緊通道與寬通道",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "16D",
+        "topic": "通道：緊通道與寬通道",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2023-10-27",
+    "dateNoteZh": "文章標 2023-10-27。未核實修訂日。",
+    "keyPointsZh": [
+      "通道的斜線、已形成的波段低點與後續收線可分欄保存。跌破其中一項並未確定其餘條件。"
+    ],
+    "limitsZh": "歷史圖表的文字解讀。本文未比對原作者使用的行情、重播進場或確認回測。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+        "https://www.brookstradingcourse.com/trade-price-action/",
+        "https://www.brookstradingcourse.com/trade-forex-price-action/"
+      ],
+      "accessMethod": "直接讀取公開分析文字與官方課綱索引",
+      "scope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
+    "id": "f7418f4a22f45a98229f",
+    "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
+    "sourceTitle": "What is the default trigger method for my Stop order?",
+    "titleZh": "Interactive Brokers 的停止單觸發方法",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "IBKR 的說明依商品區分觸發方式。期貨的預設採文件定義的最新成交價（Last），而美國選擇權有雙次買賣報價條件。TWS 的設定適用於 IBKR 模擬的停止單，交易所原生處理的單可能依交易所方式判斷。",
+    "readScope": "實讀官方 FAQ 正文，包含依商品區分觸發依據、調整方式及券商模擬與交易所原生委託的差異。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 8
+      },
+      {
+        "kind": "review",
+        "id": "source-b63-ibkr-stop-trigger"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b63-ibkr-stop-trigger",
+        "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
+        "sourceTitle": "What is the default trigger method for my Stop order?",
+        "sourceTitleZh": "Interactive Brokers 的停止單觸發方法",
+        "authorConfirmed": "Interactive Brokers",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀官方 FAQ 正文，包含依商品區分觸發依據、調整方式及券商模擬與交易所原生委託的差異。",
+        "summaryZh": "IBKR 的說明依商品區分觸發方式。期貨的預設採文件定義的最新成交價（Last），而美國選擇權有雙次買賣報價條件。TWS 的設定適用於 IBKR 模擬的停止單，交易所原生處理的單可能依交易所方式判斷。",
+        "keyPointsZh": [
+          "核對實際接單方與觸發資料。Last 在這裡指最新成交價，與收盤價欄位要按語境區分。"
+        ],
+        "shortExcerpt": {
+          "en": "handled natively by the exchange",
+          "zh": "由交易所原生處理。",
+          "scope": "描述交易所處理的委託，其觸發規則可能不採 TWS 設定。"
+        },
+        "limitsZh": "券商的操作規格。未登入平台實測，未將設定套用至微台或 Binance。無獨立績效評價。",
+        "dateNoteZh": "正文未列發布及修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253"
+          ],
+          "accessMethod": "公開 FAQ",
+          "scope": "依商品的預設方式、設定範圍與例外。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "正文未列發布及修訂日期。",
+    "keyPointsZh": [
+      "核對實際接單方與觸發資料。Last 在這裡指最新成交價，與收盤價欄位要按語境區分。"
+    ],
+    "limitsZh": "券商的操作規格。未登入平台實測，未將設定套用至微台或 Binance。無獨立績效評價。",
+    "evidence": {
+      "urls": [
+        "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253"
+      ],
+      "accessMethod": "公開 FAQ",
+      "scope": "依商品的預設方式、設定範圍與例外。"
+    },
+    "shortExcerpt": {
+      "en": "handled natively by the exchange",
+      "zh": "由交易所原生處理。",
+      "scope": "描述交易所處理的委託，其觸發規則可能不採 TWS 設定。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Interactive Brokers"
+  },
+  {
+    "id": "f8bea3b3c5e664d33a63",
+    "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+    "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+    "titleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+    "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 13
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 10
+      },
+      {
+        "kind": "review",
+        "id": "databento-cme-implied-and-fill-deletions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "databento-cme-implied-and-fill-deletions",
+        "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+        "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+        "sourceTitleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+        "authorConfirmed": "Databento",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+        "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+        "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+        "keyPointsZh": [
+          "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+    ],
+    "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
+  },
+  {
+    "id": "f96a172213f6efdc73d4",
+    "url": "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/",
+    "sourceTitle": "Wyckoff Schematics broken down",
+    "titleZh": "TradingView 社群文章｜威科夫累積圖逐段拆解",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者逐段介紹威科夫累積圖：A 階段賣壓減緩，賣出高潮後的自動反彈畫出區間上緣；二次測試的量與波動通常較低，低點常比賣出高潮高，但不一定。B 階段可能有多次測試，向上或向下短暫越界。C 階段的典型事件是彈簧（跌破支撐後收回），作者也寫明支撐有時守住、彈簧根本沒出現，整個圖式仍然成立。D 階段量與波動明顯增加，常有最後支撐點，之後越過壓力出現強勢訊號；E 階段離開區間。",
+    "readScope": "實讀正文：前言、累積圖 A 到 E 各階段說明、結語與免責聲明。附圖只見圖片，讀不到數值；文末連到作者其他貼文與社群帳號，未讀。題目寫各種圖式，正文只談累積，派發的分辨線索作者註明不在本文。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-cycle",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "tv-mayfair-wyckoff-schematics-2022"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-mayfair-wyckoff-schematics-2022",
+        "url": "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/",
+        "sourceTitle": "Wyckoff Schematics broken down",
+        "sourceTitleZh": "TradingView 社群文章｜威科夫累積圖逐段拆解",
+        "authorConfirmed": "Mayfair_Ventures（TradingView 使用者名稱）",
+        "published": "2022-08-18",
+        "dateNoteZh": "頁面日期寫 Aug 18, 2022；未見修訂日。",
+        "readScope": "實讀正文：前言、累積圖 A 到 E 各階段說明、結語與免責聲明。附圖只見圖片，讀不到數值；文末連到作者其他貼文與社群帳號，未讀。題目寫各種圖式，正文只談累積，派發的分辨線索作者註明不在本文。",
+        "summaryZh": "作者逐段介紹威科夫累積圖：A 階段賣壓減緩，賣出高潮後的自動反彈畫出區間上緣；二次測試的量與波動通常較低，低點常比賣出高潮高，但不一定。B 階段可能有多次測試，向上或向下短暫越界。C 階段的典型事件是彈簧（跌破支撐後收回），作者也寫明支撐有時守住、彈簧根本沒出現，整個圖式仍然成立。D 階段量與波動明顯增加，常有最後支撐點，之後越過壓力出現強勢訊號；E 階段離開區間。",
+        "keyPointsZh": [
+          "累積圖各階段的事件順序是教學整理，作者也承認某些事件可能缺席。",
+          "作者寫彈簧沒出現時圖式仍然成立；本站據此提醒：缺少事件要記成未出現，並另寫可核對的撤回條件。",
+          "前言提到作者早先在比特幣約 60k 處看出派發、隨後喊單成功，這是作者自述，文中沒有紀錄或數據。"
+        ],
+        "limitsZh": "社群作者的教學整理，不是威科夫原典或威科夫教學機構的說法。正文只談累積，題目所說的派發分辨線索沒有寫出。「綜合人累積最多籌碼」等句子沒有提出證據；喊單成功屬作者自述。附圖未取得數值，本站不重建。按讚與觀看數不當作教學評分或獲利證明。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "In some cases, however, the support levels manage to hold, and the Spring simply does not occur.",
+          "zh": "不過在某些情況下，支撐守住了，彈簧根本沒有出現。",
+          "scope": "C 階段段落；作者接著寫，此時整個圖式仍然成立。"
+        },
+        "termNotes": [
+          {
+            "en": "Spring",
+            "zh": "彈簧（區間下緣假突破回收）",
+            "note": "跌破區間下緣後又收回的事件；作者認為它可能缺席。"
+          },
+          {
+            "en": "Last Point of Support (LPS)",
+            "zh": "最後支撐點",
+            "note": "作者放在 D 階段，可能出現不只一次。"
+          },
+          {
+            "en": "Sign of Strength (SOS)",
+            "zh": "強勢訊號",
+            "note": "作者描述為越過壓力的向上推進。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/"
+          ],
+          "accessMethod": "實讀 TradingView 公開社群文章正文",
+          "scope": "文章正文與免責聲明；不含附圖數值、留言與作者其他貼文。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2022-08-18",
+    "dateNoteZh": "頁面日期寫 Aug 18, 2022；未見修訂日。",
+    "keyPointsZh": [
+      "累積圖各階段的事件順序是教學整理，作者也承認某些事件可能缺席。",
+      "作者寫彈簧沒出現時圖式仍然成立；本站據此提醒：缺少事件要記成未出現，並另寫可核對的撤回條件。",
+      "前言提到作者早先在比特幣約 60k 處看出派發、隨後喊單成功，這是作者自述，文中沒有紀錄或數據。"
+    ],
+    "limitsZh": "社群作者的教學整理，不是威科夫原典或威科夫教學機構的說法。正文只談累積，題目所說的派發分辨線索沒有寫出。「綜合人累積最多籌碼」等句子沒有提出證據；喊單成功屬作者自述。附圖未取得數值，本站不重建。按讚與觀看數不當作教學評分或獲利證明。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/"
+      ],
+      "accessMethod": "實讀 TradingView 公開社群文章正文",
+      "scope": "文章正文與免責聲明；不含附圖數值、留言與作者其他貼文。"
+    },
+    "shortExcerpt": {
+      "en": "In some cases, however, the support levels manage to hold, and the Spring simply does not occur.",
+      "zh": "不過在某些情況下，支撐守住了，彈簧根本沒有出現。",
+      "scope": "C 階段段落；作者接著寫，此時整個圖式仍然成立。"
+    },
+    "termNotes": [
+      {
+        "en": "Spring",
+        "zh": "彈簧（區間下緣假突破回收）",
+        "note": "跌破區間下緣後又收回的事件；作者認為它可能缺席。"
+      },
+      {
+        "en": "Last Point of Support (LPS)",
+        "zh": "最後支撐點",
+        "note": "作者放在 D 階段，可能出現不只一次。"
+      },
+      {
+        "en": "Sign of Strength (SOS)",
+        "zh": "強勢訊號",
+        "note": "作者描述為越過壓力的向上推進。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "Mayfair_Ventures（TradingView 使用者名稱）"
+  },
+  {
+    "id": "f9b20dd5e323fb0edbd1",
+    "url": "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/",
+    "sourceTitle": "Scalping series: #01 Rules for scalping",
+    "titleZh": "Brooks 剝頭皮系列第一集：小利、虧損與交易者方程式",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Brooks 用勝率與平均獲利相乘，再與虧損機率乘以平均虧損比較，說明頻繁的小利可能被一筆大虧抵銷。他也提醒，靜止的 K 棒圖看不到收線前最後幾秒的變化，事後認得出的訊號，未必能按同樣價格即時處理。",
+    "readScope": "選讀公開逐字稿中的交易者方程式、即時看盤與虧損加碼示例。未觀看影片。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-scalp-math",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b75-brooks-scalping-rules"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b75-brooks-scalping-rules",
+        "url": "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/",
+        "sourceTitle": "Scalping series: #01 Rules for scalping",
+        "sourceTitleZh": "Brooks 剝頭皮系列第一集：小利、虧損與交易者方程式",
+        "authorConfirmed": "Al Brooks（公開頁由 BTC Admin 發布）",
+        "published": "2021-02-21",
+        "checked": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "選讀公開逐字稿中的交易者方程式、即時看盤與虧損加碼示例。未觀看影片。",
+        "summaryZh": "Brooks 用勝率與平均獲利相乘，再與虧損機率乘以平均虧損比較，說明頻繁的小利可能被一筆大虧抵銷。他也提醒，靜止的 K 棒圖看不到收線前最後幾秒的變化，事後認得出的訊號，未必能按同樣價格即時處理。",
+        "keyPointsZh": [
+          "加碼與放寬停損會增加原部位承擔的風險。若有多次成交，須合看整筆持倉的結果。"
+        ],
+        "limitsZh": "逐字稿中的機率與圖表例子屬作者教學估計與示範。本站沒有把它們當成微台、BTC 或其他市場的實測績效。30A 與 31A 是付費課綱相關補讀。",
+        "dateNoteZh": "公開頁刊登 2021-02-21，頁面中繼資料標示 2024-09-10 修訂。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/"
+          ],
+          "accessMethod": "直接讀取官方公開逐字稿",
+          "scope": "選讀 Most traders should swing trade、靜態圖與即時判斷，以及連續小利與單筆大虧的文字。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "30A",
+            "topic": "交易者方程式與機率",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+            "relation": "相關主題補讀"
+          },
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "31A",
+            "topic": "波段交易與剝頭皮：定義及適用環境",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-31a-swing-trading-scalping/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "30A",
+        "topic": "交易者方程式與機率",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+        "relation": "相關主題補讀"
+      },
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "31A",
+        "topic": "波段交易與剝頭皮：定義及適用環境",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-31a-swing-trading-scalping/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "published": "2021-02-21",
+    "dateNoteZh": "公開頁刊登 2021-02-21，頁面中繼資料標示 2024-09-10 修訂。",
+    "keyPointsZh": [
+      "加碼與放寬停損會增加原部位承擔的風險。若有多次成交，須合看整筆持倉的結果。"
+    ],
+    "limitsZh": "逐字稿中的機率與圖表例子屬作者教學估計與示範。本站沒有把它們當成微台、BTC 或其他市場的實測績效。30A 與 31A 是付費課綱相關補讀。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/"
+      ],
+      "accessMethod": "直接讀取官方公開逐字稿",
+      "scope": "選讀 Most traders should swing trade、靜態圖與即時判斷，以及連續小利與單筆大虧的文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Al Brooks（公開頁由 BTC Admin 發布）"
+  },
+  {
+    "id": "f9fe789cb6bd00aa540e",
+    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/",
+    "sourceTitle": "CONTEXT — OPEN — CONFUSION",
+    "titleZh": "Brooks 公開論壇：開盤背景要回看幾根？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "讀者問開盤要回看多少根才夠。Zunquan 的做法是先問較早的走勢是否仍決定當前的區間、支撐壓力或比較基準，再看最近數根是否真的形成反轉的跡象。",
+    "readScope": "實讀提問及 Zunquan 的公開答覆，採用回看範圍與不同尺度的解釋。",
+    "checked": "2026-12-12",
+    "inventoried": "2026-12-12",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-context-pairs",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "source-b78-brooks-forum-context"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b78-brooks-forum-context",
+        "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/",
+        "sourceTitle": "CONTEXT — OPEN — CONFUSION",
+        "sourceTitleZh": "Brooks 公開論壇：開盤背景要回看幾根？",
+        "authorConfirmed": "Krzysztof（發問）、Zunquan（採用答覆）",
+        "published": "2026-06-20",
+        "checked": "2026-12-12",
+        "inventoried": "2026-12-12",
+        "status": "excerpt-summary",
+        "readScope": "實讀提問及 Zunquan 的公開答覆，採用回看範圍與不同尺度的解釋。",
+        "summaryZh": "讀者問開盤要回看多少根才夠。Zunquan 的做法是先問較早的走勢是否仍決定當前的區間、支撐壓力或比較基準，再看最近數根是否真的形成反轉的跡象。",
+        "keyPointsZh": [
+          "把較長時間的價格位置與眼前的反轉證據分開記，可以看出兩個判斷各自基於什麼。"
+        ],
+        "limitsZh": "這是論壇成員的判讀方式，沒有給出適用所有市場的固定根數或成效。互動量未用於評估績效。",
+        "dateNoteZh": "頁面列問題於 2026-06-20，採用答覆為 2026-08-27；未核實修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/"
+          ],
+          "accessMethod": "公開支援論壇的提問與指定答覆",
+          "scope": "原始問題與 Zunquan 對歷史結構、近期反應的解釋。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-06-20",
+    "dateNoteZh": "頁面列問題於 2026-06-20，採用答覆為 2026-08-27；未核實修訂日期。",
+    "keyPointsZh": [
+      "把較長時間的價格位置與眼前的反轉證據分開記，可以看出兩個判斷各自基於什麼。"
+    ],
+    "limitsZh": "這是論壇成員的判讀方式，沒有給出適用所有市場的固定根數或成效。互動量未用於評估績效。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/context-open-confusion/"
+      ],
+      "accessMethod": "公開支援論壇的提問與指定答覆",
+      "scope": "原始問題與 Zunquan 對歷史結構、近期反應的解釋。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Krzysztof（發問）、Zunquan（採用答覆）"
+  },
+  {
     "id": "fb338069a7d0473daf44",
     "url": "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/",
     "sourceTitle": "Emini bears want breakout below 8-bar tight trading range",
@@ -3497,279 +4289,5 @@
     "authors": [
       "Brad Wolff"
     ]
-  },
-  {
-    "id": "0368c4bf423ecc2de0cc",
-    "url": "https://www.youtube.com/watch?v=2PlrrRq_ccE",
-    "sourceTitle": "E-mini S&P 500 Spike and Bull Channel , Major Trend Reversal - September 30, 2026",
-    "titleZh": "Brooks 共享影片｜區間與通道／反轉與陷阱",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-2PlrrRq_ccE"
-      }
-    ],
-    "resourceIds": [
-      "yt-2PlrrRq_ccE"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-2PlrrRq_ccE",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "0392f410c590f4f810b3",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-14e-trends/",
-    "sourceTitle": "趨勢",
-    "titleZh": "趨勢",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "趨勢"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "03a0f5ddff766ae51d0f",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-breaking-above-february-high/",
-    "sourceTitle": "Emini Breaking above February High",
-    "titleZh": "Brad 日內案例｜2023-06-02｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-179565"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-179565"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-179565",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "03a975d58fbb5526e954",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-yesterdays-high/",
-    "sourceTitle": "Emini Sellers above Yesterday’s High",
-    "titleZh": "Brad 日內案例｜2024-08-07｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-214343"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-214343"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-214343",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "03ceb8867572c1f3ddcd",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-sellers-likely-above-the-october-10th-high/",
-    "sourceTitle": "E-mini Sellers Likely Above the October 10th High",
-    "titleZh": "Brad 日內案例｜2025-10-20｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-252859"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-252859"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-252859",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "03d549229feca4abf8fa",
-    "url": "https://www.quantsystems.ca/course/ptm-202212",
-    "sourceTitle": "QuantSystem's Pro Trader Mentoring",
-    "titleZh": "PTM 月課綱｜2022/12",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-ptm-202212"
-      }
-    ],
-    "resourceIds": [
-      "qs-ptm-202212"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-ptm-202212",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
-    ]
-  },
-  {
-    "id": "03e05b390c504438a2ff",
-    "url": "https://www.youtube.com/watch?v=JRW6Y2Xr5Cw",
-    "sourceTitle": "Focus is the Key to Long-Term Trading Success",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-JRW6Y2Xr5Cw"
-      }
-    ],
-    "resourceIds": [
-      "yt-JRW6Y2Xr5Cw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-JRW6Y2Xr5Cw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "03e42b399df5d3e9eab8",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
-    "sourceTitle": "交易區間",
-    "titleZh": "交易區間",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-reference",
-        "id": "bp2-breakout-followthrough",
-        "unit": "18A"
-      },
-      {
-        "kind": "course-reference",
-        "id": "bp2-range-location",
-        "unit": "18A"
-      },
-      {
-        "kind": "course-index",
-        "id": "交易區間"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "03eea7722773d0f600db",
-    "url": "https://www.brookstradingcourse.com/trade-price-action/video-48d-trading-the-open/",
-    "sourceTitle": "開盤交易",
-    "titleZh": "開盤交易",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "開盤交易"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
   }
 ]

@@ -7,7 +7,7 @@ const read = file => JSON.parse(fs.readFileSync(path.join(dist, file), 'utf8'));
 const save = (file, value) => fs.writeFileSync(path.join(dist, file), value);
 const write = (file, value) => save(file, JSON.stringify(value, null, 2) + '\n');
 
-function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, description, updateNotes, titles = {}, sources = []}) {
+function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, description, updateNotes, titles = {}, sources = [], placements = {}}) {
   // Titles are repeated outside the lesson files; the lesson file itself is already edited.
   for (const file of ['reading/index.json', 'reading/probabilities.js', 'school-titles.js', 'translation/index.json', 'index.html']) {
     let value = fs.readFileSync(path.join(dist, file), 'utf8');
@@ -31,15 +31,20 @@ function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, descript
 
   const figures = read('reading/figures.json');
   figures.checked = date;
-  for (const [figureId, {svg, width, height, title, alt, caption, afterSection}] of Object.entries(drawn)) {
-    const figure = figures.figures.find(item => item.id === figureId);
+  for (const [figureId, {svg, width, height, title, alt, caption, afterSection, article, basis = 'twse-2330'}] of Object.entries(drawn)) {
+    // `article` adds a new figure to that lesson; `basis:'notes'` marks figures drawn from a study, not from 2330 prices.
+    let figure = figures.figures.find(item => item.id === figureId);
+    if (!figure && article) figures.figures.push(figure = {id:figureId, article});
     if (!figure) throw new Error('Missing figure ' + figureId);
     const src = 'images/study/' + figureId + '.svg';
     save(src, svg);
-    Object.assign(figure, {title, alt, caption, src, width, height, mobileSrc:src, mobileWidth:width, mobileHeight:height, synthetic:false, priceData:'twse-2330'});
+    Object.assign(figure, {title, alt, caption, src, width, height, mobileSrc:src, mobileWidth:width, mobileHeight:height, synthetic:false, ...(basis === 'notes' ? {} : {priceData:basis})});
     if (Number.isInteger(afterSection)) figure.afterSection = afterSection;
   }
+  for (const [figureId, section] of Object.entries(placements)) figures.figures.find(item => item.id === figureId).afterSection = section;
   write('reading/figures.json', figures);
+  for (const entry of manifest.articles) entry.figureCount = figures.figures.filter(item => item.article === entry.id).length;
+  write('reading/index.json', manifest);
   save('reading/figures.js', '/* Original teaching-image metadata. */\nglobalThis.AtlasFigureData=' + JSON.stringify(figures) + ';\n');
 
   const updates = read('reading/content-updates.json');

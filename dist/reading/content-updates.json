@@ -2,6 +2,46 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch133-20261223",
+      "collected": "2026-12-23",
+      "updated": "2026-12-23",
+      "timezone": "Asia/Taipei",
+      "description": "訂單流三篇換成台積電真實價位；新增支撐壓力、停損單與訂單流的四篇研究，以及威科夫點數圖、足跡圖與 Brooks 論壇的選讀。八張圖移到對應段落旁。",
+      "articles": [],
+      "referencedArticles": [
+        "licensed-support-resistance",
+        "ict-liquidity",
+        "flow-absorption",
+        "flow-footprint",
+        "flow-depth",
+        "licensed-measured-move",
+        "wyckoff-template-uncertainty",
+        "pa3-winrate-uncertainty",
+        "pa3-bayes-evidence",
+        "brooks-order-intent",
+        "practice-pattern-laboratory"
+      ],
+      "sources": [
+        "https://www.newyorkfed.org/medialibrary/media/research/epr/00v06n2/0007osle.pdf",
+        "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf",
+        "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr125.pdf",
+        "https://arxiv.org/abs/1011.6402",
+        "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-unlocking-the-mysteries-of-point-and-figure-charts/",
+        "https://articles.stockcharts.com/article/articles-wyckoff-2016-12-why-point-and-figure-works/",
+        "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns",
+        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/height-of-bo/",
+        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/",
+        "https://www.pocket.tw/school/articles/7750/",
+        "https://www.ptt.cc/bbs/Option/M.1529750380.A.866.html"
+      ],
+      "notes": [
+        "採用：紐約聯準銀行三篇研究、arXiv 一篇論文、Bruce Fraser 兩篇、ATAS 一篇、Brooks 公開論壇兩串、口袋學堂一篇、PTT 一篇。各篇實讀範圍列在來源與授權。",
+        "略過：一個只有自家回測數字、沒有對照組的流動性掃單部落格；數篇 TradingView 腳本說明，沒有新增定義。",
+        "取得失敗：櫃買中心逐筆交易頁、iThome 報導、StockCharts 一篇計數文章與 PTT 股票板一篇拒絕讀取；Reddit 無法搜尋。這些不能記成沒有新文。",
+        "60.8%、65% 等數字都附上對照值與適用範圍，不當作台積電的勝率。張數、報價與向上突破的路徑是假設。"
+      ]
+    },
+    {
       "id": "content-batch132-20261223",
       "collected": "2026-12-23",
       "updated": "2026-12-23",

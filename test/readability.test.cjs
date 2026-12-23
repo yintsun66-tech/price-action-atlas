@@ -330,7 +330,7 @@ test('紐約折返用 UTC 分出兩次 01:30，跳時不會增加切棒長度', 
   assert.equal(Date.parse(spring[1]) - Date.parse(spring[0]), 10 * 60_000);
   const liquidity = articles.find(article => article.id === 'ict-liquidity');
   const session = articles.find(article => article.id === 'pa3-session-contract');
-  assert.match(liquidity.caseQuiz.at(-1).explanation, /05:30 與 06:30.*13:30 與 14:30/);
+  assert.match(liquidity.caseQuiz.find(item => item.question.includes('紐約 01:30 有兩筆')).explanation, /05:30 與 06:30.*13:30 與 14:30/);
   const springQuiz = session.caseQuiz.find(item => item.question.includes('UTC 06:50 與 07:00'));
   assert.match(springQuiz.explanation, /06:50 至 07:00.*逐分鐘核對 UTC/);
   assert.match(read('images/study/new-york-fall-back-twice.svg'), /05:30.*13:30/);
@@ -890,7 +890,7 @@ test('歷史批次用語改為確切日期，社群區標出最近收錄日', ()
   // 數量跟著社群區資料走：總數、最近一批的收錄日與篇數都由資料算出。
   const latestItems = community.items.filter(item => item.batch === community.batches[0].batch);
   const latestDay = latestItems.map(item => item.collected || item.checked).sort().at(-1);
-  assert.equal(latestDay, '2026-12-17');
+  assert.equal(latestDay, community.items.map(item => item.collected || '').sort().at(-1));
   assert.ok(html.includes('累積 ' + community.items.length + ' 篇選讀；最近一次收錄於 ' + latestDay + '，新增 ' + latestItems.length + ' 篇。'));
   assert.ok(!/<summary>前批：/.test(html));
   const older = html.slice(html.indexOf('<summary>早期教材入口</summary>'));
@@ -1026,7 +1026,7 @@ test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測�
   const gbbCard = cards.find(card => card.id === 'tradingview-gbb-silver-bullet-hours');
   assert.equal(gbbCard.published, '');
   assert.match(gbbCard.dateNote, /沒有年份/);
-  assert.match(read('index.html'), /累積 \d+ 篇選讀；最近一次收錄於 2026-12-17/);
+  assert.match(read('index.html'), /累積 \d+ 篇選讀；最近一次收錄於 2026-\d{2}-\d{2}/);
 
   // 新寫的中文經中文呈現層後不變。
   const c = {};
@@ -1600,4 +1600,69 @@ test('量度目標、點數圖、支撐測試與型態紀錄的數字都由台�
   assert.deepEqual([bar.o, bar.h, bar.l, bar.c], [2155, 2165, 2105, 2125]);
   assert.equal(tsmcDay('12-22').shares - 23081444, 624000);
   for (const id of ['licensed-measured-move', 'wyckoff-template-uncertainty', 'licensed-support-resistance', 'practice-pattern-laboratory']) assert.doesNotMatch(prose(id), /95 到 100|100–110|100–102|上緣 110/, id);
+});
+
+test('支撐壓力的對照組、停損集中與委託流失衡，數字和來源紀錄、圖、答案一致', () => {
+  const reviews = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/zh-core-source-reviews-100.json'), 'utf8')).map(review => [review.resourceId, review]));
+  const lesson = id => articles.find(article => article.id === id), last = id => lesson(id).sections.at(-1).paragraphs.join('');
+
+  // 台積電的任意檔位：開盤後跌到的每個 5 元檔位算一次，收盤高於它才算回升。
+  const tally = {all:0, up:0};
+  for (const bar of tsmc.bars) for (let level = bar.l; level < bar.o; level += 5) { tally.all++; if (bar.c > level) tally.up++; }
+  assert.deepEqual(tally, {all:216, up:100});
+  assert.equal((100 * tally.up / tally.all).toFixed(0), '46');
+  const at2000 = tsmc.bars.filter(bar => bar.o > 2000 && bar.l <= 2000).map(bar => [bar.date.slice(5), bar.c > 2000]);
+  assert.deepEqual(at2000, [['11-20', false], ['12-11', true]]);
+  assert.equal((tsmcDay('12-07').o - tsmcDay('12-07').l) / 5, 15);
+  const support = last('licensed-support-resistance');
+  for (const value of ['60.8%', '56.2%', '4.6 個百分點', '216 次', '100 次回升', '約 46%']) assert.ok(support.includes(value), value);
+  assert.equal((60.8 - 56.2).toFixed(1), '4.6');
+  for (const value of ['60.8%', '56.2%']) assert.ok(reviews['osler-support-resistance-2000'].summaryZh.includes(value), value);
+  for (const value of ['60.8%', '56.2%', '216 次']) assert.ok(read('images/study/support-published-vs-random.svg').includes(value), value);
+
+  for (const value of ['14.3%', '6.9%', '0.061%', '0.054%', '9,655']) {
+    assert.ok(last('ict-liquidity').includes(value), value);
+    assert.ok(reviews['osler-stop-loss-cascades-2002'].summaryZh.includes(value), value);
+  }
+
+  // 委託流失衡：主動賣 30、買方新掛 50、賣方撤 10、主動買 10。
+  assert.deepEqual([10 - 30, -30 + 50 + 10 + 10], [-20, 40]);
+  const quiz = lesson('flow-absorption').caseQuiz.at(-1);
+  assert.equal(quiz.choices[quiz.answerIndex], '−20 張與 ＋40 張');
+  for (const value of ['65%', '32%', '35% 至 60%']) assert.ok(last('flow-absorption').includes(value) && JSON.stringify(reviews['cont-kukanov-stoikov-ofi']).includes(value), value);
+  assert.match(last('flow-absorption'), /不是用這 10 秒預測下一個 10 秒/);
+
+  // 影線與實體。
+  const pause = tsmcSpan('11-25', '11-27'), top = Math.max(...pause.map(bar => bar.h));
+  const body = Math.min(...pause.map(bar => Math.min(bar.o, bar.c)));
+  assert.deepEqual([top, body, top + top - body, 2340 - (top + top - body)], [2180, 2145, 2215, 125]);
+  assert.equal(Math.max(...pause.map(bar => Math.max(bar.o, bar.c))), top);
+
+  // 訂單流的價位落在當天真實高低之間；張數標明是假設。
+  const inside = (date, ...prices) => prices.every(price => price >= tsmcDay(date).l && price <= tsmcDay(date).h && price % 5 === 0);
+  assert.ok(inside('12-02', 2345, 2350, 2330) && inside('12-21', 2200, 2195, 2190) && inside('12-22', 2140, 2135, 2145) && inside('12-07', 2215));
+  assert.equal(tsmcDay('11-16').h, 2350);
+  assert.ok(tsmcSpan('12-03', '12-22').every(bar => bar.h < 2350));
+  for (const id of ['flow-footprint', 'flow-absorption', 'flow-depth']) {
+    assert.match(lesson(id).provenance + JSON.stringify(lesson(id).sections), /假設/, id);
+    assert.ok(lesson(id).sources.some(source => source.url === tsmc.source.page), id);
+    assert.doesNotMatch(JSON.stringify([lesson(id).sections, lesson(id).caseQuiz, guides[id]]), /99\.9|阻力 ?100|價位 100/, id);
+  }
+  for (const review of Object.values(reviews)) assert.ok(review.shortExcerpt.en.split(/\s+/).length < 15, review.resourceId);
+});
+
+test('整理圖放在講解同一件事的段落', () => {
+  const figures = JSON.parse(read('reading/figures.json')).figures;
+  const expected = {
+    'ict-session-close-vs-chart-bar':/時段結束、圖表收線/, 'ict-prior-high-evidence':/穿過前高又收回/, 'new-york-fall-back-twice':/01:30 出現兩次/,
+    'stop-orders-near-round-numbers':/停損單會集中在哪裡/, 'winrate-cost-sensitivity':/來回成本升到多少/, 'failure-window-same-cohort':/觀察 5、10、20 棒/,
+    'probability-brad-two-events':/出現 20%/, 'cvd-reset-open-close':/CVD 重置的那一棒/, 'cancel-request-before-fill':/已送出取消/,
+    'practice-pattern-laboratory-map':/把價格事件與交易分開/, 'support-published-vs-random':/比隨便挑的價位好多少/, 'measured-move-tails-or-bodies':/影線算不算/,
+    'trade-delta-vs-order-flow-imbalance':/主動賣出比較多/,
+  };
+  for (const [id, heading] of Object.entries(expected)) {
+    const figure = figures.find(item => item.id === id), article = articles.find(item => item.id === figure.article);
+    assert.match(article.sections[figure.afterSection].heading, heading, id);
+  }
+  for (const figure of figures) assert.ok(articles.find(item => item.id === figure.article).sections[figure.afterSection], figure.id);
 });

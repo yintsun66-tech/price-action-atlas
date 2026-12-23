@@ -1,8 +1,179 @@
 {
   "version": 1,
-  "checked": "2026-12-17",
+  "checked": "2026-12-23",
   "policy": "編輯選讀順序依本專案學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
+    {
+      "id": "brooks-forum-20b-fifty-percent",
+      "platform": "Brooks 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "提問 Chloe；回覆 Eric、Hunter（會員）",
+      "title": "漲上去又跌回起點，向下目標為什麼說是 50%？",
+      "originalTitle": "20B- slide 18: Probability of reaching measured move target in opposite direction",
+      "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/",
+      "published": "2025-11-18",
+      "dateNote": "原頁以日／月／年標示；最後一則 2025-11-25。",
+      "summary": "會員的解釋是：價格回到起點，兩邊都沒有明顯優勢，所以是一半一半；等突破出現，數字就要更新。",
+      "quote": {
+        "en": "Probability of 50% is indicative of 0 edge",
+        "zh": "50% 表示沒有優勢。",
+        "context": "會員 Eric 的回覆，不能改標為 Al Brooks 原話。"
+      },
+      "access": "已讀全串五則；討論的投影片未取得，內容由發問者轉述。",
+      "translation": "會員短句翻譯與摘要；不代表已觀看付費課。",
+      "review": {
+        "basis": "官方網站的公開討論，兩位會員各自寫出理由。",
+        "learning": "練習把機率連同當時的位置一起記，新資料出現後再改。",
+        "limits": "沒有樣本，不能當成量測結果。",
+        "engagement": "發問者道謝，另有讀者反應；沒有教學評分。"
+      },
+      "courseRefs": [
+        {
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+          "unit": "20B",
+          "topic": "量度目標",
+          "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20b-measured-moves/",
+          "relation": "討論串以此單元第 18 張投影片為題；本站未觀看付費影片或投影片。"
+        }
+      ],
+      "related": [
+        "licensed-measured-move",
+        "pa3-bayes-evidence"
+      ],
+      "tags": [
+        "機率",
+        "量度目標",
+        "區間",
+        "會員觀點"
+      ],
+      "batch": 133,
+      "collected": "2026-12-23",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "brooks-forum-height-of-bo",
+      "platform": "Brooks 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "Noah（會員）",
+      "title": "量突破高度時，影線要不要算？",
+      "originalTitle": "Height of BO",
+      "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/height-of-bo/",
+      "published": "2024-08-04",
+      "dateNote": "原頁以日／月／年標示；發問者 2024-08-06 補充。舊文新收錄。",
+      "summary": "會員問量目標時突破棒的影線算不算，兩天後自己決定只用實體。沒有其他人回答。",
+      "quote": {
+        "en": "I'm going to use just the Bodies",
+        "zh": "我打算只用實體。",
+        "context": "發問者自己的做法，不是版主或 Al Brooks 的規則。"
+      },
+      "access": "已讀全串兩則。",
+      "translation": "會員短句翻譯與摘要；不代表已觀看付費課。",
+      "review": {
+        "basis": "官方網站的公開討論，問題具體，可以拿真實股價驗算。",
+        "learning": "用台積電算一次就看得到差別：含影線的目標是 2,340，只用實體是 2,215。",
+        "limits": "沒有得到回答，不能當作標準量法。",
+        "engagement": "只有發問者自己的一則補充。"
+      },
+      "courseRefs": [
+        {
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+          "unit": "20A",
+          "topic": "量度目標",
+          "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
+          "relation": "相關主題補讀。論壇分區編號為 20；本站未觀看付費影片。"
+        }
+      ],
+      "related": [
+        "licensed-measured-move",
+        "wyckoff-template-uncertainty"
+      ],
+      "tags": [
+        "量度目標",
+        "影線",
+        "突破",
+        "會員觀點"
+      ],
+      "batch": 133,
+      "collected": "2026-12-23",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ptt-trailing-two-ticks",
+      "platform": "PTT Option",
+      "kind": "community",
+      "language": "zh-Hant",
+      "author": "xxyyzzxyz627（MrWUYUAN）",
+      "title": "支撐 11,000，停損為什麼掛 10,998？",
+      "url": "https://www.ptt.cc/bbs/Option/M.1529750380.A.866.html",
+      "published": "2018-06-23",
+      "dateNote": "原頁時間 2018-06-23 18:39:36，次日編輯過；舊文新收錄。",
+      "summary": "作者分享有目標價與沒有目標價兩種移動停利，習慣把停損放在支撐下方 2 點。推文有人認為 2 點不夠，也有人遇過價位跳過、停損沒有成交。",
+      "quote": null,
+      "access": "已讀繁體中文正文與全部推文；圖片與影片未看。",
+      "translation": "原文已為繁體中文，提供摘要與研究提問。",
+      "review": {
+        "basis": "台灣期貨交易者的公開經驗分享，寫出具體點數與適用情況。",
+        "learning": "可以和停損單集中在整數附近的研究一起讀，再決定自己的停損依據。",
+        "limits": "沒有附交易紀錄；推文中有人質疑期望值，也有未經證實的操盤說法。",
+        "engagement": "推文只是互動，不當作品質評分。"
+      },
+      "related": [
+        "ict-liquidity",
+        "pp2-target-trailing",
+        "pp2-structural-stop"
+      ],
+      "tags": [
+        "台灣",
+        "停損",
+        "移動停利",
+        "台指期"
+      ],
+      "batch": 133,
+      "collected": "2026-12-23",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "osler-support-resistance-2000",
+      "platform": "紐約聯邦準備銀行",
+      "kind": "author",
+      "language": "en",
+      "author": "Carol Osler",
+      "title": "公布的支撐與壓力，比隨機價位多反彈多少？",
+      "originalTitle": "Support for Resistance: Technical Analysis and Intraday Exchange Rates",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/epr/00v06n2/0007osle.pdf",
+      "published": "2000-07",
+      "dateNote": "Economic Policy Review 第 6 卷第 2 期；舊文新收錄。",
+      "summary": "六家外匯業者公布的支撐壓力，碰到後反彈的比率平均 60.8%；隨機挑的價位也有 56.2%。差距存在，但只有 4.6 個百分點。",
+      "quote": {
+        "en": "the benefit is too small to be of much practical importance",
+        "zh": "這項好處太小，實務上不太重要。",
+        "context": "原文談的是多家業者都公布同一價位時，額外增加的效果。"
+      },
+      "access": "已讀全文文字，包含定義、方法、結果、結論與附註。",
+      "translation": "提供繁中摘要與短句對照，沒有全文翻譯。",
+      "review": {
+        "basis": "央行刊物的研究文章，公開資料期間、樣本與定義，並列出隨機對照。",
+        "learning": "學會先問對照組。看到反彈比率時，先比較隨便挑的價位。",
+        "limits": "1996 到 1998 年的外匯報價；作者寫明沒有檢驗能不能獲利。不能直接套用到台股。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "licensed-support-resistance",
+        "pa3-bayes-evidence",
+        "ict-event-rates"
+      ],
+      "tags": [
+        "支撐",
+        "壓力",
+        "對照組",
+        "研究"
+      ],
+      "batch": 133,
+      "collected": "2026-12-23",
+      "checked": "2026-12-23"
+    },
     {
       "id": "brooks-forum-stop-sets-position-size",
       "platform": "Brooks Trading Course 公開支援論壇",
@@ -2850,6 +3021,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 133,
+      "title": "第一百三十三批｜2026-12-23 支撐壓力、停損位置與量度目標"
+    },
+    {
       "batch": 123,
       "title": "第一百二十三批｜2026-12-17 停損距離與部位大小"
     },
@@ -2967,16 +3142,20 @@
     }
   ],
   "intro": {
-    "heading": "停損距離決定部位大小，但微台只能整口下",
-    "text": "2026-12-17 新增 Brooks 公開論壇版主談等額風險的討論，以及 TradingView 一篇用 BTC 算部位大小的教育文章；兩者都能細分部位，搬到微台要先加成本、再向下取整。",
+    "heading": "看到反彈比率，先問隨便挑的價位有多少",
+    "text": "2026-12-23 新增一篇紐約聯邦準備銀行的研究、一則 PTT 移動停利心得，以及兩則 Brooks 公開論壇的量度目標討論。研究、會員意見與個人經驗分開標示。",
     "links": [
       {
-        "id": "practice-risk-in-r",
-        "label": "三種停損，兩份預算"
+        "id": "licensed-support-resistance",
+        "label": "支撐壓力的對照組"
       },
       {
-        "id": "pp2-structural-stop",
-        "label": "停損位置先由結構決定"
+        "id": "ict-liquidity",
+        "label": "停損單會集中在哪裡"
+      },
+      {
+        "id": "licensed-measured-move",
+        "label": "影線算不算，目標差多少"
       }
     ]
   }

@@ -30,7 +30,7 @@
       ],
       "hasCases": true,
       "hasChart": false,
-      "figureCount": 2
+      "figureCount": 3
     },
     {
       "id": "wyckoff-template-uncertainty",
@@ -433,14 +433,14 @@
       ],
       "hasCases": true,
       "hasChart": false,
-      "figureCount": 4
+      "figureCount": 5
     },
     {
       "id": "flow-footprint",
       "category": "訂單流",
       "title": "Footprint 與 Delta：先分清主動成交與買賣雙方",
-      "subtitle": "用自編 Bid 120、Ask 180 的價位表，讀懂成交方向、累積起點與資料限制",
-      "summary": "開高低收相同的 K 棒，內部的成交分布可能完全不同。本篇用合成數字說明 Footprint、Delta 與 CVD，並建立研究前必須固定的資料與重置規格。所有數字都是教學假設，不是微台或 BTC 的實測結果。",
+      "subtitle": "用同一價位的內盤 120 張、外盤 180 張，讀懂成交方向、累積起點與資料限制",
+      "summary": "開高低收相同的 K 棒，內部的成交分布可能完全不同。本篇用台積電的真實價位，配上假設的成交張數，說明 Footprint、Delta 與 CVD，並建立研究前必須固定的資料與重置規格。",
       "level": "入門",
       "minutes": 19,
       "mode": "guide",
@@ -462,7 +462,7 @@
       "category": "訂單流",
       "title": "吸收假說：正 Delta 為何未必推動價格",
       "subtitle": "比較主動成交與價格反應，突破成功和判斷失敗的情況都記下來",
-      "summary": "大量主動買入卻未推高價格，可能與被動賣方承接相容，但不能據此認定機構身分或必然反轉。本篇設計可重播的觀察表，把吸收假說、後續確認、失效與資料不足分開。",
+      "summary": "大量主動買入卻未推高價格，可能與被動賣方承接相容，但不能據此認定機構身分或必然反轉。本篇用台積電 12/02 碰到 2,350 的價位設計觀察表，把吸收假說、後續確認、失效與資料不足分開。",
       "level": "中階",
       "minutes": 11,
       "mode": "guide",
@@ -477,7 +477,7 @@
       ],
       "hasCases": true,
       "hasChart": false,
-      "figureCount": 1
+      "figureCount": 2
     },
     {
       "id": "flow-depth",
@@ -1003,7 +1003,7 @@
       ],
       "hasCases": true,
       "hasChart": false,
-      "figureCount": 1
+      "figureCount": 2
     },
     {
       "id": "brooks-context-first",
