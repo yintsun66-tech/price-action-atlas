@@ -1,27 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="309" viewBox="0 0 360 309" role="img" aria-labelledby="title desc">
-  <title id="title">第 3 棒是不是局部高點？</title>
-  <desc id="desc">五棒最高價。甲為 104、107、110.00、110.00、108。乙第四棒為 110.25。嚴格口徑均不確認，右側允許等高的口徑讓甲在第五棒確認。</desc>
-  <style>
-    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
-    .title { font-size: 18px; font-weight: 750; }
-    .key { font-weight: 700; }
-    .small { font-size: 13px; fill: #354e5f; }
-    .accent { fill: #8d4425; }
-  </style>
-  <rect x="1" y="1" width="358" height="307" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
-  <text x="20" y="32" class="title">第 3 棒是不是局部高點？</text>
-  <text x="20" y="55" class="small">同一組合成 K 棒｜只列已收線最高價</text>
-  <rect x="20" y="68" width="320" height="110" rx="9" fill="#fff" stroke="#c6d9e5"/>
-  <rect x="225" y="78" width="57" height="87" rx="6" fill="#eef4f8"/>
-  <g text-anchor="middle">
-    <text x="88" y="94">1</text><text x="142" y="94">2</text><text x="196" y="94">3</text><text x="253" y="94" class="key">4</text><text x="307" y="94">5</text>
-    <text x="88" y="126">104</text><text x="142" y="126">107</text><text x="196" y="126">110.00</text><text x="253" y="126" class="key">110.00</text><text x="307" y="126">108</text>
-    <text x="88" y="154">104</text><text x="142" y="154">107</text><text x="196" y="154">110.00</text><text x="253" y="154" class="key accent">110.25</text><text x="307" y="154">108</text>
-  </g>
-  <text x="32" y="126" class="key">甲</text>
-  <text x="32" y="154" class="key">乙</text>
-  <text x="20" y="203" class="key">兩側都嚴格比較</text>
-  <text x="20" y="225" class="small">甲、乙都不確認第 3 棒</text>
-  <text x="20" y="253" class="key">允許右側等高</text>
-  <text x="20" y="275" class="small">甲等到第 5 棒才通過；乙已越價，不成立</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="592" viewBox="0 0 640 592" role="img" aria-labelledby="t d">
+<title id="t">兩天最低都是 1,970，看規則怎麼處理等低</title>
+<desc id="d">台積電 2026 年真實日線。11/18 低 2,150、11/19 低 2,085、11/20 低 1,970、11/23 低 1,970、11/24 低 2,230。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="592" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">兩天最低都是 1,970，看規則怎麼處理等低</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-18 至 11-25 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="350" rx="16" fill="#fff"/>
+<line x1="96" y1="379.2" x2="598" y2="379.2" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="385.2" font-size="17" fill="#9b4a12" text-anchor="end">1,970</text>
+<line x1="137.8" y1="170.2" x2="137.8" y2="222.5" stroke="#4b5d6e" stroke-width="3"/><rect x="122.8" y="178.9" width="30" height="21.8" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="137.8" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/18</text>
+<line x1="221.5" y1="187.6" x2="221.5" y2="279.1" stroke="#4b5d6e" stroke-width="3"/><rect x="206.5" y="209.4" width="30" height="56.6" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="221.5" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/19</text>
+<line x1="305.2" y1="300.8" x2="305.2" y2="379.2" stroke="#4b5d6e" stroke-width="3"/><rect x="290.2" y="322.6" width="30" height="30.5" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="305.2" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/20</text>
+<line x1="388.8" y1="309.5" x2="388.8" y2="379.2" stroke="#1f5d99" stroke-width="3"/><rect x="373.8" y="326.9" width="30" height="34.9" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="388.8" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/23</text>
+<line x1="472.5" y1="152.8" x2="472.5" y2="152.8" stroke="#1f5d99" stroke-width="3"/><rect x="457.5" y="152.8" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="472.5" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/24</text>
+<line x1="556.2" y1="205.1" x2="556.2" y2="335.6" stroke="#1f5d99" stroke-width="3"/><rect x="541.2" y="222.5" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="556.2" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/25</text>
+<text x="305.2" y="399.2" font-size="16" fill="#9b4a12" text-anchor="middle">1,970</text>
+<text x="388.8" y="399.2" font-size="16" fill="#9b4a12" text-anchor="middle">1,970</text>
+<text x="472.5" y="144.8" font-size="16" text-anchor="middle">2,230</text>
+<text x="30" y="484" font-size="19">兩側都要嚴格較高：11/20、11/23 都不確認。</text>
+<text x="30" y="514" font-size="19">右側允許等低：11/20 要等 11/24 收線後確認。</text>
+<text x="30" y="544" font-size="19" fill="#4b5d6e">縮寫成 2.0K 時，1,970 和 12/16 的 1,960 看起來一樣。</text>
+<text x="30" y="574" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

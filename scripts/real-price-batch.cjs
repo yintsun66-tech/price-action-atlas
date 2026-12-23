@@ -7,7 +7,13 @@ const read = file => JSON.parse(fs.readFileSync(path.join(dist, file), 'utf8'));
 const save = (file, value) => fs.writeFileSync(path.join(dist, file), value);
 const write = (file, value) => save(file, JSON.stringify(value, null, 2) + '\n');
 
-function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, description, updateNotes}) {
+function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, description, updateNotes, titles = {}}) {
+  // Titles are repeated outside the lesson files; the lesson file itself is already edited.
+  for (const file of ['reading/index.json', 'reading/probabilities.js', 'school-titles.js', 'translation/index.json', 'index.html']) {
+    let value = fs.readFileSync(path.join(dist, file), 'utf8');
+    for (const [before, after] of Object.values(titles)) value = value.split(before).join(after);
+    save(file, value);
+  }
   const id = 'content-batch' + batch;
   for (const [lesson, note] of Object.entries(notes)) {
     const file = 'reading/articles/' + lesson + '.json', article = read(file);

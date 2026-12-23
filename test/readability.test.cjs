@@ -51,7 +51,22 @@ test('主線先於探索且路線收合，數量與日期一致',()=>{
  const html=read('index.html');assert.ok(html.indexOf('id="learning-map"')<html.indexOf('id="site-map"'));assert.ok(html.includes('reading-route-options'));assert.ok(html.includes('site-map-options'));assert.ok(html.includes('合計 '+JSON.parse(read('reading/figures.json')).figures.length+' 張原創整理圖'));assert.ok(!html.includes('閱讀庫更新：2026.10.29'));assert.ok(read('reader.js').includes('閱讀庫排序 '));assert.ok(read('reader.js').includes('parent.open=true'));assert.ok(read('readability.css').includes('100dvh'));
 });
 test('FVG 自測只在收線後確認，圖表使用同一組邊界',()=>{
- const g=guides['ict-fvg'];assert.ok(g.example.includes('H1 = 101'));assert.ok(g.example.includes('L3 = 102.5'));assert.equal(102.5-101,1.5);assert.equal(100.8>101,false);assert.ok(g.check.answer.includes('不符合'));assert.ok(g.check.answer.includes('100.8'));assert.match(read(g.figure.src),/L3 102.5 &gt; H1 101/);assert.ok(g.counterexample.includes('中央棒'));
+ const g=guides['ict-fvg'],first=tsmcDay('11-26'),third=tsmcDay('11-30');
+ assert.deepEqual([first.h,third.l,third.l-first.h],[2170,2205,35]);
+ assert.ok(g.example.includes('H1 = 2,170'));assert.ok(g.example.includes('L3 = 2,205'));
+ // The middle bar's close is a trade inside the gap.
+ assert.ok(tsmcDay('11-27').c>first.h&&tsmcDay('11-27').c<third.l);
+ // 12/10 opens above the first bar's high and closes the day with a lower low: the candidate goes away.
+ assert.ok(tsmcDay('12-10').o>tsmcDay('12-08').h&&tsmcDay('12-10').l<tsmcDay('12-08').h);
+ assert.ok(g.check.answer.includes('不符合'));assert.ok(g.check.answer.includes('不能沿用較早的 2,160'));
+ // Weekly third bar: the gap shrinks between Monday's close and Friday's close.
+ const firstWeekLow=lowOf(tsmcSpan('11-30','12-04'));
+ assert.deepEqual([firstWeekLow-tsmcDay('12-14').h,firstWeekLow-topOf(tsmcSpan('12-14','12-18'))],[125,40]);
+ // Offsets: three bars back for the first bar, not two.
+ assert.ok(tsmcDay('12-01').l>tsmcDay('11-27').h&&tsmcDay('12-01').l<tsmcDay('11-30').h);
+ // A stricter rule needs the middle close beyond the first high; 11/23 fails it.
+ assert.ok(tsmcDay('11-24').l>tsmcDay('11-20').h&&tsmcDay('11-23').c<tsmcDay('11-20').h);
+ const svg=figureText('ict-fvg-geometry');for(const value of ['2,205','2,170','2,100','2,035'])assert.ok(svg.includes(value));
 });
 test('風險表的金額、分母及圖中完整數字一致',()=>{
  const g=guides['practice-risk-in-r'],stop=bar21.l-5,lot=perShare(bar21.c,stop)*1000;
@@ -114,11 +129,17 @@ test('教材來源連結對應已有閱讀紀錄的去重來源', () => {
  assert.equal(byId.get(links['pa3-research-register'][0]).status, 'excerpt-summary');
 });
 test('收線和資料可用時點分開，候選帳本收合不藏掉延遲限制',()=>{
- const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');assert.ok(g.check.question.includes('09:30:01'));assert.ok(g.check.answer.includes('09:30:03'));assert.equal(g.advancedFrom,6);const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,a.sections.length-g.advancedFrom);assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));assert.ok(read(g.figure.src).includes('09:35 補傳'));
- const check=a.caseQuiz.find(item=>item.question.includes('09:30:04'));
- assert.ok(check);
- assert.ok(check.choices[check.answerIndex].includes('甲可更新'));
- assert.ok(check.explanation.includes('新增下一棒的 09:30:06'));
+ const g=guides['pp2-closed-higher-frame'],a=articles.find(a=>a.id==='pp2-closed-higher-frame');
+ assert.ok(g.check.question.includes('12/11 晚上 20:00'));assert.ok(g.check.answer.includes('12/12 05:21'));assert.equal(g.advancedFrom,6);
+ const html=context.AtlasReadingGuide.compose(original(a),a);assert.equal((html.match(/class="reader-advanced"/g)||[]).length,a.sections.length-g.advancedFrom);
+ assert.ok(html.indexOf('id="reader-section-5"')<html.indexOf('class="reader-advanced"'));
+ const timeline=figureText('pp2-closed-higher-frame-map');for(const value of ['12/11 13:30','12/12 05:20','12/12 05:21'])assert.ok(timeline.includes(value),value);
+ const check=a.caseQuiz.find(item=>item.question.includes('12/13 週日'));
+ assert.ok(check);assert.ok(check.choices[check.answerIndex].includes('乙若還要求新增下一根'));
+ // Weekly closes and the daily trigger the weekly filter keeps out.
+ const week=(from,to)=>tsmcSpan(from,to).at(-1).c;
+ assert.deepEqual([week('11-16','11-20'),week('11-23','11-27'),week('11-30','12-04'),week('12-07','12-11')],[2000,2180,2260,2010]);
+ assert.ok(tsmcDay('12-17').c>tsmcDay('12-16').h&&week('12-07','12-11')<week('11-30','12-04'));
 });
 test('兩次真實突破：隔天收盤位置不同，新成交後風險及空間重算',()=>{
  const g=guides['bp2-breakout-followthrough'],edgeA=topOf(tsmcSpan('11-25','11-27')),edgeB=topOf(tsmcSpan('12-08','12-18'));
@@ -271,7 +292,7 @@ test('威科夫量價比較棒幅，突破跟進比較外側收盤，兩者都�
   assert.equal(Math.round(tsmcDay('12-22').shares / 1e4), 2308);
 });
 
-test('內外區間各有上緣；三十分鐘的較高週期不回填到較早時點', () => {
+test('內外區間各有上緣；週線的結果不回填到較早的日線', () => {
   const inner = topOf(tsmcSpan('11-25', '11-27')), outer = topOf(tsmcSpan('11-16', '11-27'));
   assert.deepEqual([inner, outer], [2180, 2350]);
   const close = tsmcDay('11-30').c;
@@ -282,8 +303,9 @@ test('內外區間各有上緣；三十分鐘的較高週期不回填到較早�
   assert.match(figureText('range-inner-and-outer-close'), /距外框上緣 70 元/);
 
   const contextArticle = articles.find(article => article.id === 'brooks-context-first');
-  assert.match(contextArticle.caseQuiz.find(quiz=>quiz.question.includes('10:30:03')).explanation, /10:30:03.*25,130/);
-  assert.match(read('images/study/context-event-time-nested-range.svg'), /三十分鐘未完成/);
+  assert.ok(tsmcDay('11-30').c > inner && tsmcSpan('11-30', '12-04').at(-1).c > inner);
+  assert.match(contextArticle.caseQuiz.find(quiz => quiz.question.includes('這根週線要到 12/04 才收')).explanation, /此時週線尚未結束/);
+  assert.match(figureText('context-event-time-nested-range'), /週線未完成/);
 });
 
 test('紐約折返用 UTC 分出兩次 01:30，跳時不會增加切棒長度', () => {
@@ -503,8 +525,11 @@ test('同一根 FVG 回踩棒可有相同 OHLC，但區間內成交結果不同'
   const [near, middle, far] = alpha.chartCase.levels.map(level => level.price);
   assert.equal(middle,(near + far) / 2);
   assert.deepEqual(ohlc(prices(alpha)),ohlc(prices(beta)));
-  assert.deepEqual(ohlc(prices(alpha)),[103,103.5,100.75,102.8]);
-  assert.ok(prices(alpha).includes(middle));
+  const back = tsmcDay('12-07');
+  assert.deepEqual(ohlc(prices(alpha)),[back.o,back.h,back.l,back.c]);
+  assert.deepEqual([near, far], [tsmcDay('11-30').l, tsmcDay('11-26').h]);
+  // The middle, 2,187.5, is not a tradable tick; the first path trades just below it.
+  assert.ok(middle % 5 !== 0 && prices(alpha).some(price => price < middle && price > far));
   assert.ok(prices(beta).every(price => price < far || price > near));
   const runtime = {};
   vm.runInNewContext(read('reader-practice.js'), runtime);
@@ -749,11 +774,15 @@ test('二次進場的共識比例、機會基準與收線比較使用相同資�
 
 test('盤中破前低、兩日收低於均線與日收破前低分開驗算', () => {
   const avg = values => values.reduce((sum, n) => sum + n, 0) / values.length;
-  assert.equal(avg([102, 99, 98]).toFixed(2), '99.67');
+  // Weekly: the second week under the three-week average is known only at Friday's close.
+  const weekly = [['11-16','11-20'], ['11-23','11-27'], ['11-30','12-04'], ['12-07','12-11'], ['12-14','12-18']].map(([from, to]) => tsmcSpan(from, to).at(-1).c);
+  assert.deepEqual([avg(weekly.slice(1, 4)).toFixed(2), avg(weekly.slice(2)).toFixed(2)], ['2150.00', '2131.67']);
+  assert.ok(weekly[3] < avg(weekly.slice(1, 4)) && weekly[4] < avg(weekly.slice(2)));
+  assert.equal(avg([weekly[2], weekly[3], 2135]), 2135);
+  assert.ok(tsmcDay('12-18').h > 2135 && tsmcDay('12-16').l < lowOf(tsmcSpan('12-07', '12-11')));
   const highFrame = articles.find(article => article.id === 'pp2-closed-higher-frame');
-  assert.match(highFrame.caseQuiz.at(-1).explanation, /第二個日收盤仍待確認/);
-  const figure = read('images/study/two-intraday-closes-two-daily-outcomes.svg');
-  for (const value of ['09:40 收 98', '10:20 收 96', '13:45:03', '98 ＜ 99.67', '102 ＞ 101.00']) assert.ok(figure.includes(value));
+  assert.match(highFrame.caseQuiz.at(-1).explanation, /週收盤要等 12\/18 收盤/);
+  assert.match(figureText('two-intraday-closes-two-daily-outcomes'), /2,125 ＜ 三週均線 2,131\.67/);
 
   const average = day => { const at = tsmc.bars.indexOf(tsmcDay(day)); return avg(tsmc.bars.slice(at - 2, at + 1).map(bar => bar.c)); };
   assert.deepEqual(['12-07', '12-08', '12-09'].map(day => average(day).toFixed(2)), ['2238.33', '2176.67', '2130.00']);
@@ -876,15 +905,16 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   const journal = articles.find(article => article.id === 'practice-journal-before-after');
   const contextFigure = figures.figures.find(item => item.id === 'brooks-context-first-map');
   const journalFigure = figures.figures.find(item => item.id === 'practice-journal-before-after-map');
-  // 同一組數字：上緣 110、最高 112、收 109；10:20 收 111 才追加。
+  // 同一組數字：上緣 2,160（12/10 高）、12/18 最高 2,165、收 2,125；12/21 收 2,195 才追加。
+  assert.deepEqual([tsmcDay('12-10').h, tsmcDay('12-18').h, tsmcDay('12-18').c, tsmcDay('12-21').c], [2160, 2165, 2125, 2195]);
   const contextSvg = read(contextFigure.src);
-  for (const text of ['事前上緣 110', '最高 112', '收 109', '收 111', '第 1 版原文保留']) assert.ok(contextSvg.includes(text), text);
-  assert.deepEqual(guides['brooks-context-first'].table.rows[0], ['事實', '最高 112 超過 110；收盤 109 回到上緣內。']);
+  for (const text of ['事前上緣 2,160', '最高 2,165', '收 2,125', '收 2,195', '第 1 版原文保留']) assert.ok(contextSvg.includes(text), text);
+  assert.deepEqual(guides['brooks-context-first'].table.rows[0], ['事實', '最高 2,165 超過 2,160；收盤 2,125 回到上緣內。']);
   assert.equal(guides['brooks-context-first'].figure.src, contextFigure.src);
   assert.equal(context.sections[contextFigure.afterSection].heading, '一、把一句判斷拆成三個欄位');
   assert.deepEqual(context.caseQuiz.slice(0, 3).map(quiz => quiz.answerIndex), [1, 1, 1]);
-  assert.match(context.caseQuiz[0].explanation, /收盤 109 要到 10:10 收線才知道/);
-  assert.ok(context.caseQuiz.some(quiz => quiz.question.includes('10:30:03')));
+  assert.match(context.caseQuiz[0].explanation, /收盤 2,125 要到 13:30 才知道/);
+  assert.ok(context.caseQuiz.some(quiz => quiz.question.includes('這根週線要到 12/04 才收')));
   assert.ok(context.courseRefs.some(ref => ref.unit === '08A' && /未觀看付費影片/.test(ref.relation)));
   assert.match(context.provenance, /五節基礎正文、兩節進階延伸/);
   assert.equal(context.sections.filter(section => !section.heading.startsWith('進階')).length, 5);
@@ -896,7 +926,7 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   // 章節中的連結引用圖名，圖上第一行就要是同一個標題。
   for (const [figure, svg] of [[contextFigure, contextSvg], [journalFigure, journalSvg]]) assert.ok(svg.includes('font-weight="700">' + figure.title + '</text>'), figure.id);
   const nested = figures.figures.find(item => item.id === 'context-event-time-nested-range');
-  assert.match(context.sections[nested.afterSection].heading, /^進階｜十分鐘收在外側/);
+  assert.match(context.sections[nested.afterSection].heading, /^進階｜日線收在外側/);
   assert.match(journal.caseQuiz[2].explanation, /不能證明這套規則有優勢/);
   assert.ok(journal.caseQuiz.at(-1).question.includes('10:06'));
 
@@ -1395,4 +1425,41 @@ test('時間退出、追蹤停損、取消與平均 K 的算例都能從台積�
   const text = articles.find(item => item.id === 'pp2-signal-gap').sections[8].paragraphs.join('');
   for (const value of [before.o, before.c, ha.o, ha.c, (ha.o + ha.h + ha.l + ha.c) / 4]) assert.ok(text.includes(fmt(value, 2)), value);
   assert.ok(ha.o > tsmcDay('12-16').h && ha.c < ha.o);
+});
+
+test('三棒缺口的回補率由全部日線重算，觀察未滿的另列；擺動點與結構改變可核對', () => {
+  const gaps = [];
+  tsmc.bars.forEach((bar, i) => {
+    if (i < 2) return;
+    const first = tsmc.bars[i - 2];
+    if (bar.l > first.h) gaps.push({i, up:true, near:bar.l, far:first.h});
+    if (bar.h < first.l) gaps.push({i, up:false, near:bar.h, far:first.l});
+  });
+  const rates = size => {
+    const full = gaps.filter(gap => gap.i + size < tsmc.bars.length);
+    const hit = pick => full.filter(gap => tsmc.bars.slice(gap.i + 1, gap.i + 1 + size).some(bar => gap.up ? bar.l <= pick(gap) : bar.h >= pick(gap))).length;
+    return [full.length, hit(gap => gap.near), hit(gap => (gap.near + gap.far) / 2), hit(gap => gap.far)];
+  };
+  assert.equal(gaps.length, 17);
+  assert.deepEqual(rates(3), [15, 10, 8, 6]);
+  assert.deepEqual([rates(5)[0], rates(5)[3]], [13, 10]);
+  const text = JSON.stringify(articles.find(item => item.id === 'ict-event-rates')) + JSON.stringify(guides['ict-event-rates']);
+  for (const value of ['10／15', '8／15', '6／15', '6／10', '37.5%', '43.75%', '76.9%']) assert.ok(text.includes(value), value);
+  // The two unfinished candidates: 12/18 not touched yet, 12/21 already touched on 12/22.
+  const [a, b] = gaps.slice(-2);
+  assert.deepEqual([a.near, a.far, b.near, b.far], [2105, 2025, 2145, 2105]);
+  assert.ok(tsmcSpan('12-21', '12-22').every(bar => bar.l > a.near) && tsmcDay('12-22').l < b.near && tsmcDay('12-22').l > b.far);
+
+  // A swing high needs two lower highs on each side, all closed.
+  const swing = bars => bars.every((bar, i) => i === 2 || bar.h < bars[2].h);
+  assert.deepEqual([swing(tsmcSpan('11-30', '12-04')), swing(tsmcSpan('12-16', '12-22'))], [true, false]);
+  assert.equal(tsmcDay('11-20').l, tsmcDay('11-23').l);
+
+  // Structure change: 2,000 broken on 12/16, 2,080 passed at the close on 12/17, no displacement by the site's own rule.
+  assert.ok(tsmcDay('12-16').l < tsmcDay('12-11').l && tsmcDay('12-17').c > tsmcDay('12-14').h);
+  const at = tsmc.bars.indexOf(tsmcDay('12-17')), bodies = tsmc.bars.slice(at - 20, at).map(bar => Math.abs(bar.c - bar.o)).sort((x, y) => x - y);
+  const median = (bodies[9] + bodies[10]) / 2;
+  assert.equal(median, 22.5);
+  assert.ok(tsmcDay('12-17').c - tsmcDay('12-17').o < median * 1.5);
+  assert.match(articles.find(item => item.id === 'ict-structure').sections[3].paragraphs[0], /中位數是 22\.5 元/);
 });

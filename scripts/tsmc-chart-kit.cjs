@@ -34,8 +34,8 @@ function frame(width, height, title, desc, body) {
 /* One candle chart inside a white card.
    levels: {p, label, tone, side:'left'|'right', dy}; zones: {from, to, fill, start}; tags: {d, at:'h'|'l', text, tone};
    low/high fix the price scale; every: how many bars share one date label;
-   draw: optional callback for extra shapes, given the price, column and date scales. */
-function panel({x = 22, y, w = 596, h, bars, low, high, levels = [], zones = [], tags = [], every, left = 74, right = 20, foot = 34, head = 20, barWidth, draw}) {
+   draw / under: optional callbacks for extra shapes over or under the candles, given the price, column and date scales. */
+function panel({x = 22, y, w = 596, h, bars, low, high, levels = [], zones = [], tags = [], every, left = 74, right = 20, foot = 34, head = 20, barWidth, draw, under}) {
   const top = y + head, bottom = y + h - foot, x0 = x + left, x1 = x + w - right;
   const py = p => round1(top + (high - p) / (high - low) * (bottom - top));
   const dx = (x1 - x0) / bars.length;
@@ -45,6 +45,7 @@ function panel({x = 22, y, w = 596, h, bars, low, high, levels = [], zones = [],
   const cw = barWidth || Math.min(30, round1(dx * .56));
   const out = [box(x, y, w, h)];
   for (const z of zones) out.push('<rect x="' + (z.start ? px(at(z.start)) : x0) + '" y="' + py(z.to) + '" width="' + round1(x1 - (z.start ? px(at(z.start)) : x0)) + '" height="' + round1(py(z.from) - py(z.to)) + '" fill="' + (z.fill || '#e6eef5') + '"/>');
+  if (under) out.push(under({py, px, at, x0, x1, dx}));
   for (const l of levels) out.push(line(l.start ? px(at(l.start)) : x0, py(l.p), x1, py(l.p), l.tone === 'blue' ? '#1f5d99' : l.tone === 'muted' ? '#8aa4ba' : '#c18124', 'stroke-dasharray="6 5" stroke-width="2"'),
     l.label === '' ? '' : t(x0 - 8, py(l.p) + (l.dy ?? 6), l.label || n(l.p), 17, css[l.tone === 'blue' ? 'blue' : l.tone === 'muted' ? 'muted' : 'rust'] + ' ' + css.end));
   bars.forEach((bar, i) => {

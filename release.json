@@ -1,13 +1,13 @@
 {
-  "version": "1.93.0",
+  "version": "1.94.0",
   "released": "2026-12-23",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261223c128",
-  "contentBuild": "scripts/build-content-batch128.cjs",
+  "contentEdition": "20261223c129",
+  "contentBuild": "scripts/build-content-batch129.cjs",
   "notes": [
-    "第三組八篇的交易例子換成台積電（2330）真實日線：跳空進場、時間退出、棒內路徑、影片回放證據、固定目標與追蹤停損、停損觸發、拒絕清單與標記一致；11 張圖重畫",
-    "棒內先後、委託與成交回報仍是假設；其餘合成例尚未更換"
+    "第四組五篇的例子換成台積電（2330）真實日線：FVG 三棒失衡、回補率的分母、市場結構、較高週期與較低週期、背景筆記；11 張圖重畫",
+    "回補率是 28 天日線的計數，不是交易勝率；逐筆順序與盤中時間仍是假設"
   ]
 }

@@ -1,23 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="327" viewBox="0 0 360 327" role="img" aria-labelledby="title desc">
-  <title id="title">計算完成與新增下一棒是兩個時刻</title>
-  <desc id="desc">合成時鐘。09:30:00 區間結束，09:30:02 資料到齊，09:30:03 算完，09:30:06 新增下一棒。</desc>
-  <rect width="360" height="327" rx="16" fill="#f3f6f7"/>
-  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#152d31">
-    <text x="18" y="34" font-size="20" font-weight="700">09:30 之後，什麼時候可用？</text>
-    <text x="18" y="58" font-size="13" fill="#466468">觀察 09:00–09:30 的固定時間棒</text>
-    <rect x="18" y="75" width="324" height="182" rx="10" fill="#fff" stroke="#ccd8da"/>
-    <path d="M 39 101 V 232" fill="none" stroke="#718e91" stroke-width="2"/>
-    <g fill="#286658">
-      <circle cx="39" cy="102" r="4"/><circle cx="39" cy="145" r="4"/>
-      <circle cx="39" cy="188" r="4"/><circle cx="39" cy="231" r="4"/>
-    </g>
-    <g font-size="15">
-      <text x="58" y="107">09:30:00　固定區間結束</text>
-      <text x="58" y="150">09:30:02　資料到齊</text>
-      <text x="58" y="193" font-weight="700">09:30:03　運算完畢，甲可更新</text>
-      <text x="58" y="236" font-weight="700">09:30:06　新增下一棒，乙可更新</text>
-    </g>
-    <rect x="18" y="272" width="324" height="36" rx="8" fill="#e0f0ea"/>
-    <text x="30" y="294" font-size="13" fill="#355656">本站合成時間；兩套規則各有生效時點。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img" aria-labelledby="t d">
+<title id="t">週末這兩天，兩套規則答案不同</title>
+<desc id="d">12/07 至 12/11 的週線於 12/11 13:30 結束，12/12 05:21 算完，12/14 09:00 才新增下一根。甲規則 12/12 05:21 起可更新；乙規則還要求新增下一根，12/14 09:00 起才可更新。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="500" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">週末這兩天，兩套規則答案不同</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">12/07 至 12/11 這根週線，什麼時候可以更新</text>
+<rect x="22" y="98" width="596" height="316" rx="16" fill="#fff"/>
+<text x="190" y="132" font-size="15.5" fill="#4b5d6e" text-anchor="middle">12/11 13:30</text>
+<text x="296" y="156" font-size="15.5" fill="#4b5d6e" text-anchor="middle">12/12 05:21</text>
+<text x="500" y="132" font-size="15.5" fill="#4b5d6e" text-anchor="middle">12/14 09:00</text>
+<line x1="262" y1="164" x2="262" y2="392" stroke="#8aa4ba" stroke-dasharray="5 5"/>
+<line x1="500" y1="140" x2="500" y2="392" stroke="#8aa4ba" stroke-dasharray="5 5"/>
+<text x="42" y="196" font-size="20" font-weight="700">甲</text>
+<text x="42" y="224" font-size="17.5" fill="#4b5d6e"></text>
+<rect x="190" y="242" width="400" height="26" rx="4" fill="#e6eef5"/>
+<rect x="262" y="242" width="328" height="26" rx="4" fill="#8fb7dd"/>
+<text x="178" y="261" font-size="17" text-anchor="end">可更新</text>
+<text x="42" y="308" font-size="20" font-weight="700">乙</text>
+<text x="42" y="336" font-size="17.5" fill="#4b5d6e"></text>
+<rect x="190" y="354" width="400" height="26" rx="4" fill="#e6eef5"/>
+<rect x="500" y="354" width="90" height="26" rx="4" fill="#e2a868"/>
+<text x="178" y="373" font-size="17" text-anchor="end">可更新</text>
+<text x="82" y="196" font-size="17.5" fill="#4b5d6e">區間結束＋資料到齊＋算完</text>
+<text x="82" y="308" font-size="17.5" fill="#4b5d6e">再加上圖表已新增下一根</text>
+<text x="30" y="448" font-size="19">兩種紀錄都要保留版本，不能都補成 12/11 13:30。</text>
+<text x="30" y="480" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

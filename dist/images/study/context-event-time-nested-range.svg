@@ -1,17 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="299" viewBox="0 0 360 299" role="img" aria-labelledby="title desc">
-  <title id="title">同一條上緣，兩個週期的可用時間不同</title>
-  <desc id="desc">外框上緣 25120。10:20 十分鐘收 25125，三十分鐘仍尚未結束。到 10:30:03 才確認三十分鐘收 25130。</desc>
-  <rect width="360" height="299" rx="16" fill="#f2f5f6"/>
-  <g font-family="system-ui, sans-serif" fill="#19343a">
-    <text x="18" y="32" font-size="20" font-weight="700">何時可更新哪個週期？</text>
-    <text x="18" y="56" font-size="13" fill="#40636b">外框上緣 25,120 · 本站合成例</text>
-    <rect x="18" y="75" width="324" height="72" rx="10" fill="#fff" stroke="#c6d7db"/>
-    <text x="33" y="101" font-size="16" font-weight="700">10:20</text>
-    <text x="33" y="127" font-size="14">十分鐘收 25,125，三十分鐘未完成</text>
-    <rect x="18" y="155" width="324" height="72" rx="10" fill="#fff" stroke="#c6d7db"/>
-    <text x="33" y="181" font-size="16" font-weight="700" fill="#155d50">10:30:03</text>
-    <text x="33" y="207" font-size="14">三十分鐘收 25,130，確認資料可用</text>
-    <rect x="18" y="244" width="324" height="35" rx="7" fill="#dceee7"/>
-    <text x="32" y="266" font-size="13" font-weight="700" fill="#155d50">在實際可用時追加，保留 10:20 的原紀錄。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="642" viewBox="0 0 640 642" role="img" aria-labelledby="t d">
+<title id="t">日線已收在外側，週線還沒收完</title>
+<desc id="d">台積電 2026 年真實日線。小區間上緣 2,180，外框上緣 2,350。11/30 日線收 2,280，週線未完成；12/04 收 2,260，週線才完成。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="642" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">日線已收在外側，週線還沒收完</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-25 至 12-04 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="370" rx="16" fill="#fff"/>
+<line x1="114" y1="150.4" x2="598" y2="150.4" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="106" y="156.4" font-size="17" fill="#9b4a12" text-anchor="end">外 2,350</text>
+<line x1="114" y1="288.2" x2="598" y2="288.2" stroke="#1f5d99" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="106" y="294.2" font-size="17" fill="#1f5d99" text-anchor="end">內 2,180</text>
+<line x1="144.3" y1="296.3" x2="144.3" y2="417.8" stroke="#1f5d99" stroke-width="3"/><rect x="129.3" y="312.5" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="144.3" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">11/25</text>
+<line x1="204.8" y1="296.3" x2="204.8" y2="336.8" stroke="#4b5d6e" stroke-width="3"/><rect x="189.8" y="312.5" width="30" height="4" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="204.8" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">11/26</text>
+<line x1="265.3" y1="288.2" x2="265.3" y2="324.6" stroke="#1f5d99" stroke-width="3"/><rect x="250.3" y="288.2" width="30" height="28.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="265.3" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">11/27</text>
+<line x1="325.8" y1="195" x2="325.8" y2="267.9" stroke="#1f5d99" stroke-width="3"/><rect x="310.8" y="207.1" width="30" height="44.6" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="325.8" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">11/30</text>
+<line x1="386.3" y1="162.6" x2="386.3" y2="215.2" stroke="#1f5d99" stroke-width="3"/><rect x="371.3" y="207.1" width="30" height="8.1" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="386.3" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">12/01</text>
+<line x1="446.8" y1="150.4" x2="446.8" y2="207.1" stroke="#4b5d6e" stroke-width="3"/><rect x="431.8" y="158.5" width="30" height="24.3" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="446.8" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">12/02</text>
+<line x1="507.3" y1="166.6" x2="507.3" y2="207.1" stroke="#1f5d99" stroke-width="3"/><rect x="492.3" y="178.8" width="30" height="12.1" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="507.3" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">12/03</text>
+<line x1="567.8" y1="162.6" x2="567.8" y2="227.4" stroke="#4b5d6e" stroke-width="3"/><rect x="552.8" y="166.6" width="30" height="56.7" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="567.8" y="456" font-size="15" fill="#4b5d6e" text-anchor="middle">12/04</text>
+<text x="311.8" y="187" font-size="16" fill="#1f5d99" text-anchor="middle">收 2,280</text>
+<text x="555.8" y="247.4" font-size="16" fill="#9b4a12" text-anchor="middle">週收 2,260</text>
+<line x1="295.55" y1="130.2" x2="598.05" y2="130.2" stroke="#1f5d99" stroke-width="4"/>
+<text x="446.8" y="122.19999999999999" font-size="16" fill="#1f5d99" text-anchor="middle">同一根週線</text>
+<text x="30" y="504" font-size="19">11/30 收 2,280：日線在 2,180 外側，距 2,350 還有 70 元。</text>
+<text x="30" y="534" font-size="19">11/30 當天：週線欄標「週線未完成」。</text>
+<text x="30" y="564" font-size="19">12/04 收 2,260：週線收在 2,180 外側，從這時才可用。</text>
+<text x="30" y="594" font-size="19" fill="#9b4a12">把 12/04 的結果填回 11/30，等於多看四根日線。</text>
+<text x="30" y="624" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

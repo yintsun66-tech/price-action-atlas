@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="650" viewBox="0 0 640 650" role="img">
-<title>兩個十分鐘收盤之後，仍須等第 2 日日收確認</title>
-<rect width="640" height="650" rx="24" fill="#f0f5f8"/>
-<g fill="#1b3143" font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" font-size="28">
-  <text x="31" y="54" font-size="35" font-weight="700">同一個上午，兩種日收結果</text>
-  <rect x="24" y="79" width="592" height="106" rx="16" fill="#fff"/>
-  <text x="47" y="122" font-weight="700">第 1 日日線已確認</text>
-  <text x="47" y="161">低點 97　收盤 99　均線 101.67</text>
-  <rect x="24" y="204" width="592" height="143" rx="16" fill="#fff"/>
-  <text x="47" y="244" font-weight="700">第 2 日上午｜十分鐘收盤</text>
-  <text x="47" y="284">09:40 收 98　　10:20 收 96</text>
-  <text x="47" y="323" fill="#814417">96 已低於 97，第二個日收仍待確認</text>
-  <text x="32" y="397" font-weight="700">第 2 日 13:45:03｜日線可判讀</text>
-  <rect x="24" y="420" width="592" height="75" rx="14" fill="#d7eee8"/>
-  <text x="46" y="465" font-weight="700">甲</text><text x="103" y="465">98 ＜ 99.67</text><text x="322" y="465">兩日均收於均線下</text>
-  <rect x="24" y="507" width="592" height="75" rx="14" fill="#fff"/>
-  <text x="46" y="552" font-weight="700">乙</text><text x="103" y="552">102 ＞ 101.00</text><text x="322" y="552">連續中斷</text>
-  <text x="32" y="620" font-size="26">兩案日收都高於第 1 日低點 97</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="632" viewBox="0 0 640 632" role="img" aria-labelledby="t d">
+<title id="t">週五收在哪裡，才決定算不算第二週</title>
+<desc id="d">台積電 2026 年真實日線。前一週 12/11 收 2,010，低於三週均線 2,150。12/16 盤中最低 1,960，低於前週低點 2,000。12/18 高 2,165、收 2,125，三週均線約 2,131.67。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="632" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">週五收在哪裡，才決定算不算第二週</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-12-11 至 12-18 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="360" rx="16" fill="#fff"/>
+<line x1="221.5" y1="191.7" x2="598" y2="191.7" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="197.7" font-size="17" fill="#9b4a12" text-anchor="end">2,135</text>
+<line x1="137.8" y1="344.7" x2="598" y2="344.7" stroke="#8aa4ba" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="350.7" font-size="17" fill="#4b5d6e" text-anchor="end">2,000</text>
+<line x1="137.8" y1="305" x2="137.8" y2="344.7" stroke="#1f5d99" stroke-width="3"/><rect x="122.8" y="333.3" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="137.8" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/11</text>
+<line x1="221.5" y1="254" x2="221.5" y2="310.7" stroke="#1f5d99" stroke-width="3"/><rect x="206.5" y="288" width="30" height="5.7" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="221.5" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/14</text>
+<line x1="305.2" y1="327.7" x2="305.2" y2="350.3" stroke="#1f5d99" stroke-width="3"/><rect x="290.2" y="344.7" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="305.2" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/15</text>
+<line x1="388.8" y1="316.3" x2="388.8" y2="390" stroke="#1f5d99" stroke-width="3"/><rect x="373.8" y="322" width="30" height="45.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="388.8" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/16</text>
+<line x1="472.5" y1="225.7" x2="472.5" y2="276.7" stroke="#1f5d99" stroke-width="3"/><rect x="457.5" y="242.7" width="30" height="11.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="472.5" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/17</text>
+<line x1="556.2" y1="157.7" x2="556.2" y2="225.7" stroke="#4b5d6e" stroke-width="3"/><rect x="541.2" y="169" width="30" height="34" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="556.2" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/18</text>
+<text x="137.8" y="297" font-size="16" text-anchor="middle">前週收</text>
+<text x="388.8" y="410" font-size="16" fill="#9b4a12" text-anchor="middle">1,960</text>
+<text x="556.2" y="147.7" font-size="16" text-anchor="middle">高 2,165</text>
+<text x="556.2" y="245.7" font-size="16" fill="#1f5d99" text-anchor="middle">收 2,125</text>
+<text x="30" y="494" font-size="19">12/16 最低 1,960：盤中已跌破前週低點 2,000。</text>
+<text x="30" y="524" font-size="19">12/17 收盤時：這一週還沒收，先記待確認。</text>
+<text x="30" y="554" font-size="19">12/18 收 2,125 ＜ 三週均線 2,131.67：連續第二週成立。</text>
+<text x="30" y="584" font-size="19" fill="#9b4a12">若收在 2,135 或更高，連續紀錄就中斷。</text>
+<text x="30" y="614" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

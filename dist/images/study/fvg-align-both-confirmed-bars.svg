@@ -1,22 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="319" viewBox="0 0 360 319" role="img" aria-labelledby="title desc">
-  <title id="title">用同一個參考時點回看兩個端點</title>
-  <desc id="desc">以 10:15–10:30 為目前區間。回看一根是第三棒低 102.5，回看三根是第一棒高 101。中間第二棒高 103 不代入。本站合成資料。</desc>
-  <rect width="360" height="319" rx="16" fill="#f3f6f7"/>
-  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#152d31">
-    <text x="18" y="34" font-size="20" font-weight="700">第三棒移了，兩端都要對齊</text>
-    <text x="18" y="58" font-size="13" fill="#466468">目前區間 10:15–10:30 · 本站合成例</text>
-    <rect x="18" y="76" width="324" height="160" rx="10" fill="#fff" stroke="#ccd8da"/>
-    <path d="M 32 119 H 328 M 32 170 H 328" stroke="#dde7e8"/>
-    <g font-size="14">
-      <text x="30" y="108">往回 3 根</text><text x="116" y="108">09:30–09:45</text>
-      <text x="326" y="108" text-anchor="end" font-weight="700" fill="#155d50">第一棒高 101</text>
-      <text x="30" y="158">往回 2 根</text><text x="116" y="158">09:45–10:00</text>
-      <text x="326" y="158" text-anchor="end">第二棒高 103</text>
-      <text x="30" y="209">往回 1 根</text><text x="116" y="209">10:00–10:15</text>
-      <text x="326" y="209" text-anchor="end" font-weight="700" fill="#155d50">第三棒低 102.5</text>
-    </g>
-    <rect x="18" y="252" width="324" height="49" rx="8" fill="#e0f0ea"/>
-    <text x="30" y="273" font-size="15" font-weight="700">102.5 − 101＝1.5</text>
-    <text x="30" y="292" font-size="13" fill="#355656">比較原來的第一棒與第三棒。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="602" viewBox="0 0 640 602" role="img" aria-labelledby="t d">
+<title id="t">在 12/02 回看，兩端要一起對齊</title>
+<desc id="d">台積電 2026 年真實日線。第 1 棒 11/27 高 2,180，第 2 棒 11/30 高 2,295，第 3 棒 12/01 低 2,270。在 12/02 回看，第 3 棒往前一根，第 1 棒往前三根，寬度 90 元。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="602" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">在 12/02 回看，兩端要一起對齊</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-27 至 12-02 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="360" rx="16" fill="#fff"/>
+<rect x="98.05000000000001" y="249.1" width="372.5" height="98.4" fill="#ffe2b8" opacity="0.75"/>
+<line x1="96" y1="249.1" x2="598" y2="249.1" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="255.1" font-size="17" fill="#9b4a12" text-anchor="end">2,270</text>
+<line x1="96" y1="347.5" x2="598" y2="347.5" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="353.5" font-size="17" fill="#9b4a12" text-anchor="end">2,180</text>
+<line x1="158.8" y1="347.5" x2="158.8" y2="396.7" stroke="#1f5d99" stroke-width="3"/><rect x="138.8" y="347.5" width="40" height="38.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="158.8" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">11/27</text>
+<line x1="284.3" y1="221.8" x2="284.3" y2="320.2" stroke="#1f5d99" stroke-width="3"/><rect x="264.3" y="238.2" width="40" height="60.1" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="284.3" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">11/30</text>
+<line x1="409.8" y1="178.1" x2="409.8" y2="249.1" stroke="#1f5d99" stroke-width="3"/><rect x="389.8" y="238.2" width="40" height="10.9" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="409.8" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/01</text>
+<line x1="535.3" y1="161.7" x2="535.3" y2="238.2" stroke="#4b5d6e" stroke-width="3"/><rect x="515.3" y="172.6" width="40" height="32.8" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="535.3" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/02</text>
+<text x="158.8" y="416.7" font-size="16" text-anchor="middle">第 1 棒</text>
+<text x="284.3" y="213.8" font-size="16" text-anchor="middle">第 2 棒</text>
+<text x="409.8" y="170.1" font-size="16" text-anchor="middle">第 3 棒</text>
+<text x="535.3" y="272.2" font-size="16" fill="#1f5d99" text-anchor="middle">目前</text>
+<text x="30" y="494" font-size="19">往前一根：第 3 棒最低 2,270。</text>
+<text x="30" y="524" font-size="19">往前三根：第 1 棒最高 2,180。寬 90 元，成立。</text>
+<text x="30" y="554" font-size="19" fill="#9b4a12">若第 1 棒誤取往前兩根，會讀到 2,295，變成不成立。</text>
+<text x="30" y="584" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>
