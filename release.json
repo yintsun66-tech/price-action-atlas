@@ -1,14 +1,14 @@
 {
-  "version": "1.98.0",
+  "version": "1.99.0",
   "released": "2026-12-23",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261223c133",
-  "contentBuild": "scripts/build-content-batch133.cjs",
+  "contentEdition": "20261223c134",
+  "contentBuild": "scripts/build-content-batch134.cjs",
   "notes": [
-    "訂單流三篇的價位換成台積電（2330）真實股價；張數與成交方向仍是假設",
-    "新增研究：公布的支撐壓力反彈 60.8%，隨機價位也有 56.2%；停損單集中在整數附近；只看成交的量差漏掉掛單增減",
-    "實讀 9 筆英文來源與 2 筆中文來源，新增 4 張圖、4 篇選讀；8 張圖移到對應段落旁"
+    "最後五篇虛構價位的例子換成台積電（2330）真實收盤價：趨勢、區間與整理、延續與反轉、價格預測、先讀背景再讀訊號",
+    "價格預測新增基準比較：猜「和今天一樣」平均差 53.3 元，用五天平均反而差 92.7 元",
+    "5 張圖重畫；授權節譯的原文與譯文沒有改動"
   ]
 }

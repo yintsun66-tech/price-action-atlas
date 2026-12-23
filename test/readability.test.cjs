@@ -1666,3 +1666,37 @@ test('整理圖放在講解同一件事的段落', () => {
   }
   for (const figure of figures) assert.ok(articles.find(item => item.id === figure.article).sections[figure.afterSection], figure.id);
 });
+
+test('趨勢、整理、延續與反轉、預測、背景五篇的數字由台積電收盤價重算', () => {
+  const close = date => tsmcDay(date).c, prose = id => JSON.stringify([articles.find(article => article.id === id).sections, guides[id]]);
+  const has = (id, ...values) => values.forEach(value => assert.ok(prose(id).includes(value), id + value));
+  const all = tsmc.bars, at = date => all.findIndex(bar => bar.date === '2026-' + date);
+  const isHigh = date => all[at(date)].c > all[at(date) - 1].c && all[at(date)].c > all[at(date) + 1].c;
+  const isLow = date => all[at(date)].c < all[at(date) - 1].c && all[at(date)].c < all[at(date) + 1].c;
+  assert.ok(isHigh('11-24') && isHigh('12-03') && isLow('11-20') && isLow('11-26'));
+  // 11/20 到 12/03 之間沒有其他局部高低點。
+  assert.deepEqual(tsmcSpan('11-20', '12-03').map(bar => bar.date.slice(5)).filter(date => isHigh(date) || isLow(date)), ['11-20', '11-24', '11-26', '12-03']);
+  assert.ok(close('12-03') > close('11-24') && close('11-26') > close('11-20') && close('12-07') < close('11-26'));
+  has('licensed-trends', '2,230', '2,145', '2,315', '2,140');
+
+  const edge = close('11-24');
+  assert.deepEqual(['11-27', '11-30', '12-01', '12-04', '12-07'].map(date => close(date) > edge), [false, true, true, true, false]);
+
+  const pause = (from, to, next) => { const inside = tsmcSpan(from, to).map(bar => bar.c), after = next.map(close); return [Math.min(...inside), Math.max(...inside), after.every(price => price > Math.max(...inside)) ? '向上' : after.every(price => price < Math.min(...inside)) ? '向下' : '未決']; };
+  assert.deepEqual(pause('11-25', '11-27', ['11-30', '12-01']), [2145, 2180, '向上']);
+  assert.deepEqual(pause('12-01', '12-04', ['12-07', '12-08']), [2260, 2315, '向下']);
+  assert.ok(close('11-24') > close('11-23') && close('11-30') > close('11-27'));
+
+  const closes = all.map(bar => bar.c), mean = list => list.reduce((sum, value) => sum + value, 0) / list.length;
+  const same = closes.slice(1).map((price, i) => Math.abs(price - closes[i])), five = closes.slice(5).map((price, i) => Math.abs(price - mean(closes.slice(i, i + 5))));
+  assert.deepEqual([same.length, mean(same), five.length, mean(five).toFixed(1), mean(same.slice(4)).toFixed(1)], [27, 55, 23, '92.7', '53.3']);
+  assert.deepEqual([Math.abs(close('12-21') - close('12-18')), Math.abs(close('12-22') - close('12-21'))], [70, 50]);
+  has('licensed-price-forecasting', '27 次', '55 元', '92.7 元', '53.3 元', '平均差 60 元');
+
+  assert.deepEqual([close('12-17') - close('12-16'), close('12-21') - close('12-18'), close('12-18') - close('12-17'), close('12-22') - close('12-21')], [70, 70, 35, -50]);
+  has('practice-context-hypothesis', '2,010、2,050、2,000、2,020', '2,000、2,020、2,090、2,125');
+  for (const id of ['licensed-trends', 'licensed-range-consolidation', 'licensed-continuation-reversal', 'licensed-price-forecasting', 'practice-context-hypothesis']) {
+    assert.ok(articles.find(article => article.id === id).sources.some(source => source.url === tsmc.source.page), id);
+    assert.doesNotMatch(prose(id), /106|10[1-9]、|合成路徑|合成折線/, id);
+  }
+});
