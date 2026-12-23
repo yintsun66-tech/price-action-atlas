@@ -17,7 +17,7 @@
  function visibleBars(c,count){
   const end=clamp(Math.trunc(count)||1,1,countOf(c));
   if(c.events)return c.events.slice(0,end).map(({price,time})=>({c:price,time}));
-  return c.closes?c.closes.slice(0,end).map(price=>({c:price})):c.bars.slice(0,end);
+  return c.closes?c.closes.slice(0,end).map((price,i)=>({c:price,date:c.dates?.[i]})):c.bars.slice(0,end);
  }
  function chartHTML(c,count){
   const bars=visibleBars(c,count),n=bars.length,total=countOf(c),[min,max]=c.yDomain;
@@ -38,12 +38,12 @@
   const line=pointsOnly?'<polyline points="'+bars.map((b,i)=>x(i)+','+y(b.c)).join(' ')+'" fill="none" stroke="#176bb9" stroke-width="2"/>':"";
   const last=bars.at(-1),note=c.notes?.[n-1]||"只根據已揭露的價格寫下觀察。";
   const progress='已揭露 '+n+' / '+total+' '+unit;
-  const latest=isEvent?"第 "+n+" 筆："+esc(last.time)+"／價格 "+num(last.c):closeOnly?'本點收盤 '+last.c:(real?last.date:'本根')+'：開 '+num(last.o)+'／高 '+num(last.h)+'／低 '+num(last.l)+'／收 '+num(last.c);
-  const columns=isEvent?["列序","時間","價格"]:closeOnly?['點序','收']:[real?'日期':'棒序','開','高','低','收'];
-  const rows=bars.map((b,i)=>(isEvent?[i+1,b.time,num(b.c)]:closeOnly?[i+1,b.c]:[real?b.date:i+1,num(b.o),num(b.h),num(b.l),num(b.c)]));
+  const latest=isEvent?"第 "+n+" 筆："+esc(last.time)+"／價格 "+num(last.c):closeOnly?(real?last.date+'：收 '+num(last.c):'本點收盤 '+last.c):(real?last.date:'本根')+'：開 '+num(last.o)+'／高 '+num(last.h)+'／低 '+num(last.l)+'／收 '+num(last.c);
+  const columns=isEvent?["列序","時間","價格"]:closeOnly?[real?'日期':'點序','收']:[real?'日期':'棒序','開','高','低','收'];
+  const rows=bars.map((b,i)=>(isEvent?[i+1,b.time,num(b.c)]:closeOnly?[real?b.date:i+1,num(b.c)]:[real?b.date:i+1,num(b.o),num(b.h),num(b.l),num(b.c)]));
   const data='<details class="pa-data"><summary>查看已揭露的 '+(isEvent?'事件明細':closeOnly?'收盤價':'OHLC 數字')+'</summary><div class="reader-table-wrap"><table><thead><tr>'+columns.map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></details>';
-  const chartLabel=isEvent?"合成事件價位折線，"+progress:closeOnly?"合成收盤價折線，"+progress:(real?"台積電真實日線圖，":"假想價格圖，")+progress+"，藍色收高、灰色收低";
-  const scope=isEvent?"橫軸是給定列序。間距不代表時間長度，連線也不表示中間有成交。委託與成交回報另外核對。":closeOnly?"每點只給一筆合成收盤價，橫軸為觀察順序。折線不表示棒內路徑或成交。":real?"台積電（2330）真實日線，原始成交價，未還原除權息。資料來源：臺灣證券交易所「上市個股日成交資訊」，依政府資料開放授權條款第 1 版使用。委託、張數與成交回報是題目假設，不是買賣建議。藍色收高、灰色收低。":"本網站自編假想資料，每根視為一個已完成的十分鐘區間。座標範圍事前固定，參考線只在相應棒已揭露後顯示。藍色收高、灰色收低。這是學習圖例，沒有模擬成交或績效。";
+  const chartLabel=isEvent?"合成事件價位折線，"+progress:closeOnly?(real?"台積電真實收盤價折線，":"合成收盤價折線，")+progress:(real?"台積電真實日線圖，":"假想價格圖，")+progress+"，藍色收高、灰色收低";
+  const scope=isEvent?"橫軸是給定列序。間距不代表時間長度，連線也不表示中間有成交。委託與成交回報另外核對。":closeOnly?(real?"每點是台積電（2330）一天的真實收盤價，原始成交價，未還原除權息。資料來源：臺灣證券交易所「上市個股日成交資訊」，依政府資料開放授權條款第 1 版使用。折線不表示盤中路徑，不是買賣建議。":"每點只給一筆合成收盤價，橫軸為觀察順序。折線不表示棒內路徑或成交。"):real?"台積電（2330）真實日線，原始成交價，未還原除權息。資料來源：臺灣證券交易所「上市個股日成交資訊」，依政府資料開放授權條款第 1 版使用。委託、張數與成交回報是題目假設，不是買賣建議。藍色收高、灰色收低。":"本網站自編假想資料，每根視為一個已完成的十分鐘區間。座標範圍事前固定，參考線只在相應棒已揭露後顯示。藍色收高、灰色收低。這是學習圖例，沒有模擬成交或績效。";
   return '<section class="pa-replay" aria-label="'+(real?"台積電日線逐步練習":"自編逐步圖例")+'"><h2 id="reader-chart" tabindex="-1">'+esc(c.title)+'</h2><p>'+esc(c.context)+'</p>'+
    '<div class="pa-chart"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+chartLabel+'">'+grid+levels+line+ink+'</svg></div>'+
    '<div class="pa-replay-controls"><button type="button" class="btn secondary small" data-replay="previous" '+(n<=1?"disabled":"")+'>← 前一'+unit+'</button>'+

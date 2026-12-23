@@ -1,43 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900" role="img" aria-labelledby="t d">
-<title id="t">同一個區間，先寫兩條路</title>
-<desc id="d">本站合成收盤示意（未逐根畫出）：價格從 120 跌到 100，之後在下緣 100、上緣 110 之間來回。第 12 根收線時只能確認下跌暫停，累積與續跌都是候選；累積候選在收在 100 以下、下一根仍收不回時撤回，續跌候選在收在 110 以上、下一根仍守住時撤回。第 30 根收 112、第 31 根收 111，依事前條件撤回續跌，新的重評條件是收回 110 以下。之後漲到 130 是事後才知道的資訊，第 12 根的原文保留。本站原創合成教學圖，只畫收盤，不是真實行情、威科夫原圖或交易訊號。</desc>
-<rect width="640" height="900" rx="24" fill="#f0f5f9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="780" viewBox="0 0 640 780" role="img" aria-labelledby="t d">
+<title id="t">區間剛成形時，累積和續跌都還是候選</title>
+<desc id="d">台積電 2026 年真實日線。11/13 最高 2,390 跌到 11/20 最低 1,970，之後在 1,970 至 2,230 之間來回。11/27 收盤時寫下兩條候選。11/30 收 2,280、12/01 收 2,280，撤回續跌；12/07 收 2,140，重評條件成立。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="780" rx="22" fill="#f0f5f9"/>
 <g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
-  <text x="30" y="52" font-size="30" font-weight="700">同一個區間，先寫兩條路</text>
-  <text x="30" y="90" font-size="20" fill="#4b5d6e">合成資料｜收盤示意，未逐根畫出；上下緣取自先前高低點</text>
-  <rect x="22" y="112" width="596" height="282" rx="18" fill="#fff"/>
-  <rect x="405" y="112" width="213" height="282" rx="18" fill="#f7efe3"/>
-  <rect x="100" y="282" width="305" height="70" fill="#e6eef5"/>
-  <line x1="40" y1="282" x2="600" y2="282" stroke="#9b671d" stroke-width="2.5" stroke-dasharray="9 7"/>
-  <line x1="40" y1="352" x2="600" y2="352" stroke="#9b671d" stroke-width="2.5" stroke-dasharray="9 7"/>
-  <text x="104" y="276" font-size="20" font-weight="700" fill="#9b671d">上緣 110</text>
-  <text x="104" y="376" font-size="20" font-weight="700" fill="#9b671d">下緣 100</text>
-  <line x1="250" y1="150" x2="250" y2="360" stroke="#20758c" stroke-width="2" stroke-dasharray="5 5"/>
-  <text x="250" y="142" font-size="20" font-weight="700" fill="#20758c" text-anchor="middle">第 12 根收線</text>
-  <polyline points="50,212 70,240 90,296 110,352 130,310 150,289 170,324 190,345 210,303 230,289 250,331 270,317 290,296 310,338 330,310 350,289 370,324 390,303" fill="none" stroke="#20758c" stroke-width="3.5" stroke-linejoin="round"/>
-  <circle cx="250" cy="331" r="7" fill="#20758c"/>
-  <text x="58" y="204" font-size="20" font-weight="700">120</text>
-  <polyline points="390,303 420,268 450,275" fill="none" stroke="#9d4f51" stroke-width="3.5" stroke-linejoin="round"/>
-  <polyline points="450,275 490,250 530,214 565,180 600,142" fill="none" stroke="#9d4f51" stroke-width="3" stroke-dasharray="6 6"/>
-  <circle cx="420" cy="268" r="7" fill="#9d4f51"/>
-  <circle cx="450" cy="275" r="7" fill="#9d4f51"/>
-  <circle cx="600" cy="142" r="7" fill="#9d4f51"/>
-  <text x="412" y="252" font-size="19" font-weight="700" text-anchor="end">第 30 根收 112</text>
-  <text x="462" y="300" font-size="19" font-weight="700">第 31 根收 111</text>
-  <text x="586" y="148" font-size="19" font-weight="700" text-anchor="end">之後到 130</text>
-  <text x="604" y="384" font-size="18" fill="#9d4f51" text-anchor="end">第 30 根以後才知道</text>
-  <rect x="22" y="412" width="596" height="222" rx="18" fill="#fff" stroke="#20758c" stroke-width="3"/>
-  <text x="42" y="450" font-size="24" font-weight="700" fill="#20758c">第 12 根收線｜事實與兩條候選</text>
-  <text x="42" y="490" font-size="21">事實：從 120 跌到 100 後，在 100–110 來回</text>
-  <text x="42" y="528" font-size="21">候選 A 累積｜收在 100 以下、下一根仍收不回→撤回</text>
-  <text x="42" y="566" font-size="21">候選 B 續跌｜收在 110 以上、下一根仍守住→撤回</text>
-  <text x="42" y="604" font-size="21">行動：只觀察；不寫成「已確認吸籌」</text>
-  <rect x="22" y="652" width="596" height="190" rx="18" fill="#fff" stroke="#9d4f51" stroke-width="3"/>
-  <text x="42" y="690" font-size="24" font-weight="700" fill="#9d4f51">第 31 根收線後追加</text>
-  <text x="42" y="728" font-size="21">事實：第 30 根收 112，第 31 根收 111</text>
-  <text x="42" y="764" font-size="21">更新：依候選 B 的條件，撤回續跌</text>
-  <text x="42" y="800" font-size="21">新的重評條件：收回 110 以下</text>
-  <text x="42" y="832" font-size="21">第 12 根原文保留；130 是事後才知道</text>
-  <text x="30" y="880" font-size="18" fill="#4b5d6e">原創合成示意 · 只畫收盤，非真實行情、威科夫原圖或交易訊號</text>
+<text x="30" y="46" font-size="25" font-weight="700">區間剛成形時，累積和續跌都還是候選</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-13 至 12-07 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="350" rx="16" fill="#fff"/>
+<rect x="434.3" y="106" width="163.7" height="308" fill="#eef2f6"/>
+<line x1="338.7" y1="236.4" x2="598" y2="236.4" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="126" y="242.4" font-size="17" fill="#9b4a12" text-anchor="end">上緣 2,230</text>
+<line x1="284.1" y1="390.3" x2="598" y2="390.3" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="126" y="396.3" font-size="17" fill="#9b4a12" text-anchor="end">下緣 1,970</text>
+<line x1="147.6" y1="141.7" x2="147.6" y2="171.3" stroke="#4b5d6e" stroke-width="3"/><rect x="139.9" y="150.6" width="15.3" height="14.8" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="147.6" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/13</text>
+<line x1="174.9" y1="165.4" x2="174.9" y2="245.3" stroke="#4b5d6e" stroke-width="3"/><rect x="167.3" y="171.3" width="15.3" height="74" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="202.2" y1="212.7" x2="202.2" y2="280.8" stroke="#4b5d6e" stroke-width="3"/><rect x="194.5" y="257.1" width="15.3" height="14.8" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="202.2" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/17</text>
+<line x1="229.5" y1="248.2" x2="229.5" y2="283.8" stroke="#4b5d6e" stroke-width="3"/><rect x="221.8" y="254.2" width="15.3" height="14.8" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="256.8" y1="260.1" x2="256.8" y2="322.2" stroke="#4b5d6e" stroke-width="3"/><rect x="249.2" y="274.9" width="15.3" height="38.5" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="256.8" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/19</text>
+<line x1="284.1" y1="337" x2="284.1" y2="390.3" stroke="#4b5d6e" stroke-width="3"/><rect x="276.5" y="351.8" width="15.3" height="20.8" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="311.4" y1="343" x2="311.4" y2="390.3" stroke="#1f5d99" stroke-width="3"/><rect x="303.8" y="354.8" width="15.3" height="23.7" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="311.4" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/23</text>
+<line x1="338.7" y1="236.4" x2="338.7" y2="236.4" stroke="#1f5d99" stroke-width="3"/><rect x="331.1" y="236.4" width="15.3" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="366" y1="271.9" x2="366" y2="360.7" stroke="#1f5d99" stroke-width="3"/><rect x="358.4" y="283.8" width="15.3" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="366" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/25</text>
+<line x1="393.3" y1="271.9" x2="393.3" y2="301.5" stroke="#4b5d6e" stroke-width="3"/><rect x="385.7" y="283.8" width="15.3" height="3" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="420.6" y1="266" x2="420.6" y2="292.6" stroke="#1f5d99" stroke-width="3"/><rect x="413" y="266" width="15.3" height="20.7" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="420.6" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">11/27</text>
+<line x1="447.9" y1="197.9" x2="447.9" y2="251.2" stroke="#1f5d99" stroke-width="3"/><rect x="440.3" y="206.8" width="15.3" height="32.6" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="475.2" y1="174.2" x2="475.2" y2="212.7" stroke="#1f5d99" stroke-width="3"/><rect x="467.6" y="206.8" width="15.3" height="5.9" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="475.2" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/01</text>
+<line x1="502.5" y1="165.4" x2="502.5" y2="206.8" stroke="#4b5d6e" stroke-width="3"/><rect x="494.9" y="171.3" width="15.3" height="17.7" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="529.8" y1="177.2" x2="529.8" y2="206.8" stroke="#1f5d99" stroke-width="3"/><rect x="522.1" y="186.1" width="15.3" height="8.9" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="529.8" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/03</text>
+<line x1="557.1" y1="174.2" x2="557.1" y2="221.6" stroke="#4b5d6e" stroke-width="3"/><rect x="549.5" y="177.2" width="15.3" height="41.4" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="584.4" y1="233.4" x2="584.4" y2="289.7" stroke="#4b5d6e" stroke-width="3"/><rect x="576.8" y="245.3" width="15.3" height="44.4" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="584.4" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/07</text>
+<text x="147.6" y="133.7" font-size="16" text-anchor="middle">2,390</text>
+<text x="278.1" y="410.3" font-size="16" text-anchor="middle">1,970</text>
+<text x="441.9" y="271.2" font-size="16" fill="#1f5d99" text-anchor="middle">2,280</text>
+<text x="584.4" y="309.7" font-size="16" fill="#9b4a12" text-anchor="middle">2,140</text>
+<rect x="22" y="466" width="596" height="146" rx="16" fill="#fff"/>
+<text x="42" y="498" font-size="20" font-weight="700">11/27 收盤時寫下兩條候選</text>
+<text x="42" y="530" font-size="18.5">累積：收在 1,970 以下、下一根仍收不回，就撤回</text>
+<text x="42" y="560" font-size="18.5">續跌：收在 2,230 以上、下一根仍守住，就撤回</text>
+<text x="42" y="592" font-size="17.5" fill="#4b5d6e">這時不知道之後的方向，也看不出誰在買賣</text>
+<text x="30" y="648" font-size="19" fill="#1f5d99">11/30 收 2,280、12/01 收 2,280：撤回續跌，另起一列。</text>
+<text x="30" y="678" font-size="19">新的重評條件：收回 2,230 以下。</text>
+<text x="30" y="708" font-size="19" fill="#9b4a12">12/07 收 2,140：重評條件成立，再追加一列。</text>
+<text x="30" y="752" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

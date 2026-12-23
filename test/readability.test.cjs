@@ -365,15 +365,18 @@ test('逐步回放的題目不提前揭露，收盤資料不補造開高低',()=
  // Every question waits for its bar, so nothing later is given away at the start.
  assert.ok(candles.caseQuiz.every(quiz=>Number.isInteger(quiz.afterBar)));
  assert.deepEqual(candles.caseQuiz.map(quiz=>quiz.afterBar),[...candles.caseQuiz.map(quiz=>quiz.afterBar)].sort((x,y)=>x-y));
- assert.match(closeStart,/已揭露 6 \/ 9 點/);
+ assert.match(closeStart,/已揭露 9 \/ 13 點/);
+ assert.match(closeStart,/台積電真實收盤價折線/);
  assert.match(closeStart,/<polyline /);
- assert.doesNotMatch(closeStart,/<rect|OHLC|108\.5|更晚出現 114/);
- assert.match(practice.chartHTML(closes.chartCase,8),/本點收盤 108\.5/);
- assert.doesNotMatch(practice.chartHTML(closes.chartCase,8),/本點收盤 114/);
- const questions=practice.quizHTML(closes,{visible:8,answers:{1:0,2:1}});
+ assert.doesNotMatch(closeStart,/<rect|OHLC|收 2,120|收 2,010/);
+ assert.match(practice.chartHTML(closes.chartCase,11),/2026-12-09：收 2,120/);
+ assert.doesNotMatch(practice.chartHTML(closes.chartCase,11),/2026-12-11/);
+ closes.chartCase.closes.forEach((price,i)=>assert.equal(price,tsmcDay(closes.chartCase.dates[i].slice(5)).c));
+ assert.ok(['12-08','12-09'].every(day=>tsmcDay(day).c>2100)&&tsmcDay('12-11').c<2100);
+ const questions=practice.quizHTML(closes,{visible:11,answers:{1:0,2:1}});
  assert.match(questions,/期限到、未觸發/);
- assert.doesNotMatch(questions,/更晚出現 114|新資料不應改寫/);
- assert.match(practice.quizHTML(closes,{visible:9,answers:{}}),/更晚出現 114/);
+ assert.doesNotMatch(questions,/12\/11 收 2,010|方向後來對了/);
+ assert.match(practice.quizHTML(closes,{visible:13,answers:{}}),/12\/11 收 2,010/);
  const chart=practice.chartHTML(candles.chartCase,5);
  assert.match(chart,/2026-12-04：開 2,330／高 2,335／低 2,255／收 2,260/);
  assert.doesNotMatch(chart,/data-visible-bar="6"/);
@@ -968,23 +971,24 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   assert.match(html, /<strong>2026-11-14 主線例題補齊：/);
 });
 
-test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測共用 120／100／110／112／111', () => {
+test('威科夫循環：開頭回到本篇問題，圖、表、正文與自測共用台積電 11/13 至 12/07 的價位', () => {
   const figures = JSON.parse(read('reading/figures.json'));
   const article = articles.find(item => item.id === 'wyckoff-cycle');
   const guide = guides['wyckoff-cycle'];
   const pathFigure = figures.figures.find(item => item.id === 'wyckoff-cycle-path');
   const relative = figures.figures.find(item => item.id === 'wyckoff-relative-performance');
   assert.equal(guide.figure.src, pathFigure.src);
-  assert.match(guide.question, /100–110/);
+  assert.match(guide.question, /1,970–2,230/);
+  assert.deepEqual([tsmcDay('11-13').h, lowOf(tsmcSpan('11-13', '11-27')), topOf(tsmcSpan('11-20', '11-27')), tsmcDay('11-30').c, tsmcDay('12-01').c, tsmcDay('12-07').c], [2390, 1970, 2230, 2280, 2280, 2140]);
   const svg = read(pathFigure.src);
   assert.ok(svg.includes('font-weight="700">' + pathFigure.title + '</text>'));
-  for (const text of ['上緣 110', '下緣 100', '>120<', '第 30 根收 112', '第 31 根收 111', '之後到 130', '第 12 根收線']) assert.ok(svg.includes(text), text);
-  assert.deepEqual(guide.table.rows.map(row => row[0]), ['第 12 根', '第 30 根', '第 31 根']);
-  assert.match(guide.table.rows[0][2], /收在 100 以下、下一根仍收不回→撤回累積/);
+  for (const text of ['上緣 2,230', '下緣 1,970', '>2,390<', '11/30 收 2,280', '12/01 收 2,280', '12/07 收 2,140', '11/27 收盤時']) assert.ok(svg.includes(text), text);
+  assert.deepEqual(guide.table.rows.map(row => row[0]), ['11/27', '11/30', '12/01', '12/07']);
+  assert.match(guide.table.rows[0][2], /收在 1,970 以下、下一根仍收不回→撤回累積/);
   assert.equal(article.sections[pathFigure.afterSection].heading, '二、本站應用推論：同一區間列出兩條候選');
   assert.match(article.sections[relative.afterSection].heading, /^六、原創練習/);
   const example = article.sections[pathFigure.afterSection].paragraphs.join('');
-  for (const text of ['從 120 跌至 100', '收在 100 以下、下一根仍收不回', '收在 110 以上、下一根仍守住', '第 31 根收 111', '漲到 130']) assert.ok(example.includes(text), text);
+  for (const text of ['最高 2,390 跌到 11/20 最低 1,970', '收在 1,970 以下、下一根仍收不回', '收在 2,230 以上、下一根仍守住', '12/01 收 2,280', '漲到 2,350']) assert.ok(example.includes(text), text);
   assert.doesNotMatch(example + JSON.stringify(article.caseQuiz), /一百/);
   assert.equal(article.caseQuiz.length, 7);
   assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 1, 1, 2, 0, 1, 1]);
@@ -1337,7 +1341,9 @@ test('標日期的台積電 K 棒與證交所資料檔逐欄相同，來源與�
   const real = articles.filter(article => article.chartCase?.dataKind === 'twse-daily');
   assert.ok(real.length >= 2);
   for (const article of real) {
-    for (const bar of article.chartCase.bars) {
+    if (article.chartCase.closes) {
+      article.chartCase.closes.forEach((price, i) => assert.equal(price, byDate.get(article.chartCase.dates[i]).c, article.id));
+    } else for (const bar of article.chartCase.bars) {
       const {o, h, l, c} = byDate.get(bar.date) ?? {};
       assert.deepEqual({o:bar.o, h:bar.h, l:bar.l, c:bar.c}, {o, h, l, c}, article.id + bar.date);
     }
@@ -1462,4 +1468,30 @@ test('三棒缺口的回補率由全部日線重算，觀察未滿的另列；�
   assert.equal(median, 22.5);
   assert.ok(tsmcDay('12-17').c - tsmcDay('12-17').o < median * 1.5);
   assert.match(articles.find(item => item.id === 'ict-structure').sections[3].paragraphs[0], /中位數是 22\.5 元/);
+});
+
+test('相對強弱、縮量回測、三根棒與筆數股數的算例都能從資料檔重算', () => {
+  const bench = tsmc.benchmark.closes, own = bench.map(item => tsmc.bars.find(bar => bar.date === item.date).c);
+  const move = values => values.at(-1) / values[0] - 1, a = move(own), b = move(bench.map(item => item.c));
+  assert.deepEqual([(a * 100).toFixed(2), (b * 100).toFixed(2), ((a - b) * 100).toFixed(2), (((1 + a) / (1 + b) - 1) * 100).toFixed(2)], ['-8.05', '-10.26', '2.21', '2.46']);
+  const cycle = articles.find(item => item.id === 'wyckoff-cycle').sections[5].paragraphs.join('');
+  for (const value of ['8.05%', '10.26%', '2.21 個百分點', '2.46%', '23.114', '23.683']) assert.ok(cycle.includes(value), value);
+
+  // 1,970 tested three times: equal low on 11/23, lower low on 12/16 with even less volume.
+  const event = tsmcDay('11-20'), first = tsmcDay('11-23'), second = tsmcDay('12-16');
+  assert.ok(first.l === event.l && second.l < event.l && second.c > event.l);
+  assert.deepEqual([(first.shares / event.shares * 100).toFixed(1), (second.shares / event.shares * 100).toFixed(1)], ['78.7', '46.7']);
+  const recent = tsmcSpan('12-09', '12-15').reduce((sum, bar) => sum + bar.shares, 0) / 5;
+  assert.equal((second.shares / recent).toFixed(2), '1.26');
+  assert.match(articles.find(item => item.id === 'wyckoff-spring').sections[5].paragraphs[2], /0\.47 倍.*1\.26 倍/);
+
+  // Third bar trades above 2,135 and closes below it.
+  const [x, y, z] = tsmcSpan('12-08', '12-10');
+  assert.deepEqual([x.h - x.l, x.c - x.o, y.h - y.l, y.c - y.o], [45, 5, 35, 10]);
+  assert.ok(z.h > y.h && z.c < y.h);
+
+  // Trades and shares grow at different rates.
+  const u = tsmcDay('12-14'), v = tsmcDay('12-15');
+  assert.deepEqual([((v.trades / u.trades - 1) * 100).toFixed(1), ((v.shares / u.shares - 1) * 100).toFixed(1)], ['147.4', '24.1']);
+  assert.match(articles.find(item => item.id === 'school-same-chart').sections[5].paragraphs[0], /147\.4%.*24\.1%/);
 });

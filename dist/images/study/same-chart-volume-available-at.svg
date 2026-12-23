@@ -1,23 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="351" viewBox="0 0 360 351" role="img" aria-labelledby="title desc">
-  <title id="title">同一段早盤，何時收到哪種資料？</title>
-  <desc id="desc">08:55 只見第八個價位 104 和更新次數 120 到 180；14:05 追加早上成交量 600 口及盤後的未沖銷部位 5,000 口。本站合成時間與數字。</desc>
-  <rect width="360" height="351" rx="16" fill="#f3f6f7"/>
-  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
-    <text x="18" y="33" font-size="20" font-weight="700">資料何時可用？</text>
-    <text x="18" y="57" font-size="13" fill="#476269">事前區間 100–106 · 本站合成例</text>
-    <rect x="18" y="76" width="324" height="112" rx="9" fill="#e0f0ea"/>
-    <g font-size="14">
-      <text x="32" y="104" font-size="16" font-weight="700">08:55　當時收到</text>
-      <text x="32" y="129">價格由 99 回到 104</text>
-      <text x="32" y="152">價格更新：120 次 → 180 次（＋50%）</text>
-      <text x="32" y="173">成交量：當時未知</text>
-    </g>
-    <rect x="18" y="202" width="324" height="105" rx="9" fill="#fff" stroke="#ccd8da"/>
-    <g font-size="14">
-      <text x="32" y="229" font-size="16" font-weight="700">14:05　盤後追加</text>
-      <text x="32" y="255">早上窗口成交量：600 口</text>
-      <text x="32" y="281">當日盤後未沖銷部位：5,000 口</text>
-    </g>
-    <text x="18" y="331" font-size="13" fill="#476269">保留 08:55 的紀錄，另寫盤後到達的欄位。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="t d">
+<title id="t">成交筆數多 147%，成交股數只多 24%</title>
+<desc id="d">台積電 2026 年真實日線。12/14 成交 79,980 筆、約 2,913 萬股；12/15 成交 197,898 筆、約 3,616 萬股。筆數增加 147.4%，股數增加 24.1%。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="520" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">成交筆數多 147%，成交股數只多 24%</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 12/14 與 12/15，兩欄都是盤後公布</text>
+<rect x="22" y="98" width="596" height="138" rx="16" fill="#fff"/>
+<text x="42" y="130" font-size="20" font-weight="700">成交筆數</text>
+<text x="140" y="166" font-size="17" text-anchor="end">12/14</text>
+<rect x="150" y="146" width="121.2" height="28" rx="4" fill="#c9dcee"/>
+<text x="281.24427735500103" y="166" font-size="17.5">79,980</text>
+<text x="140" y="204" font-size="17" text-anchor="end">12/15</text>
+<rect x="150" y="184" width="300" height="28" rx="4" fill="#e2a868"/>
+<text x="460" y="204" font-size="17.5">197,898</text>
+<rect x="22" y="252" width="596" height="138" rx="16" fill="#fff"/>
+<text x="42" y="284" font-size="20" font-weight="700">成交股數</text>
+<text x="140" y="320" font-size="17" text-anchor="end">12/14</text>
+<rect x="150" y="300" width="241.7" height="28" rx="4" fill="#c9dcee"/>
+<text x="401.6796960750494" y="320" font-size="17.5">2,913 萬股</text>
+<text x="140" y="358" font-size="17" text-anchor="end">12/15</text>
+<rect x="150" y="338" width="300" height="28" rx="4" fill="#8fb7dd"/>
+<text x="460" y="358" font-size="17.5">3,616 萬股</text>
+<text x="30" y="426" font-size="19">筆數和股數是不同欄位，增幅不能互換。</text>
+<text x="30" y="456" font-size="19" fill="#4b5d6e">兩欄都沒有主動買賣方向，也不是盤中就能知道的數字。</text>
+<text x="30" y="500" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

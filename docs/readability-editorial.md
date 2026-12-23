@@ -55,7 +55,7 @@
 
 使用者要求交易例子都用台積電的真實股價。
 
-- 價格取自 `dist/reading/tsmc-2330-daily.json`（2026-11-13 至 12-22 的 28 根日線），寫明日期。新增日線的取得方式與核對見 `docs/content-batch127.md`；不要用程式抓證交所查詢頁，也不要放 Twelve Data、Yahoo 等禁止公開顯示的報價。圖用 `scripts/tsmc-chart-kit.cjs` 從資料檔畫。逐根練習的 `chartCase` 加上 `dataKind:"twse-daily"`，每根棒附 `date`；測試會和資料檔逐欄比對。
+- 價格取自 `dist/reading/tsmc-2330-daily.json`（2026-11-13 至 12-22 的 28 根日線），寫明日期。新增日線的取得方式與核對見 `docs/content-batch127.md`；不要用程式抓證交所查詢頁，也不要放 Twelve Data、Yahoo 等禁止公開顯示的報價。圖用 `scripts/tsmc-chart-kit.cjs` 從資料檔畫；寫完用 `node scripts/audit-real-prices.cjs <文章 ID>` 核對日期與價格。逐根練習的 `chartCase` 加上 `dataKind:"twse-daily"`，每根棒附 `date`；測試會和資料檔逐欄比對。
 - 委託、張數、帳戶、盤中時間、掛單與成交回報沒有公開資料，寫明是題目假設。
 - 先看到結果才寫的條件，要說明是事後編寫的教學例，不寫成事前預測。
 - 單位用元、檔、股、張。1,000 元以上每檔 5 元；費率寫出處與適用期間。
