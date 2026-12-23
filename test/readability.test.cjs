@@ -1700,3 +1700,36 @@ test('趨勢、整理、延續與反轉、預測、背景五篇的數字由台�
     assert.doesNotMatch(prose(id), /106|10[1-9]、|合成路徑|合成折線/, id);
   }
 });
+
+test('選讀卡與首頁的圖片說明，和圖目前的內容一致', () => {
+  const figures = new Map(JSON.parse(read('reading/figures.json')).figures.map(figure => [figure.src, figure]));
+  const cards = JSON.parse(read('reading/community.json')).items.filter(card => figures.get(card.figure?.src)?.priceData);
+  assert.ok(cards.length >= 38);
+  for (const card of cards) {
+    assert.equal(card.figure.alt, figures.get(card.figure.src).alt, card.id);
+    assert.doesNotMatch(card.figure.caption, /合成|自編數字/, card.id);
+  }
+  const home = read('index.html'), plain = text => text.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  for (const [tag, src] of home.matchAll(/<img[^>]*src="(images\/study\/[^"?]+)[^>]*>/g)) {
+    const figure = figures.get(src);
+    if (figure?.priceData) assert.equal(plain(tag.match(/alt="([^"]*)"/)[1]), figure.alt, src);
+  }
+  assert.ok(!home.includes('所有圖均為合成'));
+  // 「本輪」「本批」離開當天就看不出日期。
+  for (const text of [home, read('reading/community.json'), read('schools.js')]) assert.doesNotMatch(text, /本[輪批]/);
+});
+
+test('62 篇都有附理由的測驗，新增題目的答案可以重算', () => {
+  for (const article of articles) {
+    assert.ok(article.caseQuiz?.length, article.id);
+    for (const quiz of article.caseQuiz) assert.ok(quiz.choices[quiz.answerIndex] && quiz.explanation.length >= 12, article.id + quiz.question);
+  }
+  const answer = (id, i) => { const quiz = articles.find(article => article.id === id).caseQuiz[i]; return quiz.choices[quiz.answerIndex]; };
+  assert.deepEqual([2 - 1, 3 - 2], [1, 1]);
+  assert.match(answer('brooks-psychology-audit', 1), /兩組合計都是 ＋1/);
+  assert.equal(answer('licensed-price-forecasting', 0), '預測 ' + fmt(tsmcDay('12-18').c) + '，誤差 ' + (tsmcDay('12-21').c - tsmcDay('12-18').c) + ' 元');
+  const svg = id => read('images/study/' + id + '.svg');
+  for (const value of ['2,165', '2,195']) assert.ok(svg('louie-chart-notes-map').includes(value));
+  for (const value of ['2,180', '2,280', '2,340']) assert.ok(svg('louie-wait-cancel-map').includes(value));
+  for (const value of ['2,205', '2,160', '2,095', '65 元', '2,010']) assert.ok(svg('practice-plan-not-stop-only-map').includes(value));
+});

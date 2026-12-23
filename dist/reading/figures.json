@@ -402,14 +402,18 @@
     {
       "id": "louie-chart-notes-map",
       "article": "louie-chart-notes",
-      "title": "同一張圖的事實、推論與動作",
+      "title": "12/21 收盤時，四欄各寫什麼",
       "src": "images/study/louie-chart-notes-map.svg",
-      "width": 960,
-      "height": 530,
-      "afterSection": 1,
-      "caption": "圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "alt": "同一張圖的事實、推論與動作。圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "synthetic": true
+      "width": 640,
+      "height": 770,
+      "afterSection": 0,
+      "caption": "價格是台積電真實日線；四欄文字由本站編寫，不是原作者的教學截圖。",
+      "alt": "台積電 12/21 收 2,195，高於事前上緣 2,165。四欄分別寫圖的身分、事實、推論與下一步，當時還不知道 12/22 的結果。",
+      "synthetic": false,
+      "mobileSrc": "images/study/louie-chart-notes-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 770,
+      "priceData": "twse-2330"
     },
     {
       "id": "practice-risk-in-r-table",
@@ -550,14 +554,18 @@
     {
       "id": "louie-wait-cancel-map",
       "article": "louie-wait-cancel",
-      "title": "等待、取消與過期，是不同狀態",
+      "title": "取消和過期，是兩種結束",
       "src": "images/study/louie-wait-cancel-map.svg",
-      "width": 960,
-      "height": 530,
+      "width": 640,
+      "height": 780,
       "afterSection": 0,
-      "caption": "圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "alt": "等待、取消與過期，是不同狀態。圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "synthetic": true
+      "caption": "2,180、2,280、2,340 是台積電真實價格；資料中斷與兩個候選是本站假設，沒有送單。",
+      "alt": "候選 A 在 11/30 收 2,280 後條件具備，12/01 上午因假設的資料中斷而取消。候選 B 同樣具備條件，到 12/01 收盤沒有進場，過期。",
+      "synthetic": false,
+      "mobileSrc": "images/study/louie-wait-cancel-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 780,
+      "priceData": "twse-2330"
     },
     {
       "id": "louie-replay-audit-map",
@@ -669,14 +677,18 @@
     {
       "id": "practice-plan-not-stop-only-map",
       "article": "practice-plan-not-stop-only",
-      "title": "交易計畫的五種狀態",
+      "title": "沒成交就取消，有成交才管持倉",
       "src": "images/study/practice-plan-not-stop-only-map.svg",
-      "width": 960,
-      "height": 530,
+      "width": 640,
+      "height": 690,
       "afterSection": 0,
-      "caption": "圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "alt": "交易計畫的五種狀態。圖中路徑、標記及數字由本站自編，用於整理本篇問題，沒有產生交易訊號。",
-      "synthetic": true
+      "caption": "價格是台積電真實日線；計畫、成交與張數是本站假設。",
+      "alt": "甲只接受 2,180 到 2,200，11/30 最低 2,205，沒有成交，收盤後取消。乙在 12/10 開盤 2,160 假設成交一張，停損觸發 2,095，每股風險 65 元。",
+      "synthetic": false,
+      "mobileSrc": "images/study/practice-plan-not-stop-only-map.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 690,
+      "priceData": "twse-2330"
     },
     {
       "id": "licensed-price-forecasting-map",

@@ -136,7 +136,7 @@ function initDiscovery(){
  $('#discovery-metrics').innerHTML=`<div><strong>${d.profiles.length}</strong><span>組來源與評價檔案</span></div><div><strong>${d.addedIds.length}</strong><span>筆新教材入口</span></div><div><strong>${d.profiles.filter(p=>p.lang==='中文').length} / ${d.profiles.filter(p=>p.lang==='英文').length}</strong><span>中文 / 英文來源</span></div>`;
  $('#discovery-scope').textContent=d.scope;
  $('#discovery-watchlist').innerHTML=d.watchlist.map(x=>`<p><strong>${esc(x.name)}：</strong>${esc(x.reason)}</p>`).join('');
- $('#author-filter').insertAdjacentHTML('beforeend','<option value="new">本輪新增中英文來源</option><optgroup label="教材評選來源">'+d.profiles.map(p=>`<option value="discovery-${esc(p.id)}">${esc(p.name)}</option>`).join('')+'</optgroup>');
+ $('#author-filter').insertAdjacentHTML('beforeend','<option value="new">2026-10-24 新增的中英文來源</option><optgroup label="教材評選來源">'+d.profiles.map(p=>`<option value="discovery-${esc(p.id)}">${esc(p.name)}</option>`).join('')+'</optgroup>');
  ['discovery-search','discovery-lang','discovery-format','discovery-priority'].forEach(id=>$('#'+id).addEventListener(id==='discovery-search'?'input':'change',()=>{discoveryLimit=1000;renderDiscovery();}));
  $('#discovery-more').addEventListener('click',()=>{discoveryLimit=1000;renderDiscovery();});
  $('#resource-grid').addEventListener('click',e=>{const b=e.target.closest('[data-evaluation]');if(b)openDiscoveryEvaluation(b.dataset.evaluation);});

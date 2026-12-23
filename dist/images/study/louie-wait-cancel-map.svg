@@ -1,1 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" role="img" aria-labelledby="t d"><title id="t">等待、取消與過期，是不同狀態</title><desc id="d">本站原創整理 · 每格是一個可核對的問題。本站原創合成教學圖；不是即時行情、原作者圖表或績效證據。</desc><rect width="960" height="530" rx="22" fill="#fff"/><g font-family="-apple-system,BlinkMacSystemFont,'Microsoft JhengHei',sans-serif"><text x="40" y="49" fill="#1d1d1f" font-size="28" font-weight="760" text-anchor="start">等待、取消與過期，是不同狀態</text><text x="40" y="85" fill="#586272" font-size="21" font-weight="450" text-anchor="start">本站原創整理 · 每格是一個可核對的問題</text><rect x="40" y="118" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">01  等待</text><text x="62" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">資料與條件尚未到齊</text><rect x="500" y="118" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="155" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">02  候選具備</text><text x="522" y="196" fill="#586272" font-size="21" font-weight="450" text-anchor="start">重算價格與風險</text><rect x="40" y="278" width="420" height="135" rx="16" fill="#f1f6fc" stroke="#dce3ed"/><text x="62" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">03  取消</text><text x="62" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">假說或預算已失效</text><rect x="500" y="278" width="420" height="135" rx="16" fill="#f4f7f8" stroke="#dce3ed"/><text x="522" y="315" fill="#1d1d1f" font-size="24" font-weight="730" text-anchor="start">04  過期</text><text x="522" y="356" fill="#586272" font-size="21" font-weight="450" text-anchor="start">期限到後須等新條件</text><text x="40" y="454" fill="#586272" font-size="21" font-weight="450" text-anchor="start">每次更新都保存當時資料，不以後來結果回填原判斷。</text><path d="M40 482H920" stroke="#dce3ed"/><text x="40" y="510" fill="#586272" font-size="19" font-weight="450" text-anchor="start">原創合成示意 · 非真實行情／交易訊號 · 價格、量與事件均須另行驗證</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="780" viewBox="0 0 640 780" role="img" aria-labelledby="t d">
+<title id="t">取消和過期，是兩種結束</title>
+<desc id="d">台積電 2026 年真實日線。候選條件：11/30 收盤高於上緣 2,180，有效到 12/01 收盤。A 在 11/30 收 2,280 後條件具備，12/01 上午假設資料中斷，取消。B 條件同樣具備，但沒有進場也沒有取消，12/01 收盤後過期。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="780" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">取消和過期，是兩種結束</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">條件：11/30 收在 2,180 之上；有效到 12/01 收盤</text>
+<text x="30" y="114" font-size="20" font-weight="700">候選 A</text>
+<rect x="22" y="128" width="596" height="64" rx="16" fill="#fff"/>
+<text x="42" y="168" font-size="17.5" fill="#4b5d6e">11/27 收盤後</text>
+<text x="196" y="168" font-size="20" font-weight="700" fill="#4b5d6e">等待</text>
+<text x="318" y="168" font-size="17.5">11/30 還沒收盤</text>
+<rect x="22" y="202" width="596" height="64" rx="16" fill="#eef4f9"/>
+<text x="42" y="242" font-size="17.5" fill="#4b5d6e">11/30 收盤</text>
+<text x="196" y="242" font-size="20" font-weight="700" fill="#1f5d99">具備條件</text>
+<text x="318" y="242" font-size="17.5">收 2,280，再核對風險</text>
+<rect x="22" y="276" width="596" height="64" rx="16" fill="#f8efe6"/>
+<text x="42" y="316" font-size="17.5" fill="#4b5d6e">12/01 上午</text>
+<text x="196" y="316" font-size="20" font-weight="700" fill="#9b4a12">取消</text>
+<text x="318" y="316" font-size="17.5">假設資料中斷，沒有送單</text>
+<text x="30" y="378" font-size="20" font-weight="700">候選 B</text>
+<rect x="22" y="392" width="596" height="64" rx="16" fill="#fff"/>
+<text x="42" y="432" font-size="17.5" fill="#4b5d6e">11/27 收盤後</text>
+<text x="196" y="432" font-size="20" font-weight="700" fill="#4b5d6e">等待</text>
+<text x="318" y="432" font-size="17.5">11/30 還沒收盤</text>
+<rect x="22" y="466" width="596" height="64" rx="16" fill="#eef4f9"/>
+<text x="42" y="506" font-size="17.5" fill="#4b5d6e">11/30 收盤</text>
+<text x="196" y="506" font-size="20" font-weight="700" fill="#1f5d99">具備條件</text>
+<text x="318" y="506" font-size="17.5">收 2,280，沒有進場</text>
+<rect x="22" y="540" width="596" height="64" rx="16" fill="#f8efe6"/>
+<text x="42" y="580" font-size="17.5" fill="#4b5d6e">12/01 收盤後</text>
+<text x="196" y="580" font-size="20" font-weight="700" fill="#9b4a12">過期</text>
+<text x="318" y="580" font-size="17.5">期限到了，要重新研究</text>
+<text x="30" y="648" font-size="19">12/02 開盤 2,340：兩個都不能直接恢復，</text>
+<text x="30" y="678" font-size="19" font-weight="700">要用新的價格與風險另建候選。</text>
+<text x="30" y="754" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>
