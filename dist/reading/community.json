@@ -1,8 +1,266 @@
 {
   "version": 1,
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
+    {
+      "id": "grimes-dark-side-2014",
+      "platform": "Adam H. Grimes 官方部落格",
+      "kind": "author",
+      "language": "en",
+      "author": "Adam H. Grimes",
+      "title": "公式套在隨機資料上也一樣準，代表什麼？",
+      "originalTitle": "The dark side of technical analysis",
+      "url": "https://www.adamhgrimes.com/dark-side-technical-analysis/",
+      "published": "2014-08-20",
+      "dateNote": "頁面標示 2014-08-20；沒有修訂日。舊文新收錄。",
+      "summary": "作者回顧自己的研究：找到的比例公式在行情上很準，套在隨機產生的價格上也一樣準。他測過的多數型態沒有優勢。",
+      "access": "實讀全文文字；裝飾圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "作者公開承認自己早期的錯誤，並說明怎麼發現。",
+        "learning": "把順序打亂再跑一次，看規則是不是一樣準。",
+        "limits": "個人經驗，沒有列出資料與檢定結果；頁面有推廣連結。",
+        "engagement": "頁面沒有可核對的讀者評分，本站不另造。"
+      },
+      "related": [
+        "pa3-research-register",
+        "pa3-anti-playbook",
+        "practice-pattern-laboratory"
+      ],
+      "tags": [
+        "隨機對照",
+        "回測",
+        "研究方法"
+      ],
+      "figure": {
+        "src": "images/study/shuffle-up-after-up.svg",
+        "alt": "橫軸是上漲隔天又上漲的次數，柱高是隨機打亂順序時的機率。實際 6 次；打亂後平均 4.9 次，6 次以上約 31.5%。",
+        "caption": "本站原創練習圖：把 27 天的漲跌打亂，也常常有 6 次。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "batch": 137,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "brooks-forum-second-leg-trap",
+      "platform": "Brooks 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "Sudeep、Jeff（會員）",
+      "title": "第二段漲到區間上方，為什麼容易買在高處？",
+      "originalTitle": "Identifying a second Leg Trap",
+      "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
+      "published": "2024-02-02",
+      "dateNote": "原頁以日／月／年標示：提問 2024-02-02，回覆 2024-02-04。舊文新收錄。",
+      "summary": "會員比較兩張圖：同樣是多方突破棒，一張可以買，一張不行。另一位會員說，要看第二段走到區間的哪個三分之一。",
+      "access": "實讀全串兩則；兩張附圖未看到。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "官方網站的公開討論，判斷方法可以拿真實股價試。",
+        "learning": "先把區間分成三份，再算到上緣剩多少、到停損多少。",
+        "limits": "兩位都是會員，沒有課程團隊確認；兩張附圖看不到。",
+        "engagement": "只有一則回覆。"
+      },
+      "courseRefs": [
+        {
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+          "unit": "18A",
+          "topic": "交易區間：定義與特徵",
+          "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+          "relation": "論壇分區編號為 18；相關主題補讀，本站未觀看付費影片。"
+        }
+      ],
+      "related": [
+        "bp2-range-location",
+        "bp2-failed-breakout",
+        "brooks-breakout-test"
+      ],
+      "tags": [
+        "交易區間",
+        "第二段",
+        "會員觀點"
+      ],
+      "figure": {
+        "src": "images/study/second-leg-into-top-third.svg",
+        "alt": "台積電在 1,970 至 2,350 的區間裡，11/30 第二段上漲收 2,280，已在上方三分之一；12/02 最高 2,350，12/07 收 2,140。",
+        "caption": "本站原創練習圖：第二段漲進上方三分之一，前面只剩 70 元。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "batch": 137,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "brooks-forum-20a-exit-before-stop",
+      "platform": "Brooks 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "Rafael、Zunquan（會員）",
+      "title": "還沒碰到停損，能不能先出場？",
+      "originalTitle": "Video 20A: Slide 3, When to move the stop if trade going against you",
+      "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/",
+      "published": "2026-08-26",
+      "dateNote": "原頁以日／月／年標示：提問 2026-08-26。舊文新收錄。",
+      "summary": "會員問停損很遠時要不要等它觸發。另一位會員回答：停損放在想法失效的價位並留著；後來的走勢推翻想法時，才提早離場。",
+      "access": "實讀全串五則；附圖與投影片未看到。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "官方網站的公開討論，問題與回答都具體。",
+        "learning": "進場時就寫下什麼情況算想法失效，不要等虧損才找理由。",
+        "limits": "回答的是會員，沒有課程團隊確認；附圖與投影片看不到。",
+        "engagement": "兩位會員、五則發言。"
+      },
+      "courseRefs": [
+        {
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+          "unit": "20A",
+          "topic": "量度目標",
+          "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
+          "relation": "討論串標題引用這一單元的第 3 張投影片；本站未觀看付費影片。"
+        }
+      ],
+      "related": [
+        "pp2-structural-stop",
+        "pp2-time-exit",
+        "practice-plan-not-stop-only"
+      ],
+      "tags": [
+        "停損",
+        "提早出場",
+        "會員觀點"
+      ],
+      "figure": {
+        "src": "images/study/exit-before-stop-two-cases.svg",
+        "alt": "甲：12/04 收 2,260 跌破事前寫的 2,270，隔天開盤 2,215 出場虧 65 元，等停損 2,200 虧 80 元。乙：11/26 收 2,145 是小黑棒，條件沒有失效，11/30 收 2,280。",
+        "caption": "本站原創練習圖：條件不成立才提早走，不是看到黑棒就走。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "batch": 137,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "sierra-support-50907",
+      "platform": "Sierra Chart 公開支援板",
+      "kind": "community",
+      "language": "en",
+      "author": "User873520（使用者）",
+      "title": "逐棒回測的成交，為什麼常落在最高或最低價？",
+      "originalTitle": "Bar Backtest is giving inaccurate fills",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=50907",
+      "published": "2020-04-10",
+      "dateNote": "討論自 2020-04-10 開始。舊文新收錄。",
+      "summary": "使用者發現逐棒回測時，超過八成的市價單成交在該棒的最高或最低價，用重播則正常。另一位使用者建議改用精確重播。",
+      "access": "實讀公開討論串的文字；附圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "問題具體，寫出委託方式、比率與試過的做法。",
+        "learning": "換一種回測方式，成交價可能就不同；報告要寫用的是哪一種。",
+        "limits": "沒有官方回覆，也沒有解決紀錄；八成是使用者自己的觀察。",
+        "engagement": "兩位使用者參與討論，不能當成準確率。"
+      },
+      "related": [
+        "pp2-intrabar-path",
+        "pa3-stop-execution",
+        "louie-replay-audit"
+      ],
+      "tags": [
+        "回測",
+        "棒內順序",
+        "成交假設"
+      ],
+      "figure": {
+        "src": "images/study/intrabar-two-platform-rules.svg",
+        "alt": "台積電 11/25 的日線，Sierra Chart 的棒內假設先走到低點 2,020，停損先到；TradingView 的假設先走到高點 2,170，目標先到。",
+        "caption": "本站原創練習圖：同一根日線，兩個平台假設的順序相反。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "batch": 137,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "forextester-fvg-control-2026",
+      "platform": "Forex Tester",
+      "kind": "author",
+      "language": "en",
+      "author": "Andy Beren",
+      "title": "三棒缺口九成五會回補，對照組呢？",
+      "originalTitle": "Does Fair Value Gap (FVG) Trading Work? A 264,541-Gap Backtest",
+      "url": "https://forextester.com/blog/fair-value-gap-backtest/",
+      "published": "2026-11-24",
+      "dateNote": "頁面資料標示發布與修訂同為 2026-11-24。舊文新收錄。",
+      "summary": "歐元兌美元一小時圖的 3,703 個缺口，94.9% 在一個月內填滿。同時放一個同大小的對照區間，被碰到的比率是 86.4%，缺口反而是 81.9%。",
+      "access": "實讀全文文字；圖、影片與原始資料未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "列出缺口數、對照的放法與失敗的篩選條件，容易照著做。",
+        "learning": "看到回補率，先問同樣距離的一般價位有多少也會碰到。",
+        "limits": "賣回測軟體的公司所寫；第一組資料沒有列出起訖日期，外匯結果不能套到台股。",
+        "engagement": "頁面沒有可核對的讀者評分，本站不另造。"
+      },
+      "related": [
+        "ict-event-rates",
+        "ict-fvg",
+        "pa3-bayes-evidence"
+      ],
+      "tags": [
+        "FVG",
+        "對照組",
+        "回補率"
+      ],
+      "figure": {
+        "src": "images/study/fvg-against-mirror-level.svg",
+        "alt": "15 個缺口在三根內碰到近端 10 個、走到遠端 6 個；反方向同距離的對照價位是 8 個與 6 個。期限改成五根，13 個裡是 10 比 6。",
+        "caption": "本站原創練習圖：到遠端的有 6 個，對照價位也是 6 個。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "batch": 137,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "barber-day-trader-skill-2014",
+      "platform": "加州大學 eScholarship",
+      "kind": "author",
+      "language": "en",
+      "author": "Brad M. Barber、Yi-Tsung Lee、Yu-Jane Liu、Terrance Odean",
+      "title": "台股當沖：一年兩成的人賺錢，隔年仍穩定賺錢的不到 1%",
+      "originalTitle": "The cross-section of speculator skill: Evidence from day trading",
+      "url": "https://escholarship.org/uc/item/7k75v0qx",
+      "published": "2014-03-01",
+      "dateNote": "Journal of Financial Markets 第 18 卷第 1 期；讀的是 2013 年 4 月的作者稿，由加州大學 eScholarship 公開。舊文新收錄。",
+      "summary": "用臺灣證券交易所 15 年的完整成交紀錄，看當沖的人扣掉手續費與稅之後的結果。平均一年 45 萬人，當年賺錢約兩成；能穩定賺錢的約 1,000 到 4,000 人。",
+      "figure": {
+        "src": "images/study/daytrader-one-year-vs-persistent.svg",
+        "alt": "450 個點代表平均一年 45 萬名當沖者。約 90 點在當年扣成本後賺錢；隔年仍穩定賺錢的最多 4 點。",
+        "caption": "本站依論文數字重畫；一點代表 1,000 人。不是台積電的資料。"
+      },
+      "quote": {
+        "en": "less than 1% of the total population of day traders",
+        "zh": "不到全部當沖者的 1%。",
+        "context": "指扣掉成本後，能預期穩定賺錢的人。"
+      },
+      "access": "實讀本文第一到六節的文字，包含資料、成本假設、排名方法、隔年表現、連續獲利機率與結論；表格數值與圖未取得文字，迴歸係數表未讀。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "期刊論文，用交易所全部成交資料，成本與排名方法寫得清楚。",
+        "learning": "把「當年賺錢」和「年年賺錢」分開算，並換算成台積電一股多少元。",
+        "limits": "1992 到 2006 年的資料，漲跌幅與交易制度後來都改過。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "brooks-scalp-math",
+        "pa3-winrate-uncertainty",
+        "brooks-psychology-audit"
+      ],
+      "tags": [
+        "當沖",
+        "成本",
+        "台股",
+        "研究"
+      ],
+      "batch": 137,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
     {
       "id": "brooks-forum-20b-fifty-percent",
       "platform": "Brooks 公開討論區",
@@ -202,7 +460,7 @@
       "figure": {
         "src": "images/study/practice-risk-sizing-budgets.svg",
         "alt": "台積電 2,195 進場。停損 2,140、2,120、1,965 時每股風險 67.84、87.84、242.84 元；預算 250 元可買 3、2、1 股，預算 1,000 元可買 14、11、4 股。成交在 2,205 時，14 股約 1,090.6 元超過預算，改 12 股或取消。",
-        "caption": "本站原創練習圖：三種停損，兩份預算：各能買幾股？。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+        "caption": "本站原創練習圖：三種停損，兩份預算：各能買幾股。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
       },
       "courseRefs": [
         {
@@ -256,7 +514,7 @@
       "figure": {
         "src": "images/study/practice-risk-sizing-budgets.svg",
         "alt": "台積電 2,195 進場。停損 2,140、2,120、1,965 時每股風險 67.84、87.84、242.84 元；預算 250 元可買 3、2、1 股，預算 1,000 元可買 14、11、4 股。成交在 2,205 時，14 股約 1,090.6 元超過預算，改 12 股或取消。",
-        "caption": "本站原創練習圖：三種停損，兩份預算：各能買幾股？。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+        "caption": "本站原創練習圖：三種停損，兩份預算：各能買幾股。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
       },
       "related": [
         "practice-risk-in-r"
@@ -3021,6 +3279,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 137,
+      "title": "第一百三十七批｜2026-12-24 對照組、當沖與棒內順序"
+    },
+    {
       "batch": 133,
       "title": "第一百三十三批｜2026-12-23 支撐壓力、停損位置與量度目標"
     },
@@ -3142,20 +3404,20 @@
     }
   ],
   "intro": {
-    "heading": "看到反彈比率，先問隨便挑的價位有多少",
-    "text": "2026-12-23 新增一篇紐約聯邦準備銀行的研究、一則 PTT 移動停利心得，以及兩則 Brooks 公開論壇的量度目標討論。研究、會員意見與個人經驗分開標示。",
+    "heading": "看到一個百分比，先問隨便做會有多少",
+    "text": "2026-12-24 新增一篇台股當沖研究、一篇有對照組的缺口統計、一篇隨機對照的文章，以及 Sierra Chart 與 Brooks 公開論壇的三則討論。研究、會員意見與廠商文章分開標示。",
     "links": [
       {
-        "id": "licensed-support-resistance",
-        "label": "支撐壓力的對照組"
+        "id": "brooks-scalp-math",
+        "label": "當沖的人有多少賺錢"
       },
       {
-        "id": "ict-liquidity",
-        "label": "停損單會集中在哪裡"
+        "id": "ict-event-rates",
+        "label": "缺口回補率的對照組"
       },
       {
-        "id": "licensed-measured-move",
-        "label": "影線算不算，目標差多少"
+        "id": "pp2-intrabar-path",
+        "label": "兩個平台相反的假設"
       }
     ]
   }

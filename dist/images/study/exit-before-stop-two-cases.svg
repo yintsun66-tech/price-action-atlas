@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="580" viewBox="0 0 640 580" role="img" aria-labelledby="t d">
+<title id="t">條件不成立才提早走，不是看到黑棒就走</title>
+<desc id="d">甲：12/01 收 2,280 買進，條件是每天收盤守住 2,270，停損 2,200。12/04 收 2,260，條件不成立，隔天開盤 2,215 出場，虧 65 元；等停損則虧 80 元。乙：11/25 收 2,150 買進，條件是收盤守住 2,020。11/26 收 2,145 是黑棒，但條件還在；11/30 收 2,280。</desc>
+<rect width="640" height="580" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">條件不成立才提早走，不是看到黑棒就走</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">台積電真實日線；進場與條件是題目假設</text>
+<text x="38" y="124" font-size="20" font-weight="700">甲｜條件不成立</text>
+<text x="342" y="124" font-size="20" font-weight="700">乙｜條件還在</text>
+<rect x="22" y="136" width="292" height="236" rx="16" fill="#fff"/>
+<line x1="88" y1="226" x2="302" y2="226" stroke="#1f5d99" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="80" y="232" font-size="17" fill="#1f5d99" text-anchor="end">2,270</text>
+<line x1="88" y1="275" x2="302" y2="275" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="80" y="281" font-size="17" fill="#9b4a12" text-anchor="end">2,200</text>
+<line x1="109.4" y1="180.5" x2="109.4" y2="226" stroke="#1f5d99" stroke-width="3"/><rect x="97.4" y="219" width="24" height="7" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="109.4" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">12/01</text>
+<line x1="152.2" y1="170" x2="152.2" y2="219" stroke="#4b5d6e" stroke-width="3"/><rect x="140.2" y="177" width="24" height="21" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="195" y1="184" x2="195" y2="219" stroke="#1f5d99" stroke-width="3"/><rect x="183" y="194.5" width="24" height="10.5" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="195" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">12/03</text>
+<line x1="237.8" y1="180.5" x2="237.8" y2="236.5" stroke="#4b5d6e" stroke-width="3"/><rect x="225.8" y="184" width="24" height="49" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="280.6" y1="250.5" x2="280.6" y2="317" stroke="#4b5d6e" stroke-width="3"/><rect x="268.6" y="264.5" width="24" height="52.5" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="280.6" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">12/07</text>
+<text x="241.8" y="170.5" font-size="17" fill="#9b4a12" text-anchor="middle">收 2,260</text>
+<rect x="326" y="136" width="292" height="236" rx="16" fill="#fff"/>
+<line x1="392" y1="321.5" x2="606" y2="321.5" stroke="#1f5d99" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="384" y="327.5" font-size="17" fill="#1f5d99" text-anchor="end">2,020</text>
+<line x1="392" y1="324.2" x2="606" y2="324.2" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<line x1="418.8" y1="238.7" x2="418.8" y2="321.5" stroke="#1f5d99" stroke-width="3"/><rect x="403.8" y="249.8" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="418.8" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">11/25</text>
+<line x1="472.3" y1="238.7" x2="472.3" y2="266.3" stroke="#4b5d6e" stroke-width="3"/><rect x="457.3" y="249.8" width="30" height="3" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="472.3" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">11/26</text>
+<line x1="525.8" y1="233.2" x2="525.8" y2="258" stroke="#1f5d99" stroke-width="3"/><rect x="510.8" y="233.2" width="30" height="19.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="525.8" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">11/27</text>
+<line x1="579.3" y1="169.8" x2="579.3" y2="219.4" stroke="#1f5d99" stroke-width="3"/><rect x="564.3" y="178.1" width="30" height="30.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="579.3" y="360" font-size="17" fill="#4b5d6e" text-anchor="middle">11/30</text>
+<text x="472.3" y="288.3" font-size="17" text-anchor="middle">收 2,145</text>
+<text x="571.3" y="159.8" font-size="17" fill="#1f5d99" text-anchor="middle">收 2,280</text>
+<text x="30" y="410" font-size="19.5">甲：12/04 收在 2,270 之下，隔天開盤 2,215 出場。</text>
+<text x="30" y="440" font-size="19.5" fill="#9b4a12">每股虧 65 元；等停損 2,200 是 80 元。</text>
+<text x="30" y="476" font-size="19.5">乙：11/26 只小跌 5 元，收盤仍在 2,020 之上。</text>
+<text x="30" y="506" font-size="19.5" fill="#1f5d99">因為黑棒就走，會錯過後面的 2,280。</text>
+<text x="30" y="554" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>

@@ -187,7 +187,7 @@ function twoPanels({title, sub, desc, left, right, height = 300, rows}) {
   const title = '越過上緣之後，兩個收盤都要在外側';
   const A = span('11-26', '12-02'), B = span('12-17', '12-22');
   const svg = twoPanels({title, sub:'台積電真實日線；本題只看收盤價', height:310, desc:about + '甲上緣 2,180：11/30 收 2,280，12/01 收 2,280，12/02 收 2,310，都在外側。乙上緣 2,165：12/21 收 2,195，12/22 收 2,145，收回。',
-    left:{title:'甲｜上緣 2,180', chart:{bars:A, low:2090, high:2370, levels:[{p:boxA.h}], tags:[{d:'12-01', at:'h', text:'2,280', tone:'blue'}, {d:'12-02', at:'h', text:'2,310', tone:'blue'}]}},
+    left:{title:'甲｜上緣 2,180', chart:{bars:A, low:2090, high:2370, levels:[{p:boxA.h}], tags:[{d:'12-01', at:'h', text:'2,280', tone:'blue', dx:-6}, {d:'12-02', at:'h', text:'2,310', tone:'blue', dx:4}]}},
     right:{title:'乙｜上緣 2,165', chart:{bars:B, low:2000, high:2280, levels:[{p:edgeB}], tags:[{d:'12-21', at:'h', text:'2,195', tone:'blue'}, {d:'12-22', at:'l', text:'2,145', tone:'rust'}]}},
     rows:['甲：12/01、12/02 都收在外側，記「維持在外側」。', '乙：12/22 收 2,145，隔天就回到線內，不符合。', ['圖上標的數字是收盤價。', css.muted]]});
   add('brooks-breakout-test-accept-reject', svg, title, '甲：上緣 2,180，11/30 收 2,280 後，12/01 收 2,280、12/02 收 2,310。乙：上緣 2,165，12/21 收 2,195 後，12/22 收 2,145。', '兩條上緣都在突破前就能畫出來。「連續兩個收盤」是本題規則，不是官方參數。');

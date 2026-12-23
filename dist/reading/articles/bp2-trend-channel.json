@@ -69,6 +69,15 @@
         "分開兩欄記錄：相鄰棒是否接續，四根棒共同區是否存在。乙的收盤是 2,140、2,130、2,120、2,110，每天低 10 元，這是在四根收線後可直接讀到的方向證據；甲四根共同涵蓋 2,280–2,295，收盤是 2,280、2,280、2,310、2,315。之後會不會進入橫盤，仍需等新的棒。12/10 是除息日，價格未還原。",
         "Brad Wolff 在 2024-03-01 的盤前分析同時提到日線重疊偏向橫盤，以及仍在緊多頭通道內。兩種觀察可以並存。本站算式只核對各棒高低及收盤的幾何關係，沒有代入作者的形態門檻或機率。"
       ]
+    },
+    {
+      "heading": "進階｜漲停前後，價格會不會越靠近越快？",
+      "paragraphs": [
+        "11/24 的 2,230 是漲停價。前一天收 2,030，加 10% 是 2,233，往下取到 5 元一檔就是 2,230。當天開高低收都是 2,230，一開盤就鎖住，所以日線看不到價格靠近漲停的過程。",
+        "有研究用台股的逐筆資料看這個過程，稱為磁吸效應（magnet effect）：價格越接近漲跌停，越容易繼續往那邊走。Hsieh、Kim 與 Yang（2009）的摘要說，靠近漲停時，下一筆上漲的機率明顯提高，靠近跌停則相反。Wong、Chang 與 Tu（2009）的摘要說，這個現象來自資訊較少的散戶；成交以法人為主時就不明顯。",
+        "臺灣證券交易所在 2015-06-01 把漲跌幅從 7% 放寬到 10%。Chang 與 Chang（2021）的摘要說，放寬之後磁吸效應消失，跌勢中尤其明顯。所以較早的結論不能直接套到現在的台積電。",
+        "反例｜看到漲停鎖住就追，隔天未必續漲。11/25 開 2,150、最低 2,020，比漲停價少 210 元；在 2,230 買到的人先承受這段回落，12/02 才看到 2,350。三篇研究本站都只讀到摘要，沒有看到樣本期間、規模與成本，也沒有任何一篇在檢驗追漲停能不能獲利。"
+      ]
     }
   ],
   "glossary": [
@@ -170,6 +179,54 @@
       "access": "2330 台積電 2026-11-13 至 12-22 的日成交資訊。官方開放資料只留最新一個交易日，較早的日線取自公開存檔 tw-market-opendata-daily 保存的官方原始檔，並核對檔案雜湊與第二份存檔。",
       "scope": "只取台積電的開高低收、漲跌價差、成交股數、成交金額與筆數。價格為原始成交價，未還原除權息；12-10 為除息日，每股配息 7 元。",
       "license": "政府資料開放授權條款－第1版；資料提供機關為臺灣證券交易所。"
+    },
+    {
+      "title": "台股漲跌停｜越靠近，越容易繼續往那邊走",
+      "originalTitle": "The magnet effect of price limits: A logit approach",
+      "url": "https://ideas.repec.org/a/eee/empfin/v16y2009i5p830-837.html",
+      "author": "Hsieh、Kim、Yang",
+      "language": "英文",
+      "published": "2009",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "只讀摘要與書目。 Journal of Empirical Finance 第 16 卷第 5 期，2009 年。",
+      "license": "本站繁中摘要、短句對照及原文連結。"
+    },
+    {
+      "title": "台股漲跌停｜磁吸效應來自誰",
+      "originalTitle": "Are magnet effects caused by uninformed traders? Evidence from Taiwan Stock Exchange",
+      "url": "https://ideas.repec.org/a/eee/pacfin/v17y2009i1p28-40.html",
+      "author": "Wong、Chang、Tu",
+      "language": "英文",
+      "published": "2009",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "只讀摘要與書目。 Pacific-Basin Finance Journal 第 17 卷第 1 期，2009 年。",
+      "license": "本站繁中摘要、短句對照及原文連結。"
+    },
+    {
+      "title": "台股漲跌幅放寬到 10% 之後｜磁吸效應還在嗎",
+      "originalTitle": "The Magnet Effect Under Relaxed Daily Price Limits: Evidence From Taiwan",
+      "url": "https://ideas.repec.org/a/ibf/ijbfre/v15y2021i1p33-44.html",
+      "author": "Ya-Kai Chang、Che-Jui Chang",
+      "language": "英文",
+      "published": "2021",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要；全文連結無法開啟",
+      "scope": "只讀摘要與書目；全文連結的憑證錯誤，沒有取得。 The International Journal of Business and Finance Research 第 15 卷第 1 期，2021 年。",
+      "license": "本站繁中摘要、短句對照及原文連結。"
+    },
+    {
+      "title": "臺灣證券交易所｜漲跌幅由 7% 放寬到 10%",
+      "originalTitle": "TWSE History",
+      "url": "https://www.twse.com.tw/en/about/company/history.html",
+      "author": "臺灣證券交易所",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的一則紀錄。",
+      "scope": "只核對 2015-06-01 漲跌幅由 7% 放寬到 10% 這一則。",
+      "license": "本站摘要及原文連結。"
     }
   ],
   "courseRefs": [
@@ -198,7 +255,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "來源是 Al Brooks 官方公開講義，僅作有限摘要。價格是台積電真實日線，分類欄位與管理比較皆為網站自編。主課程版（Main）16D 經官方公開課綱與會員頁標題核對，未觀看付費影片。",
-  "revision": "2026-12-23",
+  "revision": "2026-12-24",
   "caseQuiz": [
     {
       "question": "11/23 至 12/02 高低點抬高，但第一段 260 元的漲幅先吐回 210 元，哪個描述最精確？",
@@ -249,6 +306,16 @@
       ],
       "answerIndex": 0,
       "explanation": "當時只看前三根。最大低點是 12/07 的 2,140，最小高點是 12/09 的 2,135，兩者沒有交集。2,105–2,135 只是後兩根的重疊。"
+    },
+    {
+      "question": "2009 年的研究說，台股靠近漲停時更容易繼續上漲。套到 2026 年的台積電之前，最需要先查什麼？",
+      "choices": [
+        "漲跌幅在 2015 年已由 7% 改成 10%，後來的研究結果是否不同",
+        "台積電今天的成交量",
+        "漲停價要不要四捨五入"
+      ],
+      "answerIndex": 0,
+      "explanation": "制度變了，舊結果未必成立。2021 年的研究摘要指出，放寬之後這個效應消失。"
     }
   ],
   "chartCase": {
@@ -364,6 +431,11 @@
       "id": "content-batch136",
       "date": "2026-12-23",
       "note": "用詞校正：移除外部讀者看不懂的站內專案用語，引號統一用「」；數字與結論不變。"
+    },
+    {
+      "id": "content-batch137",
+      "date": "2026-12-24",
+      "note": "新增一節：漲停前後的磁吸效應，以及漲跌幅放寬到 10% 之後的研究。"
     }
   ]
 }

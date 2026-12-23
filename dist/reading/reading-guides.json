@@ -479,6 +479,10 @@
     },
     "sourceCards": [
       {
+        "id": "brooks-forum-second-leg-trap",
+        "label": "第二段走到區間的哪裡"
+      },
+      {
         "id": "andrew-crude-range-middle",
         "label": "Andrew 的歷史原油分析：中段作為平衡區"
       }
@@ -756,7 +760,13 @@
     ],
     "editorialUpdated": "2026-12-22",
     "advancedFrom": 6,
-    "advancedLabel": "進階｜分批成交與部位對帳"
+    "advancedLabel": "進階｜分批成交與部位對帳",
+    "sourceCards": [
+      {
+        "id": "brooks-forum-20a-exit-before-stop",
+        "label": "還沒碰到停損，能不能先出場"
+      }
+    ]
   },
   "louie-wait-cancel": {
     "question": "行情後來又轉強，已取消的候選可以直接恢復嗎？",
@@ -1216,6 +1226,10 @@
     },
     "sourceCards": [
       {
+        "id": "grimes-dark-side-2014",
+        "label": "公式套在隨機資料上也一樣準"
+      },
+      {
         "id": "nist-bonferroni-family",
         "label": "英文補讀：多次比較與整體涵蓋率"
       }
@@ -1305,7 +1319,7 @@
   "flow-absorption": {
     "question": "價格碰到 2,350，主動買進較多卻沒有越過，這個觀察支持什麼？",
     "takeaway": "先記成交與價格的事實，再提出吸收假說；未來反轉、突破、未決與資料不足要分開保存。",
-    "example": "台積電 11/16 與 12/02 最高都是 2,350，先把它標成阻力。假設 12/02 的觀察窗成交都在 2,345 到 2,350，成交量差 ＋60 張，最後一筆成交在 2,345。＋60 是成交量差，不是60%機率。先記末價與用到的成交分類，再等後續。下一根收線與兩根內檢查是本站自訂的期限。",
+    "example": "台積電 11/16 與 12/02 最高都是 2,350，先把它標成阻力。假設 12/02 的觀察窗成交都在 2,345 到 2,350，成交量差 ＋60 張，最後一筆成交在 2,345。＋60 是成交量差，不是 60% 機率。先記末價與用到的成交分類，再等後續。下一根收線與兩根內檢查是本站自訂的期限。",
     "table": {
       "caption": "同一觀察起點，分開記當時事實與後來分類",
       "headers": [
@@ -1600,7 +1614,13 @@
     ],
     "editorialUpdated": "2026-12-23",
     "advancedFrom": 6,
-    "advancedLabel": "進階｜同時間戳的原始列序"
+    "advancedLabel": "進階｜同時間戳的原始列序",
+    "sourceCards": [
+      {
+        "id": "sierra-support-50907",
+        "label": "逐棒回測為什麼常成交在最高或最低價"
+      }
+    ]
   },
   "pp2-time-exit": {
     "question": "第四根日線收線時，該記下哪個退出價格？",
@@ -1825,7 +1845,13 @@
     ],
     "editorialUpdated": "2026-12-23",
     "advancedFrom": 4,
-    "advancedLabel": "展開觀察尚未完成的記法"
+    "advancedLabel": "展開觀察尚未完成的記法",
+    "sourceCards": [
+      {
+        "id": "forextester-fvg-control-2026",
+        "label": "缺口九成五會回補，對照組呢？"
+      }
+    ]
   },
   "community-failed-followthrough": {
     "question": "價格跌回突破邊界內，多久沒續跌才把原判斷結案？",
@@ -1958,13 +1984,13 @@
           "2026-07-15 09:30",
           "UTC−4",
           "21:30",
-          "21:30，這天相同"
+          "相同，21:30"
         ],
         [
           "2026-12-02 09:30",
           "UTC−5",
           "22:30",
-          "21:30，提早一小時"
+          "早一小時，21:30"
         ]
       ]
     },
@@ -2674,7 +2700,7 @@
       "rows": [
         [
           "先定期限",
-          "價格預測（price forecasting）",
+          "價格預測",
           "指定只預測下一個交易日的收盤。"
         ],
         [
@@ -3052,7 +3078,13 @@
     ],
     "editorialUpdated": "2026-12-22",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜計算扣成本後的兩平勝率"
+    "advancedLabel": "進階｜計算扣成本後的兩平勝率",
+    "sourceCards": [
+      {
+        "id": "barber-day-trader-skill-2014",
+        "label": "台股當沖研究：一年賺錢和年年賺錢"
+      }
+    ]
   },
   "louie-replay-audit": {
     "question": "同一根日線同時碰到停損和目標，複盤要怎麼填？",
@@ -3344,7 +3376,7 @@
           "可記低點遭穿越。位移條件與時段需另核對。"
         ],
         [
-          "訂單流（order flow）",
+          "訂單流",
           "只有開高低收",
           "需要分類成交才能算買賣成交量差（Delta），也要有深度資料才能核對可見掛單。"
         ]

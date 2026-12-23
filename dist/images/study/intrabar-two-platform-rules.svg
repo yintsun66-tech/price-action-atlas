@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="0 0 640 540" role="img" aria-labelledby="t d">
+<title id="t">同一根日線，兩個平台假設的順序相反</title>
+<desc id="d">台積電 11/25 開 2,150、高 2,170、低 2,020、收 2,150。Sierra Chart 看收盤：收盤離高點近，先走低點，停損 2,100 先到。TradingView 看開盤：開盤離高點近，先走高點，目標 2,165 先到。</desc>
+<rect width="640" height="540" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">同一根日線，兩個平台假設的順序相反</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">台積電 11/25：開 2,150、高 2,170、低 2,020、收 2,150</text>
+<rect x="22" y="100" width="292" height="258" rx="14" fill="#fff"/>
+<text x="40" y="132" font-size="20" font-weight="700">Sierra Chart</text>
+<line x1="110" y1="163.8" x2="298" y2="163.8" stroke="#1f5d99" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="34" y="181.8" font-size="17" fill="#1f5d99">2,165</text>
+<line x1="110" y1="223.6" x2="298" y2="223.6" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="34" y="229.6" font-size="17" fill="#9b4a12">2,100</text>
+<polyline points="118,177.6 168,297.2 228,159.2 278,177.6" fill="none" stroke="#18394f" stroke-width="4"/>
+<circle cx="118" cy="177.6" r="6" fill="#18394f"/>
+<circle cx="168" cy="297.2" r="6" fill="#18394f"/>
+<circle cx="228" cy="159.2" r="6" fill="#18394f"/>
+<circle cx="278" cy="177.6" r="6" fill="#18394f"/>
+<text x="40" y="340" font-size="19.5" font-weight="700" fill="#9b4a12">先碰停損</text>
+<text x="40" y="390" font-size="18">收盤離高點近，先走低點</text>
+<rect x="326" y="100" width="292" height="258" rx="14" fill="#fff"/>
+<text x="344" y="132" font-size="20" font-weight="700">TradingView</text>
+<line x1="414" y1="163.8" x2="602" y2="163.8" stroke="#1f5d99" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="338" y="181.8" font-size="17" fill="#1f5d99">2,165</text>
+<line x1="414" y1="223.6" x2="602" y2="223.6" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="338" y="229.6" font-size="17" fill="#9b4a12">2,100</text>
+<polyline points="422,177.6 472,159.2 532,297.2 582,177.6" fill="none" stroke="#18394f" stroke-width="4"/>
+<circle cx="422" cy="177.6" r="6" fill="#18394f"/>
+<circle cx="472" cy="159.2" r="6" fill="#18394f"/>
+<circle cx="532" cy="297.2" r="6" fill="#18394f"/>
+<circle cx="582" cy="177.6" r="6" fill="#18394f"/>
+<text x="344" y="340" font-size="19.5" font-weight="700" fill="#1f5d99">先碰目標</text>
+<text x="344" y="390" font-size="18">開盤離高點近，先走高點</text>
+<text x="30" y="436" font-size="20">兩條都是平台的假設，不是當天真正走過的路。</text>
+<text x="30" y="468" font-size="20" fill="#9b4a12">28 天裡，兩種假設有 6 天相反。</text>
+<text x="30" y="516" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>

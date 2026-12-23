@@ -81,6 +81,15 @@
         "Brad Wolff 在官網日報裡也把棒和背景分開寫。2025-12-19 那篇說，12/17 的向下突破棒對空方有利，背景卻對空方不利，因為價格正在測試 11 月底那段漲勢的中點附近，又跌到 6,800 以下、多方可能承接的位置；隔天的後續棒偏弱，他認為下方有買方的機會因此提高。2023-12-01 那篇寫一根收在高點附近的買進訊號棒，位置卻在壓力處，又在一段漲勢的後段，所以常會失敗。兩篇都是作者對 E-mini 當時行情的看法，沒有給出可以套用到台積電的機率。",
         "限制｜兩串都是會員之間的討論，頁面沒有 Al Brooks、版主或課程團隊的回覆，也沒有標示已解決。原帖圖片本站沒有轉載，無法核對價格；課程 08A、08D 的官方頁面只公開標題，本站未觀看課程內容。這些討論只用來對照記錄方式，不當作訊號棒定義的出處。"
       ]
+    },
+    {
+      "heading": "進階｜同樣研究台股 K 棒，結論為什麼不同？",
+      "paragraphs": [
+        "三篇研究都用台股測試 K 棒型態，摘要的結論不一樣。Lu 與 Shiu（2012）用台灣 50 成分股 2002 到 2009 年的資料，分類兩天的型態：既有的型態沒有獲利，另外找到兩種新的有獲利。Lu、Shiu 與 Liu（2012）用台灣 50 成分股 2002 到 2008 年的資料，測試六種反轉型態：三種多方反轉有獲利。Lu（2014）用 1992 到 2009 年的日資料，分類單根型態：扣掉成本後，四種有獲利。",
+        "結論不同，因為問的不是同一題。型態有單根、有兩天；分類方法不同；第三篇寫明扣掉成本，前兩篇的摘要沒有提。本站只讀到摘要，不知道每種型態的定義、出現次數與成本假設，不能拿來挑型態。",
+        "再看台積電 28 天的資料，用一個簡單定義：後一根實體包住前一根實體，顏色相反，就算吞噬。只出現三次：11/27 多方，隔天收盤多 100 元；12/04 空方，隔天少 120 元；12/10 空方，隔天少 100 元。",
+        "反例｜三次的方向都對，看起來很準，但只有三次，又擠在同一段行情；12/10 還是除息日，價格沒有還原。把定義放寬或收緊一點，次數就會改變。寫下定義、次數與期間，比記住型態名稱有用。"
+      ]
     }
   ],
   "glossary": [
@@ -251,6 +260,42 @@
       "access": "實讀 Brooks Trading Course 官網公開日報（閱讀不需登入）",
       "scope": "實讀公開日報正文；圖上的進場標記未採用。本站使用日線一節對訊號棒與所在位置的描述。",
       "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "台灣 50 成分股｜兩天的 K 棒型態",
+      "originalTitle": "Tests for Two-Day Candlestick Patterns in the Emerging Equity Market of Taiwan",
+      "url": "https://ideas.repec.org/a/mes/emfitr/v48y2012i0p41-57.html",
+      "author": "Tsung-Hsun Lu、Yung-Ming Shiu",
+      "language": "英文",
+      "published": "2012-01",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "只讀摘要與書目。 Emerging Markets Finance and Trade 第 48 卷，2012 年 1 月。",
+      "license": "本站繁中摘要、短句對照及原文連結。"
+    },
+    {
+      "title": "台灣 50 成分股｜六種反轉型態",
+      "originalTitle": "Profitable candlestick trading strategies—The evidence from a new perspective",
+      "url": "https://ideas.repec.org/a/wly/revfec/v21y2012i2p63-68.html",
+      "author": "Tsung-Hsun Lu、Yung-Ming Shiu、Tsung-Chi Liu",
+      "language": "英文",
+      "published": "2012-04",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "只讀摘要與書目。 Review of Financial Economics 第 21 卷第 2 期，2012 年 4 月。",
+      "license": "本站繁中摘要、短句對照及原文連結。"
+    },
+    {
+      "title": "台股 1992 到 2009 年｜單根 K 棒型態",
+      "originalTitle": "The profitability of candlestick charting in the Taiwan stock market",
+      "url": "https://ideas.repec.org/a/eee/pacfin/v26y2014icp65-78.html",
+      "author": "Tsung-Hsun Lu",
+      "language": "英文",
+      "published": "2014",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "只讀摘要與書目。 Pacific-Basin Finance Journal 第 26 卷，2014 年。",
+      "license": "本站繁中摘要、短句對照及原文連結。"
     }
   ],
   "courseRefs": [
@@ -272,7 +317,7 @@
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創導讀",
   "provenance": "根據官方公開英文文章提供有限主題摘要；正文為本站的觀察與資料素養練習，未搬用課程圖像或付費內容。另引 Brooks 公開支援論壇兩串會員討論，只用來對照記錄方式；頁面沒有 Al Brooks 或課程團隊回覆，不當作定義出處。K 棒例子用證交所公開的台積電日線（2026-12-21、12-22）與 11 月高低價；兩種背景、條件與測驗由本站自編，不構成買賣建議。",
-  "revision": "2026-12-23",
+  "revision": "2026-12-24",
   "caseQuiz": [
     {
       "question": "台積電 12/21 開 2,160、高 2,200、低 2,145、收 2,195。只看這四個數字，能確定它先碰 2,200 還是先碰 2,145 嗎？",
@@ -333,6 +378,16 @@
       ],
       "answerIndex": 0,
       "explanation": "單棒欄記棒形，背景欄記位置與前面的走勢。區間低處的普通棒可能是較好的買點，區間高處的強陽線反而可能不是。這是會員討論，不是課程定義的出處。"
+    },
+    {
+      "question": "台積電 28 天出現三次吞噬，隔天方向都對。可以怎麼寫？",
+      "choices": [
+        "吞噬的準確率是 100%",
+        "定義、日期與三次結果，並註明次數太少",
+        "三篇研究都證明吞噬有獲利"
+      ],
+      "answerIndex": 1,
+      "explanation": "三次太少，又在同一段行情裡，不能估計準確率。三篇研究本站只讀到摘要，其中一篇說既有的兩天型態沒有獲利。"
     }
   ],
   "contentRevisions": [
@@ -355,6 +410,11 @@
       "id": "content-batch136",
       "date": "2026-12-23",
       "note": "用詞校正：移除外部讀者看不懂的站內專案用語，引號統一用「」；數字與結論不變。"
+    },
+    {
+      "id": "content-batch137",
+      "date": "2026-12-24",
+      "note": "新增一節：三篇台股 K 棒研究的摘要為什麼結論不同；台積電 28 天只有三次吞噬。"
     }
   ]
 }

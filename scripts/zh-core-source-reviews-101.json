@@ -1,0 +1,442 @@
+[
+  {
+    "resourceId": "barber-day-trader-skill-2014",
+    "url": "https://escholarship.org/uc/item/7k75v0qx",
+    "sourceTitle": "The cross-section of speculator skill: Evidence from day trading",
+    "sourceTitleZh": "台股當沖研究｜一年兩成賺錢，隔年仍穩定賺錢的不到 1%",
+    "authorConfirmed": "Brad M. Barber、Yi-Tsung Lee、Yu-Jane Liu、Terrance Odean",
+    "published": "2014-03-01",
+    "dateNoteZh": "Journal of Financial Markets 第 18 卷第 1 期；讀的是 2013 年 4 月的作者稿，由加州大學 eScholarship 公開。",
+    "readScope": "實讀本文第一到六節的文字，包含資料、成本假設、排名方法、隔年表現、連續獲利機率與結論；表格數值與圖未取得文字，迴歸係數表未讀。",
+    "summaryZh": "作者用臺灣證券交易所 1992 到 2006 年的完整成交紀錄，看同一天買賣同一檔股票的人。平均一年約 45 萬人，扣成本後當年賺錢的約兩成。依前一年表現排名，前 500 名隔年平均每天扣成本後賺 37.9 個基點，排名最後的一組賠 28.9 個；能穩定賺錢的約 1,000 到 4,000 人，不到 1%。",
+    "keyPointsZh": [
+      "一年賺錢和年年賺錢要分開算。",
+      "連續兩年都賺的人占 6.6%，若兩年互不相關只會有 3.9%。",
+      "成本假設會改變人數：手續費照上限算約 1,000 人，照最低折扣算約 4,000 人。"
+    ],
+    "limitsZh": "1992 到 2006 年的資料，當時漲跌幅為 7%，交易時間與撮合方式也和現在不同。結論段把 37.9 個基點寫成扣成本前，與摘要及正文不一致，本站依摘要與正文。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": {
+      "en": "less than 1% of the total population of day traders",
+      "zh": "不到全部當沖者的 1%。",
+      "scope": "指扣掉成本後，能預期穩定賺錢的人。"
+    },
+    "evidence": {
+      "urls": [
+        "https://escholarship.org/uc/item/7k75v0qx"
+      ],
+      "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
+      "scope": "第一到六節本文文字。"
+    }
+  },
+  {
+    "resourceId": "forextester-fvg-control-2026",
+    "url": "https://forextester.com/blog/fair-value-gap-backtest/",
+    "sourceTitle": "Does Fair Value Gap (FVG) Trading Work? A 264,541-Gap Backtest",
+    "sourceTitleZh": "Forex Tester｜三棒缺口的回補率，加上對照組再看",
+    "authorConfirmed": "Andy Beren",
+    "published": "2026-11-24",
+    "dateNoteZh": "頁面資料標示發布與修訂同為 2026-11-24。",
+    "readScope": "實讀全文文字；圖、影片與原始資料未看。",
+    "summaryZh": "作者統計歐元兌美元一小時圖的 3,703 個三棒缺口，94.9% 在一個月內填滿。同時在第三棒收盤放一個同方向、同大小的對照區間：對照被碰到 86.4%，缺口 81.9%。照缺口邊緣掛單、停損在另一側，勝率沒有超過損益兩平需要的比率。",
+    "keyPointsZh": [
+      "回補率很高，不代表比一般價位更常被碰到。",
+      "文中另列出一個不可能事先知道的篩選條件，勝率變好，但作者自己排除。"
+    ],
+    "limitsZh": "賣回測軟體的公司所寫，頁面有購買連結；第一組資料的起訖日期沒有列出，部分數字未扣點差。外匯資料，不能套到台股。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://forextester.com/blog/fair-value-gap-backtest/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全文文字，不含圖與影片。"
+    }
+  },
+  {
+    "resourceId": "tradeify-es-nq-fvg-2026",
+    "url": "https://tradeify.co/education/ict-trading-concepts-explained",
+    "sourceTitle": "ICT Trading Concepts Explained With Measured Base Rates",
+    "sourceTitleZh": "Tradeify｜ES 與 NQ 日線缺口的十日回訪率",
+    "authorConfirmed": "Tradeify（未署名）",
+    "published": "2026-12-08",
+    "dateNoteZh": "頁面標示最後更新 2026-12-08，沒有列出首次發布日。",
+    "readScope": "實讀 ES 與 NQ 三棒缺口的統計段落，以及同頁的盤中測試段落；圖未看。",
+    "summaryZh": "用 2024-11-05 到 2026-11-03 的 502 個交易日統計。ES 多方缺口 71 個，十天內 80.28% 被碰到、59.15% 完整填滿；ES 空方、NQ 多方與空方的比率也都在八成上下到九成多。",
+    "keyPointsZh": [
+      "只列缺口本身的比率，沒有一般價位的對照。"
+    ],
+    "limitsZh": "帳戶評測公司的教學頁，附有推廣連結。樣本兩年，缺口之間會重疊。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://tradeify.co/education/ict-trading-concepts-explained"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "三棒缺口的定義、日線統計表與盤中測試段落。"
+    }
+  },
+  {
+    "resourceId": "sierra-bar-based-backtest-doc",
+    "url": "https://www.sierrachart.com/index.php?page=doc/Backtesting.php",
+    "sourceTitle": "Auto Trade System Back Testing",
+    "sourceTitleZh": "Sierra Chart 文件｜逐棒回測先走高點還是低點",
+    "authorConfirmed": "Sierra Chart",
+    "published": "2025-10-17",
+    "dateNoteZh": "頁面標示最後修改 2025-10-17。",
+    "readScope": "實讀逐棒回測的計算順序、買賣價來源與準確度建議；其餘設定未讀。",
+    "summaryZh": "逐棒回測時，每根棒依開盤、高低點、收盤的順序計算。收盤離高點近就先走低點；離低點近或剛好在中間就先走高點。文件寫明這種方式比較不精確，重視準確時應使用重播回測。",
+    "keyPointsZh": [
+      "棒內順序是軟體的假設，不是資料告訴它的。"
+    ],
+    "limitsZh": "只說明這套軟體的規則；其他平台不同。未執行程式驗證。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/Backtesting.php"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "逐棒回測說明與方法比較。"
+    }
+  },
+  {
+    "resourceId": "sierra-support-50907",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=50907",
+    "sourceTitle": "Bar Backtest is giving inaccurate fills",
+    "sourceTitleZh": "Sierra Chart 支援板｜逐棒回測常成交在最高或最低價",
+    "authorConfirmed": "User873520（使用者）",
+    "published": "2020-04-10",
+    "dateNoteZh": "討論自 2020-04-10 開始。",
+    "readScope": "實讀公開討論串的文字；附圖未看。",
+    "summaryZh": "使用者用下一根的市價單做逐棒回測，超過八成成交在該棒的最高或最低價，而不是開盤附近；用重播或即時模擬則正常。另一位使用者 Sawtooth 建議改用精確重播。",
+    "keyPointsZh": [
+      "同一套規則，換回測方式，成交價就可能不同。"
+    ],
+    "limitsZh": "沒有官方人員回覆，也沒有解決紀錄；八成是使用者自己的觀察，沒有附可核對的檔案。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=50907"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全串文字。"
+    }
+  },
+  {
+    "resourceId": "brooks-forum-second-leg-trap",
+    "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
+    "sourceTitle": "Identifying a second Leg Trap",
+    "sourceTitleZh": "Brooks 論壇｜怎麼看出第二段陷阱",
+    "authorConfirmed": "Sudeep、Jeff（會員）",
+    "published": "2024-02-02",
+    "dateNoteZh": "原頁以日／月／年標示：提問 2024-02-02，回覆 2024-02-04。",
+    "readScope": "實讀全串兩則；兩張附圖未看到。",
+    "summaryZh": "會員問，兩張圖都是區間裡的多方突破棒，為什麼一張可以買、另一張不行。另一位會員回答，要看第二段走到區間的哪裡：走進上方或下方三分之一，另一邊通常會在那裡進場。",
+    "keyPointsZh": [
+      "同樣是突破棒，位置不同，剩下的空間就不同。"
+    ],
+    "limitsZh": "兩位都是會員，沒有課程團隊確認；問題沒有標示解決。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [
+      {
+        "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+        "unit": "18A",
+        "topic": "交易區間：定義與特徵",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+        "relation": "論壇分區編號為 18；相關主題補讀，本站未觀看付費影片。"
+      }
+    ],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全串兩則文字。"
+    }
+  },
+  {
+    "resourceId": "brooks-forum-20a-exit-before-stop",
+    "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/",
+    "sourceTitle": "Video 20A: Slide 3, When to move the stop if trade going against you",
+    "sourceTitleZh": "Brooks 論壇｜還沒碰到停損，能不能先出場",
+    "authorConfirmed": "Rafael、Zunquan（會員）",
+    "published": "2026-08-26",
+    "dateNoteZh": "原頁以日／月／年標示：提問 2026-08-26。",
+    "readScope": "實讀全串五則；附圖與投影片未看到。",
+    "summaryZh": "會員問停損放得很遠時，要不要等它觸發。另一位會員把原始停損和提早出場分開：停損放在想法失效的價位並一直留著；只有後來的走勢推翻想法，才提早離場。發問者認為這個說法合理。",
+    "keyPointsZh": [
+      "提早出場要有理由，理由是想法失效，不是帳面虧損。"
+    ],
+    "limitsZh": "兩位都是會員，沒有課程團隊確認。沒有價格可以核對。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [
+      {
+        "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+        "unit": "20A",
+        "topic": "量度目標",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
+        "relation": "討論串標題引用這一單元的第 3 張投影片；本站未觀看付費影片。"
+      }
+    ],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全串五則文字。"
+    }
+  },
+  {
+    "resourceId": "grimes-dark-side-2014",
+    "url": "https://www.adamhgrimes.com/dark-side-technical-analysis/",
+    "sourceTitle": "The dark side of technical analysis",
+    "sourceTitleZh": "Adam Grimes｜公式套在隨機資料上也一樣準",
+    "authorConfirmed": "Adam H. Grimes",
+    "published": "2014-08-20",
+    "dateNoteZh": "頁面標示 2014-08-20；沒有修訂日。",
+    "readScope": "實讀全文文字；裝飾圖未看。",
+    "summaryZh": "作者回顧自己的研究：早期手動回測時會不自覺略過不好的例子；後來找到的比例公式，套在隨機產生的價格上也一樣準。他測過的多數型態、指標與系統沒有優勢，找到的優勢都很小。",
+    "keyPointsZh": [
+      "先和隨機資料比較，再談型態有沒有用。",
+      "手動回測時，略過的例子也要記。"
+    ],
+    "limitsZh": "個人經驗，沒有列出資料、樣本數與檢定結果。頁面有書籍推廣連結與作者的免費課程連結。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/dark-side-technical-analysis/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全文文字。"
+    }
+  },
+  {
+    "resourceId": "grimes-randomness-2019",
+    "url": "https://www.adamhgrimes.com/are-the-secrets-of-price-action-hidden-in-randomness/",
+    "sourceTitle": "Are the secrets of price action hidden in randomness?",
+    "sourceTitleZh": "Adam Grimes｜分得出真的走勢圖和打亂順序的圖嗎",
+    "authorConfirmed": "Adam H. Grimes",
+    "published": "2019-04-28",
+    "dateNoteZh": "頁面標示 2019-04-28；沒有修訂日。",
+    "readScope": "實讀全文文字；三張圖未看到。",
+    "summaryZh": "作者把真實行情的順序打亂做成假圖，再列出十二個讓他起疑的地方。他認為人可以分辨真假，但做不到每次都對。",
+    "keyPointsZh": [
+      "拿打亂順序的圖練習，可以知道哪些「型態」在隨機資料裡也會出現。"
+    ],
+    "limitsZh": "作者說這個練習很主觀，也承認還沒把論點講清楚。沒有統計結果。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.adamhgrimes.com/are-the-secrets-of-price-action-hidden-in-randomness/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全文文字，不含圖。"
+    }
+  },
+  {
+    "resourceId": "lu-shiu-two-day-candles-2012",
+    "url": "https://ideas.repec.org/a/mes/emfitr/v48y2012i0p41-57.html",
+    "sourceTitle": "Tests for Two-Day Candlestick Patterns in the Emerging Equity Market of Taiwan",
+    "sourceTitleZh": "台灣 50 成分股｜兩天的 K 棒型態",
+    "authorConfirmed": "Tsung-Hsun Lu、Yung-Ming Shiu",
+    "published": "2012-01",
+    "dateNoteZh": "Emerging Markets Finance and Trade 第 48 卷，2012 年 1 月。",
+    "readScope": "只讀摘要與書目。",
+    "summaryZh": "用台灣 50 成分股 2002 到 2009 年的資料分類兩天的型態。摘要說既有的型態沒有獲利，另外有兩種新的型態有獲利。",
+    "keyPointsZh": [
+      "結論依型態的分類方法而定。"
+    ],
+    "limitsZh": "只有摘要，沒有型態定義、次數與成本假設。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/mes/emfitr/v48y2012i0p41-57.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "摘要。"
+    }
+  },
+  {
+    "resourceId": "lu-shiu-liu-reversal-2012",
+    "url": "https://ideas.repec.org/a/wly/revfec/v21y2012i2p63-68.html",
+    "sourceTitle": "Profitable candlestick trading strategies—The evidence from a new perspective",
+    "sourceTitleZh": "台灣 50 成分股｜六種反轉型態",
+    "authorConfirmed": "Tsung-Hsun Lu、Yung-Ming Shiu、Tsung-Chi Liu",
+    "published": "2012-04",
+    "dateNoteZh": "Review of Financial Economics 第 21 卷第 2 期，2012 年 4 月。",
+    "readScope": "只讀摘要與書目。",
+    "summaryZh": "用台灣 50 基金成分股 2002 到 2008 年的資料，測試三種多方與三種空方反轉型態；買進後持有到相反型態出現。摘要說三種多方反轉有獲利。",
+    "keyPointsZh": [
+      "出場規則是等相反的型態，和固定停損不同。"
+    ],
+    "limitsZh": "只有摘要，沒有提到成本，也沒有列出次數。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/wly/revfec/v21y2012i2p63-68.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "摘要。"
+    }
+  },
+  {
+    "resourceId": "lu-candlestick-taiwan-2014",
+    "url": "https://ideas.repec.org/a/eee/pacfin/v26y2014icp65-78.html",
+    "sourceTitle": "The profitability of candlestick charting in the Taiwan stock market",
+    "sourceTitleZh": "台股 1992 到 2009 年｜單根 K 棒型態",
+    "authorConfirmed": "Tsung-Hsun Lu",
+    "published": "2014",
+    "dateNoteZh": "Pacific-Basin Finance Journal 第 26 卷，2014 年。",
+    "readScope": "只讀摘要與書目。",
+    "summaryZh": "用 1992 到 2009 年的台股日資料，依四個價位分類單根型態。摘要說扣掉交易成本後，有四種型態獲利，並做過重抽樣、樣本外與分段檢查。",
+    "keyPointsZh": [
+      "三篇裡只有這篇的摘要寫明扣掉成本。"
+    ],
+    "limitsZh": "只有摘要，沒有型態定義與成本大小。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/eee/pacfin/v26y2014icp65-78.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "摘要。"
+    }
+  },
+  {
+    "resourceId": "hsieh-kim-yang-magnet-2009",
+    "url": "https://ideas.repec.org/a/eee/empfin/v16y2009i5p830-837.html",
+    "sourceTitle": "The magnet effect of price limits: A logit approach",
+    "sourceTitleZh": "台股漲跌停｜越靠近，越容易繼續往那邊走",
+    "authorConfirmed": "Hsieh、Kim、Yang",
+    "published": "2009",
+    "dateNoteZh": "Journal of Empirical Finance 第 16 卷第 5 期，2009 年。",
+    "readScope": "只讀摘要與書目。",
+    "summaryZh": "用臺灣證券交易所的成交資料估計。摘要說，價格靠近漲停時，下一筆上漲的機率明顯提高；靠近跌停時則是下跌的機率提高。",
+    "keyPointsZh": [
+      "當時的漲跌幅是 7%。"
+    ],
+    "limitsZh": "只有摘要，沒有列出樣本期間與股票數；7% 是依放寬日期推定。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/eee/empfin/v16y2009i5p830-837.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "摘要。"
+    }
+  },
+  {
+    "resourceId": "wong-chang-tu-magnet-2009",
+    "url": "https://ideas.repec.org/a/eee/pacfin/v17y2009i1p28-40.html",
+    "sourceTitle": "Are magnet effects caused by uninformed traders? Evidence from Taiwan Stock Exchange",
+    "sourceTitleZh": "台股漲跌停｜磁吸效應來自誰",
+    "authorConfirmed": "Wong、Chang、Tu",
+    "published": "2009",
+    "dateNoteZh": "Pacific-Basin Finance Journal 第 17 卷第 1 期，2009 年。",
+    "readScope": "只讀摘要與書目。",
+    "summaryZh": "摘要說，即將碰到漲跌停時，成交量與波動都會增加；這個現象來自資訊較少的散戶，成交以法人為主時就不明顯。",
+    "keyPointsZh": [
+      "成交的人不同，結果就不同。"
+    ],
+    "limitsZh": "只有摘要，沒有列出樣本期間與股票數。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/eee/pacfin/v17y2009i1p28-40.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要；出版社全文需要訂閱，沒有取得",
+      "scope": "摘要。"
+    }
+  },
+  {
+    "resourceId": "chang-chang-magnet-2021",
+    "url": "https://ideas.repec.org/a/ibf/ijbfre/v15y2021i1p33-44.html",
+    "sourceTitle": "The Magnet Effect Under Relaxed Daily Price Limits: Evidence From Taiwan",
+    "sourceTitleZh": "台股漲跌幅放寬到 10% 之後｜磁吸效應還在嗎",
+    "authorConfirmed": "Ya-Kai Chang、Che-Jui Chang",
+    "published": "2021",
+    "dateNoteZh": "The International Journal of Business and Finance Research 第 15 卷第 1 期，2021 年。",
+    "readScope": "只讀摘要與書目；全文連結的憑證錯誤，沒有取得。",
+    "summaryZh": "沿用 2009 年的模型檢查漲跌幅放寬之後的台股。摘要說磁吸效應消失，跌勢中尤其明顯。",
+    "keyPointsZh": [
+      "制度改變之後，舊的研究結果要重新檢查。"
+    ],
+    "limitsZh": "只有摘要，沒有列出樣本期間與股票數。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/ibf/ijbfre/v15y2021i1p33-44.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要；全文連結無法開啟",
+      "scope": "摘要。"
+    }
+  },
+  {
+    "resourceId": "twse-history-price-limit",
+    "url": "https://www.twse.com.tw/en/about/company/history.html",
+    "sourceTitle": "TWSE History",
+    "sourceTitleZh": "臺灣證券交易所大事紀｜漲跌幅由 7% 放寬到 10%",
+    "authorConfirmed": "臺灣證券交易所",
+    "published": "2015-06-01",
+    "dateNoteZh": "日期為該則紀錄所列的實施日，不是頁面發布日。",
+    "readScope": "只讀漲跌幅放寬這一則紀錄。",
+    "summaryZh": "臺灣證券交易所大事紀記載，2015-06-01 起股票每日漲跌幅由 7% 放寬到 10%。",
+    "keyPointsZh": [
+      "讀舊研究時，先查當時的漲跌幅。"
+    ],
+    "limitsZh": "只核對一則紀錄，沒有讀配套措施與公告全文。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.twse.com.tw/en/about/company/history.html"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "2015-06-01 一則。"
+    }
+  }
+]

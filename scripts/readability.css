@@ -54,6 +54,11 @@
 .reader-about{margin-top:0;border-top:0;padding-top:4px}
 .reader-about h3{font-size:19px;margin:20px 0 6px}
 .reader-about .prob-article-banner{margin:18px 0}
+/* Equal columns on a phone: the automatic layout squeezed one of them into a tall strip. */
+@media(max-width:600px){
+ .reader-lesson-table{table-layout:fixed}.reader-lesson-table th:first-child{width:calc(4em + 19px);min-width:0}.reader-lesson-table td{min-width:0;overflow-wrap:break-word}
+ .reader-lesson-table td,.reader-lesson-table th{padding-inline:6px}
+}
 /* On a phone the drawings use the full width of the screen, so their text stays readable. */
 @media(max-width:600px){
  .reader-guide-figure{margin-inline:-20px}.reader-guide-figure figcaption{padding-inline:20px}

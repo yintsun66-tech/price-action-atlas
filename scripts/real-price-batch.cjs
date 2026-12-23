@@ -15,7 +15,7 @@ function syncCardFigures() {
     const figure = card.figure && figures.get(card.figure.src);
     if (figure?.priceData !== 'twse-2330') continue;
     card.figure.alt = figure.alt;
-    card.figure.caption = '本站原創練習圖：' + figure.title + '。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。';
+    card.figure.caption = '本站原創練習圖：' + figure.title.replace(/[？。]$/, '') + '。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。';
   }
   write('reading/community.json', community);
   const page = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');

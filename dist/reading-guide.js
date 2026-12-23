@@ -2,10 +2,12 @@
 (() => {
  'use strict';
  const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ // In the narrow columns of a phone table, a price stays on the same line as its one-character label or its sign (收 2,125, ＋70).
+ const cell=v=>E(v).replace(/(^|[^\u4e00-\u9fff])([開高低收約]) (?=−?\d)(?!\d\d\/)/g,'$1$2\u00a0').replace(/[＋+](?=\d)|UTC−(?=\d)/g,'$&\u2060');
  const guides=globalThis.AtlasReadingGuideData||{};
  function compose(html,a){
   const g=guides[a.id]||{}, takeaway=g.takeaway||a.keyPoints[0];
-  const table=g.table?'<div class="reader-table-wrap"><table class="reader-lesson-table"><caption>'+E(g.table.caption)+'</caption><thead><tr>'+g.table.headers.map(h=>'<th scope="col">'+E(h)+'</th>').join('')+'</tr></thead><tbody>'+g.table.rows.map(r=>'<tr>'+r.map((v,i)=>'<'+(i?'td':'th scope="row"')+'>'+E(v)+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</tbody></table></div>':'';
+  const table=g.table?'<div class="reader-table-wrap"><table class="reader-lesson-table"><caption>'+E(g.table.caption)+'</caption><thead><tr>'+g.table.headers.map(h=>'<th scope="col">'+E(h)+'</th>').join('')+'</tr></thead><tbody>'+g.table.rows.map(r=>'<tr>'+r.map((v,i)=>'<'+(i?'td':'th scope="row"')+'>'+cell(v)+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</tbody></table></div>':'';
   const check=g.check?'<aside class="reader-selfcheck"><h3>先試著回答</h3><p>'+E(g.check.question)+'</p><details><summary>展開答案與理由</summary><p>'+E(g.check.answer)+'</p></details></aside>':'';
   const terms=a.glossary?.length?'<details class="reader-term-preview"><summary>需要術語說明？先看 '+a.glossary.length+' 個關鍵詞</summary><dl>'+a.glossary.map(t=>'<dt><strong>'+E(t.zh)+'（<span lang="en">'+E(t.en)+'</span>）</strong></dt><dd>'+E(t.note)+'</dd>').join('')+'</dl></details>':'';
   const figure=g.figure&&/^images\/study\/[a-z0-9-]+\.svg$/.test(g.figure.src)?'<figure class="reader-guide-figure"><a href="'+E(g.figure.src)+'" target="_blank" rel="noopener noreferrer"><img src="'+E(g.figure.src)+'" alt="'+E(g.figure.alt)+'" loading="lazy"></a><figcaption>'+E(g.figure.caption)+'</figcaption></figure>':'';

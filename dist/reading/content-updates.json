@@ -2,6 +2,48 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch137-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "八篇文章各新增一節，重點是對照組：缺口回補率、打亂順序、當沖的人有多少賺錢。另補上兩個平台相反的棒內假設、台股 K 棒與漲跌停研究，以及兩則 Brooks 論壇討論。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-scalp-math",
+        "ict-event-rates",
+        "pp2-intrabar-path",
+        "bp2-range-location",
+        "pp2-structural-stop",
+        "pa3-research-register",
+        "brooks-candle-evidence",
+        "bp2-trend-channel"
+      ],
+      "sources": [
+        "https://escholarship.org/uc/item/7k75v0qx",
+        "https://forextester.com/blog/fair-value-gap-backtest/",
+        "https://tradeify.co/education/ict-trading-concepts-explained",
+        "https://www.sierrachart.com/index.php?page=doc/Backtesting.php",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=50907",
+        "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
+        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/",
+        "https://www.adamhgrimes.com/dark-side-technical-analysis/",
+        "https://www.adamhgrimes.com/are-the-secrets-of-price-action-hidden-in-randomness/",
+        "https://ideas.repec.org/a/mes/emfitr/v48y2012i0p41-57.html",
+        "https://ideas.repec.org/a/wly/revfec/v21y2012i2p63-68.html",
+        "https://ideas.repec.org/a/eee/pacfin/v26y2014icp65-78.html",
+        "https://ideas.repec.org/a/eee/empfin/v16y2009i5p830-837.html",
+        "https://ideas.repec.org/a/eee/pacfin/v17y2009i1p28-40.html",
+        "https://ideas.repec.org/a/ibf/ijbfre/v15y2021i1p33-44.html",
+        "https://www.twse.com.tw/en/about/company/history.html"
+      ],
+      "notes": [
+        "採用：台股當沖研究的作者稿全文、Forex Tester 與 Tradeify 的缺口統計、Sierra Chart 文件與支援板各一篇、Brooks 公開論壇兩串、Adam Grimes 兩篇；另有六篇台股研究只讀到摘要，文中已寫明。",
+        "略過：TradingView 官方的突破教學（沒有數據，和既有內容重複）、dev.to 的 Brooks 讀書筆記（數字沒有出處）、Brooks 論壇兩串停損討論（一串只讀到部分，一串沒有結論）、Grimes 的期貨趨勢測試（結果只在圖上，看不到數值）。",
+        "取得失敗：PTT 股票板三篇、Bulkowski 圖形網站三頁、美國國家經濟研究局的論文、Cardiff 與 Nova 大學的論文頁、core.ac.uk 一篇都拒絕讀取；Reddit 不開放搜尋。這些不能記成沒有新文。",
+        "八成、九成等比率都附上對照或註明沒有對照。提早出場與第二段的例子是看過結果才挑的，不是績效。"
+      ]
+    },
+    {
       "id": "content-batch136-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",
