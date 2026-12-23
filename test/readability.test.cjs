@@ -3,7 +3,8 @@ const dist=path.resolve(__dirname,'../dist'),read=f=>fs.readFileSync(path.join(d
 const context={AtlasReadingGuideData:guides};vm.runInNewContext(read('reading-guide.js'),context);
 const articles=JSON.parse(read('reading/index.json')).articles.map(a=>JSON.parse(read('reading/articles/'+a.id+'.json')));
 // Real 2330 daily bars; the lessons' worked numbers are recomputed from this file, not copied.
-const tsmc=JSON.parse(read('reading/tsmc-2330-daily.json')),tsmcDay=date=>tsmc.bars.find(bar=>bar.date==='2026-'+date),[bar21,bar22]=[tsmcDay('12-21'),tsmcDay('12-22')],priorClose=bar21.c-bar21.change;
+// The lessons quote the bars up to 12-22; the file may grow after that.
+const tsmcFile=JSON.parse(read('reading/tsmc-2330-daily.json')),tsmc={...tsmcFile,bars:tsmcFile.bars.filter(bar=>bar.date<='2026-12-22')},tsmcDay=date=>tsmc.bars.find(bar=>bar.date==='2026-'+date),[bar21,bar22]=[tsmcDay('12-21'),tsmcDay('12-22')],priorClose=bar21.c-bar21.change;
 // Highest and lowest price of a run of bars, and a figure's visible text.
 const tsmcSpan=(from,to)=>tsmc.bars.filter(bar=>bar.date>='2026-'+from&&bar.date<='2026-'+to);
 const topOf=bars=>Math.max(...bars.map(bar=>bar.h)),lowOf=bars=>Math.min(...bars.map(bar=>bar.l));
@@ -98,7 +99,7 @@ test('通道與位置例題的距離由台積電日線算出，障礙與停損�
  assert.ok(topOf(tsmcSpan('12-11','12-11'))<gap&&b>gap);
  assert.deepEqual([(gap-a)/50,(middle-a)/50,(high-b)/50],[1.3,2.3,3.9]);
  assert.equal(tsmcDay('12-15').l,a-50);assert.equal(tsmcDay('12-18').l,b-50);
- assert.ok(range.check.answer.includes('沒有證明會到價或能成交'));assert.ok(guides['louie-chart-notes'].check.answer.includes('不能把 99.7 填回 10:05'));
+ assert.ok(range.check.answer.includes('沒有證明會到價或能成交'));assert.ok(guides['louie-chart-notes'].check.answer.includes('不能把 2,145 填回 12/21'));
 });
 test('第一階段例題覆蓋與使用者已讀不同，不寫入筆記或偷加已讀',()=>{
  const c={AtlasReadingGuideData:guides};vm.runInNewContext(read('site-maps-data.js'),c);vm.runInNewContext(read('site-maps.js'),c);
@@ -186,7 +187,11 @@ test('價格取整、張數下捨及停損後損失對帳，既有初始風險�
  const article=articles.find(a=>a.id==='pp2-structural-stop');const splitFill=article.caseQuiz.at(-1);assert.ok(splitFill.choices[splitFill.answerIndex].includes('仍剩一張'));assert.ok(splitFill.explanation.includes('合計約 135,195'));
 });
 test('候選A的取消與B的期限分開，期限不含結束點且不回填成交',()=>{
- const g=guides['louie-wait-cancel'];assert.ok(g.example.includes('A 與 B 不混為同一條歷史'));const valid=t=>t>=9*60+55&&t<10*60+15;assert.equal(valid(10*60+5),true);assert.equal(valid(10*60+15),false);assert.equal(valid(10*60+16),false);assert.ok(g.check.answer.includes('另建新候選'));assert.ok(g.check.answer.includes('沒有任何已成交紀錄'));
+ const g=guides['louie-wait-cancel'];assert.ok(g.example.includes('A 與 B 不混為同一條歷史'));
+ // Valid through the 12/01 close; 12/02 is outside, whatever the price does.
+ const valid=date=>date>='11-27'&&date<='12-01';assert.deepEqual(['11-30','12-01','12-02'].map(valid),[true,true,false]);
+ assert.ok(tsmcDay('11-30').c>topOf(tsmcSpan('11-25','11-27')));assert.equal(tsmcDay('12-02').o,2340);
+ assert.ok(g.check.answer.includes('另建新候選'));assert.ok(g.check.answer.includes('沒有任何已成交紀錄'));
 });
 test('停損觸發、價格R與限價未成交保持不同協定，基礎層保留限制',()=>{
  const g=guides['pa3-stop-execution'],a=articles.find(a=>a.id==='pa3-stop-execution');
@@ -219,7 +224,7 @@ test('四流派共用資料時不能把缺少的訂單流變成獨立確認',()=
  const g=guides['school-market-fit'];assert.equal(g.table.rows.length,4);assert.ok(g.check.answer.includes('Delta'));assert.ok(g.counterexample.includes('四份獨立證據'));assert.ok(g.example.includes('成交量口徑尚未釐清'));assert.ok(g.table.rows[1][1].includes('量能未核對'));
 });
 test('同一候選日誌追加而不覆寫，無成交的損益不適用',()=>{
- const g=guides['practice-journal-before-after'];assert.ok(g.example.includes('DEMO:X:10:05:LONG:v1'));assert.ok(g.check.answer.includes('不適用'));assert.ok(g.counterexample.includes('重新整理'));assert.ok(g.example.includes('99.7'));assert.ok(g.check.answer.includes('成交'));
+ const g=guides['practice-journal-before-after'];assert.ok(g.example.includes('2330:20261221:D:LONG:v1'));assert.ok(g.check.answer.includes('不適用'));assert.ok(g.counterexample.includes('重新整理'));assert.ok(g.example.includes('2,145'));assert.ok(g.check.answer.includes('成交'));
 });
 test('Wilson同勝率區間用未取整數值計寬度，成本例不重複扣除',()=>{
  const {wilson,samples}=require('../scripts/wilson-figure.cjs');const [a,b]=samples;
@@ -271,25 +276,28 @@ test('跨 CVD 重置使用同棒開收，逐單篩選仍保留按價總量', () 
 });
 
 test('威科夫量價比較棒幅，突破跟進比較外側收盤，兩者都不讓量代替價格', () => {
-  const paths = [{ high:25056, low:25025, close:25050 }, { high:25060, low:24982, close:24995 }];
-  assert.deepEqual(paths.map(path => path.high - path.low), [31, 78]);
-  assert.deepEqual(paths.map(path => path.close - 25000), [50, -5]);
-  assert.equal(900 / 600, 1.5);
   const effort = articles.find(article => article.id === 'wyckoff-effort');
-  assert.ok(effort.sections.some(section => section.heading.includes('同為 1.50 倍')));
-  assert.match(effort.caseQuiz.find(item => item.question.startsWith('甲、乙都成交 900')).explanation, /78 點.*低 5 點/);
-  assert.match(read('images/study/wyckoff-same-relative-volume-results.svg'), /900 ÷ 600＝1\.50 倍/);
+  const text = effort.sections.map(section => section.paragraphs.join('')), wan = bars => fmt(Math.round(bars.reduce((sum, bar) => sum + bar.shares, 0) / 1e4));
+  assert.deepEqual([wan(tsmcSpan('12-10','12-11')), wan(tsmcSpan('12-08','12-09'))], ['6,805', '6,936']);
+  assert.deepEqual([tsmcDay('12-09').c - tsmcDay('12-11').c, tsmcDay('12-07').c - tsmcDay('12-09').c], [110, 20]);
+  for (const value of ['6,805', '6,936']) assert.ok(text[1].includes(value));
+  const relative = day => { const at = tsmc.bars.indexOf(tsmcDay(day)); return tsmcDay(day).shares / (tsmc.bars.slice(at - 5, at).reduce((sum, bar) => sum + bar.shares, 0) / 5); };
+  assert.deepEqual(['11-27', '12-16', '12-08', '12-11'].map(day => relative(day).toFixed(2)), ['0.70', '1.26', '1.23', '1.24']);
+  const height = day => tsmcDay(day).h - tsmcDay(day).l;
+  assert.deepEqual(['11-20', '12-15', '12-08', '12-11'].map(height), [90, 20, 45, 35]);
+  assert.equal(tsmcDay('11-20').c, tsmcDay('12-15').c);
+  assert.match(figureText('wyckoff-same-relative-volume-results'), /1\.23 倍[\s\S]*1\.24 倍/);
 
   const breakout = articles.find(article => article.id === 'bp2-breakout-followthrough');
   const ratio = (from, to) => (tsmcDay(to).shares / tsmcDay(from).shares * 100).toFixed(1) + '%';
-  assert.deepEqual([ratio('11-30', '12-01'), ratio('12-21', '12-22')], ['59.8%', '80.0%']);
+  assert.deepEqual([ratio('11-30', '12-01'), ratio('12-21', '12-22')], ['59.8%', '82.2%']);
   const section = breakout.sections.find(item => item.heading.includes('量都縮小'));
-  for (const value of ['59.8%', '80.0%', '6,730 萬股', '4,025 萬股', '2,884 萬股', '2,308 萬股']) {
+  for (const value of ['59.8%', '82.2%', '6,730 萬股', '4,025 萬股', '2,884 萬股', '2,371 萬股']) {
     assert.ok(section.paragraphs[0].includes(value), value);
     assert.ok(figureText('breakout-same-volume-close-side').includes(value), value);
   }
   assert.equal(Math.round(tsmcDay('11-30').shares / 1e4), 6730);
-  assert.equal(Math.round(tsmcDay('12-22').shares / 1e4), 2308);
+  assert.equal(Math.round(tsmcDay('12-22').shares / 1e4), 2371);
 });
 
 test('內外區間各有上緣；週線的結果不回填到較早的日線', () => {
@@ -507,17 +515,20 @@ test('切分前檢查實際可用時間，保留各起點當時的訓練名單',
 });
 
 test('一根價棒的棒幅、真實波幅及報價差各自用正確欄位', () => {
-  const prices = {high:108,low:100,previousClose:98};
-  const barRange = prices.high - prices.low;
-  const trueRange = Math.max(barRange, prices.high - prices.previousClose, prices.previousClose - prices.low);
-  const quotes = [{bid:104,ask:105},{bid:102,ask:106}];
-  assert.deepEqual(quotes.map(({bid,ask}) => [barRange,trueRange,ask - bid]), [[8,10,1],[8,10,4]]);
+  const bar = tsmcDay('12-17'), previousClose = tsmcDay('12-16').c;
+  const barRange = bar.h - bar.l;
+  const trueRange = Math.max(barRange, bar.h - previousClose, previousClose - bar.l);
+  const quotes = [{bid:2090,ask:2095},{bid:2085,ask:2100}];
+  assert.deepEqual(quotes.map(({bid,ask}) => [barRange,trueRange,ask - bid]), [[45,85,5],[45,85,15]]);
   const effort = articles.find(article => article.id === 'wyckoff-effort');
   const school = articles.find(article => article.id === 'school4-comparison');
-  assert.match(effort.caseQuiz.find(item => item.question.startsWith('前收 98')).explanation,/105 − 104 = 1/);
+  assert.match(effort.caseQuiz.find(item => item.question.startsWith('前收 2,020')).explanation,/2,095 − 2,090 = 5/);
+  assert.match(school.sections.at(-1).paragraphs[2],/棒幅 45 元.*真實波幅 85 元/);
   assert.match(school.caseQuiz.at(-1).explanation,/Delta 另需可核對的成交分類/);
-  const svg = read('images/study/wyckoff-spread-tr-quote.svg');
-  for (const value of ['高 108 − 低 100 = 8','高 108 − 前收 98 = 10','最佳賣 105 − 最佳買 104 = 1']) assert.ok(svg.includes(value));
+  const event = tsmcDay('12-16'), floor = tsmcDay('11-20').l;
+  assert.ok(event.l < floor && event.c > floor);
+  const svg = figureText('wyckoff-spread-tr-quote');
+  for (const value of ['高 2,105 − 低 2,060 = 45','高 2,105 − 前收 2,020 = 85','最佳賣 2,095 − 最佳買 2,090 = 5']) assert.ok(svg.includes(value));
 });
 
 test('同一根 FVG 回踩棒可有相同 OHLC，但區間內成交結果不同', () => {
@@ -822,38 +833,42 @@ test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
   assert.equal(current[0]/mean([36,44,0]),2.25);
   const effort = articles.find(article => article.id === 'wyckoff-effort');
   const session = articles.find(article => article.id === 'pa3-session-contract');
-  assert.equal(effort.sections.at(-1).paragraphs[0], session.sections.at(-1).paragraphs[0]);
-  assert.match(effort.caseQuiz.at(-1).explanation,/60 ÷ 40＝1\.50 倍/);
+  // The futures lesson keeps its ten-minute example; the effort lesson compares days inside a week.
+  const weeks = [['11-30','12-04'], ['12-07','12-11'], ['12-14','12-18']].map(([from, to]) => tsmcSpan(from, to).map(bar => bar.shares));
+  const add = values => values.reduce((sum, value) => sum + value, 0), part = pick => { const [x, y, now] = weeks.map(week => add(pick(week))); return (now / mean([x, y])).toFixed(2); };
+  assert.deepEqual([part(week => week.slice(0, 2)), part(week => week.slice(2)), part(week => week)], ['0.72', '1.42', '1.07']);
+  assert.match(effort.caseQuiz.at(-1).explanation,/6,529 ÷ 9,066，約 0\.72 倍/);
   assert.match(session.caseQuiz.at(-1).explanation,/丙日資料缺漏須留在紀錄中/);
   const figures = JSON.parse(read('reading/figures.json')).figures;
   const originalRange = figures.find(item => item.id === 'wyckoff-close-vs-range');
   const originalSpring = figures.find(item => item.id === 'new-york-spring-gap-utc');
-  assert.match(effort.sections[originalRange.afterSection].heading, /同樣收在 101/);
+  assert.match(effort.sections[originalRange.afterSection].heading, /同樣收在 2,000/);
   assert.match(session.sections[originalSpring.afterSection].heading, /紐約 02:10/);
-  const svg=read('images/study/relative-volume-matched-elapsed-time.svg');
-  for (const entry of ['1.50 倍','0.50 倍','0.90 倍','09:00–09:05','09:05–09:10','09:00–09:10']) {
+  const svg=figureText('relative-volume-matched-elapsed-time');
+  for (const entry of ['0.72 倍','1.07 倍','1.42 倍','6,529 萬','19,482 萬']) {
     assert.ok(svg.includes(entry),entry);
   }
 });
 
 test('候選期限與委託效期分開，筆記追加版本沿用同一組數字', () => {
-  const asks = [{price:101, qty:1}, {price:102, qty:3}];
-  const fillable = asks.filter(level => level.price <= 101).reduce((sum, level) => sum + level.qty, 0);
+  const limit = tsmcDay('12-01').o, asks = [{price:limit, qty:1}, {price:limit + 5, qty:3}];
+  const fillable = asks.filter(level => level.price <= limit).reduce((sum, level) => sum + level.qty, 0);
   const order = 2;
   const ioc = Math.min(order, fillable), fok = fillable >= order ? order : 0, rodNow = Math.min(order, fillable);
   assert.deepEqual([ioc, fok, rodNow, order - rodNow], [1, 0, 1, 1]);
   assert.equal('10:20' > '10:15', true);
   const wait = articles.find(article => article.id === 'louie-wait-cancel');
   const notes = articles.find(article => article.id === 'louie-chart-notes');
-  assert.match(wait.sections.at(-2).paragraphs[1], /IOC.*成交 1 口.*FOK.*成交 0 口.*ROD/);
-  assert.match(wait.sections.at(-2).paragraphs[2], /ROD 只在委託申報的交易時段有效/);
+  assert.match(wait.sections.at(-2).paragraphs[1], /IOC.*成交 1 張.*FOK.*成交 0 張.*ROD/);
+  assert.match(wait.sections.at(-2).paragraphs[2], /ROD 是當日有效/);
+  assert.match(wait.sections.at(-2).paragraphs[3], /ROD 只在委託申報的交易時段有效/);
   assert.match(wait.caseQuiz.at(-3).explanation, /整筆取消/);
   assert.match(wait.caseQuiz.at(-2).explanation, /晚於 10:15/);
   assert.match(wait.sections.at(-1).paragraphs[0], /2018-01-11/);
   assert.equal(guides['louie-wait-cancel'].advancedFrom, 5);
   assert.equal(guides['louie-chart-notes'].advancedFrom, 5);
-  assert.match(guides['louie-chart-notes'].check.question, /99\.7/);
-  assert.match(notes.sections.at(-1).paragraphs[0], /100.*100\.8.*99\.7/);
+  assert.match(guides['louie-chart-notes'].check.question, /2,145/);
+  assert.match(notes.sections.at(-1).paragraphs[0], /2,165.*2,195.*2,145/);
   assert.equal(notes.caseQuiz.at(-2).answerIndex, 0);
   assert.equal(notes.caseQuiz.at(-1).answerIndex, 1);
   const figures = JSON.parse(read('reading/figures.json')).figures;
@@ -862,9 +877,9 @@ test('候選期限與委託效期分開，筆記追加版本沿用同一組數�
     assert.equal(article.sections[figure.afterSection].heading, article.sections.at(id.startsWith('candidate') ? -2 : -1).heading);
   }
   const tif = read('images/study/candidate-expiry-vs-order-tif.svg');
-  for (const value of ['101 有 1 口、102 有 3 口', '成交 1 口，剩 1 口立即取消', '整筆取消，0 口', '10:20 第 2 口成交']) assert.ok(tif.includes(value), value);
+  for (const value of ['2,270 有 1 張、2,275 有 3 張', '成交 1 張，剩 1 張立即取消', '整筆取消，0 張', '10:20 第 2 張成交']) assert.ok(tif.includes(value), value);
   const notesSvg = read('images/study/louie-notes-append-version.svg');
-  for (const value of ['事前上緣 100', '10:05 收 100.8', '10:15 收 99.7', '第 2 版｜10:15 收線後追加']) assert.ok(notesSvg.includes(value), value);
+  for (const value of ['事前上緣 2,165', '收盤 2,195', '收盤 2,145', '第 2 版｜12/22 收盤後追加']) assert.ok(notesSvg.includes(value), value);
 });
 
 test('歷史批次用語改為確切日期，社群區標出最近收錄日', () => {
@@ -924,14 +939,14 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   assert.equal(context.sections.filter(section => section.heading.startsWith('進階')).length, 2);
   for (const unit of context.courseRefs.map(ref => ref.unit)) assert.ok(context.provenance.includes(unit), unit);
   const journalSvg = read(journalFigure.src);
-  for (const text of ['DEMO:X:10:05:LONG:v1', '收 100.8', '收 99.7', '交易損益：不適用', '仍是 1']) assert.ok(journalSvg.includes(text), text);
+  for (const text of ['2330:20261221:D:LONG:v1', '收 2,195', '收 2,145', '交易損益：不適用', '仍是 1']) assert.ok(journalSvg.includes(text), text);
   assert.equal(journal.sections[journalFigure.afterSection].heading, '三、有新資訊時追加，不刪舊判斷');
   // 章節中的連結引用圖名，圖上第一行就要是同一個標題。
   for (const [figure, svg] of [[contextFigure, contextSvg], [journalFigure, journalSvg]]) assert.ok(svg.includes('font-weight="700">' + figure.title + '</text>'), figure.id);
   const nested = figures.figures.find(item => item.id === 'context-event-time-nested-range');
   assert.match(context.sections[nested.afterSection].heading, /^進階｜日線收在外側/);
   assert.match(journal.caseQuiz[2].explanation, /不能證明這套規則有優勢/);
-  assert.ok(journal.caseQuiz.at(-1).question.includes('10:06'));
+  assert.ok(journal.caseQuiz.at(-1).question.includes('12/22 05:20'));
 
   // 開頭例題旁已有的圖，在章節中改為回到上方的連結；「整理圖」分頁仍顯示完整圖。
   const renderer = {AtlasFigureData:figures, AtlasReadingGuideData:guides};
@@ -1322,8 +1337,9 @@ test('停損觸發之後：限價等待的取捨用 12/11 至 12/17 的日線算
 test('標日期的台積電 K 棒與證交所資料檔逐欄相同，來源與授權有標示', () => {
   assert.equal(tsmc.code, '2330');
   assert.match(tsmc.source.license, /政府資料開放授權條款/);
-  const byDate = new Map(tsmc.bars.map(bar => [bar.date, bar]));
-  for (const bar of tsmc.bars) {
+  const byDate = new Map(tsmcFile.bars.map(bar => [bar.date, bar]));
+  assert.deepEqual(tsmcFile.bars.map(bar => bar.date), [...byDate.keys()].sort());
+  for (const bar of tsmcFile.bars) {
     assert.ok(bar.l <= Math.min(bar.o, bar.c) && bar.h >= Math.max(bar.o, bar.c), bar.date);
     // 1,000 元以上每檔 5 元。
     for (const key of ['o', 'h', 'l', 'c']) assert.equal(bar[key] % 5, 0, bar.date + key);
@@ -1333,7 +1349,7 @@ test('標日期的台積電 K 棒與證交所資料檔逐欄相同，來源與�
   assert.equal(bar22.c - bar22.change, bar21.c);
   // Each day's change matches the previous close, except on the ex-dividend day, which is listed as an event.
   const exDividend = new Set(tsmc.events.map(event => event.date));
-  tsmc.bars.slice(1).forEach((bar, i) => { if (!exDividend.has(bar.date)) assert.equal(bar.c - tsmc.bars[i].c, bar.change, bar.date); });
+  tsmcFile.bars.slice(1).forEach((bar, i) => { if (!exDividend.has(bar.date)) assert.equal(bar.c - tsmcFile.bars[i].c, bar.change, bar.date); });
   const provenance = JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/tsmc-2330-provenance.json'), 'utf8'));
   const archived = new Set(provenance.files.map(item => item.date));
   assert.ok(tsmc.bars.every(bar => archived.has(bar.date) || bar.date >= '2026-12-21'));
@@ -1494,4 +1510,28 @@ test('相對強弱、縮量回測、三根棒與筆數股數的算例都能從�
   const u = tsmcDay('12-14'), v = tsmcDay('12-15');
   assert.deepEqual([((v.trades / u.trades - 1) * 100).toFixed(1), ((v.shares / u.shares - 1) * 100).toFixed(1)], ['147.4', '24.1']);
   assert.match(articles.find(item => item.id === 'school-same-chart').sections[5].paragraphs[0], /147\.4%.*24\.1%/);
+});
+
+test('看圖筆記、複盤與計畫的例子能從資料檔重算，新讀來源有短句與限制', () => {
+  const edge = topOf(tsmcSpan('12-08', '12-18'));
+  assert.ok(tsmcDay('12-21').c > edge && tsmcDay('12-22').c < edge);
+  // Both levels inside one bar, order unknown.
+  const bar = tsmcDay('11-17');
+  assert.ok(bar.h >= 2265 && bar.l <= 2160);
+  assert.deepEqual([2230 - bar.o, 2160 - bar.o, 2265 - bar.o], [35, -35, 70]);
+  // Two similar bars, different places and different next opens.
+  const pairs = [['12-16', '12-17'], ['12-21', '12-22']].map(([day, next]) => { const b = tsmcDay(day), stop = b.l - 5, open = tsmcDay(next).o; return [b.c - b.o, 2350 - b.c, b.c - stop, 2350 - open, open - stop]; });
+  assert.deepEqual(pairs, [[40, 330, 65, 270, 125], [35, 155, 55, 185, 25]]);
+  assert.ok(tsmcDay('12-22').l <= tsmcDay('12-21').l - 5);
+  // Plan A never trades back into its range on 11/30; plan B opens at the top of its range.
+  assert.ok(tsmcDay('11-30').l > 2200);
+  assert.equal(tsmcDay('12-10').o - 2095, 65);
+  assert.match(guides['practice-plan-not-stop-only'].table.rows[1][1], /最低 2,205/);
+  const reviews = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'zh-core-source-reviews-99.json'), 'utf8'));
+  assert.equal(reviews.length, 3);
+  for (const review of reviews) {
+    assert.ok(review.shortExcerpt.en.split(' ').length < 15);
+    assert.match(review.limitsZh, /樣本/);
+    assert.ok(articles.some(article => article.sources.some(source => source.url === review.url)), review.url);
+  }
 });

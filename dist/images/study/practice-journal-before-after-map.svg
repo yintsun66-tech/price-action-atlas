@@ -1,28 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="860" viewBox="0 0 640 860" role="img" aria-labelledby="t d">
-<title id="t">同一個識別碼：一列紀錄，按時點追加</title>
-<desc id="d">本站合成回放候選 DEMO:X:10:05:LONG:v1，只觀察、未送單。A：10:05 收 100.8，高於事前上緣 100，寫下可能延續並只觀察。B：10:15 收 99.7，回到 100 以下，追加更新並保留 A 原文。盤後：重新整理後看到兩次仍是一個候選；沒有成交，交易損益填不適用，不寫成避開虧損。週末：只挑一項流程問題改善。</desc>
-<rect width="640" height="860" rx="24" fill="#f0f5f9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="790" viewBox="0 0 640 790" role="img" aria-labelledby="t d">
+<title id="t">同一個識別碼，只追加，不改寫</title>
+<desc id="d">台積電 2026 年真實日線。識別碼 2330:20261221:D:LONG:v1。A：12/21 收 2,195 高於上緣 2,165，只觀察。B：12/22 收 2,145 回到 2,165 以下，追加更新。盤後：重新整理看到兩次仍是 1 個候選，沒有成交。週末：只挑一項流程問題。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="790" rx="22" fill="#f0f5f9"/>
 <g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
-  <text x="30" y="52" font-size="30" font-weight="700">同一個識別碼：一列紀錄，按時點追加</text>
-  <text x="30" y="90" font-size="21" fill="#4b5d6e">DEMO:X:10:05:LONG:v1｜合成回放，只觀察未送單</text>
-  <rect x="22" y="112" width="596" height="176" rx="18" fill="#fff" stroke="#20758c" stroke-width="3"/>
-  <text x="42" y="152" font-size="25" font-weight="700" fill="#20758c">A｜10:05 收線時的原稿</text>
-  <text x="42" y="192" font-size="23">事實：收 100.8，高於事前上緣 100</text>
-  <text x="42" y="230" font-size="23">假說：可能延續，尚未確認</text>
-  <text x="42" y="268" font-size="23">動作：只觀察，等 10:15 收線</text>
-  <rect x="22" y="304" width="596" height="138" rx="18" fill="#fff" stroke="#9d4f51" stroke-width="3"/>
-  <text x="42" y="344" font-size="25" font-weight="700" fill="#9d4f51">B｜10:15 追加，不改 A</text>
-  <text x="42" y="384" font-size="23">事實：收 99.7，回到 100 以下</text>
-  <text x="42" y="422" font-size="23">更新：延續假說依事前條件降級</text>
-  <rect x="22" y="458" width="596" height="176" rx="18" fill="#fff" stroke="#46617e" stroke-width="3"/>
-  <text x="42" y="498" font-size="25" font-weight="700" fill="#46617e">盤後｜同一個識別碼的結果欄</text>
-  <text x="42" y="538" font-size="23">候選數：1（重新整理看到 2 次，仍是 1）</text>
-  <text x="42" y="576" font-size="23">成交：無；交易損益：不適用</text>
-  <text x="42" y="614" font-size="23">不寫成「避開虧損」或「少賺多少」</text>
-  <rect x="22" y="650" width="596" height="138" rx="18" fill="#fff" stroke="#9b671d" stroke-width="3"/>
-  <text x="42" y="690" font-size="25" font-weight="700" fill="#9b671d">週末｜只挑一項流程問題</text>
-  <text x="42" y="730" font-size="23">例：下週候選一出現就先存時間</text>
-  <text x="42" y="768" font-size="23">不同時改突破條件、停損與口數</text>
-  <text x="30" y="830" font-size="19" fill="#4b5d6e">原創合成示意 · 非 Galen Woods 原文範例或真實帳戶紀錄</text>
+<text x="30" y="46" font-size="25" font-weight="700">同一個識別碼，只追加，不改寫</text>
+<text x="30" y="80" font-size="20" fill="#1f5d99" font-weight="700">2330:20261221:D:LONG:v1</text>
+<text x="30" y="108" font-size="18" fill="#4b5d6e">台積電真實日線；只觀察，沒有送單</text>
+<rect x="22" y="126" width="596" height="146" rx="16" fill="#fff"/>
+<text x="42" y="160" font-size="20" font-weight="700">A｜12/21 收盤</text>
+<text x="42" y="192" font-size="18.5">事實：收 2,195，高於上緣 2,165</text>
+<text x="42" y="222" font-size="18.5">假說：可能延續，尚未確認</text>
+<text x="42" y="252" font-size="18.5">動作：只觀察，等 12/22</text>
+<rect x="22" y="286" width="596" height="116" rx="16" fill="#fff"/>
+<text x="42" y="320" font-size="20" font-weight="700">B｜12/22 收盤追加</text>
+<text x="42" y="352" font-size="18.5">收 2,145，回到 2,165 以下</text>
+<text x="42" y="382" font-size="18.5" fill="#9b4a12">更新延續假說；A 的文字不改</text>
+<rect x="22" y="416" width="596" height="146" rx="16" fill="#fff"/>
+<text x="42" y="450" font-size="20" font-weight="700">盤後</text>
+<text x="42" y="482" font-size="18.5">重新整理又看到一次：候選數仍是 1</text>
+<text x="42" y="512" font-size="18.5">交易損益：不適用（未成交）</text>
+<text x="42" y="542" font-size="18.5" fill="#9b4a12">不寫成「避開虧損」</text>
+<rect x="22" y="576" width="596" height="86" rx="16" fill="#fff"/>
+<text x="42" y="610" font-size="20" font-weight="700">週末</text>
+<text x="42" y="642" font-size="18.5">只挑一項流程問題，例如是否按時保存</text>
+<text x="30" y="700" font-size="18" fill="#4b5d6e">開放資料檔 12/22 05:20 才更新 12/21 的資料，</text>
+<text x="30" y="728" font-size="18" fill="#4b5d6e">取得時間和寫入時間要另外記。</text>
+<text x="30" y="766" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

@@ -1,31 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="770" viewBox="0 0 640 770" role="img" aria-labelledby="t d">
-<title id="t">同一份筆記：10:05 原版保留，10:15 追加</title>
-<desc id="d">事前上緣 100。10:05 已收線棒收在 100.8，高於上緣；10:15 棒收在 99.7，低於上緣。第 1 版在 10:05 寫事實、推論與下一步，之後不改；第 2 版在 10:15 收線後追加事實與更新。本站原創合成教學圖，只標收盤，未補造開高低，也沒有任何成交。</desc>
-<rect width="640" height="770" rx="24" fill="#f0f5f9"/>
+<title id="t">第 1 版不改，新的收盤寫在第 2 版</title>
+<desc id="d">台積電 2026 年真實日線。事前上緣 2,165。12/21 收 2,195，第 1 版寫事實、推論與下一步。12/22 收 2,145，第 2 版依事前條件把延續假說降級。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="770" rx="22" fill="#f0f5f9"/>
 <g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
-  <text x="30" y="52" font-size="31" font-weight="700">同一份筆記：原版保留，新版追加</text>
-  <text x="30" y="90" font-size="23" fill="#4b5d6e">合成資料｜只標收盤與事前上緣，未補造開高低</text>
-  <rect x="22" y="112" width="596" height="230" rx="18" fill="#fff"/>
-  <line x1="40" y1="236" x2="600" y2="236" stroke="#9b671d" stroke-width="3" stroke-dasharray="10 8"/>
-  <text x="44" y="226" font-size="23" fill="#9b671d" font-weight="700">事前上緣 100</text>
-  <line x1="250" y1="130" x2="250" y2="300" stroke="#dce3ed" stroke-width="2"/>
-  <line x1="450" y1="130" x2="450" y2="300" stroke="#dce3ed" stroke-width="2"/>
-  <circle cx="250" cy="180" r="11" fill="#20758c"/>
-  <text x="270" y="172" font-size="25" font-weight="700">10:05 收 100.8</text>
-  <circle cx="450" cy="266" r="11" fill="#9d4f51"/>
-  <text x="438" y="294" font-size="25" font-weight="700" text-anchor="end">10:15 收 99.7</text>
-  <text x="250" y="330" font-size="22" text-anchor="middle" fill="#4b5d6e">10:05</text>
-  <text x="450" y="330" font-size="22" text-anchor="middle" fill="#4b5d6e">10:15</text>
-  <rect x="22" y="360" width="596" height="178" rx="18" fill="#fff" stroke="#20758c" stroke-width="3"/>
-  <text x="42" y="400" font-size="26" font-weight="700" fill="#20758c">第 1 版｜10:05 寫下，之後不改</text>
-  <text x="42" y="440" font-size="24">事實：收盤 100.8 高於上緣 100</text>
-  <text x="42" y="478" font-size="24">推論：可能延續，尚未確認</text>
-  <text x="42" y="516" font-size="24">下一步：看 10:15 收線；收回 100 以下就更新</text>
-  <rect x="22" y="554" width="596" height="168" rx="18" fill="#fff" stroke="#9d4f51" stroke-width="3"/>
-  <text x="42" y="594" font-size="26" font-weight="700" fill="#9d4f51">第 2 版｜10:15 收線後追加</text>
-  <text x="42" y="634" font-size="24">事實：收盤 99.7，低於上緣 100</text>
-  <text x="42" y="672" font-size="24">更新：依事前條件，延續假說降級</text>
-  <text x="42" y="708" font-size="24">沒有成交，也不回頭改寫第 1 版</text>
-  <text x="30" y="754" font-size="20" fill="#4b5d6e">原創合成示意 · 非真實行情、作者教學截圖或交易訊號</text>
+<text x="30" y="46" font-size="25" font-weight="700">第 1 版不改，新的收盤寫在第 2 版</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-12-15 至 12-22 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="300" rx="16" fill="#fff"/>
+<line x1="172" y1="173.1" x2="598" y2="173.1" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="164" y="179.1" font-size="17" fill="#9b4a12" text-anchor="end">事前上緣 2,165</text>
+<line x1="207.5" y1="300.4" x2="207.5" y2="317.3" stroke="#1f5d99" stroke-width="3"/><rect x="192.5" y="313.1" width="30" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="207.5" y="386" font-size="15" fill="#4b5d6e" text-anchor="middle">12/15</text>
+<line x1="278.5" y1="291.9" x2="278.5" y2="347" stroke="#1f5d99" stroke-width="3"/><rect x="263.5" y="296.1" width="30" height="34" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="278.5" y="386" font-size="15" fill="#4b5d6e" text-anchor="middle">12/16</text>
+<line x1="349.5" y1="224" x2="349.5" y2="262.2" stroke="#1f5d99" stroke-width="3"/><rect x="334.5" y="236.8" width="30" height="8.4" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="349.5" y="386" font-size="15" fill="#4b5d6e" text-anchor="middle">12/17</text>
+<line x1="420.5" y1="173.1" x2="420.5" y2="224" stroke="#4b5d6e" stroke-width="3"/><rect x="405.5" y="181.6" width="30" height="25.5" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="420.5" y="386" font-size="15" fill="#4b5d6e" text-anchor="middle">12/18</text>
+<line x1="491.5" y1="143.4" x2="491.5" y2="190.1" stroke="#1f5d99" stroke-width="3"/><rect x="476.5" y="147.7" width="30" height="29.7" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="491.5" y="386" font-size="15" fill="#4b5d6e" text-anchor="middle">12/21</text>
+<line x1="562.5" y1="160.4" x2="562.5" y2="198.6" stroke="#4b5d6e" stroke-width="3"/><rect x="547.5" y="173.1" width="30" height="17" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="562.5" y="386" font-size="15" fill="#4b5d6e" text-anchor="middle">12/22</text>
+<text x="491.5" y="135.4" font-size="16" fill="#1f5d99" text-anchor="middle">收 2,195</text>
+<text x="558.5" y="218.6" font-size="16" fill="#9b4a12" text-anchor="middle">收 2,145</text>
+<rect x="22" y="416" width="596" height="146" rx="16" fill="#fff"/>
+<text x="42" y="448" font-size="20" font-weight="700">第 1 版｜12/21 收盤後</text>
+<text x="42" y="480" font-size="18.5">事實：收盤 2,195 高於事前上緣 2,165</text>
+<text x="42" y="510" font-size="18.5">推論：可能留在區間外延續，尚未確認</text>
+<text x="42" y="540" font-size="18.5" fill="#1f5d99">下一步：若 12/22 收回 2,165 以下，更新假說</text>
+<rect x="22" y="578" width="596" height="116" rx="16" fill="#f8efe6"/>
+<text x="42" y="610" font-size="20" font-weight="700">第 2 版｜12/22 收盤後追加</text>
+<text x="42" y="642" font-size="18.5">事實：收盤 2,145，低於上緣 2,165</text>
+<text x="42" y="672" font-size="18.5" fill="#9b4a12">更新：依事前條件，延續假說降級；第 1 版保留</text>
+<text x="30" y="744" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

@@ -35,8 +35,9 @@ function twoPanels({title, sub, desc, left, right, height = 300, rows}) {
   add('fvg-align-both-confirmed-bars', svg, title, '台積電 11/27 高 2,180、11/30 高 2,295、12/01 低 2,270。在 12/02 回看，往前一根與往前三根配對，區間寬 90 元；誤取 2,295 會錯誤排除。', '目前這根是 12/02，還在走動時也只能用前三根已收線的棒。', {afterSection:7});
 }
 const gaps = [];
-data.bars.forEach((c, i) => { if (i < 2) return; const a = data.bars[i - 2]; if (c.l > a.h) gaps.push({i, bar:c, up:true, near:c.l, far:a.h}); if (c.h < a.l) gaps.push({i, bar:c, up:false, near:c.h, far:a.l}); });
-const follow = (gap, bars) => { const seen = data.bars.slice(gap.i + 1, gap.i + 1 + bars), hit = p => seen.some(b => gap.up ? b.l <= p : b.h >= p); return {full:seen.length === bars, touch:hit(gap.near), middle:hit((gap.near + gap.far) / 2), far:hit(gap.far)}; };
+const window = data.bars.filter(bar => bar.date <= '2026-12-22'); // the period the lesson counts
+window.forEach((c, i) => { if (i < 2) return; const a = window[i - 2]; if (c.l > a.h) gaps.push({i, bar:c, up:true, near:c.l, far:a.h}); if (c.h < a.l) gaps.push({i, bar:c, up:false, near:c.h, far:a.l}); });
+const follow = (gap, bars) => { const seen = window.slice(gap.i + 1, gap.i + 1 + bars), hit = p => seen.some(b => gap.up ? b.l <= p : b.h >= p); return {full:seen.length === bars, touch:hit(gap.near), middle:hit((gap.near + gap.far) / 2), far:hit(gap.far)}; };
 { // Rates over every gap in the file
   const all = gaps.map(gap => ({...gap, ...follow(gap, 3)})), full = all.filter(g => g.full), count = key => full.filter(g => g[key]).length;
   need(gaps.length === 17 && full.length === 15 && count('touch') === 10 && count('middle') === 8 && count('far') === 6, 'gap rates');

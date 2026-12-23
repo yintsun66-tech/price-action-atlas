@@ -8,7 +8,7 @@
   "keyPoints": [
     "完整翻譯指定 Trends 概念選段與 Up-Trend 子小節；不是整章。",
     "原文的 tend、may 與 assumes 類語氣保留，不改成必然。",
-    "equity instruments 在此指股票類工具，不能直接套用到期貨或永續合約。",
+    "原文的 equity instruments 不包含期貨或永續合約，不能直接套用。",
     "新高、新低及回檔仍須事前定義，原文沒有給固定勝率。"
   ],
   "translation": [
@@ -101,7 +101,7 @@
   "level": "基礎",
   "batch": 5,
   "mode": "licensed-section",
-  "revision": "2026-12-22",
+  "revision": "2026-12-23",
   "sourceSummary": "已讀 Wikibooks Technical Analysis／Patterns 的公開文字，頁尾固定版本 4351762。原文屬社群教材概念敘述，未提供微台／BTC 回測。",
   "exercise": {
     "title": "先對照原文，再記錄自己的解讀",
@@ -205,6 +205,11 @@
       "id": "content-batch125",
       "date": "2026-12-22",
       "note": "文字校讀：小標、摘要與正文裡刻意修辭的句子（口號、比喻、對仗、段尾格言）改寫成平鋪直敘的說法；數字、例題、來源與範圍不變。"
+    },
+    {
+      "id": "content-batch131",
+      "date": "2026-12-23",
+      "note": "改寫一句重點，避免中文介面把同一個詞顯示兩次。"
     }
   ]
 }

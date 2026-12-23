@@ -7,7 +7,7 @@ const read = file => JSON.parse(fs.readFileSync(path.join(dist, file), 'utf8'));
 const save = (file, value) => fs.writeFileSync(path.join(dist, file), value);
 const write = (file, value) => save(file, JSON.stringify(value, null, 2) + '\n');
 
-function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, description, updateNotes, titles = {}}) {
+function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, description, updateNotes, titles = {}, sources = []}) {
   // Titles are repeated outside the lesson files; the lesson file itself is already edited.
   for (const file of ['reading/index.json', 'reading/probabilities.js', 'school-titles.js', 'translation/index.json', 'index.html']) {
     let value = fs.readFileSync(path.join(dist, file), 'utf8');
@@ -43,7 +43,7 @@ function applyRealPriceBatch({batch, date, stamp, figures:drawn, notes, descript
   save('reading/figures.js', '/* Original teaching-image metadata. */\nglobalThis.AtlasFigureData=' + JSON.stringify(figures) + ';\n');
 
   const updates = read('reading/content-updates.json');
-  const entry = {id:id + '-' + stamp, collected:date, updated:date, timezone:'Asia/Taipei', description, articles:[], referencedArticles:Object.keys(notes), sources:[], notes:updateNotes};
+  const entry = {id:id + '-' + stamp, collected:date, updated:date, timezone:'Asia/Taipei', description, articles:[], referencedArticles:Object.keys(notes), sources, notes:updateNotes};
   if (!updates.batches.some(item => item.id === entry.id)) updates.batches.unshift(entry);
   write('reading/content-updates.json', updates);
   console.log('Batch' + batch + ': ' + Object.keys(notes).length + ' lessons on 2330 daily bars; ' + Object.keys(drawn).length + ' figures redrawn.');

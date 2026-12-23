@@ -1,5 +1,155 @@
 [
   {
+    "id": "4507569fc04c9edf1790",
+    "url": "https://github.com/binance/binance-public-data",
+    "sourceTitle": "Binance Public Data",
+    "titleZh": "Binance 公開歷史資料：期貨 K 線欄位與檔案查核",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "USD-M 合約 K 線提供開盤與收盤時間、開高低收、成交量、交易筆數與主動買入量等欄位。下載檔附校驗碼，可比對檔案內容。穩定重現資料需另外記錄合約與取得版本。",
+    "readScope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "source-b67-binance-archive-klines"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b67-binance-archive-klines",
+        "url": "https://github.com/binance/binance-public-data",
+        "sourceTitle": "Binance Public Data",
+        "sourceTitleZh": "Binance 公開歷史資料：期貨 K 線欄位與檔案查核",
+        "authorConfirmed": "Binance",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。",
+        "summaryZh": "USD-M 合約 K 線提供開盤與收盤時間、開高低收、成交量、交易筆數與主動買入量等欄位。下載檔附校驗碼，可比對檔案內容。穩定重現資料需另外記錄合約與取得版本。",
+        "keyPointsZh": [
+          "檔案欄位依資料類型讀取。校驗成功只證明檔案與發布的雜湊值一致，仍要檢查時段、缺漏與切棒。"
+        ],
+        "limitsZh": "官方 README 的指定段落摘要。未下載、回測或檢查一段歷史檔的完整性。",
+        "courseRefs": [],
+        "checked": "2026-12-11",
+        "dateNoteZh": "公開原文修訂確日未核實。",
+        "evidence": {
+          "urls": [
+            "https://github.com/binance/binance-public-data"
+          ],
+          "accessMethod": "公開 PDF 或產品文件文字",
+          "scope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開原文修訂確日未核實。",
+    "keyPointsZh": [
+      "檔案欄位依資料類型讀取。校驗成功只證明檔案與發布的雜湊值一致，仍要檢查時段、缺漏與切棒。"
+    ],
+    "limitsZh": "官方 README 的指定段落摘要。未下載、回測或檢查一段歷史檔的完整性。",
+    "evidence": {
+      "urls": [
+        "https://github.com/binance/binance-public-data"
+      ],
+      "accessMethod": "公開 PDF 或產品文件文字",
+      "scope": "實讀 README 的 USD-M／COIN-M Futures、Klines、CHECKSUM 與檔案更新說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Binance"
+  },
+  {
+    "id": "451e0e9fc31c954caefb",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=102038",
+    "sourceTitle": "Adding icebergs and stops like bookmap",
+    "titleZh": "Sierra Chart 支援串｜冰山與停損驅動成交能直接辨識嗎？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "提問者尋找可辨識隱藏補量和停損驅動活動的研究工具。客服表示當時平台沒有這類內建研究工具，沒有核實外部工具的供應或能力。",
+    "readScope": "實讀一頁五則公開貼文，採第 3 則提問及第 4 則客服答覆。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 8
+      },
+      {
+        "kind": "review",
+        "id": "sierra-support-iceberg-stop-studies-102038"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-support-iceberg-stop-studies-102038",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=102038",
+        "sourceTitle": "Adding icebergs and stops like bookmap",
+        "sourceTitleZh": "Sierra Chart 支援串｜冰山與停損驅動成交能直接辨識嗎？",
+        "authorConfirmed": "MoneybagZz；John - SC Support",
+        "published": "2025-09-22",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原帖於 2025-09-22 發布並有同日編輯標記；採用的客服答覆日期為 2025-09-24。",
+        "readScope": "實讀一頁五則公開貼文，採第 3 則提問及第 4 則客服答覆。",
+        "summaryZh": "提問者尋找可辨識隱藏補量和停損驅動活動的研究工具。客服表示當時平台沒有這類內建研究工具，沒有核實外部工具的供應或能力。",
+        "keyPointsZh": [
+          "社群來源指出使用者的資料需求，客服只回答當時平台的內建功能。"
+        ],
+        "limitsZh": "歷史客服答覆。未實機測試現版、未查其他工具實作，沒有成效或交易績效證據。",
+        "shortExcerpt": {
+          "en": "We do not have any native studies that do this.",
+          "zh": "我們沒有能做這件事的內建研究工具。",
+          "scope": "John - SC Support 第 4 則答覆，指前一則所問的兩類活動。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=102038"
+          ],
+          "accessMethod": "直接讀取 Sierra Chart 公開支援討論串",
+          "scope": "五則可見貼文；摘要限第 3、4 則。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2025-09-22",
+    "dateNoteZh": "原帖於 2025-09-22 發布並有同日編輯標記；採用的客服答覆日期為 2025-09-24。",
+    "keyPointsZh": [
+      "社群來源指出使用者的資料需求，客服只回答當時平台的內建功能。"
+    ],
+    "limitsZh": "歷史客服答覆。未實機測試現版、未查其他工具實作，沒有成效或交易績效證據。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=102038"
+      ],
+      "accessMethod": "直接讀取 Sierra Chart 公開支援討論串",
+      "scope": "五則可見貼文；摘要限第 3、4 則。"
+    },
+    "shortExcerpt": {
+      "en": "We do not have any native studies that do this.",
+      "zh": "我們沒有能做這件事的內建研究工具。",
+      "scope": "John - SC Support 第 4 則答覆，指前一則所問的兩類活動。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "MoneybagZz；John - SC Support"
+  },
+  {
     "id": "45fea138e3b91ac4496f",
     "url": "https://www.tradingview.com/support/solutions/43000481397-the-volume-indicator-on-my-chart-looks-odd-or-displays-zero-or-n-a-values/",
     "sourceTitle": "The Volume indicator on my chart looks odd or displays zero (or n/a) values",
@@ -478,6 +628,11 @@
         "kind": "article-source",
         "id": "brooks-scalp-math",
         "index": 5
+      },
+      {
+        "kind": "article-source",
+        "id": "louie-wait-cancel",
+        "index": 7
       },
       {
         "kind": "review",
@@ -4613,6 +4768,102 @@
     ],
     "editorNotesZh": [],
     "authorConfirmed": "David（發問者）；回覆者 Hunter、Daniel、Steven，版上身分皆為 Member"
+  },
+  {
+    "id": "7904106fa9065e14bf4a",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-low-1-but-bad-context/",
+    "sourceTitle": "Emini Low 1 but Bad Context",
+    "titleZh": "Brad Wolff｜很好的賣出訊號棒，背景卻不利：2024-08-08 日報",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "日線收成 Low 1 賣出訊號棒，而且收在最低，作者認為對空方是很好的訊號棒。但價格在 5,200 的重要支撐，較大週期仍是多頭趨勢中的修正，所以他說背景不利，棒的下方可能有買方，反彈的機會比續跌高。五分鐘圖上，他認為空方要先止住買盤並收在均線下方，否則較好的結果也只是橫向整理。",
+    "readScope": "經網頁擷取實讀公開日報的日線與五分鐘兩節文字；圖片、影片與留言未採用。",
+    "checked": "2026-12-23",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-214345"
+      },
+      {
+        "kind": "article-source",
+        "id": "louie-context-pairs",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-214345"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-214345"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-214345",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-214345",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-low-1-but-bad-context/",
+        "sourceTitle": "Emini Low 1 but Bad Context",
+        "sourceTitleZh": "Brad Wolff｜很好的賣出訊號棒，背景卻不利：2024-08-08 日報",
+        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
+        "published": "2024-08-08",
+        "dateNoteZh": "依原頁標示日期。",
+        "readScope": "經網頁擷取實讀公開日報的日線與五分鐘兩節文字；圖片、影片與留言未採用。",
+        "summaryZh": "日線收成 Low 1 賣出訊號棒，而且收在最低，作者認為對空方是很好的訊號棒。但價格在 5,200 的重要支撐，較大週期仍是多頭趨勢中的修正，所以他說背景不利，棒的下方可能有買方，反彈的機會比續跌高。五分鐘圖上，他認為空方要先止住買盤並收在均線下方，否則較好的結果也只是橫向整理。",
+        "keyPointsZh": [
+          "收在最低的賣出訊號棒，放在支撐位置，仍可能不適合追空。",
+          "訊號棒好不好，和它出現在哪裡，要分開記。"
+        ],
+        "limitsZh": "文中另有「小回檔多頭趨勢 20% 走完整天、80% 形成區間」的說法，沒有附樣本，本站不當作台積電的機率。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-23",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "the context is bad, and the odds favor buyers below it",
+          "zh": "背景不利，棒的下方較可能有買方。",
+          "scope": "日線一節對 Low 1 訊號棒的評語。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-low-1-but-bad-context/"
+          ],
+          "accessMethod": "經網頁擷取實讀公開英文原文指定段落",
+          "scope": "日線與五分鐘兩節。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2024-08-08",
+    "dateNoteZh": "依原頁標示日期。",
+    "keyPointsZh": [
+      "收在最低的賣出訊號棒，放在支撐位置，仍可能不適合追空。",
+      "訊號棒好不好，和它出現在哪裡，要分開記。"
+    ],
+    "limitsZh": "文中另有「小回檔多頭趨勢 20% 走完整天、80% 形成區間」的說法，沒有附樣本，本站不當作台積電的機率。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-low-1-but-bad-context/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開英文原文指定段落",
+      "scope": "日線與五分鐘兩節。"
+    },
+    "shortExcerpt": {
+      "en": "the context is bad, and the odds favor buyers below it",
+      "zh": "背景不利，棒的下方較可能有買方。",
+      "scope": "日線一節對 Low 1 訊號棒的評語。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   },
   {
     "id": "79747b6d32b01656ad27",
@@ -8873,277 +9124,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Andrew Swanscott（文字頁）／Adam Grimes（來賓）"
-  },
-  {
-    "id": "a3446828cd50d9d39d0b",
-    "url": "https://www.brookstradingcourse.com/trading-strategies/trading-range-weak-signal-bar-needs-breakout/",
-    "sourceTitle": "Weak signals need strong breakouts",
-    "titleZh": "Al Brooks｜弱訊號需要強突破",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Al 以 2014-04-14 的 E-mini 區間日說明：行情從弱買進訊號開始強力反轉時，多方若想提高勝算，可以等向上突破夠強，或等第二次進場訊號再買。他指出第 70 根是強訊號棒，卻不足以扭轉最後一段強勢下跌；下跌動能強時，第一次向上反轉多半有限，之後很可能回測低點。當天沒有出現第二次訊號，多數人仍判斷反轉夠強，在第 72、73 根收盤開始買進。",
-    "readScope": "實讀全文三段：前言、強勢動能下的交易、強勢動能之後的價格測試（原文小標為英文）。附圖只見替代文字，看不到逐棒數值；未進入交易室或付費課程。",
-    "checked": "2026-12-16",
-    "inventoried": "2026-12-16",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "brooks-context-first",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "brooks-weak-signals-strong-breakouts-2014"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "brooks-weak-signals-strong-breakouts-2014",
-        "url": "https://www.brookstradingcourse.com/trading-strategies/trading-range-weak-signal-bar-needs-breakout/",
-        "sourceTitle": "Weak signals need strong breakouts",
-        "sourceTitleZh": "Al Brooks｜弱訊號需要強突破",
-        "authorConfirmed": "Al Brooks（原頁署名 Al）",
-        "published": "2014-04-14",
-        "dateNoteZh": "署名欄寫 April 14, 2014；頁面未列修訂日。內文的「Today」指 2014-04-14 當天的 E-mini 日內圖。頁首標題與文章標題的用字略有不同，意思相同。",
-        "readScope": "實讀全文三段：前言、強勢動能下的交易、強勢動能之後的價格測試（原文小標為英文）。附圖只見替代文字，看不到逐棒數值；未進入交易室或付費課程。",
-        "summaryZh": "Al 以 2014-04-14 的 E-mini 區間日說明：行情從弱買進訊號開始強力反轉時，多方若想提高勝算，可以等向上突破夠強，或等第二次進場訊號再買。他指出第 70 根是強訊號棒，卻不足以扭轉最後一段強勢下跌；下跌動能強時，第一次向上反轉多半有限，之後很可能回測低點。當天沒有出現第二次訊號，多數人仍判斷反轉夠強，在第 72、73 根收盤開始買進。",
-        "keyPointsZh": [
-          "弱訊號出現在區間日時，可以等強勢突破或第二次進場，再追求較高勝算。",
-          "單看棒形是強訊號棒，也可能不足以扭轉前面的強勢走勢；先看動能與位置。",
-          "作者另寫多數主要趨勢反轉約有 40% 成功機率，靠較大的報酬風險比讓交易者方程式為正；這是作者的經驗估計，文中未附樣本或期間。"
-        ],
-        "limitsZh": "2014 年單日 E-mini 圖的逐棒評論，棒號對應原圖；本站未取得原圖數值，不重建當天行情。等待強突破、分批買進都是作者對當日情境的描述，不是本站規則，也不能直接套用到微台或 BTC。40% 是作者對主要趨勢反轉的估計，不是本站實測。",
-        "status": "body-summary",
-        "checked": "2026-12-16",
-        "inventoried": "2026-12-16",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "bulls should wait until the upside breakout is strong and then buy",
-          "zh": "多方應該等到向上突破夠強，再買進。",
-          "scope": "前言段，描述區間日裡從弱買進訊號開始的反轉。"
-        },
-        "termNotes": [
-          {
-            "en": "Weak signal bar",
-            "zh": "弱訊號棒",
-            "note": "作者用來描述不足以扭轉前一段走勢的訊號棒；強弱要放回當時的動能與位置判斷。"
-          },
-          {
-            "en": "Second entry",
-            "zh": "第二次進場",
-            "note": "第一次反轉嘗試之後的再一次訊號。本站不把它當成固定勝率。"
-          },
-          {
-            "en": "Trader's Equation",
-            "zh": "交易者方程式",
-            "note": "作者的用語：比較成功機率乘以報酬、失敗機率乘以風險。"
-          }
-        ],
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/trading-strategies/trading-range-weak-signal-bar-needs-breakout/"
-          ],
-          "accessMethod": "實讀公開英文文章正文",
-          "scope": "文章正文三段；不含側欄、交易室頁面與付費課程。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2014-04-14",
-    "dateNoteZh": "署名欄寫 April 14, 2014；頁面未列修訂日。內文的「Today」指 2014-04-14 當天的 E-mini 日內圖。頁首標題與文章標題的用字略有不同，意思相同。",
-    "keyPointsZh": [
-      "弱訊號出現在區間日時，可以等強勢突破或第二次進場，再追求較高勝算。",
-      "單看棒形是強訊號棒，也可能不足以扭轉前面的強勢走勢；先看動能與位置。",
-      "作者另寫多數主要趨勢反轉約有 40% 成功機率，靠較大的報酬風險比讓交易者方程式為正；這是作者的經驗估計，文中未附樣本或期間。"
-    ],
-    "limitsZh": "2014 年單日 E-mini 圖的逐棒評論，棒號對應原圖；本站未取得原圖數值，不重建當天行情。等待強突破、分批買進都是作者對當日情境的描述，不是本站規則，也不能直接套用到微台或 BTC。40% 是作者對主要趨勢反轉的估計，不是本站實測。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/trading-strategies/trading-range-weak-signal-bar-needs-breakout/"
-      ],
-      "accessMethod": "實讀公開英文文章正文",
-      "scope": "文章正文三段；不含側欄、交易室頁面與付費課程。"
-    },
-    "shortExcerpt": {
-      "en": "bulls should wait until the upside breakout is strong and then buy",
-      "zh": "多方應該等到向上突破夠強，再買進。",
-      "scope": "前言段，描述區間日裡從弱買進訊號開始的反轉。"
-    },
-    "termNotes": [
-      {
-        "en": "Weak signal bar",
-        "zh": "弱訊號棒",
-        "note": "作者用來描述不足以扭轉前一段走勢的訊號棒；強弱要放回當時的動能與位置判斷。"
-      },
-      {
-        "en": "Second entry",
-        "zh": "第二次進場",
-        "note": "第一次反轉嘗試之後的再一次訊號。本站不把它當成固定勝率。"
-      },
-      {
-        "en": "Trader's Equation",
-        "zh": "交易者方程式",
-        "note": "作者的用語：比較成功機率乘以報酬、失敗機率乘以風險。"
-      }
-    ],
-    "editorNotesZh": [],
-    "authorConfirmed": "Al Brooks（原頁署名 Al）"
-  },
-  {
-    "id": "a38fbe527b13fd0335d4",
-    "url": "https://www.brookstradingcourse.com/price-action/professional-price-action-trader/",
-    "sourceTitle": "Becoming a professional price action trader",
-    "titleZh": "成為專業價格行為交易者：Ali 的學習路線",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Ali 把學習描述為反覆複習與實作的螺旋：先理解概念，再找自己的圖例、連接日內結構與較高週期背景，練習進場與持倉管理，並用筆記檢討。刻意練習須先選市場、情境與少數設定，訂出可衡量的執行目標，再逐步轉入較小部位的實務練習。",
-    "readScope": "已讀公開正文：能力目標、螺旋學習、讀書與筆記、舒適圈、刻意練習、訊號與設定的區分及結語；未觀看文中連結的課程或練習影片。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "b-roadmap"
-      },
-      {
-        "kind": "review",
-        "id": "b-roadmap"
-      }
-    ],
-    "resourceIds": [
-      "b-roadmap"
-    ],
-    "legacyObservations": [
-      {
-        "id": "b-roadmap",
-        "scope": "公開文章已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "b-roadmap",
-        "url": "https://www.brookstradingcourse.com/price-action/professional-price-action-trader/",
-        "sourceTitle": "Becoming a professional price action trader",
-        "sourceTitleZh": "成為專業價格行為交易者：Ali 的學習路線",
-        "checked": "2026-10-29",
-        "published": "2022-02-21",
-        "status": "body-summary",
-        "attributionNoteZh": "原頁署名 Ali，與既有索引的 Ali Moin-Afshari 歸屬一致；本文是客座文章，螺旋學習模型與練習建議不標成 Brooks 親筆教材。",
-        "readScope": "已讀公開正文：能力目標、螺旋學習、讀書與筆記、舒適圈、刻意練習、訊號與設定的區分及結語；未觀看文中連結的課程或練習影片。",
-        "summaryZh": "Ali 把學習描述為反覆複習與實作的螺旋：先理解概念，再找自己的圖例、連接日內結構與較高週期背景，練習進場與持倉管理，並用筆記檢討。刻意練習須先選市場、情境與少數設定，訂出可衡量的執行目標，再逐步轉入較小部位的實務練習。",
-        "keyPointsZh": [
-          "交易設定是形成中的價格結構；訊號棒則協助決定具體進場位置，兩者不能混用。",
-          "文中的練習年數、圖表數量及直覺模型效果，是作者經驗與主張，沒有在本站獨立驗證。"
-        ],
-        "limitsZh": "這是 Ali 的方法論，並非 Brooks 親筆或官方付費課逐字稿；不能把建議的練習量解讀為成功門檻或收益保證。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/price-action/professional-price-action-trader/"
-          ],
-          "accessMethod": "實際讀取英文客座文章並核對署名、日期",
-          "scope": "公開正文各節至 Appreciating the Challenge 結語；不含連結中的影音內容。"
-        },
-        "courseRefs": [],
-        "authorConfirmed": "Ali Moin-Afshari"
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": "2022-02-21",
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "交易設定是形成中的價格結構；訊號棒則協助決定具體進場位置，兩者不能混用。",
-      "文中的練習年數、圖表數量及直覺模型效果，是作者經驗與主張，沒有在本站獨立驗證。"
-    ],
-    "limitsZh": "這是 Ali 的方法論，並非 Brooks 親筆或官方付費課逐字稿；不能把建議的練習量解讀為成功門檻或收益保證。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/price-action/professional-price-action-trader/"
-      ],
-      "accessMethod": "實際讀取英文客座文章並核對署名、日期",
-      "scope": "公開正文各節至 Appreciating the Challenge 結語；不含連結中的影音內容。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Ali Moin-Afshari",
-    "attributionNoteZh": "原頁署名 Ali，與既有索引的 Ali Moin-Afshari 歸屬一致；本文是客座文章，螺旋學習模型與練習建議不標成 Brooks 親筆教材。"
-  },
-  {
-    "id": "a5494bc19eba3fb1e875",
-    "url": "https://tw.tradingview.com/support/solutions/43000516459/",
-    "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
-    "titleZh": "TradingView 市場深度：買賣掛量與報價來源",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
-    "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 17
-      },
-      {
-        "kind": "review",
-        "id": "source-b68-tradingview-dom"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b68-tradingview-dom",
-        "url": "https://tw.tradingview.com/support/solutions/43000516459/",
-        "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
-        "sourceTitleZh": "TradingView 市場深度：買賣掛量與報價來源",
-        "authorConfirmed": "TradingView 支援中心",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
-        "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
-        "keyPointsZh": [
-          "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
-        ],
-        "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
-        "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
-        "evidence": {
-          "urls": [
-            "https://tw.tradingview.com/support/solutions/43000516459/"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
-        },
-        "courseRefs": [],
-        "inventoried": "2026-12-11"
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
-    "keyPointsZh": [
-      "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
-    ],
-    "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
-    "evidence": {
-      "urls": [
-        "https://tw.tradingview.com/support/solutions/43000516459/"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView 支援中心"
   }
 ]

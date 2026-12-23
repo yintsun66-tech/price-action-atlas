@@ -1,33 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900" role="img" aria-labelledby="t d">
-<title id="t">候選到期，委託不一定跟著到期</title>
-<desc id="d">候選 C 在 10:05 收 100.8 時條件成立，研究期限到 10:15 前。10:05:01 紙上模擬買進限價 101、2 口，當時賣方 101 只有 1 口、102 有 3 口。IOC 成交 1 口，剩 1 口立即取消；FOK 無法一次成交 2 口，整筆取消、0 口；ROD 先成交 1 口，剩 1 口掛在 101，10:20 有人在 101 賣出時成交，這一口發生在候選到期之後。本站原創合成教學圖，不是真實行情、成交或期貨商介面。</desc>
-<rect width="640" height="900" rx="24" fill="#f0f5f9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620" role="img" aria-labelledby="t d">
+<title id="t">候選到期，委託不會自動跟著取消</title>
+<desc id="d">假設 12/01 09:00:05 買進台積電限價 2,270、2 張；賣方 2,270 有 1 張、2,275 有 3 張。IOC 成交 1 張、取消 1 張；FOK 整筆取消；ROD 成交 1 張，剩 1 張排隊，10:20 成交時已超過 10:15 的研究期限。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="620" rx="22" fill="#f0f5f9"/>
 <g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
-  <text x="30" y="52" font-size="31" font-weight="700">候選到期，委託不一定跟著到期</text>
-  <text x="30" y="90" font-size="23" fill="#4b5d6e">合成練習｜紙上模擬買進限價 101、2 口</text>
-  <rect x="22" y="110" width="596" height="214" rx="18" fill="#fff"/>
-  <text x="42" y="152" font-size="24" font-weight="700">10:05</text>
-  <text x="170" y="152" font-size="24">收 100.8，候選 C 條件成立</text>
-  <text x="42" y="196" font-size="24" font-weight="700">10:05:01</text>
-  <text x="170" y="196" font-size="24">賣方 101 有 1 口、102 有 3 口</text>
-  <text x="42" y="240" font-size="24" font-weight="700" fill="#9b671d">10:15</text>
-  <text x="170" y="240" font-size="24" fill="#9b671d">候選 C 的研究期限結束</text>
-  <text x="42" y="284" font-size="24" font-weight="700">10:20</text>
-  <text x="170" y="284" font-size="24">有人在 101 賣出 1 口</text>
-  <rect x="22" y="340" width="596" height="140" rx="18" fill="#fff" stroke="#20758c" stroke-width="3"/>
-  <text x="42" y="380" font-size="25" font-weight="700" fill="#20758c">IOC｜立即成交否則取消</text>
-  <text x="42" y="420" font-size="24">10:05:01 成交 1 口，剩 1 口立即取消</text>
-  <text x="42" y="458" font-size="24" font-weight="700">最後持有 1 口</text>
-  <rect x="22" y="494" width="596" height="140" rx="18" fill="#fff" stroke="#586272" stroke-width="3"/>
-  <text x="42" y="534" font-size="25" font-weight="700" fill="#586272">FOK｜立即全部成交否則取消</text>
-  <text x="42" y="574" font-size="24">101 只有 1 口，102 高於限價不能用</text>
-  <text x="42" y="612" font-size="24" font-weight="700">整筆取消，0 口</text>
-  <rect x="22" y="648" width="596" height="176" rx="18" fill="#fff" stroke="#9d4f51" stroke-width="3"/>
-  <text x="42" y="688" font-size="25" font-weight="700" fill="#9d4f51">ROD｜當盤有效</text>
-  <text x="42" y="728" font-size="24">先成交 1 口，剩 1 口掛在 101 排隊</text>
-  <text x="42" y="766" font-size="24">10:20 第 2 口成交，候選已在 10:15 到期</text>
-  <text x="42" y="804" font-size="24" font-weight="700">1 口計畫內＋1 口計畫外</text>
-  <text x="30" y="854" font-size="21">候選期限是自己的規則，到期前要自己刪單</text>
-  <text x="30" y="884" font-size="19" fill="#4b5d6e">原創合成示意 · 非真實行情、成交或期貨商介面</text>
+<text x="30" y="46" font-size="25" font-weight="700">候選到期，委託不會自動跟著取消</text>
+<text x="30" y="80" font-size="19">假設 12/01 09:00:05 買進台積電限價 2,270、2 張</text>
+<text x="30" y="110" font-size="18" fill="#4b5d6e">賣方 2,270 有 1 張、2,275 有 3 張（假設）；候選期限 10:15 前</text>
+<rect x="22" y="130" width="596" height="96" rx="16" fill="#fff"/>
+<text x="42" y="170" font-size="22" font-weight="700">IOC</text>
+<text x="130" y="168" font-size="18.5">成交 1 張，剩 1 張立即取消</text>
+<text x="130" y="202" font-size="18.5" fill="#4b5d6e">10:15 之後：沒有剩單</text>
+<rect x="22" y="238" width="596" height="96" rx="16" fill="#fff"/>
+<text x="42" y="278" font-size="22" font-weight="700">FOK</text>
+<text x="130" y="276" font-size="18.5">2,270 只有 1 張，整筆取消，0 張</text>
+<text x="130" y="310" font-size="18.5" fill="#4b5d6e">10:15 之後：沒有剩單</text>
+<rect x="22" y="346" width="596" height="96" rx="16" fill="#fff"/>
+<text x="42" y="386" font-size="22" font-weight="700">ROD</text>
+<text x="130" y="384" font-size="18.5">成交 1 張，剩 1 張掛在 2,270</text>
+<text x="130" y="418" font-size="18.5" fill="#9b4a12">10:20 第 2 張成交：晚於期限，另記計畫外</text>
+<text x="30" y="482" font-size="19">ROD 當日有效，到收盤才失效。</text>
+<text x="30" y="512" font-size="19" font-weight="700">要讓研究期限生效，得在 10:15 前自己刪單。</text>
+<text x="30" y="552" font-size="17" fill="#4b5d6e">2,270 是 12/01 的真實開盤價；張數、順序與時間是假設。</text>
+<text x="30" y="594" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

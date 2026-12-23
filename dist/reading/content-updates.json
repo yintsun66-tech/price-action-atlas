@@ -2,6 +2,38 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch131-20261223",
+      "collected": "2026-12-23",
+      "updated": "2026-12-23",
+      "timezone": "Asia/Taipei",
+      "description": "第六組七篇的例子換成台積電（2330）真實日線：看圖筆記四篇、交易日誌、交易計畫、努力與結果。另更正 12/22 的成交量，並實讀三篇 Brad Wolff 日報。",
+      "articles": [],
+      "referencedArticles": [
+        "louie-chart-notes",
+        "louie-wait-cancel",
+        "louie-replay-audit",
+        "louie-context-pairs",
+        "practice-journal-before-after",
+        "practice-plan-not-stop-only",
+        "wyckoff-effort",
+        "pp2-signal-gap",
+        "bp2-breakout-followthrough",
+        "ict-structure",
+        "licensed-trends",
+        "licensed-continuation-reversal"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/analysis/emini-outside-up-bad-context-for-bulls/",
+        "https://www.brookstradingcourse.com/analysis/emini-low-1-but-bad-context/",
+        "https://www.brookstradingcourse.com/analysis/emini-large-gap-down-on-open/"
+      ],
+      "notes": [
+        "更正：12/22 的成交股數改為 23,705,444。先前的 23,081,444 取自當天下午的檔案，隔天清晨更新後股數較多；開高低收沒有變。",
+        "委託簿張數、盤中先後、成交回報與帳戶仍是假設。",
+        "三篇日報都沒有附樣本，文中的機率說法不當作台積電的機率。"
+      ]
+    },
+    {
       "id": "content-batch130-20261223",
       "collected": "2026-12-23",
       "updated": "2026-12-23",

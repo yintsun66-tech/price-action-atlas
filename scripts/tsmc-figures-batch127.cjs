@@ -56,16 +56,16 @@ function twoPanels({title, sub, desc, left, right, height = 300, rows}) {
   const title = '兩個隔天量都縮小，收盤位置不同';
   const top = 104, rowsOut = [];
   const ratios = pairs.map(([a, b]) => day(b).shares / day(a).shares);
-  need(ratios[0].toFixed(3) === '0.598' && ratios[1].toFixed(3) === '0.800', 'volume ratios');
+  need(ratios[0].toFixed(3) === '0.598' && ratios[1].toFixed(3) === '0.822', 'volume ratios');
   pairs.forEach(([a, b, edge], i) => {
     const y = top + i * 206, A = day(a), B = day(b), scale = 330 / 6800;
     const bar = (yy, item, fill) => ['<rect x="150" y="' + yy + '" width="' + kit.round1(item.shares / 1e4 * scale) + '" height="30" rx="4" fill="' + fill + '"/>', t(142, yy + 21, label(item), 18, css.end), t(162 + item.shares / 1e4 * scale, yy + 21, wan(item.shares) + ' 萬股', 18)];
     rowsOut.push(box(22, y, 596, 190), t(42, y + 32, (i ? 'B' : 'A') + '｜上緣 ' + n(edge), 20, css.bold), bar(y + 48, A, '#8fb7dd'), bar(y + 90, B, '#c9dcee'),
       t(42, y + 160, '隔天是突破日的 ' + (ratios[i] * 100).toFixed(1) + '%；收 ' + n(B.c) + (B.c > edge ? '，在上緣外側' : '，回到上緣內'), 19, B.c > edge ? css.blue : css.rust));
   });
-  const svg = frame(640, 590, title, about + '11/30 成交 6,730 萬股，12/01 4,025 萬股，是 59.8%，收 2,280 在外側；12/21 成交 2,884 萬股，12/22 2,308 萬股，是 80.0%，收 2,145 回到線內。' + source + '。', [
+  const svg = frame(640, 590, title, about + '11/30 成交 6,730 萬股，12/01 4,025 萬股，是 59.8%，收 2,280 在外側；12/21 成交 2,884 萬股，12/22 2,371 萬股，是 82.2%，收 2,145 回到線內。' + source + '。', [
     t(30, 46, title, 25, css.bold), t(30, 78, '台積電真實日線的成交股數', 18, css.muted), rowsOut, t(30, 546, '量縮得比較少的那一次，反而收回線內。只有兩次，不能當統計。', 18.5), t(30, 574, source, 14.5, css.muted)]);
-  add('breakout-same-volume-close-side', svg, title, '11/30 成交 6,730 萬股、12/01 4,025 萬股，是 59.8%，收 2,280 在 2,180 外側；12/21 成交 2,884 萬股、12/22 2,308 萬股，是 80.0%，收 2,145，回到 2,165 以內。', '成交股數取自台積電真實日線。這張圖比較收盤位置，不推論買賣雙方的意圖。', {afterSection:8});
+  add('breakout-same-volume-close-side', svg, title, '11/30 成交 6,730 萬股、12/01 4,025 萬股，是 59.8%，收 2,280 在 2,180 外側；12/21 成交 2,884 萬股、12/22 2,371 萬股，是 82.2%，收 2,145，回到 2,165 以內。', '成交股數取自台積電真實日線。這張圖比較收盤位置，不推論買賣雙方的意圖。', {afterSection:8});
 }
 { // Failed breakout overview
   const title = '收在 2,180 外側、收回、再站上、又收回';

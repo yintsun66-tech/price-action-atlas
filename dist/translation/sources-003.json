@@ -1,5 +1,284 @@
 [
   {
+    "id": "fb338069a7d0473daf44",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/",
+    "sourceTitle": "Emini bears want breakout below 8-bar tight trading range",
+    "titleZh": "Brad Wolff｜八棒緊密區間與尾盤突破",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "日線段描述八棒緊密區間內強多頭棒之後接空頭棒，保留向上續行和向下突破的兩種假說。盤後另描述當日五分鐘盤面到尾盤才出現向下突破。",
+    "readScope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-153309"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-range-location",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "brad-20220609-eight-bar-tight-range"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-153309"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-153309",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-20220609-eight-bar-tight-range",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/",
+        "sourceTitle": "Emini bears want breakout below 8-bar tight trading range",
+        "sourceTitleZh": "Brad Wolff｜八棒緊密區間與尾盤突破",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2022-06-09",
+        "inventoried": "2026-10-30",
+        "dateNoteZh": "以日報頁發布日為準。盤後段落獨立標示，未核對更新的確切時刻。",
+        "readScope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。",
+        "summaryZh": "日線段描述八棒緊密區間內強多頭棒之後接空頭棒，保留向上續行和向下突破的兩種假說。盤後另描述當日五分鐘盤面到尾盤才出現向下突破。",
+        "limitsZh": "用於區分日線觀察、盤前預期及事後盤內結果。所述尾盤下破是日內區間，不能當成日線八棒區間已經確認跌破。",
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "18D",
+            "topic": "緊密交易區間、窄平台與限價單市場",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18d-trading-ranges/",
+            "relation": "相關主題補讀"
+          }
+        ],
+        "status": "body-summary",
+        "checked": "2026-12-14",
+        "keyPointsZh": [
+          "先記區間所屬週期，再核對突破發生的位置與時間。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/"
+          ],
+          "accessMethod": "原作者網站的公開英文正文",
+          "scope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "18D",
+        "topic": "緊密交易區間、窄平台與限價單市場",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18d-trading-ranges/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2022-06-09",
+    "dateNoteZh": "以日報頁發布日為準。盤後段落獨立標示，未核對更新的確切時刻。",
+    "keyPointsZh": [
+      "先記區間所屬週期，再核對突破發生的位置與時間。"
+    ],
+    "limitsZh": "用於區分日線觀察、盤前預期及事後盤內結果。所述尾盤下破是日內區間，不能當成日線八棒區間已經確認跌破。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-8-bar-tight-trading-range/"
+      ],
+      "accessMethod": "原作者網站的公開英文正文",
+      "scope": "實讀盤前 E-mini 日線、五分鐘及夜盤段、EURUSD 日線、盤後摘要與作者回覆。未看交易室影片。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
+    "id": "fde561fbcd9f88b70690",
+    "url": "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/",
+    "sourceTitle": "Relative Volume at Time",
+    "titleZh": "TradingView｜成交量用相同時段做歷史比較",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "特定時間相對成交量以每期起點作基準，從歷史期間挑時間偏移相同的棒。當期量除以相應歷史量的平均值，可用單根量或從起點累積的量。當前棒未結束時讀值可能偏低；歷史期間缺了該偏移棒時，平台文件說明會取該期較早的最後一根可用棒。",
+    "readScope": "實讀定義、計算範例、未收線及缺少同一偏移棒的處理，以及三項設定。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "tv-relative-volume-at-time-offset"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-relative-volume-at-time-offset",
+        "url": "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/",
+        "sourceTitle": "Relative Volume at Time",
+        "sourceTitleZh": "TradingView｜成交量用相同時段做歷史比較",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "body-summary",
+        "dateNoteZh": "公開說明頁未見個別發布或修訂日。",
+        "readScope": "實讀定義、計算範例、未收線及缺少同一偏移棒的處理，以及三項設定。",
+        "summaryZh": "特定時間相對成交量以每期起點作基準，從歷史期間挑時間偏移相同的棒。當期量除以相應歷史量的平均值，可用單根量或從起點累積的量。當前棒未結束時讀值可能偏低；歷史期間缺了該偏移棒時，平台文件說明會取該期較早的最後一根可用棒。",
+        "keyPointsZh": [
+          "比較時一併記下期初基準、歷史期數和單棒或累積設定。",
+          "本站六根棒例題自行固定兩個完整窗口。缺資料時另列缺漏，未採用平台的回退規則。"
+        ],
+        "limitsZh": "官方說明是工具計算口徑。本輪未執行平台，也沒有把例題設定視為指標預設值或績效結論。",
+        "shortExcerpt": {
+          "en": "its average over similar historical time points",
+          "zh": "相近歷史時點的平均值",
+          "scope": "指標用距離各期起點的時間偏移，選擇相對應的歷史棒。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/"
+          ],
+          "accessMethod": "直接讀取公開官方文件",
+          "scope": "正文定義、計算與設定，不包含圖片。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開說明頁未見個別發布或修訂日。",
+    "keyPointsZh": [
+      "比較時一併記下期初基準、歷史期數和單棒或累積設定。",
+      "本站六根棒例題自行固定兩個完整窗口。缺資料時另列缺漏，未採用平台的回退規則。"
+    ],
+    "limitsZh": "官方說明是工具計算口徑。本輪未執行平台，也沒有把例題設定視為指標預設值或績效結論。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "正文定義、計算與設定，不包含圖片。"
+    },
+    "shortExcerpt": {
+      "en": "its average over similar historical time points",
+      "zh": "相近歷史時點的平均值",
+      "scope": "指標用距離各期起點的時間偏移，選擇相對應的歷史棒。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "fe7b1f4f28bb8afc785c",
+    "url": "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-08a-weak-signal-bar-still-can-be-good/",
+    "sourceTitle": "Video 08A - weak signal bar - still can be good",
+    "titleZh": "Brooks Trading Course 公開支援論壇｜看起來很弱的訊號棒，仍可能是好的交易？",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者問：圖中標記的那根棒，以初學者的眼光看只是交易區間裡的普通棒，為什麼算訊號棒。會員 Julian 認為背景是楔形底，裡面還有較小的楔形，這根棒本身上影線長、只收在中點之上，力道不大，交易想法來自背景。會員 Sol 則把同一段讀成交易區間（階梯形、重疊、影線長），認為這根棒是限價單主導的區間棒，並說背景優先。",
+    "readScope": "實讀全部 3 則公開貼文（閱讀不需登入）。原帖只附截圖，讀不到價格數值；Sol 提到的課程投影片編號，官方 08A 頁面只公開標題，本站未觀看課程內容。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-candle-evidence",
+        "index": 8
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-08a-weak-signal-bar"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-08a-weak-signal-bar",
+        "url": "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-08a-weak-signal-bar-still-can-be-good/",
+        "sourceTitle": "Video 08A - weak signal bar - still can be good",
+        "sourceTitleZh": "Brooks Trading Course 公開支援論壇｜看起來很弱的訊號棒，仍可能是好的交易？",
+        "authorConfirmed": "發問者 Rafael；回覆者為會員 Julian、Sol（頁面只標示會員，未見 Al Brooks、版主或課程團隊）",
+        "published": "2026-07-21",
+        "dateNoteZh": "首帖 21/07/2026 11:42 pm，末帖 01/08/2026 9:00 am（頁面日期為日/月/年，時區未標）；共 3 則，單頁。",
+        "readScope": "實讀全部 3 則公開貼文（閱讀不需登入）。原帖只附截圖，讀不到價格數值；Sol 提到的課程投影片編號，官方 08A 頁面只公開標題，本站未觀看課程內容。",
+        "summaryZh": "發問者問：圖中標記的那根棒，以初學者的眼光看只是交易區間裡的普通棒，為什麼算訊號棒。會員 Julian 認為背景是楔形底，裡面還有較小的楔形，這根棒本身上影線長、只收在中點之上，力道不大，交易想法來自背景。會員 Sol 則把同一段讀成交易區間（階梯形、重疊、影線長），認為這根棒是限價單主導的區間棒，並說背景優先。",
+        "keyPointsZh": [
+          "兩位會員對棒形的描述相近，分歧在背景要標成楔形底還是交易區間。",
+          "這串可以當作反例：棒形弱不等於不能交易，棒形強也不等於好買點，關鍵在背景欄怎麼寫。"
+        ],
+        "limitsZh": "會員之間的討論，沒有 Al Brooks 或課程團隊的回覆，也沒有標示已解決。原帖截圖未取得數值；投影片內容本站未觀看。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "What matters is the context first and foremost.",
+          "zh": "最重要的首先是背景。",
+          "scope": "會員 Sol 於 01/08/2026 的回覆。"
+        },
+        "termNotes": [
+          {
+            "en": "Wedge bottom",
+            "zh": "楔形底",
+            "note": "三段推進的下跌末端；會員 Julian 用它說明背景。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-08a-weak-signal-bar-still-can-be-good/"
+          ],
+          "accessMethod": "實讀 Brooks Trading Course 公開支援論壇（閱讀不需登入）",
+          "scope": "全部 3 則貼文；不含附圖數值與課程影片。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-07-21",
+    "dateNoteZh": "首帖 21/07/2026 11:42 pm，末帖 01/08/2026 9:00 am（頁面日期為日/月/年，時區未標）；共 3 則，單頁。",
+    "keyPointsZh": [
+      "兩位會員對棒形的描述相近，分歧在背景要標成楔形底還是交易區間。",
+      "這串可以當作反例：棒形弱不等於不能交易，棒形強也不等於好買點，關鍵在背景欄怎麼寫。"
+    ],
+    "limitsZh": "會員之間的討論，沒有 Al Brooks 或課程團隊的回覆，也沒有標示已解決。原帖截圖未取得數值；投影片內容本站未觀看。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/08-candles-setups-and-signal-bars/video-08a-weak-signal-bar-still-can-be-good/"
+      ],
+      "accessMethod": "實讀 Brooks Trading Course 公開支援論壇（閱讀不需登入）",
+      "scope": "全部 3 則貼文；不含附圖數值與課程影片。"
+    },
+    "shortExcerpt": {
+      "en": "What matters is the context first and foremost.",
+      "zh": "最重要的首先是背景。",
+      "scope": "會員 Sol 於 01/08/2026 的回覆。"
+    },
+    "termNotes": [
+      {
+        "en": "Wedge bottom",
+        "zh": "楔形底",
+        "note": "三段推進的下跌末端；會員 Julian 用它說明背景。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 Rafael；回覆者為會員 Julian、Sol（頁面只標示會員，未見 Al Brooks、版主或課程團隊）"
+  },
+  {
     "id": "febf783068f48566709c",
     "url": "https://www.youtube.com/watch?v=91h0Dw9jwQ0",
     "sourceTitle": "Trader Training Call With Price Action Trader Al Brooks",
@@ -791,7 +1070,7 @@
         "articleId": "licensed-trends",
         "scope": "Trends 主標題下的三段正文與一行製圖占位文字，加上完整 Up-Trend 子小節的一段正文（拆為三句對照）；不含 Range-bound / Oscillating 或其他小節。",
         "license": "CC BY-SA 4.0",
-        "revision": "2026-12-22"
+        "revision": "2026-12-23"
       },
       {
         "articleId": "licensed-range-consolidation",
@@ -803,7 +1082,7 @@
         "articleId": "licensed-continuation-reversal",
         "scope": "章首三段導言（第三段為原表引介）及含十一列的上／下趨勢型態原表，加上 Patterns 父節七段正文、一行占位文字與延續、反轉、K 線三個完整子小節。依各部分原順序對照；不含其餘主節、導覽或來源圖片，不宣稱整章全文核對完成。",
         "license": "CC BY-SA 4.0",
-        "revision": "2026-12-22"
+        "revision": "2026-12-23"
       },
       {
         "articleId": "licensed-support-resistance",
@@ -3492,104 +3771,5 @@
     "legacyObservations": [],
     "reviews": [],
     "courseRefs": []
-  },
-  {
-    "id": "040f0d8f5662cb77fa7b",
-    "url": "https://www.quantsystems.ca/course/sa2",
-    "sourceTitle": "Systems Academy 2",
-    "titleZh": "Systems Academy｜正式課程入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-sa2"
-      }
-    ],
-    "resourceIds": [
-      "qs-sa2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-sa2",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
-    ]
-  },
-  {
-    "id": "04353ce5be7dcddc82d0",
-    "url": "https://www.youtube.com/watch?v=oEmi2H2TCuM",
-    "sourceTitle": "SP500 E-mini Bear Spike and Channel, Tight TR, and Trend Resumption -  March 12, 2026",
-    "titleZh": "Brooks 共享影片｜區間與通道",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-oEmi2H2TCuM"
-      }
-    ],
-    "resourceIds": [
-      "yt-oEmi2H2TCuM"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-oEmi2H2TCuM",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "0456e3d0b7d0423aab79",
-    "url": "https://www.youtube.com/watch?v=H3CjEmT7qEo",
-    "sourceTitle": "E-mini S&P500 Big Gap Up on Open Then Sideways Trading Range Day - September 11, 2026",
-    "titleZh": "Brooks 共享影片｜區間與通道",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-H3CjEmT7qEo"
-      }
-    ],
-    "resourceIds": [
-      "yt-H3CjEmT7qEo"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-H3CjEmT7qEo",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
   }
 ]

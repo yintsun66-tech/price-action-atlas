@@ -1,26 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="704" viewBox="0 0 640 704" role="img">
-<title>用前後相同的時間窗口看相對成交量</title>
-<rect width="640" height="704" rx="24" fill="#f0f5f9"/>
-<g fill="#18394f" font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" font-size="27">
-  <text x="31" y="54" font-size="36" font-weight="700">量比要把兩邊的時間對齊</text>
-  <text x="31" y="94">合成資料｜同一契約，量以口數計</text>
-  <circle cx="48" cy="136" r="8" fill="#20758c"/><text x="67" y="145">今天</text>
-  <circle cx="227" cy="136" r="8" fill="#93a7bb"/><text x="248" y="145">歷史對應窗口均量</text>
-  <rect x="24" y="166" width="592" height="156" rx="17" fill="#fff"/>
-  <text x="43" y="207" font-size="30" font-weight="700">09:00–09:05</text>
-  <rect x="50" y="225" width="180" height="26" rx="6" fill="#20758c"/><text x="242" y="247">60</text>
-  <rect x="50" y="263" width="120" height="26" rx="6" fill="#93a7bb"/><text x="180" y="285">40</text>
-  <text x="426" y="267" font-size="34" font-weight="700">1.50 倍</text>
-  <rect x="24" y="336" width="592" height="156" rx="17" fill="#fff"/>
-  <text x="43" y="377" font-size="30" font-weight="700">09:05–09:10</text>
-  <rect x="50" y="395" width="90" height="26" rx="6" fill="#20758c"/><text x="151" y="417">30</text>
-  <rect x="50" y="433" width="180" height="26" rx="6" fill="#93a7bb"/><text x="242" y="455">60</text>
-  <text x="426" y="437" font-size="34" font-weight="700">0.50 倍</text>
-  <rect x="24" y="506" width="592" height="156" rx="17" fill="#fff"/>
-  <text x="43" y="547" font-size="30" font-weight="700">09:00–09:10</text>
-  <rect x="50" y="565" width="270" height="26" rx="6" fill="#20758c"/><text x="329" y="587">90</text>
-  <rect x="50" y="603" width="300" height="26" rx="6" fill="#93a7bb"/><text x="361" y="625">100</text>
-  <text x="426" y="607" font-size="34" font-weight="700">0.90 倍</text>
-  <text x="31" y="694" font-size="24">全棒數值到 09:10 確認後才可使用</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="t d">
+<title id="t">同進度比較：前兩天 0.72 倍，整週 1.07 倍</title>
+<desc id="d">台積電 2026 年真實日線。12/14 這一週前兩天成交約 6,529 萬股，前兩週的前兩天平均約 9,066 萬股，0.72 倍；整週約 19,482 萬股，前兩週平均約 18,198 萬股，1.07 倍。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="560" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">同進度比較：前兩天 0.72 倍，整週 1.07 倍</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 12/14 至 12/18 這一週的成交股數</text>
+<rect x="22" y="98" width="596" height="116" rx="16" fill="#fff"/>
+<text x="42" y="122" font-size="20" font-weight="700">前兩天</text>
+<text x="150" y="156" font-size="17" text-anchor="end">本週</text>
+<rect x="160" y="136" width="97.9" height="26" rx="4" fill="#8fb7dd"/>
+<text x="267.9370595" y="155" font-size="17">6,529 萬</text>
+<text x="150" y="190" font-size="17" text-anchor="end">前兩週平均</text>
+<rect x="160" y="170" width="136" height="26" rx="4" fill="#c9dcee"/>
+<text x="305.9832635" y="189" font-size="17">9,066 萬</text>
+<text x="596" y="122" font-size="21" font-weight="700" text-anchor="end">0.72 倍</text>
+<rect x="22" y="228" width="596" height="116" rx="16" fill="#fff"/>
+<text x="42" y="252" font-size="20" font-weight="700">整週</text>
+<text x="150" y="286" font-size="17" text-anchor="end">本週</text>
+<rect x="160" y="266" width="292.2" height="26" rx="4" fill="#8fb7dd"/>
+<text x="462.230183" y="285" font-size="17">19,482 萬</text>
+<text x="150" y="320" font-size="17" text-anchor="end">前兩週平均</text>
+<rect x="160" y="300" width="273" height="26" rx="4" fill="#c9dcee"/>
+<text x="442.9710455" y="319" font-size="17">18,198 萬</text>
+<text x="596" y="252" font-size="21" font-weight="700" text-anchor="end">1.07 倍</text>
+<text x="30" y="380" font-size="19">12/15 收盤時，只能算出 0.72 倍。</text>
+<text x="30" y="410" font-size="19">1.07 倍要等 12/18 收盤；後三天是 1.42 倍。</text>
+<text x="30" y="440" font-size="19" fill="#9b4a12">6,529 ÷ 18,198 = 0.36 混用了兩種窗口。</text>
+<text x="30" y="484" font-size="18" fill="#4b5d6e">基準只有前兩週，由本站自訂。</text>
+<text x="30" y="534" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>
