@@ -1726,7 +1726,13 @@
         "label": "核對觸價順序與持倉狀態"
       }
     ],
-    "editorialUpdated": "2026-12-23"
+    "editorialUpdated": "2026-12-23",
+    "sourceCards": [
+      {
+        "id": "ali-band-trading-part-1",
+        "label": "勝率三成的系統怎麼賺錢"
+      }
+    ]
   },
   "wyckoff-template-uncertainty": {
     "question": "到 12/22 為止，台積電是在累積還是派發？",
@@ -2185,7 +2191,13 @@
     ],
     "editorialUpdated": "2026-12-23",
     "advancedFrom": 5,
-    "advancedLabel": "展開回撤取樣與停用練習"
+    "advancedLabel": "展開回撤取樣與停用練習",
+    "sourceCards": [
+      {
+        "id": "ali-band-trading-part-4",
+        "label": "等回檔再買，為什麼整體可能變差"
+      }
+    ]
   },
   "pa3-label-consistency": {
     "question": "兩人把第二次向上嘗試分別標在 12/09 與 12/10，誰數錯了？",
@@ -2953,7 +2965,13 @@
     ],
     "editorialUpdated": "2026-12-23",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜訓練資料的時間邊界"
+    "advancedLabel": "進階｜訓練資料的時間邊界",
+    "sourceCards": [
+      {
+        "id": "ali-becoming-professional",
+        "label": "把判斷寫成每一步只有是或否"
+      }
+    ]
   },
   "brooks-order-intent": {
     "question": "停損價到了，為什麼還不能記成已經賣出？",
@@ -3080,6 +3098,10 @@
     "advancedFrom": 5,
     "advancedLabel": "進階｜計算扣成本後的兩平勝率",
     "sourceCards": [
+      {
+        "id": "fsc-day-trading-tax-2025",
+        "label": "金管會報告：當沖占成交值四成"
+      },
       {
         "id": "barber-day-trader-skill-2014",
         "label": "台股當沖研究：一年賺錢和年年賺錢"
@@ -3456,7 +3478,15 @@
         "label": "用另一篇練習核對資料與判斷"
       }
     ],
-    "editorialUpdated": "2026-12-24"
+    "editorialUpdated": "2026-12-24",
+    "advancedFrom": 5,
+    "advancedLabel": "進階｜把一個月的看法記成預測",
+    "sourceCards": [
+      {
+        "id": "brad-september-forecast-log",
+        "label": "一個月的盤勢文章，有幾篇能核對"
+      }
+    ]
   },
   "brooks-workspace-routine": {
     "question": "畫面同時顯示兩個價格，該先核對哪個時間？",

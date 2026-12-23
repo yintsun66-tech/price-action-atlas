@@ -66,3 +66,7 @@
  .atlas-reading-figure>:not(.atlas-figure-viewport){padding-inline:20px}
  .atlas-reading-figure .atlas-figure-viewport{border-inline:0;border-radius:0}
 }
+/* An opened advanced part already shows its title in the summary line, so the section heading is kept for screen readers and links only. */
+.reader-advanced>section{position:relative}
+.reader-advanced>section>h2:first-child{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.reader-advanced[open]>summary{font-size:23px;line-height:1.5;margin-bottom:14px}

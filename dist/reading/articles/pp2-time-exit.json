@@ -57,6 +57,15 @@
         "甲以 2,155 進場，標記門檻是 2,200，前三根收盤 2,125、2,195、2,145，未達標。乙以 2,270 進場，前三根收盤 2,280、2,310、2,315，達標。達標的乙第四根收 2,260，到期退出仍虧 55 元；甲後面還沒有資料。兩者都不能從標記斷言之後的結果。保存已收線的三個數值，以及計畫是否曾被事後改寫。",
         "若第三根尚未收線就先觸及 2,175，先處理既定停損；若四根到期時行情中斷，記錄待退出和仍有持倉。每次回答「哪項事件最先發生？」再核對下一可用成交，才能把判斷錯誤和執行延遲分開。"
       ]
+    },
+    {
+      "heading": "進階｜方向後來對了，原本的單已經出場",
+      "paragraphs": [
+        "Brad Wolff 在 2026-09-03 寫，E-mini 較可能越過 8 月的高點。之後 9/10 跌破 9/1 的低點，9/16 跌到 7,600 附近；10/6 才漲到離 7,900 不到 3 點，中間隔了 22 個交易日。文章沒有給進場與停損。若有人在 9/3 買進，停損放在 9/1 低點下方，9/10 就會先出場。這個假設是本站加的。",
+        "台積電也有同樣的情形。假設 11/18 以收盤價 2,175 買進，停損放在當天低點 2,150 外一檔的 2,145，目標 2,335。11/19 最低 2,085，先碰到停損，每股虧 30 元。12/01 最高正好 2,335，目標到了，離進場已經 9 個交易日。這筆只能記虧 30 元，不能因為後來到價改成獲利。",
+        "反例｜也不能因此把停損拿掉。從 11/18 抱到 12/01，途中最低到 1,970，每股帳面虧 205 元，是原本停損的將近 7 倍。真的想等那麼久，進場前就要用這麼大的距離算張數，不能等到虧了才改。",
+        "這個例子是看過結果才挑的，只用來說明怎麼記帳。看法、期限、停損要寫在同一列：看法對不對，和這筆交易賺不賺，分開填。"
+      ]
     }
   ],
   "glossary": [
@@ -123,13 +132,61 @@
       "access": "2330 台積電 2026-11-13 至 12-22 的日成交資訊。官方開放資料只留最新一個交易日，較早的日線取自公開存檔 tw-market-opendata-daily 保存的官方原始檔，並核對檔案雜湊與第二份存檔。",
       "scope": "只取台積電的開高低收、漲跌價差、成交股數、成交金額與筆數。價格為原始成交價，未還原除權息；12-10 為除息日，每股配息 7 元。",
       "license": "政府資料開放授權條款－第1版；資料提供機關為臺灣證券交易所。"
+    },
+    {
+      "title": "Brad Wolff｜9/3 寫明較可能再測 8 月高點",
+      "originalTitle": "E-mini Bulls Getting Strong Reversal Up after Wedge Bull Flag",
+      "url": "https://www.brookstradingcourse.com/analysis/e-mini-bulls-getting-strong-reversal-up-after-wedge-bull-flag/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2026-09-03",
+      "checked": "2026-12-24",
+      "access": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2026-09-03；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜9/10 跌破 9/1 低點，仍預期附近有支撐",
+      "originalTitle": "E-mini Bulls Trying For Strong Reversal Up",
+      "url": "https://www.brookstradingcourse.com/analysis/e-mini-bulls-trying-for-strong-reversal-up/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2026-09-10",
+      "checked": "2026-12-24",
+      "access": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2026-09-10；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜9/17 決議後跌到 7,600，收盤留下影線",
+      "originalTitle": "E-mini Finding Support at 7,600 Round Number",
+      "url": "https://www.brookstradingcourse.com/analysis/e-mini-finding-support-at-7600-round-number/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2026-09-17",
+      "checked": "2026-12-24",
+      "access": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2026-09-17；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜10/7 離 7,900 差 3 點之後回檔",
+      "originalTitle": "E-mini Pullback after Test of 7,900 Round Number",
+      "url": "https://www.brookstradingcourse.com/analysis/e-mini-pullback-after-test-of-7900-round-number/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2026-10-07",
+      "checked": "2026-12-24",
+      "access": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2026-10-07；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
     }
   ],
   "courseRefs": [],
   "mode": "guide",
   "translationStatus": "全文翻譯待授權；本頁為原創技術導讀",
   "provenance": "來源摘要依列出的公開可讀文字。股價取自證交所公開的台積電日線；計算、門檻、委託、題目與練習由本站自編，不是作者的官方策略，也不是交易建議或回測結果。未重製原圖、影片或付費內容。",
-  "revision": "2026-12-23",
+  "revision": "2026-12-24",
   "batch": 2,
   "topic": "進出場",
   "caseQuiz": [
@@ -162,6 +219,16 @@
       ],
       "answerIndex": 0,
       "explanation": "早退可能少虧，也可能少賺，要用共同樣本扣成本後比較。"
+    },
+    {
+      "question": "11/18 以 2,175 買進，停損 2,145，11/19 觸發。12/01 價格到了原本的目標 2,335。紀錄怎麼寫？",
+      "choices": [
+        "改記獲利 160 元，因為方向正確",
+        "交易記虧損 30 元；另一欄記 12/01 才到目標",
+        "兩邊抵銷，不列入統計"
+      ],
+      "answerIndex": 1,
+      "explanation": "部位在 11/19 已經出場，之後的價格不屬於這筆交易。看法的結果可以另記，讓你檢查停損和期限是不是配得上原本的想法。"
     }
   ],
   "contentRevisions": [
@@ -184,6 +251,11 @@
       "id": "content-batch136",
       "date": "2026-12-23",
       "note": "更正查核說明：股價取自證交所公開的台積電日線，先前還寫著虛構或合成價格；同時統一引號與用詞。"
+    },
+    {
+      "id": "content-batch138",
+      "date": "2026-12-24",
+      "note": "新增一節：方向後來對了，原本的單已經出場；用台積電 11/18 到 12/01 的日線算。"
     }
   ]
 }

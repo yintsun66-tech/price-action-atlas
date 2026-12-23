@@ -509,7 +509,7 @@ test('切分前檢查實際可用時間，保留各起點當時的訓練名單',
   const register = articles.find(article => article.id === 'pa3-research-register');
   const lab = articles.find(article => article.id === 'practice-pattern-laboratory');
   assert.ok(register.caseQuiz.some(quiz=>/09:50 結束、10:05 才可用/.test(quiz.explanation)));
-  assert.match(lab.caseQuiz.at(-1).explanation,/兩個起點保留自己的快照及前處理參數/);
+  assert.ok(lab.caseQuiz.some(quiz=>/兩個起點保留自己的快照及前處理參數/.test(quiz.explanation)));
   const svg = read('images/study/pa3-label-availability-cutoff.svg');
   for (const row of events) for (const value of [row.start,row.end,row.available]) assert.ok(svg.includes(value));
 });
@@ -1812,4 +1812,29 @@ test('手機表格：平均欄寬，單字標籤、正負號與後面的數字�
   vm.runInNewContext(read('reading-guide.js'), Object.assign(context, {AtlasReadingGuideData:{demo:{question:'問', takeaway:'重點', example:'例', counterexample:'反例', table:{caption:'表', headers:['甲', '乙'], rows:[['開 2,125、收 2,130', '＋70，12/18 收 2,125；收 12/18']]}}}}));
   const html = context.AtlasReadingGuide.compose('', {id:'demo', title:'題', keyPoints:['點'], sections:[], exercise:{steps:['步']}});
   for (const kept of ['開\u00a02,125', '收\u00a02,130', '＋\u206070', '收\u00a02,125', '收 12/18']) assert.ok(html.includes(kept), kept);
+});
+
+test('預測紀錄與進場練習：判定合計等於篇數，限價、天數與兩平倍數由日線和算式重算', () => {
+  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections.at(-1)), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), day = date => bars.find(bar => bar.date === '2026-' + date);
+  // 21 篇的判定：四類加起來要等於篇數，圖上的格子也要一致。
+  const reviews = require('../scripts/zh-core-source-reviews-102.json').filter(review => review.authorConfirmed === 'Brad Wolff');
+  assert.equal(reviews.filter(review => review.published.startsWith('2026-09')).length, 21);
+  const log = read('images/study/forecast-log-september.svg'), tile = word => (log.match(new RegExp('>' + word + '<', 'g')) || []).length;
+  assert.deepEqual(['符合', '沒發生', '附條件', '—'].map(tile), [5, 4, 4, 8]);
+  for (const fact of ['5 篇的說法在五天內符合，4 篇沒有發生，4 篇附了條件', '8 篇沒有能核對的說法', '第 11 個交易日', '沒有另外查行情']) assert.ok(text('pa3-podcast-to-hypothesis').includes(fact), fact);
+  assert.ok(bars.filter(bar => bar.date > '2026-12-02' && bar.date <= '2026-12-09').every(bar => bar.c <= 2350));
+  // 方向後來對了：第 1 天停損，第 9 天到目標。
+  const after = bars.filter(bar => bar.date > '2026-11-18');
+  assert.deepEqual([after.findIndex(bar => bar.l <= 2145) + 1, after.findIndex(bar => bar.h >= 2335) + 1, Math.min(...after.slice(0, 9).map(bar => bar.l))], [1, 9, 1970]);
+  // 三成勝率的兩平倍數。
+  assert.deepEqual([(350 / 3).toFixed(1), (350 / 3 / 50).toFixed(2), ((350 + 128.4) / 3).toFixed(1), ((350 + 128.4) / 3 / 50).toFixed(2)], ['116.7', '2.33', '159.5', '3.19']);
+  // 等回檔的限價單。
+  const range = i => Math.max(bars[i].h - bars[i].l, Math.abs(bars[i].h - bars[i - 1].c), Math.abs(bars[i].l - bars[i - 1].c)), orders = [];
+  for (let i = 5; i < bars.length - 1; i++) if (bars[i].c > Math.max(bars[i - 1].h, bars[i - 2].h, bars[i - 3].h)) { const average = [0, 1, 2, 3, 4].reduce((sum, k) => sum + range(i - k), 0) / 5, limit = Math.floor((bars[i].c - .35 * average) / 5) * 5; orders.push([bars[i].date.slice(5), limit, bars[i + 1].l <= limit, bars[i + 1].h - bars[i].c]); }
+  assert.deepEqual(orders, [['11-24', 2185, true, -60], ['11-30', 2235, false, 55], ['12-17', 2060, false, 75], ['12-18', 2100, false, 75], ['12-21', 2170, true, -15]]);
+  for (const fact of ['11/24 掛 2,185', '11/30 掛 2,235', '12/17 掛 2,060', '12/18 掛 2,100', '12/21 掛 2,170', '55、75、75 元']) assert.ok(text('practice-plan-not-stop-only').includes(fact), fact);
+  // 決策樹的三題。
+  assert.ok(day('11-30').c > 2180 && day('12-01').c > 2180 && day('12-01').c - 2200 === 80 && day('12-21').c > 2165 && day('12-22').c < 2165);
+  // 官方問卷是感受，不能寫成獲利。
+  assert.match(JSON.stringify(lesson('brooks-scalp-math').sections), /41\.02%.*87\.10%.*報告沒有列出賺賠/);
 });
