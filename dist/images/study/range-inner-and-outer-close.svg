@@ -1,27 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="304" viewBox="0 0 360 304" role="img" aria-labelledby="title desc">
-  <title id="title">同一根棒可以出小框、留在大框裡</title>
-  <desc id="desc">外框介於 25000 與 25120，內框介於 25080 與 25100。十點十分收 25110，仍差十點到外框上緣；次兩筆收在外框外。</desc>
-  <rect width="360" height="304" rx="16" fill="#f2f5f6"/>
-  <g font-family="system-ui, sans-serif" fill="#19343a">
-    <text x="18" y="32" font-size="20" font-weight="700">先越過的是哪一條線？</text>
-    <text x="18" y="56" font-size="13" fill="#40636b">十分鐘已收線 · 本站合成例</text>
-    <rect x="18" y="74" width="324" height="147" rx="10" fill="#fff" stroke="#c6d7db"/>
-    <rect x="32" y="132" width="296" height="69" fill="#edf4fb"/>
-    <rect x="32" y="158" width="296" height="12" fill="#dceee7"/>
-    <path d="M32 132H328 M32 158H328" stroke="#567c8c" stroke-dasharray="4 3"/>
-    <g font-size="12" fill="#405e6a">
-      <text x="39" y="126">外框上緣 25,120</text>
-      <text x="39" y="154">內框上緣 25,100</text>
-      <text x="39" y="178">內框下緣 25,080</text>
-      <text x="39" y="195">外框下緣 25,000</text>
-    </g>
-    <g font-size="12" text-anchor="middle">
-      <circle cx="162" cy="145" r="5" fill="#155d50"/><text x="162" y="213">10:10</text>
-      <circle cx="227" cy="126" r="5" fill="#155d50"/><text x="227" y="213">10:20</text>
-      <circle cx="295" cy="120" r="5" fill="#155d50"/><text x="295" y="213">10:30</text>
-      <text x="167" y="137">25,110</text><text x="226" y="114">25,125</text><text x="295" y="108">25,130</text>
-    </g>
-    <text x="20" y="245" font-size="14" font-weight="700" fill="#155d50">10:10 到達 25,110，距外框上緣 10 點。</text>
-    <text x="20" y="271" font-size="13" fill="#40636b">框與點為收盤位置示意，價距未依比例。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="602" viewBox="0 0 640 602" role="img" aria-labelledby="t d">
+<title id="t">已出內框，仍在外框內</title>
+<desc id="d">台積電 2026 年真實日線。內框上緣 2,180，外框上緣 2,350。11/30 收 2,280，高於內框 100 元，距外框上緣 70 元。12/02 最高 2,350、收 2,310。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="602" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">已出內框，仍在外框內</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-23 至 12-07 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="360" rx="16" fill="#fff"/>
+<rect x="224" y="260.8" width="374" height="108.8" fill="#e6eef5"/>
+<line x1="114" y1="145.2" x2="598" y2="145.2" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="106" y="151.2" font-size="17" fill="#9b4a12" text-anchor="end">外 2,350</text>
+<line x1="114" y1="260.8" x2="598" y2="260.8" stroke="#1f5d99" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="106" y="266.8" font-size="17" fill="#1f5d99" text-anchor="end">內 2,180</text>
+<line x1="114" y1="403.6" x2="598" y2="403.6" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="106" y="409.6" font-size="17" fill="#9b4a12" text-anchor="end">外 1,970</text>
+<line x1="136" y1="349.2" x2="136" y2="403.6" stroke="#1f5d99" stroke-width="3"/><rect x="123.7" y="362.8" width="24.6" height="27.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="136" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">11/23</text>
+<line x1="180" y1="226.8" x2="180" y2="226.8" stroke="#1f5d99" stroke-width="3"/><rect x="167.7" y="226.8" width="24.6" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="224" y1="267.6" x2="224" y2="369.6" stroke="#1f5d99" stroke-width="3"/><rect x="211.7" y="281.2" width="24.6" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="224" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">11/25</text>
+<line x1="268" y1="267.6" x2="268" y2="301.6" stroke="#4b5d6e" stroke-width="3"/><rect x="255.7" y="281.2" width="24.6" height="3.4" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="312" y1="260.8" x2="312" y2="291.4" stroke="#1f5d99" stroke-width="3"/><rect x="299.7" y="260.8" width="24.6" height="23.8" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="312" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">11/27</text>
+<line x1="356" y1="182.6" x2="356" y2="243.8" stroke="#1f5d99" stroke-width="3"/><rect x="343.7" y="192.8" width="24.6" height="37.4" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="400" y1="155.4" x2="400" y2="199.6" stroke="#1f5d99" stroke-width="3"/><rect x="387.7" y="192.8" width="24.6" height="6.8" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="400" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/01</text>
+<line x1="444" y1="145.2" x2="444" y2="192.8" stroke="#4b5d6e" stroke-width="3"/><rect x="431.7" y="152" width="24.6" height="20.4" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="488" y1="158.8" x2="488" y2="192.8" stroke="#1f5d99" stroke-width="3"/><rect x="475.7" y="169" width="24.6" height="10.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="488" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/03</text>
+<line x1="532" y1="155.4" x2="532" y2="209.8" stroke="#4b5d6e" stroke-width="3"/><rect x="519.7" y="158.8" width="24.6" height="47.6" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="576" y1="223.4" x2="576" y2="288" stroke="#4b5d6e" stroke-width="3"/><rect x="563.7" y="237" width="24.6" height="51" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="576" y="446" font-size="15" fill="#4b5d6e" text-anchor="middle">12/07</text>
+<text x="344" y="174.6" font-size="16" fill="#1f5d99" text-anchor="middle">收 2,280</text>
+<text x="444" y="135.2" font-size="16" text-anchor="middle">2,350</text>
+<text x="30" y="494" font-size="19">11/30 收 2,280：比內框上緣高 100 元，距外框上緣 70 元。</text>
+<text x="30" y="524" font-size="19">12/02 最高碰到 2,350，收 2,310，沒有收在外框外。</text>
+<text x="30" y="554" font-size="19" fill="#4b5d6e">站上 2,180 不等於突破 2,350，中間差 170 元。</text>
+<text x="30" y="584" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

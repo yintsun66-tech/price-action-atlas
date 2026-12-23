@@ -1,29 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="730" viewBox="0 0 640 730" role="img">
-<title>同在 106 賣出，但帳戶紀錄可能不同</title>
-<rect width="640" height="730" rx="24" fill="#f2f6fc"/>
-<g fill="#172f49" font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" font-size="28">
-  <text x="32" y="53" font-size="36" font-weight="700">賣在 106，能看出賣方在虧嗎？</text>
-  <rect x="24" y="80" width="592" height="284" rx="18" fill="#fff"/>
-  <text x="48" y="123" font-weight="700">市場成交節錄</text>
-  <path d="M73 193 H577" stroke="#9b6228" stroke-width="2" stroke-dasharray="8 7"/>
-  <text x="47" y="181" font-size="24">上緣 110</text>
-  <path d="M89 277 L195 205 L302 253 L410 181 L525 241" stroke="#6f93bc" stroke-width="3" fill="none"/>
-  <circle cx="89" cy="277" r="8" fill="#2f6fbb"/><circle cx="195" cy="205" r="8" fill="#2f6fbb"/>
-  <circle cx="302" cy="253" r="8" fill="#2f6fbb"/><circle cx="410" cy="181" r="8" fill="#2f6fbb"/>
-  <circle cx="525" cy="241" r="9" fill="#8a472a"/>
-  <g font-size="27" font-weight="700" text-anchor="middle">
-    <text x="89" y="312">103</text><text x="195" y="243">109</text><text x="302" y="289">105</text><text x="410" y="169">111</text><text x="525" y="276">106</text>
-  </g>
-  <g font-size="23" text-anchor="middle">
-    <text x="89" y="347">09:50</text><text x="195" y="347">10:02</text><text x="302" y="347">10:04</text><text x="410" y="347">10:08</text><text x="525" y="347">10:12</text>
-  </g>
-  <text x="32" y="413" font-weight="700">三種互斥的帳戶紀錄</text>
-  <rect x="24" y="437" width="592" height="69" rx="14" fill="#faeee8"/>
-  <text x="46" y="481" font-weight="700">甲</text><text x="111" y="481">111 買入，106 平多</text><text x="475" y="481" fill="#843716">−5 點</text>
-  <rect x="24" y="521" width="592" height="69" rx="14" fill="#e0f1e9"/>
-  <text x="46" y="564" font-weight="700">乙</text><text x="111" y="564">103 買入，106 平多</text><text x="475" y="564" fill="#19533d">＋3 點</text>
-  <rect x="24" y="605" width="592" height="69" rx="14" fill="#fff"/>
-  <text x="46" y="649" font-weight="700">丙</text><text x="111" y="649">106 新開空單</text><text x="421" y="649">尚未平倉</text>
-  <text x="32" y="711" font-size="24">合成資料，每案 1 口，不計成本</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="0 0 640 540" role="img" aria-labelledby="t d">
+<title id="t">同樣賣在 2,215，三個帳戶的結果不同</title>
+<desc id="d">台積電 2026 年真實日線。12/07 開盤 2,215。假設甲在 12/02 開盤 2,340 買進，每股 −125 元；乙在 11/26 開盤 2,150 買進，每股 ＋65 元；丙新開空單，尚未平倉。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="540" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">同樣賣在 2,215，三個帳戶的結果不同</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 12/07 開盤價 2,215；三個帳戶都是假設</text>
+<rect x="22" y="98" width="596" height="104" rx="16" fill="#fff"/>
+<text x="42" y="138" font-size="22" font-weight="700">甲</text>
+<text x="84" y="138" font-size="19.5">12/02 以 2,340 買進，2,215 平多</text>
+<text x="84" y="176" font-size="20" font-weight="700" fill="#9b4a12">每股 −125 元</text>
+<rect x="22" y="214" width="596" height="104" rx="16" fill="#fff"/>
+<text x="42" y="254" font-size="22" font-weight="700">乙</text>
+<text x="84" y="254" font-size="19.5">11/26 以 2,150 買進，2,215 平多</text>
+<text x="84" y="292" font-size="20" font-weight="700" fill="#1f5d99">每股 ＋65 元</text>
+<rect x="22" y="330" width="596" height="104" rx="16" fill="#fff"/>
+<text x="42" y="370" font-size="22" font-weight="700">丙</text>
+<text x="84" y="370" font-size="19.5">原本空手，2,215 新開空單</text>
+<text x="84" y="408" font-size="20" font-weight="700" fill="#4b5d6e">尚未平倉，沒有已實現損益</text>
+<text x="30" y="470" font-size="19">日線只看得到 2,215 這個價格，看不出賣方是哪一種。</text>
+<text x="30" y="516" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

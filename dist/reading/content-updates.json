@@ -2,6 +2,31 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch127-20261223",
+      "collected": "2026-12-23",
+      "updated": "2026-12-23",
+      "timezone": "Asia/Taipei",
+      "description": "第二組八篇的例子換成台積電（2330）真實日線：突破延續、突破失敗、區間位置、通道、第二次進場、反轉證據，以及兩篇三根棒練習。",
+      "articles": [],
+      "referencedArticles": [
+        "bp2-breakout-followthrough",
+        "bp2-failed-breakout",
+        "bp2-range-location",
+        "bp2-trend-channel",
+        "bp2-second-entry",
+        "bp2-reversal-evidence",
+        "brooks-breakout-test",
+        "brooks-pullback-language"
+      ],
+      "sources": [],
+      "notes": [
+        "日線資料檔擴充為 2026-11-13 至 12-22 的 28 個交易日，仍是證交所「上市個股日成交資訊」，依政府資料開放授權條款第 1 版使用。",
+        "官方開放資料只留最新一天，過去的日線取自保存官方原始檔的公開存檔；檔案雜湊與第二份存檔都核對過，明細見資料檔。",
+        "12-10 是除息日，每股現金股利 7 元，價格沒有還原。",
+        "成交、停損、帳戶與委託時間是題目假設；條件多半是看過走勢後編寫的教學例，不是事前預測。"
+      ]
+    },
+    {
       "id": "content-batch126-20261222",
       "collected": "2026-12-22",
       "updated": "2026-12-22",

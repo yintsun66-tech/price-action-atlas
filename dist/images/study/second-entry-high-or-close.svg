@@ -1,17 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img">
-<title>同一根 F 收線後，用高點或收盤判斷得出不同標記</title>
-<rect width="640" height="500" rx="24" fill="#f2f7f5"/>
-<g fill="#15332c" font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" font-size="26">
-<text x="32" y="52" font-size="36" font-weight="700">同樣等 F 收線才判斷</text>
-<text x="33" y="94">F 棒期間 10:00–10:10</text>
-<path d="M 95 148 V 376" stroke="#86a299" stroke-width="3"/>
-<path d="M 95 145 l -8 13 h 16 Z" fill="#86a299"/>
-<line x1="96" x2="608" y1="258" y2="258" stroke="#6d817c" stroke-width="2" stroke-dasharray="8 8"/>
-<circle cx="95" cy="177" r="10" fill="#116245"/><circle cx="95" cy="258" r="8" fill="#526962"/><circle cx="95" cy="340" r="10" fill="#a34825"/>
-<text x="128" y="186" font-size="31" font-weight="700">25,025</text><text x="270" y="185">F 高點</text><text fill="#116245" x="488" y="185">標有</text>
-<text x="128" y="248" font-size="31">25,024</text><text x="270" y="248">E 高點（門檻）</text>
-<text x="128" y="350" font-size="31" font-weight="700">25,023</text><text x="270" y="349">F 收盤</text><text fill="#903a19" x="488" y="349">標無</text>
-<text x="33" y="424">嚴格大於 25,024 才標有</text>
-<text x="33" y="465" font-size="23">本站合成資料，只標三個價位</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="572" viewBox="0 0 640 572" role="img" aria-labelledby="t d">
+<title id="t">同一根棒：最高價越過，收盤價沒有</title>
+<desc id="d">台積電 2026 年真實日線。12/09 高 2,135 是門檻。12/10 高 2,160、收 2,110。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="572" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">同一根棒：最高價越過，收盤價沒有</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-12-08 至 12-10 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="330" rx="16" fill="#fff"/>
+<line x1="96" y1="248.7" x2="598" y2="248.7" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="254.7" font-size="17" fill="#9b4a12" text-anchor="end">2,135</text>
+<line x1="179.7" y1="205.2" x2="179.7" y2="335.9" stroke="#1f5d99" stroke-width="3"/><rect x="156.7" y="263.3" width="46" height="14.5" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="179.7" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/08</text>
+<line x1="347" y1="248.7" x2="347" y2="350.4" stroke="#1f5d99" stroke-width="3"/><rect x="324" y="292.3" width="46" height="29.1" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="347" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/09</text>
+<line x1="514.3" y1="176.1" x2="514.3" y2="321.4" stroke="#4b5d6e" stroke-width="3"/><rect x="491.3" y="176.1" width="46" height="145.3" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="514.3" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/10</text>
+<text x="514.3" y="168.1" font-size="16" fill="#1f5d99" text-anchor="middle">高 2,160</text>
+<text x="514.3" y="341.4" font-size="16" fill="#9b4a12" text-anchor="middle">收 2,110</text>
+<text x="30" y="464" font-size="19">甲看最高價：2,160 ＞ 2,135，標「有」。</text>
+<text x="30" y="494" font-size="19">乙看收盤價：2,110 ＜ 2,135，標「無」。</text>
+<text x="30" y="524" font-size="19" fill="#4b5d6e">兩人都在收盤後判斷，差別只在用哪個欄位。</text>
+<text x="30" y="554" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
 </g>
 </svg>

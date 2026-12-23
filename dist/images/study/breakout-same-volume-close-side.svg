@@ -1,25 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="310" viewBox="0 0 360 310" role="img" aria-labelledby="title desc">
-  <title id="title">用收盤欄檢查下一棒留在哪一側</title>
-  <desc id="desc">共同突破棒的高低範圍跨過區間上緣，收在 25036。下一棒有兩條替代路徑。甲收在 25050，乙雖然最高達 25060，卻收在 24995。</desc>
-  <rect width="360" height="310" rx="16" fill="#f2f5f6"/>
-  <g font-family="system-ui, sans-serif" fill="#19343a">
-    <text x="18" y="32" font-size="20" font-weight="700">下一棒收在哪一側？</text>
-    <text x="18" y="55" font-size="13" fill="#40636b">直線為高低範圍，圓點為收盤 · 本站合成例</text>
-    <rect x="18" y="70" width="324" height="121" rx="10" fill="#fff" stroke="#c6d7db"/>
-    <path d="M29 150H330" stroke="#647a82" stroke-dasharray="5 4"/>
-    <text x="29" y="143" font-size="12" fill="#40636b">上緣 25,000</text>
-    <path d="M123 112.2V160.8" stroke="#416777" stroke-width="3"/>
-    <path d="M217 99.6V127.5" stroke="#155d50" stroke-width="3"/>
-    <path d="M289 96V166.2" stroke="#8a5039" stroke-width="3"/>
-    <circle cx="123" cy="117.6" r="4.5" fill="#416777"/>
-    <circle cx="217" cy="105" r="4.5" fill="#155d50"/>
-    <circle cx="289" cy="154.5" r="4.5" fill="#8a5039"/>
-    <g font-size="13" text-anchor="middle">
-      <text x="123" y="181">共同突破棒</text><text x="217" y="181">甲</text><text x="289" y="181">乙</text>
-    </g>
-    <text x="22" y="213" font-size="14">共同收 25,036；甲、乙各成交 900</text>
-    <text x="22" y="239" font-size="14" font-weight="700" fill="#155d50">甲：高 25,056，收 25,050（外側）</text>
-    <text x="22" y="265" font-size="14" font-weight="700" fill="#7b432e">乙：高 25,060，收 24,995（內側）</text>
-    <text x="22" y="290" font-size="13" fill="#40636b">甲、乙是同一根後續棒的兩種可能走法。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="590" viewBox="0 0 640 590" role="img" aria-labelledby="t d">
+<title id="t">兩個隔天量都縮小，收盤位置不同</title>
+<desc id="d">台積電 2026 年真實日線。11/30 成交 6,730 萬股，12/01 4,025 萬股，是 59.8%，收 2,280 在外側；12/21 成交 2,884 萬股，12/22 2,308 萬股，是 80.0%，收 2,145 回到線內。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="590" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">兩個隔天量都縮小，收盤位置不同</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電真實日線的成交股數</text>
+<rect x="22" y="104" width="596" height="190" rx="16" fill="#fff"/>
+<text x="42" y="136" font-size="20" font-weight="700">A｜上緣 2,180</text>
+<rect x="150" y="152" width="326.6" height="30" rx="4" fill="#8fb7dd"/>
+<text x="142" y="173" font-size="18" text-anchor="end">11/30</text>
+<text x="488.6038244117647" y="173" font-size="18">6,730 萬股</text>
+<rect x="150" y="194" width="195.3" height="30" rx="4" fill="#c9dcee"/>
+<text x="142" y="215" font-size="18" text-anchor="end">12/01</text>
+<text x="357.33057661764707" y="215" font-size="18">4,025 萬股</text>
+<text x="42" y="264" font-size="19" fill="#1f5d99">隔天是突破日的 59.8%；收 2,280，在上緣外側</text>
+<rect x="22" y="310" width="596" height="190" rx="16" fill="#fff"/>
+<text x="42" y="342" font-size="20" font-weight="700">B｜上緣 2,165</text>
+<rect x="150" y="358" width="140" height="30" rx="4" fill="#8fb7dd"/>
+<text x="142" y="379" font-size="18" text-anchor="end">12/21</text>
+<text x="301.9670347058824" y="379" font-size="18">2,884 萬股</text>
+<rect x="150" y="400" width="112" height="30" rx="4" fill="#c9dcee"/>
+<text x="142" y="421" font-size="18" text-anchor="end">12/22</text>
+<text x="274.01289" y="421" font-size="18">2,308 萬股</text>
+<text x="42" y="470" font-size="19" fill="#9b4a12">隔天是突破日的 80.0%；收 2,145，回到上緣內</text>
+<text x="30" y="546" font-size="18.5">量縮得比較少的那一次，反而收回線內。只有兩次，不能當統計。</text>
+<text x="30" y="574" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

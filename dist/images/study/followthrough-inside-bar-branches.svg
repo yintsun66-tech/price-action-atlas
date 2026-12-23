@@ -1,28 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="333" viewBox="0 0 360 333" role="img" aria-labelledby="title desc">
-  <title id="title">兩根都是內包棒，收盤在上緣哪側？</title>
-  <desc id="desc">B1 高 25,042、低 24,988、收 25,036。兩根 B2 都高 25,040。B2 甲低 25,010、收 25,028；B2 乙低 24,995、收 24,998。上緣是 25,000。合成資料。</desc>
-  <rect width="360" height="333" rx="16" fill="#f3f6f7"/>
-  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
-    <text x="20" y="34" font-size="20" font-weight="700">兩根都內包，收在哪一側？</text>
-    <text x="20" y="59" font-size="14" fill="#476269">事前上緣 25,000 · 合成教學例</text>
-    <rect x="18" y="76" width="324" height="172" rx="10" fill="#fff" stroke="#ccd8da"/>
-    <path d="M 31 116 H 328 M 31 191 H 328" stroke="#d7e0e2"/>
-    <g text-anchor="middle" font-size="15">
-      <text x="112" y="104" font-weight="700">B1</text>
-      <text x="204" y="104" font-weight="700">B2 甲</text>
-      <text x="293" y="104" font-weight="700">B2 乙</text>
-      <text x="112" y="143">25,042</text><text x="204" y="143">25,040</text><text x="293" y="143">25,040</text>
-      <text x="112" y="178">24,988</text><text x="204" y="178">25,010</text><text x="293" y="178">24,995</text>
-      <text x="112" y="221">25,036</text><text x="204" y="221" fill="#155d50" font-weight="700">25,028</text>
-      <text x="293" y="221" fill="#8b433b" font-weight="700">24,998</text>
-    </g>
-    <g font-size="14">
-      <text x="32" y="143">最高</text>
-      <text x="32" y="178">最低</text>
-      <text x="32" y="221">收盤</text>
-    </g>
-    <rect x="18" y="263" width="324" height="51" rx="10" fill="#e0f0ea"/>
-    <text x="31" y="285" font-size="14" font-weight="700">甲仍在外側，乙已收回區間。</text>
-    <text x="31" y="304" font-size="13" fill="#476269">兩者都未收過 B1 的 25,036。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="592" viewBox="0 0 640 592" role="img" aria-labelledby="t d">
+<title id="t">內包棒之後兩天，才收回 2,230 以下</title>
+<desc id="d">台積電 2026 年真實日線。上緣 2,230 是 11/24 的漲停價。12/03 高 2,330、低 2,280，包在 12/02 的 2,350 與 2,280 之內。12/04 收 2,260 仍在線外，12/07 收 2,140 收回。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="592" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">內包棒之後兩天，才收回 2,230 以下</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-12-01 至 12-08 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="350" rx="16" fill="#fff"/>
+<line x1="96" y1="266" x2="598" y2="266" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="272" font-size="17" fill="#9b4a12" text-anchor="end">2,230</text>
+<line x1="96" y1="216.7" x2="598" y2="216.7" stroke="#8aa4ba" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="88" y="222.7" font-size="17" fill="#4b5d6e" text-anchor="end">2,280</text>
+<line x1="137.8" y1="162.4" x2="137.8" y2="226.5" stroke="#1f5d99" stroke-width="3"/><rect x="122.8" y="216.7" width="30" height="9.8" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="137.8" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/01</text>
+<line x1="221.5" y1="147.6" x2="221.5" y2="216.7" stroke="#4b5d6e" stroke-width="3"/><rect x="206.5" y="157.5" width="30" height="29.6" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="221.5" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/02</text>
+<line x1="305.2" y1="167.3" x2="305.2" y2="216.7" stroke="#1f5d99" stroke-width="3"/><rect x="290.2" y="182.1" width="30" height="14.8" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="305.2" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/03</text>
+<line x1="388.8" y1="162.4" x2="388.8" y2="241.3" stroke="#4b5d6e" stroke-width="3"/><rect x="373.8" y="167.3" width="30" height="69.1" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="388.8" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/04</text>
+<line x1="472.5" y1="261.1" x2="472.5" y2="354.8" stroke="#4b5d6e" stroke-width="3"/><rect x="457.5" y="280.8" width="30" height="74" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="472.5" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/07</text>
+<line x1="556.2" y1="344.9" x2="556.2" y2="389.3" stroke="#1f5d99" stroke-width="3"/><rect x="541.2" y="364.7" width="30" height="4.9" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="556.2" y="436" font-size="15" fill="#4b5d6e" text-anchor="middle">12/08</text>
+<text x="305.2" y="159.3" font-size="16" fill="#1f5d99" text-anchor="middle">內包</text>
+<text x="388.8" y="261.3" font-size="16" text-anchor="middle">收 2,260</text>
+<text x="472.5" y="376.8" font-size="16" fill="#9b4a12" text-anchor="middle">收 2,140</text>
+<text x="30" y="484" font-size="19">12/03：高低價都沒有超出 12/02，收 2,315，仍在線外。</text>
+<text x="30" y="514" font-size="19">12/04：跌破兩天共同低點 2,280，收盤還在 2,230 外側。</text>
+<text x="30" y="544" font-size="19">12/07：收 2,140，依「收在外側」的條件，這天取消候選。</text>
+<text x="30" y="574" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

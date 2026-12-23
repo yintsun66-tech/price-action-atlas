@@ -25,11 +25,12 @@
   const staged=Number.isInteger(c.startAt),real=isReal(c),num=v=>real?money(v):v;
   const W=staged?480:680,H=staged?265:300,left=62,right=20,top=28,bottom=44,axisFont=staged?16:13;
   const dx=(W-left-right)/total;
+  const labelStep=real?Math.max(1,Math.ceil(axisFont*3.4/dx)):1;
   const x=i=>left+dx*(i+.5),y=p=>top+(max-p)/(max-min)*(H-top-bottom);
   const grid=Array.from({length:5},(_,i)=>{const p=min+(max-min)*i/4;return '<line x1="'+left+'" x2="'+(W-right)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#e3e7ed"/><text x="50" y="'+(y(p)+5)+'" text-anchor="end" fill="#687080" font-size="'+axisFont+'">'+(real?money(Math.round(p)):p.toFixed(1))+'</text>';}).join("");
-  const levels=(c.levels||[]).filter(l=>(l.afterBar||0)<=n).map(l=>'<line x1="'+left+'" x2="'+(W-right)+'" y1="'+y(l.price)+'" y2="'+y(l.price)+'" stroke="#c18124" stroke-dasharray="5 5"/><text '+(l.place==="left-below"?'x="'+(left+4)+'" y="'+(y(l.price)+18)+'" text-anchor="start"':'x="'+(W-right-2)+'" y="'+(y(l.price)-6)+'" text-anchor="end"')+' fill="#865416" font-size="'+axisFont+'">'+esc(l.label)+'</text>').join("");
+  const levels=(c.levels||[]).filter(l=>(l.afterBar||0)<=n).map(l=>'<line x1="'+left+'" x2="'+(W-right)+'" y1="'+y(l.price)+'" y2="'+y(l.price)+'" stroke="#c18124" stroke-dasharray="5 5"/><text '+(l.place==="left-below"||l.place==="left-above"?'x="'+(left+4)+'" y="'+(y(l.price)+(l.place==="left-below"?18:-6))+'" text-anchor="start"':'x="'+(W-right-2)+'" y="'+(y(l.price)-6)+'" text-anchor="end"')+' fill="#865416" font-size="'+axisFont+'">'+esc(l.label)+'</text>').join("");
   const ink=bars.map((b,i)=>{
-   const axis='<text x="'+x(i)+'" y="'+(H-18)+'" text-anchor="middle" fill="#687080" font-size="'+axisFont+'">'+(real?dayOf(b):i+1)+'</text>';
+   const axis=i%labelStep?'':'<text x="'+x(i)+'" y="'+(H-18)+'" text-anchor="middle" fill="#687080" font-size="'+axisFont+'">'+(real?dayOf(b):i+1)+'</text>';
    if(pointsOnly)return '<g data-visible-bar="'+(i+1)+'"><circle cx="'+x(i)+'" cy="'+y(b.c)+'" r="5" fill="#176bb9"/>'+axis+'</g>';
    const up=b.c>=b.o,color=up?"#176bb9":"#626b78",height=Math.max(2,Math.abs(y(b.o)-y(b.c))),width=Math.min(26,dx*.56);
    return '<g data-visible-bar="'+(i+1)+'"><line x1="'+x(i)+'" x2="'+x(i)+'" y1="'+y(b.h)+'" y2="'+y(b.l)+'" stroke="'+color+'" stroke-width="2"/><rect x="'+(x(i)-width/2)+'" y="'+Math.min(y(b.o),y(b.c))+'" width="'+width+'" height="'+height+'" fill="'+(up?"#e3f0ff":color)+'" stroke="'+color+'" stroke-width="2"/>'+axis+'</g>';
