@@ -1821,7 +1821,7 @@ test('預測紀錄與進場練習：判定合計等於篇數，限價、天數�
   assert.equal(reviews.filter(review => review.published.startsWith('2026-09')).length, 21);
   const log = read('images/study/forecast-log-september.svg'), tile = word => (log.match(new RegExp('>' + word + '<', 'g')) || []).length;
   assert.deepEqual(['符合', '沒發生', '附條件', '—'].map(tile), [5, 4, 4, 8]);
-  for (const fact of ['5 篇的說法在五天內符合，4 篇沒有發生，4 篇附了條件', '8 篇沒有能核對的說法', '第 11 個交易日', '沒有另外查行情', '判定規則是讀完文章才寫定的', '不算事前登記']) assert.ok(text('pa3-podcast-to-hypothesis').includes(fact), fact);
+  for (const fact of ['5 篇的說法在五天內符合，4 篇沒有發生，4 篇附了條件', '8 篇沒有能核對的說法', '第 11 個交易日', '沒有另外查行情', '判定規則是讀完文章才寫定的', '不算事前登記']) assert.ok(JSON.stringify(lesson('pa3-podcast-to-hypothesis').sections[5]).includes(fact), fact);
   assert.ok(bars.filter(bar => bar.date > '2026-12-02' && bar.date <= '2026-12-09').every(bar => bar.c <= 2350));
   // 方向後來對了：第 1 天停損，第 9 天到目標。
   const after = bars.filter(bar => bar.date > '2026-11-18');
@@ -1837,4 +1837,28 @@ test('預測紀錄與進場練習：判定合計等於篇數，限價、天數�
   assert.ok(day('11-30').c > 2180 && day('12-01').c > 2180 && day('12-01').c - 2200 === 80 && day('12-21').c > 2165 && day('12-22').c < 2165);
   // 官方問卷是感受，不能寫成獲利。
   assert.match(JSON.stringify(lesson('brooks-scalp-math').sections), /41\.02%.*87\.10%.*報告沒有列出賺賠/);
+});
+
+test('先寫規則的預測紀錄：挑句子的程式照規則檔運作，日數與平均由日線重算', () => {
+  const {select} = require('../scripts/forecast-log-select.cjs');
+  assert.deepEqual(select({date:'a', daily:'The bulls hope it will likely rise. It will probably test the average.'}), {date:'a', kind:'claim', sentence:'It will probably test the average.'});
+  assert.equal(select({date:'b', daily:'If it falls, there will likely be buyers.'}).kind, 'conditional');
+  assert.equal(select({date:'c', daily:'The odds favor a rally.'}).kind, 'none');
+  const reviews = require('../scripts/zh-core-source-reviews-103.json').filter(review => review.published.startsWith('2025-06')), verdict = word => reviews.filter(review => review.summaryZh.includes('本站的紀錄：' + word)).length;
+  assert.equal(reviews.length, 20);
+  assert.deepEqual(['符合', '沒有發生', '無法核對', '附條件', '沒有可用的句子'].map(verdict), [4, 1, 7, 1, 7]);
+  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections.at(-1)), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), at = date => bars.findIndex(bar => bar.date === '2026-' + date);
+  for (const fact of ['4 句在期限內符合，1 句沒有發生，7 句無法核對，1 句附條件，7 篇沒有這種句子', '第七個交易日', '第四個交易日']) assert.ok(text('pa3-podcast-to-hypothesis').includes(fact), fact);
+  // 五日均線的例子：12/08 寫的五天內沒有站上，12/10 寫的在第五天站上。
+  const above = i => bars[i].c > bars.slice(i - 4, i + 1).reduce((sum, bar) => sum + bar.c, 0) / 5, first = date => [1, 2, 3, 4, 5].find(k => above(at(date) + k));
+  assert.deepEqual([first('12-08'), first('12-10'), bars.slice(at('12-17') - 4, at('12-17') + 1).reduce((sum, bar) => sum + bar.c, 0) / 5], [undefined, 5, 2034]);
+  // 手動補一筆。
+  const next = date => bars[at(date) + 1].c - bars[at(date)].c, picked = ['11-24', '11-30', '12-17', '12-18', '12-21'].map(next), mean = list => list.reduce((a, b) => a + b, 0) / list.length;
+  assert.deepEqual([mean(picked), mean([...picked, next('12-16')]), next('11-27'), next('12-04')], [-5, 7.5, 100, -120]);
+  // 台灣研究的比例由原文的次數重算。
+  assert.deepEqual([(2625540 / (2625540 + 4951077) * 100).toFixed(0), (1985382 / (1985382 + 12084306) * 100).toFixed(0)], ['35', '14']);
+  for (const fact of ['賣掉 35%', '賣掉 14%', '53,680 個帳戶']) assert.ok(text('brooks-psychology-audit').includes(fact), fact);
+  assert.ok(bars[at('12-07')].l <= 2200 && bars[at('12-07')].o > 2200 && bars.slice(at('12-17')).every(bar => bar.l > 1955));
+  // 首頁與文章不留站內用語。
+  for (const source of [read('index.html'), JSON.stringify(articles.map(({contentRevisions, ...rest}) => rest)), JSON.stringify(guides)]) assert.doesNotMatch(source, /既有專案|共同驗收|分開驗收|本引擎|實盤提示/);
 });

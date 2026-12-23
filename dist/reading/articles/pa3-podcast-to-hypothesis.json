@@ -57,6 +57,16 @@
         "反例｜5／9 不能讀成作者的準確率。判定規則是讀完文章才寫定的，也只判定了一次，沒有第二人複核，所以不算事前登記。有些說法本來就很寬，例如「會有人買」；作者更常用的「odds favor」也沒有算進來。他每天更新看法，9/9 的文章直接寫 9/2、9/3 那次反轉失敗了。文章沒有給進場與停損，這份紀錄和績效無關。",
         "自己寫預測時也用同一張表。假設台積電 12/02 收 2,310 之後，你寫「很可能收在 2,350 之上」。沒有期限，這句話永遠無法結案。加上「五個交易日內」，到 12/09 為止的收盤是 2,315、2,260、2,140、2,130、2,120，就能記為沒有發生。"
       ]
+    },
+    {
+      "heading": "進階｜先寫好規則再讀，20 篇只剩 5 篇能判定",
+      "paragraphs": [
+        "上一節的規則是讀完才寫的，所以本站另外做一次。2026-12-24 07:34 先把規則和挑句子的程式公開在 GitHub，再用固定的字串抽出一個月，抽到 2025 年 6 月，20 篇都還沒讀過。讀完之後，由程式在每篇的日線段落挑第一個含有「likely」或「probably」的句子，期限同樣是五個交易日。",
+        "結果：4 句在期限內符合，1 句沒有發生，7 句無法核對，1 句附條件，7 篇沒有這種句子。能判定的只有 5 篇，比上一次的 9 篇少。一個可能的原因是，這次不能邊讀邊挑比較好判定的句子。",
+        "6/10 和 6/13 說的是同一件事：價格會回到日線的移動平均線。6/20 的文章寫價格碰到了。從 6/10 算是第七個交易日，超過期限，記為沒有發生；從 6/13 算是第四個交易日，記為符合。事情只有一件，判定卻不同，差別在什麼時候寫下。",
+        "台積電也能照樣練習。假設 12/08 收盤後寫「五個交易日內會收在五日均線之上」，到 12/15 都沒有，記為沒有發生。同一句話改在 12/10 收盤後寫，12/17 收 2,090、五日均線 2,034，第五天達成，記為符合。",
+        "反例｜規則寫死之後，會看到它的缺點。6/20 那篇原文漏了一個句點，程式把兩句當成一句而跳過；「賣方越弱，越可能有人買」這種比較句，程式也當成預測，其實無法核對。這些都照原樣記錄，不能看完結果再修規則、把篇數補回來。要改規則，就另存新版，用沒讀過的月份再試。"
+      ]
     }
   ],
   "glossary": [
@@ -433,6 +443,306 @@
       "access": "2330 台積電 2026-11-13 至 12-22 的日成交資訊。官方開放資料只留最新一個交易日，較早的日線取自公開存檔 tw-market-opendata-daily 保存的官方原始檔，並核對檔案雜湊與第二份存檔。",
       "scope": "只取台積電的開高低收、漲跌價差、成交股數、成交金額與筆數。價格為原始成交價，未還原除權息；12-10 為除息日，每股配息 7 元。",
       "license": "政府資料開放授權條款－第1版；資料提供機關為臺灣證券交易所。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-02 整數關卡下方的緊密區間",
+      "originalTitle": "Emini Weak Buy Signal Bar Inside Tight Trading Range",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-weak-buy-signal-bar-inside-tight-trading-range/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-02",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-02；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-03 區間在均線之上，看成多方旗形",
+      "originalTitle": "Emini Bull Flag on Daily Chart",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bull-flag-on-daily-chart/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-03",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-03；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-04 連續兩根強陽線之後，看 6,000",
+      "originalTitle": "Emini likely to break above 6,000",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-likely-to-break-above-6000/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-04",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-04；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-05 訊號棒偏弱，仍預期第二段上漲",
+      "originalTitle": "Emini Buyers Below Yesterday’s Weak Reversal Bar",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-below-yesterdays-weak-reversal-bar/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-05",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-05；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-06 跳空收高，但離均線太遠",
+      "originalTitle": "Bears Want a Wedge Top Above Yesterday’s High",
+      "url": "https://www.brookstradingcourse.com/analysis/bears-want-a-wedge-top-above-yesterdays-high/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-06",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-06；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-09 十字棒之後，預期上方有賣方",
+      "originalTitle": "Emini Sellers Above Friday’s Doji Bar",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-fridays-doji-bar/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-09",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-09；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-10 離均線太遠，預期幾天內回測",
+      "originalTitle": "Possible Outside Down Day",
+      "url": "https://www.brookstradingcourse.com/analysis/possible-outside-down-day/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-10",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-10；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-11 上漲通道很緊，但空間有限",
+      "originalTitle": "Emini Bulls Want Bull Breakout and Test of 6,100",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-bull-breakout-and-test-of-6100/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-11",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-11；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-12 連續五根的微型通道，留意第一次回落",
+      "originalTitle": "Emini Sellers Above Today’s High",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-todays-high/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-12",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-12；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-13 消息讓價格回落，仍預期測試均線",
+      "originalTitle": "Emini Halting the Buying Pressure on the Daily",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-halting-the-buying-pressure-on-the-daily/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-13",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-13；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-16 回落到均線附近，賣方收得不夠低",
+      "originalTitle": "Emini Buyers at the Moving Average",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-at-the-moving-average-2/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-16",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-16；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-17 弱反轉棒下方，預期有人買",
+      "originalTitle": "Emini Buyers Below Yesterday’s Weak Reversal Bar",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-below-yesterdays-weak-reversal-bar-2/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-17",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-17；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-18 均線附近的緊密區間",
+      "originalTitle": "Emini Needs Test of Moving Average",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-needs-test-of-moving-average/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-18",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-18；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-20 碰到均線之後，預期續走區間",
+      "originalTitle": "Emini Sideways at Daily Moving Average",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-sideways-at-daily-moving-average/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-20",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-20；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-23 內包棒，等收盤",
+      "originalTitle": "Emini Bulls Want Resumption Above June 11th High",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-resumption-above-june-11th-high/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-23",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-23；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-24 突破 6/11 高點，空方想做楔形頂",
+      "originalTitle": "Emini Breakout above June 11th High",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-above-june-11th-high/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-24",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-24；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-25 可能的楔形頂，當天較不像趨勢日",
+      "originalTitle": "Emini Bears Want Reversal Down After Wedge Top",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bears-want-reversal-down-after-wedge-top/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-25",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-25；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-26 反彈太強，楔形頂可能失敗",
+      "originalTitle": "Emini Possible Failed Wedge Top",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-possible-failed-wedge-top/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-26",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-26；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-27 強勢突破，預期幾天內到歷史高點",
+      "originalTitle": "Emini Strong Bull Breakout on Daily",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-strong-bull-breakout-on-daily/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-27",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-27；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-06-30 五根微型通道，預期第二段上漲",
+      "originalTitle": "Emini Test of December High",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-december-high/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-06-30",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-06-30；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-07-01 六根微型通道之後，預期回檔不大",
+      "originalTitle": "Emini Pullback Likely on Daily",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-pullback-likely-on-daily/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-07-01",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-07-01；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-07-02 接近 6,300，追價的風險變大",
+      "originalTitle": "Emini Bulls Want Test of 6,300",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-test-of-6300/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-07-02",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-07-02；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-07-07 越過 6,300 與 2024 年 12 月高點",
+      "originalTitle": "Emini Profit Taking Likely",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-profit-taking-likely-2/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-07-07",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-07-07；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-07-08 九根微型通道後的第一根反轉棒",
+      "originalTitle": "Emini 2nd Leg After 9 Bar Bull Micro Channel",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-2nd-leg-after-9-bar-bull-micro-channel/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-07-08",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-07-08；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brad Wolff｜2025-07-09 漲勢後段的 High 1 訊號",
+      "originalTitle": "Emini Weak High 1 Buy Signal Bar",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-weak-high-1-buy-signal-bar-8/",
+      "author": "Brad Wolff",
+      "language": "英文",
+      "published": "2025-07-09",
+      "checked": "2026-12-24",
+      "access": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。 頁面標示 2025-07-09；沒有修訂日。",
+      "license": "本站繁中摘要及原文連結。"
     }
   ],
   "courseRefs": [],
@@ -480,6 +790,16 @@
       ],
       "answerIndex": 1,
       "explanation": "期限要在看結果之前訂好。看到第十一天才接近，再把期限放寬到十一天，就是依結果改規則。後來的日期可以另記，不改原本的判定。"
+    },
+    {
+      "question": "規則已經公開，讀完才發現程式漏掉一句很適合判定的話。該怎麼處理？",
+      "choices": [
+        "把那一句補進去重算",
+        "照原規則報告，另外註明漏掉的原因；新規則留給下一個沒讀過的月份",
+        "刪掉這一篇"
+      ],
+      "answerIndex": 1,
+      "explanation": "看過內容再補句子，就又變成人在挑。缺點要寫出來，但這一次的結果照原規則；改過的規則要用新的資料試。"
     }
   ],
   "contentRevisions": [
@@ -507,6 +827,11 @@
       "id": "content-batch138-correction",
       "date": "2026-12-24",
       "note": "更正：判定規則是讀完文章才寫定的，先前誤寫成讀之前先訂。只有「9 月全部都讀」是事先決定的。"
+    },
+    {
+      "id": "content-batch139",
+      "date": "2026-12-24",
+      "note": "新增一節：先公開規則再讀 2025 年 6 月的 20 篇盤勢，能判定的只有 5 篇；同一件事因為寫的日期不同，判定不同。"
     }
   ]
 }

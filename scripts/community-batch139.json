@@ -1,0 +1,106 @@
+[
+  {
+    "id": "brad-june-forecast-log",
+    "platform": "Brooks 網站｜Brad 歷史行情評論",
+    "kind": "author",
+    "language": "en",
+    "author": "Brad Wolff",
+    "title": "規則先寫好，20 篇只剩 5 篇能判定",
+    "originalTitle": "Possible Outside Down Day",
+    "url": "https://www.brookstradingcourse.com/analysis/possible-outside-down-day/",
+    "published": "2025-06-10",
+    "dateNote": "頁面標示 2025-06-10；沒有修訂日。舊文新收錄。",
+    "summary": "本站先把判定規則公開，再抽一個沒讀過的月份：2025 年 6 月。20 篇裡，4 句符合、1 句沒有發生、7 句無法核對、1 句附條件、7 篇沒有可用的句子。連結是 6/10 那一篇。",
+    "figure": {
+      "src": "images/study/forecast-log-same-event.svg",
+      "alt": "兩句預測都說會回到移動平均線，6/20 發生。6/10 寫的超過期限，6/13 寫的在期限內。",
+      "caption": "本站整理。規則在讀文章之前就公開；不是評比作者，也不是績效。"
+    },
+    "access": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+    "translation": "提供繁中摘要，沒有全文翻譯。",
+    "review": {
+      "basis": "規則與挑句子的程式在讀文章之前就公開，任何人都能照做。",
+      "learning": "同一件事在 6/20 發生，6/10 和 6/13 寫下的預測卻得到不同判定。",
+      "limits": "判定只做一次，沒有另外查行情；能判定的只有 5 篇，不是準確率。",
+      "engagement": "頁面沒有可核對的讀者評分，本站不另造。"
+    },
+    "related": [
+      "pa3-podcast-to-hypothesis",
+      "pa3-research-register",
+      "practice-discretion-audit"
+    ],
+    "tags": [
+      "預測紀錄",
+      "事前登記",
+      "期限"
+    ]
+  },
+  {
+    "id": "shu-disposition-taiwan",
+    "platform": "臺大學術典藏",
+    "kind": "author",
+    "language": "en",
+    "author": "Pei-Gi Shu、Yin-Hua Yeh、Shean-Bii Chiu、Hsuan-Chi Chen",
+    "title": "台灣散戶：賺錢的賣掉 35%，賠錢的只賣掉 14%",
+    "originalTitle": "Who Are Reluctant to Realize Their Losses?",
+    "url": "https://scholars.lib.ntu.edu.tw/bitstreams/17dfa8c5-9232-442a-b2b7-7aad46e9da60/download",
+    "published": "",
+    "dateNote": "臺大學術典藏提供的作者稿，文件沒有標示發布日。舊文新收錄。",
+    "summary": "用一家券商 53,680 個帳戶的紀錄，看有賣出的日子裡，賺錢和賠錢的股票各賣掉幾成。兩者相差約 2.5 倍。",
+    "figure": {
+      "src": "images/study/two-lots-same-stock.svg"
+    },
+    "access": "實讀摘要、第一到五節本文文字與表 2 的帳戶次數；其餘表格未逐格核對。",
+    "translation": "提供繁中摘要，沒有全文翻譯。",
+    "review": {
+      "basis": "台灣的帳戶資料，算法寫得清楚，也列出不成立的情況。",
+      "learning": "檢查自己的紀錄時，把買進價遮住，只看停損與條件。",
+      "limits": "一家券商、1998 到 2001 年的資料；文件沒有標示發布日。",
+      "engagement": "頁面沒有讀者評分，本站不另造。"
+    },
+    "related": [
+      "brooks-psychology-audit",
+      "practice-plan-not-stop-only",
+      "practice-journal-before-after"
+    ],
+    "tags": [
+      "處分效果",
+      "台股",
+      "研究"
+    ]
+  },
+  {
+    "id": "sierra-support-106716",
+    "platform": "Sierra Chart 公開支援板",
+    "kind": "community",
+    "language": "en",
+    "author": "User351342、Sierra_Chart Engineering 等",
+    "title": "回放速度調到 1,000 倍，回測結果會變嗎？",
+    "originalTitle": "Accuracy in backtesting when increasing replay speed",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=106716",
+    "published": "2026-07-25",
+    "dateNote": "討論自 2026-07-25 到 07-29。舊文新收錄。",
+    "summary": "工程人員說速度不改變回測的運作，但交易系統可能受影響。使用者的說法不一：有人說完全沒差，也有人說多少會有差。",
+    "figure": {
+      "src": "images/study/daily-bar-two-step-reveal.svg"
+    },
+    "access": "實讀全串五則文字。",
+    "translation": "提供繁中摘要，沒有全文翻譯。",
+    "review": {
+      "basis": "問題寫明速度倍數，官方與使用者都有回答。",
+      "learning": "用同一段資料跑慢、快各一次，比對成交紀錄。",
+      "limits": "沒有解決標記，也沒有附可核對的檔案。",
+      "engagement": "四位使用者與工程人員參與；這不是準確率。"
+    },
+    "related": [
+      "practice-replay-evidence",
+      "louie-replay-audit",
+      "pp2-intrabar-path"
+    ],
+    "tags": [
+      "回放",
+      "回測",
+      "速度"
+    ]
+  }
+]

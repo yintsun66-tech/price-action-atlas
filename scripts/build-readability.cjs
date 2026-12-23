@@ -62,7 +62,7 @@ const remainingReview = reviewed < total ? '其餘篇章逐批校讀。' : '';
 const coverage='<p id="readability-progress" class="readability-progress"><strong>'+reviewed+' / '+total+' 篇已補齊原創例題、反例與答案。</strong>十八篇主線已涵蓋 '+coreWorked+' / '+coreIds.length+' 篇。'+remainingReview+'這是教材編排進度，與你的已讀紀錄及外部來源翻譯完成度分開。</p>';
 if(html.includes('id="readability-progress"'))html=html.replace(/<p id="readability-progress"[\s\S]*?<\/p>/,coverage);else html=html.replace('<div class="reading-tools">',coverage+'\n<div class="reading-tools">');
 const log=json('reading/content-updates.json');
-const archiveSummary='<summary>教材更新紀錄與先前批次</summary>';
+const archiveSummary='<summary>教材更新紀錄</summary>';
 const recentBatches=log.batches.filter(batch=>batch.updated&&batch.description)
   .sort((a,b)=>b.updated.localeCompare(a.updated)).slice(0,6);
 const articleTitles=new Map(manifest.articles.map(article=>[article.id,article.title]));
@@ -77,7 +77,7 @@ const recentPattern=/<!-- ATLAS_RECENT_UPDATES_START -->[\s\S]*?<!-- ATLAS_RECEN
 if(recentPattern.test(html)){
   html=html.replace(recentPattern,()=>recentUpdates);
 }else{
-  html=html.replace(/(<details id="atlas-update-archive"[^>]+>)<summary>教材更新紀錄與先前批次<\/summary>([\s\S]*?)<\/details>(?=\s*<section id="reading")/,
+  html=html.replace(/(<details id="atlas-update-archive"[^>]+>)<summary>教材更新紀錄<\/summary>([\s\S]*?)<\/details>(?=\s*<section id="reading")/,
     (_,openArchive,historical)=>openArchive+archiveSummary+recentUpdates+'<details class="atlas-older-updates"><summary>早期教材入口</summary>'+historical+'</details>\n</details>');
 }
 write('index.html',html);
