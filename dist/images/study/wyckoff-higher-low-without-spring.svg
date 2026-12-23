@@ -1,27 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="317" viewBox="0 0 360 317" role="img" aria-labelledby="title desc">
-  <title id="title">區間內回落後再向上越界</title>
-  <desc id="desc">本站另設路徑丙。第 5 到第 8 點依序為 103、109、104、112，上緣 110，下緣 100。資料只列離散價位。</desc>
-  <rect width="360" height="317" rx="16" fill="#f3f6f7"/>
-  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
-    <text x="18" y="33" font-size="20" font-weight="700">路徑丙｜回落未破下緣</text>
-    <text x="18" y="57" font-size="13" fill="#476269">從共同第 5 點開始 · 合成價位</text>
-    <rect x="49" y="112" width="291" height="120" fill="#e0f0ea"/>
-    <path d="M49 112H340 M49 232H340" fill="none" stroke="#57787a" stroke-dasharray="4 4"/>
-    <g font-size="13" fill="#476269">
-      <text x="17" y="116">110</text><text x="17" y="236">100</text>
-      <text x="73" y="259">第 5 點</text><text x="145" y="259">第 6 點</text>
-      <text x="219" y="259">第 7 點</text><text x="294" y="259">第 8 點</text>
-    </g>
-    <polyline points="92,196 164,124 238,184 313,88" fill="none" stroke="#236557" stroke-width="2.5" stroke-linejoin="round"/>
-    <g fill="#236557">
-      <circle cx="92" cy="196" r="4.5"/><circle cx="164" cy="124" r="4.5"/>
-      <circle cx="238" cy="184" r="4.5"/><circle cx="313" cy="88" r="4.5"/>
-    </g>
-    <g text-anchor="middle" font-size="15" font-weight="700">
-      <text x="92" y="219">103</text><text x="164" y="151">109</text>
-      <text x="238" y="207">104</text><text x="313" y="78">112</text>
-    </g>
-    <rect x="18" y="273" width="324" height="29" rx="6" fill="#fff"/>
-    <text x="28" y="293" font-size="13" fill="#355656">先停在第 7 點，揭露第 8 點後再更新紀錄。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="770" viewBox="0 0 640 770" role="img" aria-labelledby="t d">
+<title id="t">收盤折線看不到 12/16 的 1,960</title>
+<desc id="d">台積電 2026 年真實日線。12/07 到 12/22。收盤價最低是 12/15 的 2,000，沒有低於下緣 1,970。完整日線在 12/16 最低 1,960，收盤 2,020。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="770" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">收盤折線看不到 12/16 的 1,960</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-12-07 至 12-22，單位：元</text>
+<text x="30" y="116" font-size="19" font-weight="700">只有收盤價</text>
+<rect x="22" y="130" width="596" height="230" rx="16" fill="#fff"/>
+<line x1="134" y1="302.5" x2="598" y2="302.5" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="126" y="308.5" font-size="16.5" fill="#9b4a12" text-anchor="end">下緣 1,970</text>
+<polyline points="153.3,202.8 192,208.7 230.7,214.5 269.3,220.4 308,279.1 346.7,255.6 385.3,284.9 424,273.2 462.7,232.1 501.3,211.6 540,170.5 578.7,199.9" fill="none" stroke="#18394f" stroke-width="3"/>
+<text x="153.3" y="348" font-size="15" fill="#4b5d6e" text-anchor="middle">12/07</text>
+<text x="230.7" y="348" font-size="15" fill="#4b5d6e" text-anchor="middle">12/09</text>
+<text x="308" y="348" font-size="15" fill="#4b5d6e" text-anchor="middle">12/11</text>
+<text x="385.3" y="348" font-size="15" fill="#4b5d6e" text-anchor="middle">12/15</text>
+<text x="462.7" y="348" font-size="15" fill="#4b5d6e" text-anchor="middle">12/17</text>
+<text x="540" y="348" font-size="15" fill="#4b5d6e" text-anchor="middle">12/21</text>
+<circle cx="385.3" cy="284.9" r="5" fill="#18394f"/>
+<text x="385.3" y="323.5" font-size="16" text-anchor="middle">收 2,000</text>
+<text x="30" y="396" font-size="19" font-weight="700">完整日線</text>
+<rect x="22" y="410" width="596" height="250" rx="16" fill="#fff"/>
+<line x1="134" y1="594.4" x2="598" y2="594.4" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="126" y="600.4" font-size="17" fill="#9b4a12" text-anchor="end">下緣 1,970</text>
+<line x1="153.3" y1="426.8" x2="153.3" y2="486.9" stroke="#4b5d6e" stroke-width="3"/><rect x="142.5" y="439.5" width="21.7" height="47.4" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="153.3" y="648" font-size="15" fill="#4b5d6e" text-anchor="middle">12/07</text>
+<line x1="192" y1="480.6" x2="192" y2="509" stroke="#1f5d99" stroke-width="3"/><rect x="181.2" y="493.2" width="21.7" height="3.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="230.7" y1="490.1" x2="230.7" y2="512.2" stroke="#1f5d99" stroke-width="3"/><rect x="219.8" y="499.5" width="21.7" height="6.4" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="230.7" y="648" font-size="15" fill="#4b5d6e" text-anchor="middle">12/09</text>
+<line x1="269.3" y1="474.3" x2="269.3" y2="505.9" stroke="#4b5d6e" stroke-width="3"/><rect x="258.4" y="474.3" width="21.7" height="31.6" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="308" y1="553.3" x2="308" y2="575.4" stroke="#1f5d99" stroke-width="3"/><rect x="297.1" y="569.1" width="21.7" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="308" y="648" font-size="15" fill="#4b5d6e" text-anchor="middle">12/11</text>
+<line x1="346.7" y1="524.8" x2="346.7" y2="556.5" stroke="#1f5d99" stroke-width="3"/><rect x="335.8" y="543.8" width="21.7" height="3.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="385.3" y1="565.9" x2="385.3" y2="578.6" stroke="#1f5d99" stroke-width="3"/><rect x="374.4" y="575.4" width="21.7" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="385.3" y="648" font-size="15" fill="#4b5d6e" text-anchor="middle">12/15</text>
+<line x1="424" y1="559.6" x2="424" y2="600.7" stroke="#1f5d99" stroke-width="3"/><rect x="413.1" y="562.8" width="21.7" height="25.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="462.7" y1="509" x2="462.7" y2="537.5" stroke="#1f5d99" stroke-width="3"/><rect x="451.8" y="518.5" width="21.7" height="6.3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="462.7" y="648" font-size="15" fill="#4b5d6e" text-anchor="middle">12/17</text>
+<line x1="501.3" y1="471.1" x2="501.3" y2="509" stroke="#4b5d6e" stroke-width="3"/><rect x="490.4" y="477.4" width="21.7" height="19" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<line x1="540" y1="449" x2="540" y2="483.7" stroke="#1f5d99" stroke-width="3"/><rect x="529.1" y="452.1" width="21.7" height="22.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="540" y="648" font-size="15" fill="#4b5d6e" text-anchor="middle">12/21</text>
+<line x1="578.7" y1="461.6" x2="578.7" y2="490.1" stroke="#4b5d6e" stroke-width="3"/><rect x="567.9" y="471.1" width="21.7" height="12.6" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="424" y="619.7" font-size="16" fill="#9b4a12" text-anchor="middle">低 1,960</text>
+<text x="30" y="696" font-size="19" fill="#9b4a12">上圖只能寫「沒有觀察到下破」，不能寫「沒有下破」。</text>
+<text x="30" y="740" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

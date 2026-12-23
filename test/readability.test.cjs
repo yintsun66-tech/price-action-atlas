@@ -233,7 +233,7 @@ test('Wilson同勝率區間用未取整數值計寬度，成本例不重複扣�
  const g=guides['pa3-winrate-uncertainty'];assert.ok(g.check.answer.includes('成本另扣一次'));assert.ok(g.counterexample.includes('95%機率'));assert.ok(read(g.figure.src).includes('圓點是觀察比例'));
 });
 test('至少一個誤報與PBO分開，改名不清除保留資料使用歷史',()=>{
- assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作PBO或CSCV'));assert.ok(g.check.answer.includes('已看過的H'));
+ assert.equal(((1-0.95**20)*100).toFixed(1),'64.2');const g=guides['pa3-research-register'];assert.equal(g.table.rows.length,3);assert.ok(g.table.rows[2][1].includes('DEMO-H-v1'));assert.ok(g.counterexample.includes('R03'));assert.ok(g.check.answer.includes('並未實作回測過度配適機率（PBO）或CSCV'));assert.ok(g.check.answer.includes('已看過的H'));
 });
 
 test('首頁近期教材與資料紀錄一致，舊入口可展開',()=>{
@@ -1274,10 +1274,12 @@ test('R 與部位大小：練習有答案，三種停損、兩份預算與反向
   vm.runInNewContext(read('chinese.js'), c);
   assert.equal(c.AtlasZh.text('First Steps in Trading｜公開課綱'), 'First Steps in Trading｜公開課綱');
   // 替換後的中文詞與相鄰中文之間不留空格；括號裡緊接在同義中文後的英文原詞保留英文。
-  assert.equal(c.AtlasZh.text('另希望 podcast 更新更多'), '另希望播客／音訊節目更新更多');
+  assert.equal(c.AtlasZh.text('另希望 podcast 更新更多'), '另希望 podcast 更新更多');
   assert.equal(c.AtlasZh.text('2026 年 Price action 課程'), '2026 年價格行為課程');
   assert.equal(c.AtlasZh.text('由 CME Group 公布'), '由 CME Group 公布');
-  assert.equal(c.AtlasZh.text('Support and Resistance zones'), '支撐與壓力 zones');
+  // 英文片語整段翻完才換，不留半中半英。
+  assert.equal(c.AtlasZh.text('Support and Resistance zones'), 'Support and Resistance zones');
+  assert.equal(c.AtlasZh.text('Trading Price Action Trends'), 'Trading Price Action Trends');
   assert.equal(c.AtlasZh.text('突破（breakout）'), '突破（breakout）');
   const effort = JSON.parse(read('reading/articles/wyckoff-effort.json'));
   assert.equal(c.AtlasZh.text('買賣報價差（bid–ask spread）來自同一時點', effort.glossary), '買賣報價差（bid–ask spread）來自同一時點');
@@ -1534,4 +1536,68 @@ test('看圖筆記、複盤與計畫的例子能從資料檔重算，新讀來�
     assert.match(review.limitsZh, /樣本/);
     assert.ok(articles.some(article => article.sources.some(source => source.url === review.url)), review.url);
   }
+});
+
+test('中文顯示層不改動已寫好的教材、社群卡與首頁文字', () => {
+  const c = {};
+  vm.runInNewContext(read('chinese-data.js'), c);
+  vm.runInNewContext(read('chinese.js'), c);
+  const zh = c.AtlasZh.text;
+  // 句子在講解某個英文詞時，不能把那個詞換成中文。
+  for (const text of ['原文的「may」最合適的翻法是？', '原文的「is thought」應如何理解？', '01 趨勢 Trends', '02 區間 Trading Ranges', '時區設為 America/New_York', '主課程版（Main）課綱', '回測過度配適機率（PBO）不是勝率，PBO 另有估計方法']) assert.equal(zh(text), text);
+  assert.equal(zh('官方 Main 課綱'), '官方主課程版課綱');
+  const skip = new Set(['contentRevisions', 'courseRefs', 'translation', 'translationRevisions', 'glossary', 'license', 'title', 'originalTitle', 'author', 'url', 'src', 'id']);
+  const walk = (value, glossary, where) => {
+    if (typeof value === 'string') { if (/[㐀-鿿]/.test(value)) assert.equal(zh(value, glossary), value, where + '｜' + value.slice(0, 60)); }
+    else if (value && typeof value === 'object') for (const [key, item] of Object.entries(value)) if (!skip.has(key)) walk(item, glossary, where);
+  };
+  for (const article of articles) {
+    walk(article, article.glossary, article.id);
+    walk(guides[article.id], article.glossary, article.id);
+    assert.equal(zh(article.title, article.glossary), article.title, article.id);
+  }
+  walk(JSON.parse(read('reading/community.json')).items, [], 'community');
+  const home = read('index.html').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '');
+  for (const [, text] of home.matchAll(/>([^<>]*[A-Za-z][^<>]*)</g)) if (/[㐀-鿿]/.test(text)) assert.equal(zh(text), text, text.slice(0, 60));
+});
+
+test('量度目標、點數圖、支撐測試與型態紀錄的數字都由台積電日線重算', () => {
+  const {pnfColumns} = require('../scripts/pnf-columns.cjs');
+  const {columns, toBreak, coarse} = require('../scripts/tsmc-figures-batch132.cjs');
+  const high = (from, to) => Math.max(...tsmcSpan(from, to).map(bar => bar.h)), low = (from, to) => Math.min(...tsmcSpan(from, to).map(bar => bar.l));
+  const lesson = id => articles.find(article => article.id === id), prose = id => JSON.stringify([lesson(id).sections, lesson(id).caseQuiz, guides[id]]);
+  const top = high('11-25', '11-27'), bottom = low('11-25', '11-27'), leg = tsmcDay('11-24').h - tsmcDay('11-20').l;
+  assert.deepEqual([top, bottom, leg, top + leg, top + top - bottom, tsmcDay('11-24').h + leg], [2180, 2020, 260, 2440, 2340, 2490]);
+  assert.ok(high('11-30', '12-22') >= 2340 && high('11-30', '12-22') < 2440);
+  assert.equal(Math.max(...tsmcSpan('11-30', '12-22').map(bar => bar.c)), 2315);
+  for (const value of ['2,440', '2,340', '2,490', '2,350', '2,315']) assert.ok(prose('licensed-measured-move').includes(value), value);
+
+  const closes = tsmcSpan('11-13', '12-22').map(bar => ({date:bar.date, price:bar.c}));
+  const shape = list => list.map(column => column.type + column.low + '-' + column.high);
+  assert.deepEqual(shape(pnfColumns(closes, 20, 3)), shape(columns));
+  assert.deepEqual(shape(toBreak).slice(1), ['X2020-2220', 'O2160-2200', 'X2180-2280']);
+  assert.equal(toBreak[2].low + 3 * 20 * 3, 2340);
+  // 50 元一格時，11/25 的回落不夠 3 格，沒有整理欄。
+  assert.ok(2230 - Math.min(tsmcDay('11-25').c, tsmcDay('11-26').c) < 3 * 50);
+  assert.deepEqual(shape(coarse), ['O2000-2350', 'X2050-2300', 'O2000-2250', 'X2050-2150']);
+  // 原始序列一格一格驗證：同欄方向一致、新欄至少走 3 格。
+  assert.deepEqual(shape(pnfColumns([100, 104, 103, 100, 101, 105].map((price, i) => ({date:i, price})), 1, 3)), ['X100-104', 'O100-103', 'X101-105']);
+
+  const risk = tsmcDay('12-01').o - 2200, near = 2340 - tsmcDay('12-01').o, cost = 2270 * 0.001425 + 2340 * 0.004425;
+  assert.deepEqual([risk, near, (90 / risk).toFixed(1), (180 / risk).toFixed(1), cost.toFixed(1), (near - cost).toFixed(1)], [70, 70, '1.3', '2.6', '13.6', '56.4']);
+  for (const value of ['13.6', '56.4', '1.0 到 1.3', '2.6']) assert.ok(prose('wyckoff-template-uncertainty').includes(value), value);
+  assert.deepEqual(['11-20', '12-03', '12-15', '12-21', '12-22'].map(date => tsmcDay(date).c), [2000, 2315, 2000, 2195, 2145]);
+
+  const zone = {from:tsmcDay('11-20').l, to:tsmcDay('11-20').c}, touched = tsmcSpan('11-24', '12-17').filter(bar => bar.l <= zone.to);
+  assert.deepEqual(touched.map(bar => [bar.date.slice(5), bar.l, bar.c]), [['12-11', 2000, 2010], ['12-15', 1995, 2000], ['12-16', 1960, 2020]]);
+  assert.ok(tsmcSpan('11-24', '12-22').every(bar => bar.c >= zone.from));
+
+  const edge = high('12-08', '12-17');
+  assert.equal(edge, 2160);
+  assert.deepEqual(['12-18', '12-21', '12-22'].map(date => [tsmcDay(date).h > edge, tsmcDay(date).c > edge]), [[true, false], [true, true], [true, false]]);
+  assert.match(prose('ict-liquidity'), /12\/18 開 2,155、最高 2,165、最低 2,105、收 2,125/);
+  const bar = tsmcDay('12-18');
+  assert.deepEqual([bar.o, bar.h, bar.l, bar.c], [2155, 2165, 2105, 2125]);
+  assert.equal(tsmcDay('12-22').shares - 23081444, 624000);
+  for (const id of ['licensed-measured-move', 'wyckoff-template-uncertainty', 'licensed-support-resistance', 'practice-pattern-laboratory']) assert.doesNotMatch(prose(id), /95 到 100|100–110|100–102|上緣 110/, id);
 });

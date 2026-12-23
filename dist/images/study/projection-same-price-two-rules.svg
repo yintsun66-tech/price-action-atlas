@@ -1,24 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="292" viewBox="0 0 360 292" role="img" aria-labelledby="title desc">
-  <title id="title">同一走勢的兩個 105</title>
-  <desc id="desc">波段用整理上緣一百加前一波五點。點數圖用整理低點九十八加七點。兩種方法共用同一合成行情。</desc>
-  <style>
-    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
-    .title { font-size: 18px; font-weight: 750; }
-    .key { font-weight: 700; }
-    .small { font-size: 13px; fill: #354e5f; }
-    .up { fill: #216b52; }
-    .down { fill: #8d4425; }
-  </style>
-  <rect x="1" y="1" width="358" height="290" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
-  <text x="20" y="33" class="title">同一走勢的兩個 105</text>
-  <text x="20" y="57" class="small">整理區 98–100｜向上越界至 100.25</text>
-  <rect x="20" y="75" width="320" height="76" rx="10" fill="#edf4fa" stroke="#bfd5e5"/>
-  <text x="34" y="99" class="key">價格波段｜從整理上緣起算</text>
-  <text x="34" y="125" class="key">100 ＋ (100 − 95) ＝ 105</text>
-  <text x="250" y="125" class="small">前波 5 點</text>
-  <rect x="20" y="163" width="320" height="76" rx="10" fill="#e9f4ee" stroke="#b8d9ca"/>
-  <text x="34" y="188" class="key">點數圖｜本例從整理低點起算</text>
-  <text x="34" y="214" class="key">98 ＋ (7 × 0.25 × 4) ＝ 105</text>
-  <text x="250" y="214" class="small">投射 7 點</text>
-  <text x="20" y="266" class="small">兩個目標價共用同一組合成行情</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="580" viewBox="0 0 640 580" role="img" aria-labelledby="t d">
+<title id="t">同一個 2,340 的兩套算式</title>
+<desc id="d">台積電 2026 年真實日線。整理區高度法：上緣 2,180 加高度 160，等於 2,340。點數圖：計數區最低格 2,160 加 180，等於 2,340。兩者用同一段行情。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="580" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">同一個 2,340 的兩套算式</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-20 至 11-30，單位：元</text>
+<rect x="22" y="100" width="596" height="330" rx="16" fill="#fff"/>
+<line x1="120" y1="157" x2="604" y2="157" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="112" y="163" font-size="18" fill="#9b4a12" text-anchor="end">2,340</text>
+<rect x="180" y="265" width="70" height="108" fill="#c9dbe9"/>
+<rect x="180" y="157" width="70" height="108" fill="#f3dcc3"/>
+<text x="262" y="325" font-size="18">高 160</text>
+<text x="262" y="217" font-size="18" fill="#9b4a12">＋160</text>
+<text x="172" y="271" font-size="16" fill="#4b5d6e" text-anchor="end">2,180</text>
+<text x="172" y="379" font-size="16" fill="#4b5d6e" text-anchor="end">2,020</text>
+<rect x="430" y="157" width="70" height="121.5" fill="#f3dcc3"/>
+<text x="512" y="223.8" font-size="18" fill="#9b4a12">＋180</text>
+<text x="422" y="284.5" font-size="16" fill="#4b5d6e" text-anchor="end">2,160</text>
+<text x="215" y="422" font-size="17" text-anchor="middle" font-weight="700">整理區高度</text>
+<text x="465" y="422" font-size="17" text-anchor="middle" font-weight="700">點數圖三欄</text>
+<text x="30" y="466" font-size="19">兩套算式用的是同一段行情，算同一個樣本。</text>
+<text x="30" y="496" font-size="19" fill="#9b4a12">最高價 2,350 有到；收盤最高 2,315，用收盤價算沒到。</text>
+<text x="30" y="548" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

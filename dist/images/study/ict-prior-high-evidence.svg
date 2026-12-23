@@ -1,26 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
-  <title id="title">前高穿越可確認，停損來源待查</title>
-  <desc id="desc">前高 100。事件棒開 100，最高 102，最低 98，收盤 99。在 101 歸為主動買入的量為 80，停損來源未知。本站合成資料。</desc>
-  <rect width="360" height="360" rx="16" fill="#f3f6f7"/>
-  <g font-family="system-ui, Microsoft JhengHei, sans-serif" fill="#16292c">
-    <text x="20" y="35" font-size="20" font-weight="700">前高穿越後收回</text>
-    <text x="20" y="58" font-size="13" fill="#476269">本站合成單根 K 棒</text>
-    <rect x="18" y="73" width="324" height="203" rx="10" fill="#fff" stroke="#ccd8da"/>
-    <path d="M 35 160 H 325" stroke="#54777b" stroke-dasharray="5 4"/>
-    <path d="M 119 96 V 224" stroke="#895344" stroke-width="3"/>
-    <rect x="106" y="160" width="26" height="32" rx="2" fill="#895344"/>
-    <path d="M 148 128 H 185" stroke="#286658" stroke-width="2"/>
-    <circle cx="148" cy="128" r="3.5" fill="#286658"/>
-    <g font-size="15">
-      <text x="38" y="102">高 102</text>
-      <text x="38" y="153">前高 100</text>
-      <text x="198" y="132" fill="#226458">101：主動買量 80</text>
-      <text x="198" y="155">開 100</text>
-      <text x="38" y="198">收 99</text>
-      <text x="38" y="229">低 98</text>
-    </g>
-    <text x="37" y="254" font-size="12" fill="#476269">只標示價位，棒內到達順序未提供</text>
-    <rect x="18" y="293" width="324" height="47" rx="10" fill="#e0f0ea"/>
-    <text x="31" y="322" font-size="15" font-weight="700">可記主動買量，停損來源仍未知。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="572" viewBox="0 0 640 572" role="img" aria-labelledby="t d">
+<title id="t">看得到穿越前高，看不到停損單</title>
+<desc id="d">台積電 2026 年真實日線。前高是 12/10 的 2,160。12/18 開 2,155、高 2,165、低 2,105、收 2,125。另外假設 2,165 有 80 張主動買入，委託來源未知。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="572" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">看得到穿越前高，看不到停損單</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-12-08 至 12-18 日線，單位：元</text>
+<rect x="22" y="98" width="596" height="330" rx="16" fill="#fff"/>
+<line x1="134" y1="169.1" x2="598" y2="169.1" stroke="#c18124" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="126" y="175.1" font-size="17" fill="#9b4a12" text-anchor="end">前高 2,160</text>
+<line x1="159.8" y1="179.3" x2="159.8" y2="225.3" stroke="#1f5d99" stroke-width="3"/><rect x="145.4" y="199.8" width="28.9" height="5.1" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="159.8" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/08</text>
+<line x1="211.3" y1="194.7" x2="211.3" y2="230.4" stroke="#1f5d99" stroke-width="3"/><rect x="196.9" y="210" width="28.9" height="10.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="262.9" y1="169.1" x2="262.9" y2="220.2" stroke="#4b5d6e" stroke-width="3"/><rect x="248.4" y="169.1" width="28.9" height="51.1" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="262.9" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/10</text>
+<line x1="314.4" y1="296.9" x2="314.4" y2="332.7" stroke="#1f5d99" stroke-width="3"/><rect x="299.9" y="322.4" width="28.9" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="366" y1="250.9" x2="366" y2="302" stroke="#1f5d99" stroke-width="3"/><rect x="351.6" y="281.6" width="28.9" height="5.1" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="366" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/14</text>
+<line x1="417.6" y1="317.3" x2="417.6" y2="337.8" stroke="#1f5d99" stroke-width="3"/><rect x="403.2" y="332.7" width="28.9" height="3" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="469.1" y1="307.1" x2="469.1" y2="373.6" stroke="#1f5d99" stroke-width="3"/><rect x="454.7" y="312.2" width="28.9" height="40.9" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<text x="469.1" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/16</text>
+<line x1="520.7" y1="225.3" x2="520.7" y2="271.3" stroke="#1f5d99" stroke-width="3"/><rect x="506.3" y="240.7" width="28.9" height="10.2" fill="#dbeafa" stroke="#1f5d99" stroke-width="2"/>
+<line x1="572.2" y1="164" x2="572.2" y2="225.3" stroke="#4b5d6e" stroke-width="3"/><rect x="557.8" y="174.2" width="28.9" height="30.7" fill="#6b7a89" stroke="#4b5d6e" stroke-width="2"/>
+<text x="572.2" y="416" font-size="15" fill="#4b5d6e" text-anchor="middle">12/18</text>
+<text x="572.2" y="156" font-size="16" fill="#9b4a12" text-anchor="middle">高 2,165</text>
+<text x="30" y="464" font-size="19">看得到：最高 2,165 高於 2,160，收 2,125 回到下方。</text>
+<text x="30" y="494" font-size="19">假設的分類資料：2,165 有 80 張主動買入。</text>
+<text x="30" y="524" font-size="19" fill="#9b4a12">查不到：這 80 張有多少來自停損。</text>
+<text x="30" y="554" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

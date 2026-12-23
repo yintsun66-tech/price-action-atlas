@@ -566,7 +566,7 @@
     ],
     "courseRefs": [],
     "authors": [
-      "NIST／SEMATECH"
+      "美國國家標準與技術研究院（NIST）與 SEMATECH"
     ],
     "existingExcerpt": {
       "summaryZh": "本頁以事前選定、有限個ANOVA平均數對比說明多重比較：不能把每個區間的涵蓋率當作全部同時涵蓋率。以各區間失準機率總和作界線，分配α／g可使整體信賴係數至少為1−α；方法的抽樣模型與比較集合仍須先成立。",
@@ -609,6 +609,11 @@
     "checked": "2026-12-22",
     "inventoried": "2026-12-22",
     "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 8
+      },
       {
         "kind": "article-source",
         "id": "pp2-structural-stop",

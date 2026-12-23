@@ -35,7 +35,7 @@
       },
       "courseRefs": [
         {
-          "version": "Main（主課程）／共用價格行為基礎",
+          "version": "主課程版（Main）／共用價格行為基礎",
           "unit": "33A",
           "topic": "保護停損",
           "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
@@ -387,7 +387,7 @@
       "checked": "2026-12-16",
       "courseRefs": [
         {
-          "version": "Main／Forex 共用基礎",
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
           "unit": "08A",
           "topic": "K 棒、交易設定與訊號棒",
           "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
@@ -443,10 +443,10 @@
     },
     {
       "id": "nist-bonferroni-family",
-      "platform": "NIST／SEMATECH 英文統計手冊",
+      "platform": "美國國家標準與技術研究院（NIST）英文統計手冊",
       "kind": "author",
       "language": "en",
-      "author": "NIST／SEMATECH",
+      "author": "美國國家標準與技術研究院（NIST）與 SEMATECH",
       "title": "多次比較：單一區間與整體涵蓋率要分開",
       "originalTitle": "7.4.7.3. Bonferroni's method",
       "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
@@ -463,13 +463,13 @@
       "review": {
         "basis": "官方統計手冊的公式、定義與限制，非交易策略測評。",
         "learning": "分清單一比較與一組比較；對照研究登記簿，保留曾經試過的選擇。",
-        "limits": "原頁為ANOVA線性對比，不是交易相依報酬或PBO估計器；一般不等式不要求事件獨立，但各個區間本身仍須有效。它不能修復保留集已用於改規則的歷史，也不宜盤後挑最有利的校正方法宣稱通過。",
+        "limits": "原頁為ANOVA線性對比，不是交易相依報酬或回測過度配適機率（PBO）的估計工具；一般不等式不要求事件獨立，但各個區間本身仍須有效。它不能修復保留集已用於改規則的歷史，也不宜盤後挑最有利的校正方法宣稱通過。",
         "engagement": "沒有以社群票數或獲利排名評價；文件可核對數學，不構成市場優勢證據。"
       },
       "figure": {
         "src": "images/study/pa3-research-register-map.svg",
-        "alt": "本站四步研究紀錄流程，非NIST ANOVA原圖",
-        "caption": "此為本站研究流程補充，不是Bonferroni計算圖；填完登記簿不等於完成多重比較校正或PBO估計。"
+        "alt": "本站四步研究紀錄流程，不是手冊裡的ANOVA原圖",
+        "caption": "此為本站研究流程補充，不是Bonferroni計算圖；填完登記簿不等於完成多重比較校正，也不等於估計了回測過度配適機率（PBO）。"
       },
       "related": [
         "pa3-research-register",
@@ -1036,7 +1036,7 @@
       "status": "body-summary",
       "courseRefs": [
         {
-          "version": "Main／Forex 共用基礎",
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
           "unit": "18A",
           "topic": "交易區間",
           "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
@@ -1108,7 +1108,7 @@
       "status": "body-summary",
       "courseRefs": [
         {
-          "version": "Main／Forex 共用基礎",
+          "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
           "unit": "15A",
           "topic": "突破",
           "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/",
@@ -1539,7 +1539,7 @@
       },
       "courseRefs": [
         {
-          "version": "Main（共用基礎；Forex 亦可觀看）",
+          "version": "主課程版（Main）共用基礎；外匯課程版（Forex）亦可觀看",
           "unit": "15F",
           "topic": "突破：突破失敗、趨勢恢復或反轉",
           "relation": "相關主題補讀；原問答出自 2015-09-22 交易室，不是本單元逐字稿。已核對公開課綱與會員頁標題，未觀看付費影片。",
@@ -1904,19 +1904,19 @@
       "review": {
         "basis": "官網有 2022 年讀者正面短評，可核對留言日期；屬自選讀者意見，非獨立成效評鑑。",
         "learning": "可作後續觀看入口；本站建議觀看時先記錄講者條件，再與自己的事前筆記比較。",
-        "limits": "官方頁連到公開講座，不是 Main／Forex 付費單元的逐字稿。未取得影片內容，不推定其細節、勝率或交易績效。",
+        "limits": "官方頁連到公開講座，不是主課程版（Main）或外匯課程版（Forex）付費單元的逐字稿。未取得影片內容，不推定其細節、勝率或交易績效。",
         "engagement": "未取得可核對的當前 YouTube 觀看數與按讚數，不以第三方影片摘要代替原片。"
       },
       "courseRefs": [
         {
-          "version": "Main（共用基礎）",
+          "version": "主課程版（Main）共用基礎",
           "unit": "15A",
           "topic": "突破",
           "relation": "相關主題補讀；不是本訪談的原始課程出處，未觀看付費影片。",
           "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/"
         },
         {
-          "version": "Main（共用基礎）",
+          "version": "主課程版（Main）共用基礎",
           "unit": "33A",
           "topic": "保護停損",
           "relation": "相關主題補讀；依公開課綱核對主題，不表示已讀本訪談細節。",
@@ -2380,7 +2380,7 @@
       "title": "威科夫圖式是視覺範本，實際區間不一定照圖走",
       "url": "https://www.wyckoffanalytics.com/wp-content/uploads/2019/09/WyckoffSchematics-VisualTemplatesForMarketTimingDecisions.pdf",
       "published": null,
-      "dateNote": "刊物明列 Issue 55、2006 年 3 月；不以 2019 年下載路徑當成發表日期。",
+      "dateNote": "刊物明列第 55 期（Issue 55）、2006 年 3 月；不以 2019 年下載路徑當成發表日期。",
       "summary": "原文以理想化圖式整理累積與派發，也明示基本累積模型不能涵蓋交易區間的所有變化。",
       "quote": {
         "en": "this basic model does not offer a schematic for all the possible variations",
@@ -2423,7 +2423,7 @@
       "quote": {
         "en": "The table is descriptive. It shows how gaps behaved on this chart; it is not a win rate.",
         "zh": "這張表是描述性的。它呈現缺口在這張圖上的表現；它不是勝率。",
-        "context": "對應原頁 Statistics 段落；不同事件的分母仍須各自核對。"
+        "context": "對應原頁「Statistics」段落；不同事件的分母仍須各自核對。"
       },
       "access": "已讀公開腳本說明與統計欄位；沒有執行、審計或核發其非重繪聲明。",
       "translation": "短句翻譯與摘要；屬作者自己的 ICT 風格實作，不是 ICT 原課翻譯。",
@@ -2533,7 +2533,7 @@
       "title": "用流動性圖規劃目標：掛單與已成交仍要分開",
       "url": "https://bookmap.com/blog/how-to-set-profit-targets-using-liquidity-maps",
       "published": "2025-10-14",
-      "dateNote": "原頁明列日期並有 Updated 標示；更新日未另提供。",
+      "dateNote": "原頁明列日期並有「Updated」標示；更新日未另提供。",
       "summary": "文章把可見掛單、實際成交及價格反應放入目標規劃，並提示資料層級、深度歷史與商品支援需分別檢查。",
       "quote": {
         "en": "The map shows the passive side, and volume dots show the aggressive side.",
@@ -2707,14 +2707,14 @@
       "kind": "community",
       "language": "en",
       "author": "提問 kenetrader；回覆 Zunquan（會員）",
-      "title": "sometimes 要翻成幾成？先辨認會員解讀",
+      "title": "「sometimes」要翻成幾成？先辨認會員解讀",
       "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/when-al-said-sometimes-on-a-possibility-what-percentage-it-is-up-to-al/",
       "published": "2026-01-22",
       "dateNote": "提問 2026-01-22；所讀回答 2026-08-30；原頁時區未核對。",
-      "summary": "回答者指出 sometimes 沒有固定百分比，最後另將它解讀為少數可能；後者屬該會員判讀，本站不據此指定低於 50%。",
+      "summary": "回答者指出「sometimes」沒有固定百分比，最後另將它解讀為少數可能；後者屬該會員判讀，本站不據此指定低於 50%。",
       "quote": {
         "en": "However, he does not assign a fixed percentage to sometimes.",
-        "zh": "然而，他並沒有替 sometimes 指定一個固定百分比。",
+        "zh": "然而，他並沒有替「sometimes」指定一個固定百分比。",
         "context": "這是會員回答的短句，不能改標為 Al Brooks 原話。"
       },
       "access": "已讀公開提問及所列回答；官方詞彙表另以可見索引核對，直接頁面本輪回應 403。",
@@ -2722,12 +2722,12 @@
       "review": {
         "basis": "原站公開社群，有回覆日期與會員身分；平台上的身分不代表原作者認可。",
         "learning": "練習保留未量化語氣，回到官方來源核對。",
-        "limits": "不將會員的 minority 解讀當作 Brooks 定義；本卡不提供新的型態機率。",
+        "limits": "不將會員的「minority」（少數情況）解讀當作 Brooks 定義；本卡不提供新的型態機率。",
         "engagement": "查核頁顯示 1 則回答、1 次反應、1,915 次瀏覽；只是 2026-10-28 可見快照。"
       },
       "courseRefs": [
         {
-          "version": "Main",
+          "version": "主課程版（Main）",
           "unit": "30A",
           "topic": "交易者方程式與機率",
           "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",

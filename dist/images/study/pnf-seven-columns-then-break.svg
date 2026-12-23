@@ -1,106 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="313" viewBox="0 0 360 313" role="img" aria-labelledby="title desc">
-  <title id="title">整理帶入、盤整和帶出共七欄</title>
-  <desc id="desc">格值 0.25 點，四格轉向。A 由 95 漲入，B 至 F 整理。G 為向上突破欄，先到 100.25，超過原上緣 100。</desc>
-  <style>
-    text { font-family: system-ui, "Microsoft JhengHei", "Noto Sans TC", sans-serif; fill: #182b39; font-size: 14px; }
-    .title { font-size: 18px; font-weight: 750; }
-    .key { font-weight: 700; }
-    .small { font-size: 13px; fill: #354e5f; }
-    .up text { fill: #216b52; }
-    .down text { fill: #8d4425; }
-  </style>
-  <rect x="1" y="1" width="358" height="311" rx="17" fill="#f7fafb" stroke="#cedbe3"/>
-  <text x="20" y="33" class="title">整理帶入、盤整和帶出共七欄</text>
-  <text x="20" y="57" class="small">每格 0.25 點｜四格轉向＝1 點</text>
-  <rect x="308" y="63" width="31" height="171" rx="5" fill="#e2f1e9"/>
-  <path d="M72 77 H341" stroke="#d8e5eb" />
-  <path d="M72 93 H341" stroke="#89a7bc" stroke-dasharray="5 4"/>
-  <path d="M72 109 H341" stroke="#d8e5eb" />
-  <path d="M72 125 H341" stroke="#d8e5eb" />
-  <path d="M72 141 H341" stroke="#d8e5eb" />
-  <path d="M72 157 H341" stroke="#d8e5eb" />
-  <path d="M72 173 H341" stroke="#d8e5eb" />
-  <path d="M72 189 H341" stroke="#d8e5eb" />
-  <path d="M72 205 H341" stroke="#d8e5eb" />
-  <path d="M72 221 H341" stroke="#d8e5eb" />
-  <text x="64" y="81" class="small" text-anchor="end">100.25</text>
-  <text x="64" y="97" class="small" text-anchor="end">100</text>
-  <text x="64" y="129" class="small" text-anchor="end">99.50</text>
-  <text x="64" y="193" class="small" text-anchor="end">98.50</text>
-  <text x="64" y="225" class="small" text-anchor="end">98</text>
-  <g text-anchor="middle" class="key up">
-    <text x="95" y="226">X</text>
-    <text x="95" y="210">X</text>
-    <text x="95" y="194">X</text>
-    <text x="95" y="178">X</text>
-    <text x="95" y="162">X</text>
-    <text x="95" y="146">X</text>
-    <text x="95" y="130">X</text>
-    <text x="95" y="114">X</text>
-    <text x="95" y="98">X</text>
-  </g>
-  <g text-anchor="middle" class="key down">
-    <text x="133" y="114">O</text>
-    <text x="133" y="130">O</text>
-    <text x="133" y="146">O</text>
-    <text x="133" y="162">O</text>
-    <text x="133" y="178">O</text>
-    <text x="133" y="194">O</text>
-    <text x="133" y="210">O</text>
-    <text x="133" y="226">O</text>
-  </g>
-  <g text-anchor="middle" class="key up">
-    <text x="171" y="210">X</text>
-    <text x="171" y="194">X</text>
-    <text x="171" y="178">X</text>
-    <text x="171" y="162">X</text>
-    <text x="171" y="146">X</text>
-    <text x="171" y="130">X</text>
-    <text x="171" y="114">X</text>
-    <text x="171" y="98">X</text>
-  </g>
-  <g text-anchor="middle" class="key down">
-    <text x="209" y="114">O</text>
-    <text x="209" y="130">O</text>
-    <text x="209" y="146">O</text>
-    <text x="209" y="162">O</text>
-    <text x="209" y="178">O</text>
-    <text x="209" y="194">O</text>
-  </g>
-  <g text-anchor="middle" class="key up">
-    <text x="247" y="178">X</text>
-    <text x="247" y="162">X</text>
-    <text x="247" y="146">X</text>
-    <text x="247" y="130">X</text>
-  </g>
-  <g text-anchor="middle" class="key down">
-    <text x="285" y="146">O</text>
-    <text x="285" y="162">O</text>
-    <text x="285" y="178">O</text>
-    <text x="285" y="194">O</text>
-    <text x="285" y="210">O</text>
-    <text x="285" y="226">O</text>
-  </g>
-  <g text-anchor="middle" class="key up">
-    <text x="323" y="210">X</text>
-    <text x="323" y="194">X</text>
-    <text x="323" y="178">X</text>
-    <text x="323" y="162">X</text>
-    <text x="323" y="146">X</text>
-    <text x="323" y="130">X</text>
-    <text x="323" y="114">X</text>
-    <text x="323" y="98">X</text>
-    <text x="323" y="82">X</text>
-  </g>
-  <path d="M95 229 v8" stroke="#328364" stroke-width="2"/>
-  <path d="M91 234 l4 5 4-5" stroke="#328364" stroke-width="2" fill="none"/>
-  <text x="95" y="254" class="key" text-anchor="middle">A</text>
-  <text x="133" y="254" class="key" text-anchor="middle">B</text>
-  <text x="171" y="254" class="key" text-anchor="middle">C</text>
-  <text x="209" y="254" class="key" text-anchor="middle">D</text>
-  <text x="247" y="254" class="key" text-anchor="middle">E</text>
-  <text x="285" y="254" class="key" text-anchor="middle">F</text>
-  <text x="323" y="254" class="key" text-anchor="middle">G</text>
-  <text x="20" y="279" class="small">A 起於 95，圖中省略 98 以下</text>
-  <text x="20" y="299" class="key">98 ＋ 7 × 0.25 × 4 ＝ 105</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="726" viewBox="0 0 640 726" role="img" aria-labelledby="t d">
+<title id="t">同一組收盤價，換格值就要重畫</title>
+<desc id="d">台積電 2026 年真實日線。收盤價點數圖。每格 20 元、3 格轉向時有六欄，A 是 11/24 的上行，B 是 11/25 起的回落，C 在 11/30 收 2,280 時越過 A 的最高格 2,220。每格 50 元、3 格轉向時，11/25 的回落不滿 150 元，不會出現 B 欄。資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）。</desc>
+<rect width="640" height="726" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="46" font-size="25" font-weight="700">同一組收盤價，換格值就要重畫</text>
+<text x="30" y="78" font-size="18" fill="#4b5d6e">台積電 2026-11-13 至 12-22 收盤價點數圖</text>
+<rect x="22" y="98" width="348" height="400" rx="16" fill="#fff"/>
+<rect x="384" y="98" width="234" height="400" rx="16" fill="#fff"/>
+<text x="40" y="130" font-size="18.5" font-weight="700">每格 20 元，3 格轉向</text>
+<text x="402" y="130" font-size="18.5" font-weight="700">每格 50 元，3 格轉向</text>
+<text x="78" y="203.9" font-size="15" fill="#4b5d6e" text-anchor="end">2,300</text>
+<text x="78" y="271.9" font-size="15" fill="#4b5d6e" text-anchor="end">2,220</text>
+<text x="78" y="322.9" font-size="15" fill="#4b5d6e" text-anchor="end">2,160</text>
+<text x="78" y="458.9" font-size="15" fill="#4b5d6e" text-anchor="end">2,000</text>
+<line x1="84" y1="453.5" x2="360" y2="453.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="436.5" x2="360" y2="436.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="419.5" x2="360" y2="419.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="402.5" x2="360" y2="402.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="385.5" x2="360" y2="385.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="368.5" x2="360" y2="368.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="351.5" x2="360" y2="351.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="334.5" x2="360" y2="334.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="317.5" x2="360" y2="317.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="300.5" x2="360" y2="300.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="283.5" x2="360" y2="283.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="266.5" x2="360" y2="266.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="249.5" x2="360" y2="249.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="232.5" x2="360" y2="232.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="215.5" x2="360" y2="215.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="198.5" x2="360" y2="198.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="181.5" x2="360" y2="181.5" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="84" y1="164.5" x2="360" y2="164.5" stroke="#e3ebf2" stroke-width="1"/>
+<text x="107" y="458.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="441.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="424.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="407.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="390.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="373.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="356.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="339.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="322.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="305.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="288.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="271.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="254.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="237.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="220.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="203.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="186.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="169.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="107" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">O</text>
+<rect x="133" y="257" width="40" height="189" rx="5" fill="#fbf0e4"/>
+<text x="153" y="441.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="424.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="407.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="390.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="373.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="356.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="339.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="322.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="305.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="288.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="271.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="153" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">A</text>
+<rect x="179" y="274" width="40" height="53" rx="5" fill="#fbf0e4"/>
+<text x="199" y="322.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="199" y="305.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="199" y="288.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="199" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">B</text>
+<rect x="225" y="189" width="40" height="121" rx="5" fill="#fbf0e4"/>
+<text x="245" y="305.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="288.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="271.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="254.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="237.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="220.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="203.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="245" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">C</text>
+<text x="291" y="458.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="441.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="424.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="407.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="390.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="373.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="356.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="339.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="322.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="305.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="288.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="271.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="254.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="237.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="220.9" font-size="15.64" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="291" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">O</text>
+<text x="337" y="441.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="424.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="407.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="390.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="373.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="356.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="339.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="322.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="305.9" font-size="15.64" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="337" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">X</text>
+<text x="440" y="221" font-size="15" fill="#4b5d6e" text-anchor="end">2,300</text>
+<text x="440" y="335.8" font-size="15" fill="#4b5d6e" text-anchor="end">2,150</text>
+<text x="440" y="450.5" font-size="15" fill="#4b5d6e" text-anchor="end">2,000</text>
+<line x1="446" y1="442.875" x2="602" y2="442.875" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="404.625" x2="602" y2="404.625" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="366.375" x2="602" y2="366.375" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="328.125" x2="602" y2="328.125" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="289.875" x2="602" y2="289.875" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="251.625" x2="602" y2="251.625" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="213.375" x2="602" y2="213.375" stroke="#e3ebf2" stroke-width="1"/>
+<line x1="446" y1="175.125" x2="602" y2="175.125" stroke="#e3ebf2" stroke-width="1"/>
+<text x="465.5" y="455.1" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="416.9" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="378.6" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="340.4" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="302.1" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="263.9" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="225.6" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="187.4" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="465.5" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">O</text>
+<text x="504.5" y="416.9" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="504.5" y="378.6" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="504.5" y="340.4" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="504.5" y="302.1" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="504.5" y="263.9" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="504.5" y="225.6" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="504.5" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">X</text>
+<text x="543.5" y="455.1" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="543.5" y="416.9" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="543.5" y="378.6" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="543.5" y="340.4" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="543.5" y="302.1" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="543.5" y="263.9" font-size="35.190000000000005" fill="#4b5d6e" text-anchor="middle" font-weight="700">O</text>
+<text x="543.5" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">O</text>
+<text x="582.5" y="416.9" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="582.5" y="378.6" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="582.5" y="340.4" font-size="35.190000000000005" fill="#1f5d99" text-anchor="middle" font-weight="700">X</text>
+<text x="582.5" y="482" font-size="15" fill="#4b5d6e" text-anchor="middle">X</text>
+<text x="30" y="530" font-size="19">A 欄 11/24 上行，B 欄 11/25 回落，C 欄 11/30 起突破。</text>
+<text x="30" y="560" font-size="19">C 到 2,280，超過 A 的最高格 2,220，這時才數三欄。</text>
+<text x="30" y="590" font-size="19" fill="#9b4a12">3 欄 × 20 元 × 3 格 = 180 元；2,160 + 180 = 2,340 元。</text>
+<text x="30" y="620" font-size="19">右圖轉向要 150 元。2,230 回到 2,145 只有 85 元，</text>
+<text x="30" y="650" font-size="19">沒有 B 欄，不能沿用左圖的三欄。</text>
+<text x="30" y="696" font-size="14.5" fill="#4b5d6e">資料來源：臺灣證券交易所，上市個股日成交資訊（政府資料開放授權條款第 1 版）</text>
+</g>
 </svg>

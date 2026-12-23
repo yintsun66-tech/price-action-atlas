@@ -9,7 +9,7 @@
   "level": "基礎",
   "minutes": 12,
   "summary": "用台積電 11/26 至 11/30 的三根真實日線認識 FVG 的最小幾何條件，並檢查第三棒收線、中央棒成交、回踩成交與失效判準。這套條件可以重現，適合拿來開始研究，但不是完整的 ICT 原課策略。",
-  "sourceSummary": "ICT 官方 Episode 6 公開描述列明 FVG 與 Market Structure Shifts；Month 04 另有 FVG 專題。此處只確認作者、標題及學習入口，沒有取得官方逐字稿。以下公式、數字及練習是本站整理。",
+  "sourceSummary": "ICT 官方第六集（Episode 6）的公開描述列明 FVG 與市場結構轉變（Market Structure Shifts）；第四月（Month 04）另有 FVG 專題。此處只確認作者、標題及學習入口，沒有取得官方逐字稿。以下公式、數字及練習是本站整理。",
   "keyPoints": [
     "多頭最小幾何條件為 L3 > H1，空頭為 H3 < L1；第 3 棒收線後才確認。",
     "FVG 的中央棒可能已在區間內成交，不能翻成該價位從未交易。",
@@ -122,8 +122,8 @@
       "author": "Michael J. Huddleston／The Inner Circle Trader",
       "language": "英文",
       "checked": "2026-10-28",
-      "access": "已核對官方搜尋 metadata、作者與公開描述；未取得官方逐字稿，未聲稱完整觀看",
-      "scope": "官方描述確認主題涉及 FVG 與 Market Structure Shifts；作為學習入口，本站公式不冒稱原課完整策略。",
+      "access": "已核對官方搜尋結果的標題、作者與公開描述；未取得官方逐字稿，未聲稱完整觀看",
+      "scope": "官方描述確認主題涉及 FVG 與市場結構轉變（Market Structure Shifts）；作為學習入口，本站公式不冒稱原課完整策略。",
       "license": "未取得全文重刊或完整翻譯授權；只作短摘要、連結與本站原創圖解"
     },
     {
@@ -132,7 +132,7 @@
       "author": "Michael J. Huddleston／The Inner Circle Trader",
       "language": "英文",
       "checked": "2026-10-28",
-      "access": "已核對官方影片標題與作者 metadata；未取得官方逐字稿",
+      "access": "已核對官方影片標題與作者；未取得官方逐字稿",
       "scope": "FVG 原作者專題學習入口；不提供未核實時間戳，也不宣稱本篇為逐字翻譯。",
       "license": "未取得全文重刊或完整翻譯授權；本篇案例、公式與練習為本站整理"
     },
@@ -169,7 +169,7 @@
       "published": null,
       "checked": "2026-12-13",
       "access": "實讀公開 Pine Script v6 文件",
-      "scope": "實讀 Lookahead 和 Avoiding repainting 的高週期段落及程式說明。",
+      "scope": "實讀「Lookahead」和「Avoiding repainting」的高週期段落及程式說明。",
       "license": "繁中指定範圍摘要，附英文原文。"
     },
     {
@@ -181,7 +181,7 @@
       "published": "",
       "checked": "2026-12-14",
       "access": "原作者或平台的公開英文說明",
-      "scope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。未核對發布或修訂的確切日。",
+      "scope": "實讀腳本作者的「Mitigation trigger」與三種條件說明。未核對發布或修訂的確切日。",
       "license": "本站繁中選段摘要及原文連結。"
     },
     {
@@ -372,6 +372,11 @@
       "id": "content-batch129",
       "date": "2026-12-23",
       "note": "三棒例子換成台積電 11/26 至 11/30 的真實日線；未收線的候選改用 12/10 開盤與週線，回踩棒改用 12/07 的開高低收。"
+    },
+    {
+      "id": "content-batch132",
+      "date": "2026-12-23",
+      "note": "用詞校正：先寫中文譯名並附英文，講解英文用詞的句子保留英文原詞；數字與結論不變。"
     }
   ]
 }
