@@ -1821,7 +1821,7 @@ test('預測紀錄與進場練習：判定合計等於篇數，限價、天數�
   assert.equal(reviews.filter(review => review.published.startsWith('2026-09')).length, 21);
   const log = read('images/study/forecast-log-september.svg'), tile = word => (log.match(new RegExp('>' + word + '<', 'g')) || []).length;
   assert.deepEqual(['符合', '沒發生', '附條件', '—'].map(tile), [5, 4, 4, 8]);
-  for (const fact of ['5 篇的說法在五天內符合，4 篇沒有發生，4 篇附了條件', '8 篇沒有能核對的說法', '第 11 個交易日', '沒有另外查行情']) assert.ok(text('pa3-podcast-to-hypothesis').includes(fact), fact);
+  for (const fact of ['5 篇的說法在五天內符合，4 篇沒有發生，4 篇附了條件', '8 篇沒有能核對的說法', '第 11 個交易日', '沒有另外查行情', '判定規則是讀完文章才寫定的', '不算事前登記']) assert.ok(text('pa3-podcast-to-hypothesis').includes(fact), fact);
   assert.ok(bars.filter(bar => bar.date > '2026-12-02' && bar.date <= '2026-12-09').every(bar => bar.c <= 2350));
   // 方向後來對了：第 1 天停損，第 9 天到目標。
   const after = bars.filter(bar => bar.date > '2026-11-18');

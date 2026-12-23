@@ -79,9 +79,16 @@ applyRealPriceBatch({
   description:'讀完 26 篇 Brad Wolff 盤勢與 5 篇 Ali Moin-Afshari 文章，新增五節：預測怎麼記、方向對了卻已出場、三成勝率的兩平、等回檔漏掉的單、三個是非題的決策樹。',
   updateNotes:[
     '採用：Brad Wolff 2026-09-01 至 10-07 的 26 篇盤勢、Ali Moin-Afshari 五篇公開文章、金管會 2025 年當沖報告、股感內外盤教學。這 31 篇英文原本都在待讀清單。',
-    '取樣規則在讀之前先訂：9 月全部 21 篇；10 月五篇只用來看後續。判定由本站一個人做，沒有另外查行情。',
+    '9 月 21 篇全部納入，10 月五篇只用來看後續。判定規則是讀完才寫定的，只判定一次，沒有另外查行情。',
     '更正：Ali 文章寫三成勝率要 10：3 才兩平，照算式是 7：3；加上成本才接近 3.2 倍。股感文章把成交量說成買方量加賣方量，每張成交其實同時有買賣雙方。',
     '略過：方格子一篇 K 線文章只有前段公開，沒有足夠內容。取得失敗：中時旺得富一篇引用當沖損益統計的報導拒絕讀取。',
     '後半段與展開的進階章節也用眼睛看過手機與桌面畫面。',
   ],
 });
+
+// v1.103.1: the lesson said the scoring rules were fixed before reading; only the sample was.
+const corrected = read('reading/articles/pa3-podcast-to-hypothesis.json');
+if (!corrected.contentRevisions.some(item => item.id === 'content-batch138-correction')) {
+  corrected.contentRevisions.push({id:'content-batch138-correction', date, note:'更正：判定規則是讀完文章才寫定的，先前誤寫成讀之前先訂。只有「9 月全部都讀」是事先決定的。'});
+  write('reading/articles/pa3-podcast-to-hypothesis.json', corrected);
+}
