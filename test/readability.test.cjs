@@ -838,7 +838,7 @@ test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
   const add = values => values.reduce((sum, value) => sum + value, 0), part = pick => { const [x, y, now] = weeks.map(week => add(pick(week))); return (now / mean([x, y])).toFixed(2); };
   assert.deepEqual([part(week => week.slice(0, 2)), part(week => week.slice(2)), part(week => week)], ['0.72', '1.42', '1.07']);
   assert.match(effort.caseQuiz.find(item => item.question.startsWith('12/15 收盤時')).explanation,/6,529 ÷ 9,066，約 0\.72 倍/);
-  assert.match(session.caseQuiz.at(-1).explanation,/丙日資料缺漏須留在紀錄中/);
+  assert.match(session.caseQuiz.find(item => item.question.startsWith('前五分鐘甲日成交')).explanation,/丙日資料缺漏須留在紀錄中/);
   const figures = JSON.parse(read('reading/figures.json')).figures;
   const originalRange = figures.find(item => item.id === 'wyckoff-close-vs-range');
   const originalSpring = figures.find(item => item.id === 'new-york-spring-gap-utc');
@@ -1964,4 +1964,41 @@ test('模擬賺錢的機率由二項分布算出，文章、圖與自測相同',
   for (const value of [...shown.slice(1), '69%', '沒有附統計', 'Al Brooks 本人沒有']) assert.ok(text.includes(value), value);
   for (const value of shown) assert.ok(figureText('sim-profit-by-luck').includes(value), value);
   assert.match(lesson.caseQuiz.at(-1).explanation, /69%/);
+});
+
+test('階段複習題取自文章本身，每篇兩題、混在一起，換一組時盡量不重複', () => {
+  const data = JSON.parse(read('reading/stage-review.json')), context = {};
+  vm.runInNewContext(read('stage-review.js'), context);
+  const {pick, questionHTML, resultHTML} = context.AtlasStageReview;
+  assert.equal(data.stages.length, 6);
+  for (const stage of data.stages) {
+    const lessons = [...new Set(stage.questions.map(item => item.article))];
+    assert.equal(lessons.length, 3, stage.id);
+    for (const item of stage.questions) {
+      const source = articles.find(article => article.id === item.article).caseQuiz.find(quiz => quiz.question === item.question);
+      assert.deepEqual([item.choices, item.answerIndex, item.explanation], [source.choices, source.answerIndex, source.explanation]);
+      assert.doesNotMatch(item.question, /本文|上圖|下圖|導讀表/, item.question);
+    }
+    let seed = 7; const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    const first = pick(stage.questions, random), second = pick(stage.questions, random, first);
+    for (const set of [first, second]) { assert.equal(set.length, 6); for (const id of lessons) assert.equal([...set].filter(item => item.article === id).length, 2); }
+    // A lesson with four or more questions can offer two unseen ones.
+    for (const id of lessons.filter(id => stage.questions.filter(item => item.article === id).length >= 4)) assert.equal([...second].filter(item => item.article === id && [...first].some(old => old.question === item.question)).length, 0, id);
+  }
+  const items = data.stages[0].questions.slice(0, 2), right = items.map(item => item.answerIndex);
+  assert.match(questionHTML(items[0], 0, undefined), /選一個答案/);
+  assert.match(questionHTML(items[0], 0, right[0]), /答對了/);
+  assert.match(resultHTML(items, [right[0]]), /已作答 1 \/ 2 題/);
+  assert.match(resultHTML(items, right), /答對 2 \/ 2 題/);
+  assert.match(resultHTML(items, [right[0], (right[1] + 1) % 3]), /答對 1 \/ 2 題.*可以重讀/);
+  assert.doesNotMatch(read('stage-review.js'), /localStorage|sessionStorage/);
+  assert.ok(read('index.html').includes('id="atlas-stage-review"'));
+});
+
+test('換月調整的例子：點數相同，漲跌幅要用當時的價格', () => {
+  const real = [2220, 2250.5], adjusted = [4452.75, 4483.25], percent = ([open, close]) => ((close - open) / open * 100).toFixed(2) + '%';
+  assert.deepEqual([real[1] - real[0], adjusted[1] - adjusted[0], adjusted[0] - real[0], 40312 - 40025], [30.5, 30.5, 2232.75, 287]);
+  const text = articles.find(item => item.id === 'pa3-session-contract').sections.at(-1).paragraphs.join('');
+  for (const value of [percent(real), percent(adjusted), '2,232.75 點', '287 點', '本站沒有另外核對期交所']) assert.ok(text.includes(value), value);
+  for (const value of ['約 1.37%', '約 0.68%']) assert.ok(figureText('back-adjusted-percent').includes(value), value);
 });

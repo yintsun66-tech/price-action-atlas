@@ -33,7 +33,7 @@
     {"id":"language","title":"建立交易語言","question":"我看見的是事實，還是推論？","output":"遮住右側，為一張圖寫三項已知事實與一個反例。","ids":["brooks-context-first","brooks-candle-evidence","louie-chart-notes"]},
     {"id":"context","title":"辨識行情背景","question":"趨勢、通道與區間，如何改變解讀？","output":"用同一套條件比較趨勢圖與區間圖，留下不確定之處。","ids":["bp2-trend-channel","bp2-range-location","pp2-closed-higher-frame"]},
     {"id":"setup","title":"只練兩個設定","question":"什麼時候等待、觸發或取消？","output":"各寫一張突破與回檔計畫，列出失效與不進場條件。","ids":["bp2-breakout-followthrough","bp2-second-entry","louie-wait-cancel"]},
-    {"id":"risk","title":"讓風險先說話","question":"價格不利時，我的損失如何形成？","output":"先算初始 R、數量與成本，再寫停損觸發後的成交限制。","ids":["practice-risk-in-r","pp2-structural-stop","pa3-stop-execution"]},
+    {"id":"risk","title":"先算風險","question":"價格不利時，我的損失如何形成？","output":"先算初始 R、數量與成本，再寫停損觸發後的成交限制。","ids":["practice-risk-in-r","pp2-structural-stop","pa3-stop-execution"]},
     {"id":"market","title":"移植到微台","question":"資料、時鐘與商品，真的相同嗎？","output":"記錄實際契約、切棒起點、資料缺項，以及不能直接移植的條件。","ids":["pa3-session-contract","practice-tick-time-transfer","school-market-fit"]},
     {"id":"evidence","title":"用紀錄做決定","question":"如何分開技能、調參與運氣？","output":"保留事前／事後紀錄與失敗版本，另留未參與調整的新資料。","ids":["practice-journal-before-after","pa3-winrate-uncertainty","pa3-research-register"]}
   ],

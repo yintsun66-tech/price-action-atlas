@@ -1,0 +1,73 @@
+[
+  {
+    "id": "sierra-support-100091",
+    "platform": "Sierra Chart 公開支援板",
+    "kind": "community",
+    "language": "en",
+    "author": "gtaranti、John - SC Support",
+    "title": "同一天的價格，調整前後差了一倍",
+    "originalTitle": "Wildly Different Historical NQ Prices when Back Adjusted",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091",
+    "published": "2025-05-17",
+    "dateNote": "討論自 2025-05-17 到 05-19。舊文新收錄。",
+    "summary": "NQ 2011-01-03 的開盤，向後調整的圖顯示 4,452.75，不調整的圖是 2,220.00。客服說這是正常的，每換一次月就再調整一次，差距會累積。",
+    "figure": {
+      "src": "images/study/back-adjusted-percent.svg",
+      "alt": "NQ 2011-01-03。沒有調整：2,220.00 到 2,250.50，漲 30.50 點，約 1.37%。向後調整：4,452.75 到 4,483.25，漲 30.50 點，約 0.68%。",
+      "caption": "本站整理。價格是使用者在支援板貼出的，本站沒有另外核對。"
+    },
+    "access": "實讀全串文字；附件未看。",
+    "translation": "提供繁中摘要，沒有全文翻譯。",
+    "review": {
+      "basis": "使用者列出同一天兩種圖的開盤、收盤，客服有回答。",
+      "learning": "向後調整的圖可以比點數，算漲跌幅要用當時真正的價格。",
+      "limits": "客服沒有說明回測該選哪一種；價格沒有另外核對。",
+      "engagement": "一位使用者與客服往返；這不是準確率。"
+    },
+    "related": [
+      "pa3-session-contract",
+      "practice-tick-time-transfer",
+      "school-market-fit"
+    ],
+    "tags": [
+      "連續契約",
+      "換月",
+      "資料"
+    ]
+  },
+  {
+    "id": "ilovefutures-txf-rollover",
+    "platform": "我愛期貨",
+    "kind": "author",
+    "language": "zh-Hant",
+    "author": "我愛期貨",
+    "title": "台指期連續月換月，圖上會多出多少點？",
+    "originalTitle": "TradingView 怎麼看台指期？TXF1! 代號、連續月怎麼換、為什麼延遲 15 分鐘",
+    "url": "https://ilovefutures.tw/tradingview-taiex-futures-txf1-continuous-delay/",
+    "published": "2026-11-20",
+    "dateNote": "頁面標示 2026-11-20；作者說 2026-11-19 查過 TradingView。",
+    "summary": "2026-11-18 的 11 月契約收 40,025，12 月契約收 40,312，相差 287 點。連續月換到下一個月份時，圖上會出現這一段，手上部位的損益不會因此改變。",
+    "figure": {
+      "src": "images/study/back-adjusted-percent.svg",
+      "alt": "NQ 2011-01-03。沒有調整：2,220.00 到 2,250.50，漲 30.50 點，約 1.37%。向後調整：4,452.75 到 4,483.25，漲 30.50 點，約 0.68%。",
+      "caption": "本站整理。價格是使用者在支援板貼出的，本站沒有另外核對。"
+    },
+    "access": "實讀全文文字。",
+    "translation": "中文文章，本站只做摘要。",
+    "review": {
+      "basis": "有日期、月份與點數，也說明調整開關在哪裡。",
+      "learning": "核對歷史高低點之前，先看圖有沒有開啟調整。",
+      "limits": "同一頁對 12 月契約當天的價格寫了 40,312 與 40,332 兩個數字，前者是收盤、後者是結算；本站沒有另外核對期交所資料。",
+      "engagement": "頁面沒有讀者評分，本站不另造。"
+    },
+    "related": [
+      "pa3-session-contract",
+      "practice-tick-time-transfer"
+    ],
+    "tags": [
+      "台指期",
+      "換月",
+      "TradingView"
+    ]
+  }
+]

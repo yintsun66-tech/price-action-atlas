@@ -1539,6 +1539,77 @@
     "authorConfirmed": "Brad Wolff"
   },
   {
+    "id": "839a2e418f6a1fd5f019",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=86344",
+    "sourceTitle": "Historical data inconsistency after rollover",
+    "titleZh": "Sierra Chart 支援板｜換月之後，舊資料變了",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "使用者在 ES 換月後，發現五月的歷史價格高了約 50 點。工程人員確認，向後調整會改變歷史價格，換月次數越多，較早的契約改得越多。",
+    "readScope": "實讀全串文字；附件未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 11
+      },
+      {
+        "kind": "review",
+        "id": "sierra-support-86344"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-support-86344",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=86344",
+        "sourceTitle": "Historical data inconsistency after rollover",
+        "sourceTitleZh": "Sierra Chart 支援板｜換月之後，舊資料變了",
+        "authorConfirmed": "User785723、John - SC Support、Sierra Chart Engineering",
+        "published": "2023-09-12",
+        "dateNoteZh": "討論自 2023-09-12 到 09-14。",
+        "readScope": "實讀全串文字；附件未看。",
+        "summaryZh": "使用者在 ES 換月後，發現五月的歷史價格高了約 50 點。工程人員確認，向後調整會改變歷史價格，換月次數越多，較早的契約改得越多。",
+        "keyPointsZh": [
+          "第一則客服回覆只說兩個契約本來就不同價，後來才由工程人員說明是調整造成的。"
+        ],
+        "limitsZh": "約 50 點是使用者的說法；附件沒有看。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=86344"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全串文字；附件未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-09-12",
+    "dateNoteZh": "討論自 2023-09-12 到 09-14。",
+    "keyPointsZh": [
+      "第一則客服回覆只說兩個契約本來就不同價，後來才由工程人員說明是調整造成的。"
+    ],
+    "limitsZh": "約 50 點是使用者的說法；附件沒有看。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=86344"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字；附件未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User785723、John - SC Support、Sierra Chart Engineering"
+  },
+  {
     "id": "85a044f888653481b535",
     "url": "https://static.ninjatrader.com/support/helpGuides/nt8/order_flow_volumetric_bars.htm",
     "sourceTitle": "Order Flow Volumetric Bars",
@@ -4396,6 +4467,91 @@
     "shortExcerpt": null,
     "termNotes": [],
     "editorNotesZh": []
+  },
+  {
+    "id": "9aa3be9806fe2c0fe59e",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091",
+    "sourceTitle": "Wildly Different Historical NQ Prices when Back Adjusted",
+    "titleZh": "Sierra Chart 支援板｜調整後的歷史價格差很多",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "使用者發現 NQ 2011-01-03 的日線，向後調整的圖顯示開 4,452.75，不調整的圖是 2,220.00，問這樣正不正常。客服說正常，每個契約都要配合較新的契約調整，差距會隨時間累積。",
+    "readScope": "實讀全串文字；附件未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 10
+      },
+      {
+        "kind": "community",
+        "id": "sierra-support-100091"
+      },
+      {
+        "kind": "review",
+        "id": "sierra-support-100091"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-support-100091",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091",
+        "sourceTitle": "Wildly Different Historical NQ Prices when Back Adjusted",
+        "sourceTitleZh": "Sierra Chart 支援板｜調整後的歷史價格差很多",
+        "authorConfirmed": "gtaranti、John - SC Support",
+        "published": "2025-05-17",
+        "dateNoteZh": "討論自 2025-05-17 到 05-19。",
+        "readScope": "實讀全串文字；附件未看。",
+        "summaryZh": "使用者發現 NQ 2011-01-03 的日線，向後調整的圖顯示開 4,452.75，不調整的圖是 2,220.00，問這樣正不正常。客服說正常，每個契約都要配合較新的契約調整，差距會隨時間累積。",
+        "keyPointsZh": [
+          "回測該用哪一種圖，客服說要看你想從回測知道什麼。"
+        ],
+        "limitsZh": "客服沒有說明回測應該選哪一種；價格是使用者貼出的，本站沒有另外核對。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全串文字；附件未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "gtaranti、John - SC Support"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "NQ 2011-01-03 的開盤，向後調整的圖顯示 4,452.75，不調整的圖是 2,220.00。客服說這是正常的，每換一次月就再調整一次，差距會累積。",
+      "readScope": "實讀全串文字；附件未看。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "sierra-support-100091"
+    },
+    "published": "2025-05-17",
+    "dateNoteZh": "討論自 2025-05-17 到 05-19。",
+    "keyPointsZh": [
+      "回測該用哪一種圖，客服說要看你想從回測知道什麼。"
+    ],
+    "limitsZh": "客服沒有說明回測應該選哪一種；價格是使用者貼出的，本站沒有另外核對。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字；附件未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "gtaranti、John - SC Support"
   },
   {
     "id": "9baa86d20c1181ae37aa",
@@ -8758,162 +8914,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "User575399、User907968 與 Sierra Chart Engineering"
-  },
-  {
-    "id": "b7fc8c38b01614fd884a",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-todays-high/",
-    "sourceTitle": "Emini Sellers Above Today’s High",
-    "titleZh": "Brad Wolff｜2025-06-12 連續五根的微型通道，留意第一次回落",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "作者預期微型通道很快會中斷，當天或隔天可能跌破前一天低點。本站的紀錄：沒有可用的句子。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-240539"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 37
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-240539"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-240539"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-240539",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-240539",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-sellers-above-todays-high/",
-        "sourceTitle": "Emini Sellers Above Today’s High",
-        "sourceTitleZh": "Brad Wolff｜2025-06-12 連續五根的微型通道，留意第一次回落",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-06-12",
-        "dateNoteZh": "頁面標示 2025-06-12；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "作者預期微型通道很快會中斷，當天或隔天可能跌破前一天低點。本站的紀錄：沒有可用的句子。",
-        "keyPointsZh": [
-          "第一次回落通常有人接，但不表示趨勢不會變成區間。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-sellers-above-todays-high/"
-          ],
-          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-06-12",
-    "dateNoteZh": "頁面標示 2025-06-12；沒有修訂日。",
-    "keyPointsZh": [
-      "第一次回落通常有人接，但不表示趨勢不會變成區間。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-sellers-above-todays-high/"
-      ],
-      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "b87afd0de6828141c492",
-    "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
-    "sourceTitle": "MDP 3.0 - Trade Summary",
-    "titleZh": "CME｜成交彙總訊息與委託明細",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
-    "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
-    "checked": "2026-12-14",
-    "inventoried": "2026-12-14",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-footprint",
-        "index": 11
-      },
-      {
-        "kind": "review",
-        "id": "cme-trade-summary-and-order-details"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "status": "excerpt-summary",
-        "checked": "2026-12-14",
-        "inventoried": "2026-12-14",
-        "published": "",
-        "courseRefs": [],
-        "resourceId": "cme-trade-summary-and-order-details",
-        "url": "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary",
-        "sourceTitle": "MDP 3.0 - Trade Summary",
-        "sourceTitleZh": "CME｜成交彙總訊息與委託明細",
-        "authorConfirmed": "CME Group Client Systems Wiki",
-        "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
-        "readScope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。",
-        "summaryZh": "一則成交彙總以同一撮合輪次或市場事件所影響的委託為單位。訊息可以跨多個封包。涉及隱含委託時，只憑明細不能假定已覆蓋所有交易對手。",
-        "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
-        "keyPointsZh": [
-          "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
-          ],
-          "accessMethod": "官方公開英文文件",
-          "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "頁面顯示 5 月 12 日修訂，年份及初次發布日未核對。",
-    "keyPointsZh": [
-      "AggressorSide 表示主動方向，也可能沒有主動方。不能把這個欄位當成帳戶多空部位。"
-    ],
-    "limitsZh": "是 CME MDP 3.0 指定訊息的說明。未測試行情接收，不能據此推定微台或 BTC 資料商的呈現。",
-    "evidence": {
-      "urls": [
-        "https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457418925/MDP%2B3.0%2B-%2BTrade%2BSummary"
-      ],
-      "accessMethod": "官方公開英文文件",
-      "scope": "實讀成交彙總的傳送順序、分封包與在特定情況下的委託明細範圍。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "CME Group Client Systems Wiki"
   }
 ]

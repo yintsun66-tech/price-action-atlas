@@ -1,0 +1,80 @@
+[
+  {
+    "resourceId": "sierra-support-100091",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091",
+    "sourceTitle": "Wildly Different Historical NQ Prices when Back Adjusted",
+    "sourceTitleZh": "Sierra Chart 支援板｜調整後的歷史價格差很多",
+    "authorConfirmed": "gtaranti、John - SC Support",
+    "published": "2025-05-17",
+    "dateNoteZh": "討論自 2025-05-17 到 05-19。",
+    "readScope": "實讀全串文字；附件未看。",
+    "summaryZh": "使用者發現 NQ 2011-01-03 的日線，向後調整的圖顯示開 4,452.75，不調整的圖是 2,220.00，問這樣正不正常。客服說正常，每個契約都要配合較新的契約調整，差距會隨時間累積。",
+    "keyPointsZh": [
+      "回測該用哪一種圖，客服說要看你想從回測知道什麼。"
+    ],
+    "limitsZh": "客服沒有說明回測應該選哪一種；價格是使用者貼出的，本站沒有另外核對。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=100091"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字；附件未看。"
+    }
+  },
+  {
+    "resourceId": "sierra-support-86344",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=86344",
+    "sourceTitle": "Historical data inconsistency after rollover",
+    "sourceTitleZh": "Sierra Chart 支援板｜換月之後，舊資料變了",
+    "authorConfirmed": "User785723、John - SC Support、Sierra Chart Engineering",
+    "published": "2023-09-12",
+    "dateNoteZh": "討論自 2023-09-12 到 09-14。",
+    "readScope": "實讀全串文字；附件未看。",
+    "summaryZh": "使用者在 ES 換月後，發現五月的歷史價格高了約 50 點。工程人員確認，向後調整會改變歷史價格，換月次數越多，較早的契約改得越多。",
+    "keyPointsZh": [
+      "第一則客服回覆只說兩個契約本來就不同價，後來才由工程人員說明是調整造成的。"
+    ],
+    "limitsZh": "約 50 點是使用者的說法；附件沒有看。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=86344"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字；附件未看。"
+    }
+  },
+  {
+    "resourceId": "sierra-support-33116",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=33116",
+    "sourceTitle": "Rollover back adjustment issue",
+    "sourceTitleZh": "Sierra Chart 支援板｜換月日的大缺口，原因是缺資料",
+    "authorConfirmed": "Usermb、Sierra Chart Engineering",
+    "published": "2018-03-08",
+    "dateNoteZh": "2018-03-08 當天的三則討論。",
+    "readScope": "實讀全串文字；附件未看。",
+    "summaryZh": "使用者看到德國公債期貨換月日有很大的缺口，以為是調整方式的問題。工程人員說真正的原因是缺少日線資料；使用者重新下載後恢復正常。",
+    "keyPointsZh": [
+      "當時的紀錄顯示，調整金額用的是開盤價。"
+    ],
+    "limitsZh": "2018 年的版本；工程人員沒有重現問題。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=33116"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字；附件未看。"
+    }
+  }
+]

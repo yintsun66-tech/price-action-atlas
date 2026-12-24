@@ -170,7 +170,7 @@ globalThis.AtlasMapData = {
     },
     {
       "id": "risk",
-      "title": "讓風險先說話",
+      "title": "先算風險",
       "question": "價格不利時，我的損失如何形成？",
       "output": "先算初始 R、數量與成本，再寫停損觸發後的成交限制。",
       "ids": [

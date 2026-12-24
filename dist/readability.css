@@ -76,3 +76,16 @@
 .home-collapsed .section-head{margin-bottom:14px}
 section.home-collapsed{padding-block:34px}
 @media print{.home-section-toggle{display:none!important}}
+/* Review questions of a stage, under its three lessons. */
+.atlas-stage-review{margin:18px 0 0}
+.atlas-stage-review:empty{display:none}
+.stage-review-start{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid #d7e5f0;background:#eef5fb;border-radius:16px;padding:20px 24px}
+.stage-review-start strong{font-size:21px;color:#163e60}
+.stage-review-start p{margin:6px 0 0;font-size:18px;line-height:1.75;color:#4a6276}
+.stage-review-start button{flex:none;min-height:46px}
+.stage-review-quiz .pa-question{margin-top:18px}
+.stage-review-count{margin:18px 0 0;font-size:18px;color:#4b5d6e}
+.stage-review-result{margin-top:20px;border:1px solid #cfe0cf;background:#f3f9f3;border-radius:16px;padding:20px 24px;font-size:18px;line-height:1.8}
+.stage-review-result strong{font-size:22px}
+@media(max-width:700px){.stage-review-start{display:block;padding:20px}.stage-review-start button{margin-top:14px}}
+@media print{.atlas-stage-review{display:none!important}}
