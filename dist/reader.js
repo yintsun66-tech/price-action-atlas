@@ -74,7 +74,7 @@
     q("#reading-result").textContent="顯示 "+shown.length+" / "+rows.length+" 個單元 · "+guides+" 篇原創導讀＋"+licensed+" 篇授權節譯";
     q("#reading-grid").innerHTML=shown.length ? shown.map(a=>{
       const r=record(a.id);
-      return '<article class="reading-card card"><div class="reading-card-top"><span class="pill '+(a.mode==="licensed-section"?"green":"blue")+'">'+esc(a.category)+'</span><span>'+esc(a.minutes)+' 分鐘</span>'+((a.batch||1)>=2?'<span class="batch-label">'+(a.batch===7?'第七批新讀':a.batch===6?'第六批選讀':a.batch===5?'第五批節譯':a.batch===4?'第四批新增':a.batch===3?'第三批新增':'第二批新增')+'</span>':'')+'</div><h3><a href="#read/'+a.id+'">'+esc(a.title)+'</a></h3><p>'+esc(a.summary)+'</p><div class="reading-card-meta"><span>'+esc(a.mode==="licensed-section"?"CC BY-SA 範圍譯文":"本網站原創導讀")+'</span><span>'+esc(a.level)+'</span><span>'+esc(a.topic||'基礎')+'</span><span>'+esc(a.figureCount||0)+' 張整理圖</span></div><div class="reading-card-bottom"><a href="#read/'+a.id+'" class="text-btn">開啟閱讀 →</a><span aria-label="閱讀狀態">'+(r.read?"已讀 ✓":"尚未標記已讀")+(r.bookmarked?" · 已收藏":"")+'</span></div></article>';
+      return '<article class="reading-card card"><div class="reading-card-top"><span class="pill '+(a.mode==="licensed-section"?"green":"blue")+'">'+esc(a.category)+'</span><span>約 '+esc(a.minutes)+' 分鐘</span>'+((a.batch||1)>=2?'<span class="batch-label">'+(a.batch===7?'第七批新讀':a.batch===6?'第六批選讀':a.batch===5?'第五批節譯':a.batch===4?'第四批新增':a.batch===3?'第三批新增':'第二批新增')+'</span>':'')+'</div><h3><a href="#read/'+a.id+'">'+esc(a.title)+'</a></h3><p>'+esc(a.summary)+'</p><div class="reading-card-meta"><span>'+esc(a.mode==="licensed-section"?"CC BY-SA 範圍譯文":"本網站原創導讀")+'</span><span>'+esc(a.level)+'</span><span>'+esc(a.topic||'基礎')+'</span><span>'+esc(a.figureCount||0)+' 張整理圖</span></div><div class="reading-card-bottom"><a href="#read/'+a.id+'" class="text-btn">開啟閱讀 →</a><span aria-label="閱讀狀態">'+(r.read?"已讀 ✓":"尚未標記已讀")+(r.bookmarked?" · 已收藏":"")+'</span></div></article>';
     }).join("") : '<div class="empty-state">沒有符合的單元。請縮短關鍵字或改用「全部閱讀來源」。</div>';
     q("#reading-more").hidden=shown.length>=rows.length;
     storageStatus();renderLearningRoutes();
@@ -170,7 +170,7 @@
       if(token!==ticket)return;
       current=a;
       q("#reader-title").textContent=a.title; q("#reader-subtitle").textContent=a.subtitle;
-      q("#reader-meta").textContent=a.language+"來源 · 約 "+a.minutes+" 分鐘 · "+a.level+" · 文章修訂 "+a.revision;
+      q("#reader-meta").textContent=a.language+"來源 · "+(a.minutesAll>a.minutes?"主要內容約 "+a.minutes+" 分鐘，全文約 "+a.minutesAll+" 分鐘":"約 "+a.minutes+" 分鐘")+" · 難度："+a.level+" · 文章修訂 "+a.revision;
       q("#reader-badges").innerHTML='<span class="pill blue">'+esc(a.category)+'</span><span class="pill">'+esc(a.mode==="licensed-section"?"授權範圍節譯":"原創導讀")+'</span>';
       q('[data-reader-tab="translation"]').hidden=!a.translation;
       q('[data-reader-tab="cases"]').hidden=!a.caseQuiz?.length;

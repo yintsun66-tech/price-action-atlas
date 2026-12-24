@@ -37,6 +37,9 @@ for (const file of changed) {
   if (only.length && !only.includes(id)) continue;
   const old = before(file), now = after(file);
   if (!old) continue;
+  // A lesson whose file changed only in its dates, sources or reading time has nothing to compare.
+  const text = article => flat([article.sections, article.keyPoints, article.exercise, article.caseQuiz, article.glossary]);
+  if (text(old) === text(now) && flat(oldGuides[id]) === flat(newGuides[id])) continue;
   lessons++;
   console.log(id);
   old.sections.forEach((section, index) => {

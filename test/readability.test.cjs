@@ -2234,6 +2234,22 @@ test('K 線型態的兩節：方向換成同一個問題，次數分組與運氣
   has(figureText('close-near-one-end'), ['45%', '35%', '67%', '50%']); has(figureText('rare-patterns-extreme-rates'), ['84%', '全部平均 51%']); has(figureText('one-bar-two-names'), ['錘子線', '吊人線']);
 });
 
+test('閱讀時間由內容計算，基礎與含進階分開，列表與文章一致', () => {
+  const {readingTime} = require('../scripts/build-reading-time.cjs');
+  const drawn = JSON.parse(read('reading/figures.json')).figures, listed = JSON.parse(read('reading/index.json')).articles;
+  for (const article of articles) {
+    const time = readingTime(article, guides[article.id], drawn), entry = listed.find(item => item.id === article.id);
+    assert.deepEqual([article.minutes, article.minutesAll], [time.minutes, time.minutesAll], article.id);
+    assert.deepEqual([entry.minutes, entry.minutesAll], [time.minutes, time.minutesAll], article.id);
+    assert.ok(time.minutes >= 2 && time.minutes <= 15 && time.minutesAll >= time.minutes, article.id + ' ' + time.minutes);
+  }
+  // A longer advanced section raises only the second number.
+  const sample = articles.find(item => item.id === 'bp2-trend-channel'), longer = {...sample, sections:[...sample.sections, {heading:'進階｜試', paragraphs:['長'.repeat(1000)]}]};
+  const from = readingTime(sample, guides[sample.id], drawn), to = readingTime(longer, guides[sample.id], drawn);
+  assert.equal(to.minutes, from.minutes); assert.equal(to.minutesAll - from.minutesAll, 4);
+  assert.ok(read('reader.js').includes('分鐘，全文約 ')); assert.ok(read('reader-paths.js').includes('進階章節與練習另計')); assert.ok(read('site-maps.js').includes('已讀 · 主要內容約 '));
+});
+
 test('全形加號和後面的數字留在同一行', () => {
   const context = {};
   vm.runInNewContext(read('chinese-data.js'), context); vm.runInNewContext(read('chinese.js'), context);
