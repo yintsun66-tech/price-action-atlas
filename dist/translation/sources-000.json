@@ -3430,6 +3430,93 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "0cceeddd4812524ddbae",
+    "url": "https://www.tradingview.com/script/UQvBoOP0-ICT-Killzones-vs-Every-Other-Window-Where-Do-They-Rank/",
+    "sourceTitle": "ICT Killzones vs Every Other Window: Where Do They Rank?",
+    "titleZh": "GuilleMustafa｜ICT 時段和其他時段的排名",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者提醒，完全隨機的走勢，當天高低點也常出現在一天的頭尾，所以每個時段要和同一個位置的隨機結果比。",
+    "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 14
+      },
+      {
+        "kind": "community",
+        "id": "tv-killzones-rank"
+      },
+      {
+        "kind": "review",
+        "id": "tv-killzones-rank"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-killzones-rank",
+        "url": "https://www.tradingview.com/script/UQvBoOP0-ICT-Killzones-vs-Every-Other-Window-Where-Do-They-Rank/",
+        "sourceTitle": "ICT Killzones vs Every Other Window: Where Do They Rank?",
+        "sourceTitleZh": "GuilleMustafa｜ICT 時段和其他時段的排名",
+        "authorConfirmed": "GuilleMustafa",
+        "published": "2026-11-20",
+        "dateNoteZh": "頁面標示 11 月 20 日。",
+        "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+        "summaryZh": "作者提醒，完全隨機的走勢，當天高低點也常出現在一天的頭尾，所以每個時段要和同一個位置的隨機結果比。",
+        "keyPointsZh": [
+          "一天 23 小時的商品，頭尾的 3 小時約 47% 的日子出現高點或低點，中間約 17%。",
+          "對照假設波動固定，所以波動大的時段本來就會比較高。"
+        ],
+        "limitsZh": "對照沒有去掉波動大小的影響；說明文字沒有列出各時段的實際排名。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/UQvBoOP0-ICT-Killzones-vs-Every-Other-Window-Where-Do-They-Rank/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "GuilleMustafa"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者提醒，完全隨機的走勢，當天高低點也常出現在一天的頭尾，所以每個時段要和同一個位置的隨機結果比。",
+      "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "tv-killzones-rank"
+    },
+    "published": "2026-11-20",
+    "dateNoteZh": "頁面標示 11 月 20 日。",
+    "keyPointsZh": [
+      "一天 23 小時的商品，頭尾的 3 小時約 47% 的日子出現高點或低點，中間約 17%。",
+      "對照假設波動固定，所以波動大的時段本來就會比較高。"
+    ],
+    "limitsZh": "對照沒有去掉波動大小的影響；說明文字沒有列出各時段的實際排名。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/UQvBoOP0-ICT-Killzones-vs-Every-Other-Window-Where-Do-They-Rank/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "GuilleMustafa"
+  },
+  {
     "id": "0e13f1908b48167e93db",
     "url": "https://vantharp.com/wp-content/uploads/2018/06/A_Short_Lesson_on_R_and_R-multiple.pdf",
     "sourceTitle": "A Short Lesson on R and R-Multiples",
@@ -8783,76 +8870,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "2feb1fd4f4a2748172de",
-    "url": "https://databento.com/docs/conventions/common-fields-enums-types",
-    "sourceTitle": "Common fields, enums, and types",
-    "titleZh": "Databento｜事件時間與接收時間的差異",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
-    "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-replay-evidence",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "databento-common-event-clock-conventions"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "status": "excerpt-summary",
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "published": "",
-        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
-        "courseRefs": [],
-        "resourceId": "databento-common-event-clock-conventions",
-        "url": "https://databento.com/docs/conventions/common-fields-enums-types",
-        "sourceTitle": "Common fields, enums, and types",
-        "sourceTitleZh": "Databento｜事件時間與接收時間的差異",
-        "authorConfirmed": "Databento",
-        "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
-        "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
-        "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
-        "keyPointsZh": [
-          "採用欄位與資料限制的原文說明。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://databento.com/docs/conventions/common-fields-enums-types"
-          ],
-          "accessMethod": "官方公開英文文件",
-          "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
-    "keyPointsZh": [
-      "採用欄位與資料限制的原文說明。"
-    ],
-    "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
-    "evidence": {
-      "urls": [
-        "https://databento.com/docs/conventions/common-fields-enums-types"
-      ],
-      "accessMethod": "官方公開英文文件",
-      "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Databento"
   }
 ]

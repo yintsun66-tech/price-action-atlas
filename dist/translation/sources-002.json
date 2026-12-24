@@ -1,5 +1,78 @@
 [
   {
+    "id": "695857265650c2858a61",
+    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+    "sourceTitle": "Wyckoff Power Charting. Let's Review",
+    "titleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+    "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "fraser-20150701-power-charting-review"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "fraser-20150701-power-charting-review",
+        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "sourceTitle": "Wyckoff Power Charting. Let's Review",
+        "sourceTitleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
+        "authorConfirmed": "Bruce Fraser",
+        "published": "2015-07-01",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+        "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
+        "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
+        "keyPointsZh": [
+          "較高低點出現時先保存觀察，再查離開區間與價量證據。"
+        ],
+        "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+        "evidence": {
+          "urls": [
+            "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+            "https://www.wyckoffanalytics.com/wyckoff-method/"
+          ],
+          "accessMethod": "公開原作者文章與教材",
+          "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2015-07-01",
+    "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
+    "keyPointsZh": [
+      "較高低點出現時先保存觀察，再查離開區間與價量證據。"
+    ],
+    "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
+    "evidence": {
+      "urls": [
+        "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
+        "https://www.wyckoffanalytics.com/wyckoff-method/"
+      ],
+      "accessMethod": "公開原作者文章與教材",
+      "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Bruce Fraser"
+  },
+  {
     "id": "69c23b9b5e0ff90fe537",
     "url": "https://www.quantsystems.ca/course/bo-research",
     "sourceTitle": "Breakouts Research",
@@ -9083,92 +9156,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "TradingView 支援中心"
-  },
-  {
-    "id": "a5657580d82e522323cf",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-continued-trading-range-price-action/",
-    "sourceTitle": "E-mini Continued Trading Range Price Action",
-    "titleZh": "Brad Wolff｜9/28 突破後又橫盤",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "價格在 9/21 高點附近來回，當天是十字棒。作者仍偏向再測 7,900。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-278151"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 19
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-278151"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-278151"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-278151",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-278151",
-        "url": "https://www.brookstradingcourse.com/analysis/e-mini-continued-trading-range-price-action/",
-        "sourceTitle": "E-mini Continued Trading Range Price Action",
-        "sourceTitleZh": "Brad Wolff｜9/28 突破後又橫盤",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2026-09-28",
-        "dateNoteZh": "頁面標示 2026-09-28；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "價格在 9/21 高點附近來回，當天是十字棒。作者仍偏向再測 7,900。",
-        "keyPointsZh": [
-          "看法沒有變，但當天的棒沒有支持它，兩件事分開寫。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/e-mini-continued-trading-range-price-action/"
-          ],
-          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2026-09-28",
-    "dateNoteZh": "頁面標示 2026-09-28；沒有修訂日。",
-    "keyPointsZh": [
-      "看法沒有變，但當天的棒沒有支持它，兩件事分開寫。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/e-mini-continued-trading-range-price-action/"
-      ],
-      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
   }
 ]

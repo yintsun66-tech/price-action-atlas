@@ -1,5 +1,262 @@
 [
   {
+    "id": "dc09ede449c1d38922a9",
+    "url": "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+    "sourceTitle": "The predictive ability of technical trading rules: an empirical analysis of developed and emerging equity markets",
+    "titleZh": "Kevin Rink｜技術規則的樣本內優勢能延續嗎？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者以 23 個已開發、18 個新興市場的股票指數日收盤資料，比較 6,406 條簡單技術規則與買入持有。部分市場早期有樣本內優勢，效力隨時間轉弱，且對交易成本敏感。另以每 36 個月選出相對夏普比率最高的規則，在下一個 36 個月觀察。樣本外結果大多未達統計顯著，或顯著落後基準。",
+    "readScope": "實讀摘要、導言研究範圍、第 6 節的成本設計與結果、第 7 節樣本外方法及重要結果、第 8 節限制與結語，以及原頁授權。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "rink-2023-technical-rules-sample-persistence"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "rink-2023-technical-rules-sample-persistence",
+        "url": "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+        "sourceTitle": "The predictive ability of technical trading rules: an empirical analysis of developed and emerging equity markets",
+        "sourceTitleZh": "Kevin Rink｜技術規則的樣本內優勢能延續嗎？",
+        "authorConfirmed": "Kevin Rink",
+        "published": "2023-08-12",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "已核對 2023-08-12 出版版本，期刊卷期為 2023 年 12 月；未發現另列修訂日期。",
+        "readScope": "實讀摘要、導言研究範圍、第 6 節的成本設計與結果、第 7 節樣本外方法及重要結果、第 8 節限制與結語，以及原頁授權。",
+        "summaryZh": "作者以 23 個已開發、18 個新興市場的股票指數日收盤資料，比較 6,406 條簡單技術規則與買入持有。部分市場早期有樣本內優勢，效力隨時間轉弱，且對交易成本敏感。另以每 36 個月選出相對夏普比率最高的規則，在下一個 36 個月觀察。樣本外結果大多未達統計顯著，或顯著落後基準。",
+        "keyPointsZh": [
+          "研究的成本用單程基點，教材的算例用每筆完整來回成本。在兩個口徑之間比較前應先換算。"
+        ],
+        "shortExcerpt": {
+          "en": "However, in-sample outperformance does not imply out-of-sample outperformance",
+          "zh": "不過，樣本內的表現優勢並不意味著在樣本外也會有優勢。",
+          "scope": "第 7 節原句選段。原作者 Kevin Rink；本站繁中譯。",
+          "license": {
+            "name": "原文 CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "limitsZh": "涉及研究列出的規則與國家股票指數日收盤資料。未檢驗人工裁量日內模式、微台、BTC 或本站策略。本站沒有重跑研究、表格或成本檢定。",
+        "evidence": {
+          "urls": [
+            "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "accessMethod": "出版商公開文字。原文 CC BY 4.0，本文內容為摘要與一個翻譯選段。",
+          "scope": "摘要、導言與第 6–8 節的指定範圍，未重刊表圖。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2023-08-12",
+    "dateNoteZh": "已核對 2023-08-12 出版版本，期刊卷期為 2023 年 12 月；未發現另列修訂日期。",
+    "keyPointsZh": [
+      "研究的成本用單程基點，教材的算例用每筆完整來回成本。在兩個口徑之間比較前應先換算。"
+    ],
+    "limitsZh": "涉及研究列出的規則與國家股票指數日收盤資料。未檢驗人工裁量日內模式、微台、BTC 或本站策略。本站沒有重跑研究、表格或成本檢定。",
+    "evidence": {
+      "urls": [
+        "https://link.springer.com/article/10.1007/s11408-023-00433-2",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "accessMethod": "出版商公開文字。原文 CC BY 4.0，本文內容為摘要與一個翻譯選段。",
+      "scope": "摘要、導言與第 6–8 節的指定範圍，未重刊表圖。"
+    },
+    "shortExcerpt": {
+      "en": "However, in-sample outperformance does not imply out-of-sample outperformance",
+      "zh": "不過，樣本內的表現優勢並不意味著在樣本外也會有優勢。",
+      "scope": "第 7 節原句選段。原作者 Kevin Rink；本站繁中譯。",
+      "license": {
+        "name": "原文 CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Kevin Rink"
+  },
+  {
+    "id": "dc34738daf2eb1a79d9e",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr125.pdf",
+    "sourceTitle": "Currency Orders and Exchange-Rate Dynamics: Explaining the Success of Technical Analysis",
+    "titleZh": "紐約聯準銀行｜用委託分布解釋支撐壓力為什麼有時有效",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者把技術分析的兩個說法分開：碰到支撐壓力容易停，以及穿過之後容易加速。她用同一家銀行的委託簿提出解釋：停利單集中在整數，會讓走勢停下；停損單集中在整數的另一側，穿過後會推動走勢。",
+    "readScope": "實讀摘要、前言開頭與第五節結論；中間的分布表與模擬只讀到摘錄段落。",
+    "checked": "2026-12-23",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 17
+      },
+      {
+        "kind": "review",
+        "id": "osler-currency-orders-2001"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "osler-currency-orders-2001",
+        "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr125.pdf",
+        "sourceTitle": "Currency Orders and Exchange-Rate Dynamics: Explaining the Success of Technical Analysis",
+        "sourceTitleZh": "紐約聯準銀行｜用委託分布解釋支撐壓力為什麼有時有效",
+        "authorConfirmed": "C. L. Osler",
+        "published": "2001-03",
+        "dateNoteZh": "Staff Report 125，封面標 2001 年 3 月。",
+        "readScope": "實讀摘要、前言開頭與第五節結論；中間的分布表與模擬只讀到摘錄段落。",
+        "summaryZh": "作者把技術分析的兩個說法分開：碰到支撐壓力容易停，以及穿過之後容易加速。她用同一家銀行的委託簿提出解釋：停利單集中在整數，會讓走勢停下；停損單集中在整數的另一側，穿過後會推動走勢。",
+        "keyPointsZh": [
+          "碰到就停與穿過加速，可以由兩種不同的委託造成。",
+          "大家都在同樣的地方掛單，也可能讓這個現象自己延續。"
+        ],
+        "limitsZh": "模擬以委託簿校準，不是直接觀察每一次行情。結論寫明沒有評估能不能帶來扣除風險後的獲利。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-23",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "stop-loss orders tend to intensify trends",
+          "zh": "停損單傾向讓趨勢加速。",
+          "scope": "摘要。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr125.pdf"
+          ],
+          "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
+          "scope": "摘要、前言開頭與結論。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2001-03",
+    "dateNoteZh": "Staff Report 125，封面標 2001 年 3 月。",
+    "keyPointsZh": [
+      "碰到就停與穿過加速，可以由兩種不同的委託造成。",
+      "大家都在同樣的地方掛單，也可能讓這個現象自己延續。"
+    ],
+    "limitsZh": "模擬以委託簿校準，不是直接觀察每一次行情。結論寫明沒有評估能不能帶來扣除風險後的獲利。",
+    "evidence": {
+      "urls": [
+        "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr125.pdf"
+      ],
+      "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
+      "scope": "摘要、前言開頭與結論。"
+    },
+    "shortExcerpt": {
+      "en": "stop-loss orders tend to intensify trends",
+      "zh": "停損單傾向讓趨勢加速。",
+      "scope": "摘要。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "C. L. Osler"
+  },
+  {
+    "id": "dc6c222da0d7803bfae2",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-december-high/",
+    "sourceTitle": "Emini Test of December High",
+    "titleZh": "Brad Wolff｜2025-06-30 五根微型通道，預期第二段上漲",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者說下方有人買，可能有第二段上漲。之後價格一路漲到 7/3，中間沒有回檔。本站的紀錄：無法核對。",
+    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-242743"
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-podcast-to-hypothesis",
+        "index": 48
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-242743"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-242743"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-242743",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-242743",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-december-high/",
+        "sourceTitle": "Emini Test of December High",
+        "sourceTitleZh": "Brad Wolff｜2025-06-30 五根微型通道，預期第二段上漲",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2025-06-30",
+        "dateNoteZh": "頁面標示 2025-06-30；沒有修訂日。",
+        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+        "summaryZh": "作者說下方有人買，可能有第二段上漲。之後價格一路漲到 7/3，中間沒有回檔。本站的紀錄：無法核對。",
+        "keyPointsZh": [
+          "沒有回檔，就看不出算不算「第二段」。"
+        ],
+        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-test-of-december-high/"
+          ],
+          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+          "scope": "日線與五分鐘書面盤勢。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2025-06-30",
+    "dateNoteZh": "頁面標示 2025-06-30；沒有修訂日。",
+    "keyPointsZh": [
+      "沒有回檔，就看不出算不算「第二段」。"
+    ],
+    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-test-of-december-high/"
+      ],
+      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "日線與五分鐘書面盤勢。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
     "id": "dd9605b32c4bdffc049b",
     "url": "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/",
     "sourceTitle": "Emini Strong Reversal Up after 20% Correction",
@@ -6013,93 +6270,6 @@
     "authors": [
       "Mack／PATs（Price Action Trading System）"
     ],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "6fe3c1658fed4fc5c730",
-    "url": "https://www.tradingwithrayner.com/upat-home/",
-    "sourceTitle": "The Ultimate Price Action Trader",
-    "titleZh": "終極價格行為交易者",
-    "titleCoverage": "existing-label",
-    "status": "unavailable",
-    "summaryZh": "",
-    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-rayner-teo-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "rayner-teo",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-rayner-teo-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-rayner-teo-3",
-        "scope": "付費課程銷售頁；方案／開課檔期可能變動。 自學課搭配 coaching、支援等方案；live coaching 是教學互動，不能逕稱盤中實盤直播。 與免費 academy 為不同產品，不應混用評價或存取標示。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Rayner Teo／TradingwithRayner"
-    ],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "720f2cce6fa545dd251f",
-    "url": "https://www.reddit.com/r/Daytrading/comments/1oicck6/al_brooks_live_trading_room/",
-    "sourceTitle": "Reddit：交易室正反體驗",
-    "titleZh": "Reddit：交易室正反體驗",
-    "titleCoverage": "existing-label",
-    "status": "unavailable",
-    "summaryZh": "",
-    "readScope": "本次使用的瀏覽器不能開啟 Reddit，沒有讀到內容，也沒有改用其他方式取得。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "discovery-review",
-        "id": "brooks",
-        "index": 1
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "7227ee8abf1ac7c559ba",
-    "url": "https://podcasts.apple.com/us/podcast/top-traders-unplugged/id888420325",
-    "sourceTitle": "系統化投資者・平台評分頁",
-    "titleZh": "系統化投資者・平台評分頁",
-    "titleCoverage": "existing-label",
-    "status": "no-lesson",
-    "summaryZh": "",
-    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "media-review",
-        "id": "p04"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
     "accessChecked": "2026-12-24"
   }
 ]

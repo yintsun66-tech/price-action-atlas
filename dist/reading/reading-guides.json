@@ -1010,6 +1010,10 @@
       {
         "id": "sierra-support-100091",
         "label": "同一天的價格，調整前後差了一倍"
+      },
+      {
+        "id": "tv-killzones-rank",
+        "label": "時段和隨機走勢比"
       }
     ]
   },
@@ -2177,6 +2181,10 @@
       {
         "id": "backtrial-pattern-controls",
         "label": "訂單區塊的勝率，和沒有訊號時比"
+      },
+      {
+        "id": "mql5-judas-swing-gold",
+        "label": "猶大擺動的 18 年測試"
       }
     ]
   },
@@ -3471,7 +3479,13 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜三根日線的逐根紀錄"
+    "advancedLabel": "進階｜三根日線的逐根紀錄",
+    "sourceCards": [
+      {
+        "id": "tv-break-versus-retest",
+        "label": "直接進場與等回測的比較"
+      }
+    ]
   },
   "brooks-pullback-language": {
     "question": "上破後出現一根陰棒，現在能確認什麼？",

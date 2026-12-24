@@ -1,5 +1,76 @@
 [
   {
+    "id": "2feb1fd4f4a2748172de",
+    "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+    "sourceTitle": "Common fields, enums, and types",
+    "titleZh": "Databento｜事件時間與接收時間的差異",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
+    "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "databento-common-event-clock-conventions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "published": "",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "databento-common-event-clock-conventions",
+        "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+        "sourceTitle": "Common fields, enums, and types",
+        "sourceTitleZh": "Databento｜事件時間與接收時間的差異",
+        "authorConfirmed": "Databento",
+        "readScope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。",
+        "summaryZh": "資料商說明事件時間受原始市場取時點影響，在不同閘道時鐘未同步的情況下，原始時間可能不單調。這份文件區分交易場所事件、發送與接收側時間。",
+        "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
+        "keyPointsZh": [
+          "採用欄位與資料限制的原文說明。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/conventions/common-fields-enums-types"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "採用欄位與資料限制的原文說明。"
+    ],
+    "limitsZh": "不據此宣稱跨場所的同一時間可用單一序號排序，或將資料商接收時間當成帳戶的委託成交時間。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/conventions/common-fields-enums-types"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀時間欄位和不同時鐘相關小節，包括原發布者時鐘可能不同步。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
+  },
+  {
     "id": "30448c1eaa4bdc095d16",
     "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-superiority-of-standard-error-bands/",
     "sourceTitle": "Why Band Trading Works: Part 3 — Superiority of Standard Error Bands",
@@ -8330,78 +8401,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart"
-  },
-  {
-    "id": "695857265650c2858a61",
-    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-    "sourceTitle": "Wyckoff Power Charting. Let's Review",
-    "titleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
-    "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "fraser-20150701-power-charting-review"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "fraser-20150701-power-charting-review",
-        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-        "sourceTitle": "Wyckoff Power Charting. Let's Review",
-        "sourceTitleZh": "Bruce Fraser｜區間內的較高低點也可能是一次測試",
-        "authorConfirmed": "Bruce Fraser",
-        "published": "2015-07-01",
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
-        "readScope": "實讀五階段的敘述、圖式二的較高低點和圖說署名；對讀 Wyckoff Analytics 的事件定義。",
-        "summaryZh": "Fraser 並列兩種累積圖式。第二種較晚的支撐測試在交易區間內形成較高低點，範例沒有先跌穿區間底部形成彈簧。作者將圖式二這個位置稱為最後支撐點；Wyckoff Analytics 的事件表則用同詞描述強勢訊號後的回落低點。讀到這個名稱時，要看它指的是哪一張圖、哪個階段的觀察點。",
-        "keyPointsZh": [
-          "較高低點出現時先保存觀察，再查離開區間與價量證據。"
-        ],
-        "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
-        "evidence": {
-          "urls": [
-            "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-            "https://www.wyckoffanalytics.com/wyckoff-method/"
-          ],
-          "accessMethod": "公開原作者文章與教材",
-          "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2015-07-01",
-    "dateNoteZh": "原頁有發布日期，未見可核對的修訂日。",
-    "keyPointsZh": [
-      "較高低點出現時先保存觀察，再查離開區間與價量證據。"
-    ],
-    "limitsZh": "現代作者的教學圖式與術語用例，不能用來認定行情背後的持有人身分或策略表現。未重刊圖式、未重建股票案例。",
-    "evidence": {
-      "urls": [
-        "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
-        "https://www.wyckoffanalytics.com/wyckoff-method/"
-      ],
-      "accessMethod": "公開原作者文章與教材",
-      "scope": "Phase C、D、E，圖式二與 LPS 事件用詞。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Bruce Fraser"
   }
 ]

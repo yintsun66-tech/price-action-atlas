@@ -2250,6 +2250,21 @@ test('閱讀時間由內容計算，基礎與含進階分開，列表與文章�
   assert.ok(read('reader.js').includes('分鐘，全文約 ')); assert.ok(read('reader-paths.js').includes('進階章節與練習另計')); assert.ok(read('site-maps.js').includes('已讀 · 主要內容約 '));
 });
 
+test('時段、假突破與回測三節：隨機模擬與期望值都可以重算', () => {
+  const {chance, gold, halves, futures, panel, waited, each, spread, opens} = require('../scripts/study-figures-batch161.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.deepEqual(Object.values(chance).map(item => item.inside), [25, 15, 13, 32]); assert.ok(Object.values(chance).every(item => item.against === 50));
+  assert.deepEqual(gold.map(row => row[1]), [48.9, 50, 50, 50.3]);
+  has(words('ict-liquidity', '18 年的黃金'), ['4,844 個交易日', '48.9%', '4,268 天裡有 46%', '從另一邊穿出去', '約 25%', '13% 到 32%', '原文沒有做這個比較', '沒有核對原始資料']);
+  assert.deepEqual([halves, futures], [[43, 19, 16, 14, 14, 14, 16, 19, 43], [47, 17]]); assert.deepEqual(opens, {days:27, exact:['12-01', '12-10'], near:11});
+  has(words('pa3-session-contract', '開盤半小時'), ['約有 47%', '約 17%', '40,000 天', '43% 的日子', '14% 到 19%', '有 2 天', '有 11 天，約 41%', '沒有執行這支指標']);
+  assert.deepEqual([waited, panel.breaks - waited, each.toFixed(2), spread.toFixed(2)], [194, 218, '0.17', '0.08']); assert.equal([334, 323, 328, 306, 274].reduce((x, y) => x + y, 0), 1565);
+  assert.ok(['12-01', '12-02', '12-03', '12-04'].every(date => tsmcDay(date).l > 2180)); assert.deepEqual([tsmcDay('12-04').l, tsmcDay('12-07').c, tsmcDay('12-22').l, tsmcDay('12-22').c], [2255, 2140, 2135, 2145]);
+  has(words('brooks-breakout-test', '等回測'), ['1,565 次', '49% 到 53%', '有 218 次沒有等到', '＋0.08R', '＋0.06R', '兩次都沒有守住', '沒有扣成本']);
+  has(figureText('judas-swing-beside-chance'), ['48.9%', '46%', '25%']); has(figureText('extremes-by-half-hour'), ['43%', '9:00', '13:00']); has(figureText('waiting-for-the-retest'), ['＋0.17R', '＋0.08R']);
+});
+
 test('全形加號和後面的數字留在同一行', () => {
   const context = {};
   vm.runInNewContext(read('chinese-data.js'), context); vm.runInNewContext(read('chinese.js'), context);

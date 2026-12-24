@@ -2,6 +2,29 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch161-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "讀了三份有對照的公開測試，新增三節，並用隨機模擬與重算檢查其中的結論。",
+      "articles": [],
+      "referencedArticles": [
+        "ict-liquidity",
+        "pa3-session-contract",
+        "brooks-breakout-test"
+      ],
+      "sources": [
+        "https://www.mql5.com/en/blogs/post/778873",
+        "https://www.tradingview.com/script/UQvBoOP0-ICT-Killzones-vs-Every-Other-Window-Where-Do-They-Rank/",
+        "https://www.tradingview.com/script/SA4YoyNF-Breakout-Retest-Entry-Signals-the-Break-vs-Retest/"
+      ],
+      "notes": [
+        "採用：MQL5 部落格一篇、TradingView 公開指標說明兩篇。",
+        "略過：NQ Delta-Inertia 的 250 筆回測，頁面以推廣為主，沒有樣本外資料；LuxAlgo 的未測試成交密集價（naked POC）說明，沒有數據。",
+        "沒有找到：倫敦時段掃過亞洲高低點的比例，用於 NQ、ES 或歐元的可核對統計；累積量差背離的獨立回測。"
+      ]
+    },
+    {
       "id": "content-batch160-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

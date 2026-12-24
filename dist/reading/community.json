@@ -4,6 +4,124 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "tv-break-versus-retest",
+      "platform": "TradingView 公開指標",
+      "kind": "community",
+      "author": "Market_Logic_India",
+      "title": "直接進場，還是等回測？同一批突破測兩次",
+      "originalTitle": "Breakout & Retest Entry Signals & the Break-vs-Retest",
+      "url": "https://www.tradingview.com/script/SA4YoyNF-Breakout-Retest-Entry-Signals-the-Break-vs-Retest/",
+      "published": "2026-07-15",
+      "dateNote": "頁面標示 7 月 15 日發表，7 月 19 日更新。舊文新收錄。",
+      "summary": "印度 NIFTY 期貨五種週期、1,565 次突破，約一半會回測。四種週期看不出差別，15 分鐘圖是直接進場比較好。",
+      "figure": {
+        "src": "images/study/waiting-for-the-retest.svg",
+        "alt": "每筆平均：直接進場 ＋0.09R，等回測 ＋0.17R。平均到每次突破：＋0.09R 與 ＋0.08R。",
+        "caption": "本站依示範面板的次數重算，不是原文的圖。"
+      },
+      "access": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "兩種進場用同一批突破、同樣的停損與目標，並允許「沒有差別」。",
+        "learning": "等不到的次數也要算進去。",
+        "limits": "用同一份資料算，沒有扣成本；示範面板的期望值和本站重算的不同。",
+        "engagement": "頁面的讚數與觀看數不當成證明。"
+      },
+      "related": [
+        "brooks-breakout-test",
+        "practice-plan-not-stop-only",
+        "pp2-signal-gap"
+      ],
+      "tags": [
+        "突破",
+        "回測",
+        "期望值"
+      ],
+      "language": "en",
+      "batch": 161,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-killzones-rank",
+      "platform": "TradingView 公開指標",
+      "kind": "community",
+      "author": "GuilleMustafa",
+      "title": "把 ICT 時段和其他時段一起排名",
+      "originalTitle": "ICT Killzones vs Every Other Window: Where Do They Rank?",
+      "url": "https://www.tradingview.com/script/UQvBoOP0-ICT-Killzones-vs-Every-Other-Window-Where-Do-They-Rank/",
+      "published": "2026-11-20",
+      "dateNote": "頁面標示 11 月 20 日。",
+      "summary": "作者提醒，完全隨機的走勢，當天高低點也常出現在一天的頭尾，所以每個時段要和同一個位置的隨機結果比。",
+      "figure": {
+        "src": "images/study/extremes-by-half-hour.svg",
+        "alt": "隨機走勢下，第一個與最後一個半小時各有 43% 的日子出現當天最高或最低，中間只有 14% 到 19%。",
+        "caption": "本站用台股交易時間模擬，不是原文的圖。"
+      },
+      "access": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "說明怎麼算、什麼情況不列入，也寫出對照的限制。",
+        "learning": "看到「某個時段常出現高低點」，先問隨機的走勢是多少。",
+        "limits": "對照沒有去掉波動大小的影響；說明文字沒有列出各時段的實際排名。",
+        "engagement": "頁面的讚數與觀看數不當成證明；作者附有自己的服務連結。"
+      },
+      "related": [
+        "pa3-session-contract",
+        "ict-liquidity",
+        "ict-structure"
+      ],
+      "tags": [
+        "ICT",
+        "時段",
+        "隨機走勢"
+      ],
+      "language": "en",
+      "batch": 161,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "mql5-judas-swing-gold",
+      "platform": "MQL5 部落格",
+      "kind": "author",
+      "author": "Dobril Karakanchev",
+      "title": "猶大擺動，用 18 年的黃金算過",
+      "originalTitle": "ICT Power of Three and the Judas swing, tested on 18 years of gold",
+      "url": "https://www.mql5.com/en/blogs/post/778873",
+      "published": "2026-10-31",
+      "dateNote": "2026-10-31 發表。舊文新收錄。",
+      "summary": "三種「先假突破再反轉」的說法，在 4,844 個交易日裡都接近 50%。作者另外說 54% 的倫敦突破會繼續，本站認為這個推論少了一步。",
+      "figure": {
+        "src": "images/study/judas-swing-beside-chance.svg",
+        "alt": "黃金四個比例都接近 50%；倫敦突破後收回亞洲區間內的，黃金 46%，隨機模擬 25%。",
+        "caption": "本站依作者公布的數字整理，並加上隨機模擬，不是原文的圖。"
+      },
+      "access": "實讀全文文字；圖片未看，沒有取得原始資料。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "寫明時段、年份、天數，也列出平常的日子當對照。",
+        "learning": "「沒有回來」不等於「繼續走」，結果要分成三種。",
+        "limits": "沒有進出場、成本與誤差範圍；作者銷售交易程式。",
+        "engagement": "頁面的觀看數不當成證明。"
+      },
+      "related": [
+        "ict-liquidity",
+        "ict-event-rates",
+        "pa3-session-contract"
+      ],
+      "tags": [
+        "ICT",
+        "猶大擺動",
+        "黃金",
+        "對照組"
+      ],
+      "language": "en",
+      "batch": 161,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "book-morris-candlestick",
       "platform": "書籍",
       "kind": "author",
@@ -5201,6 +5319,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 161,
+      "title": "第一百六十一批｜2026-12-24 時段、假突破與回測"
+    },
+    {
       "batch": 159,
       "title": "第一百五十九批｜2026-12-24 K 線型態的次數"
     },
@@ -5394,16 +5516,20 @@
     }
   ],
   "intro": {
-    "heading": "看成功率之前，先看出現幾次",
-    "text": "2026-12-24 加入一本 K 線書的摘要（附 ISBN 與頁碼）。書裡公布 88 種型態的次數與成功率，本站重新分組，並把方向不同的數字換成同一個問題。",
+    "heading": "和隨機的走勢比一次",
+    "text": "2026-12-24 加入三份公開測試：黃金的猶大擺動、ICT 時段的排名，以及突破後要不要等回測。本站用隨機模擬或重算檢查，發現有兩處結論需要加註。",
     "links": [
       {
-        "id": "brooks-candle-evidence",
-        "label": "錘子線和吊人線形狀一樣，之後也一樣嗎"
+        "id": "ict-liquidity",
+        "label": "倫敦先假突破、紐約再反轉？18 年的黃金測過"
       },
       {
-        "id": "practice-pattern-laboratory",
-        "label": "勝率 84% 的型態，為什麼不能用"
+        "id": "pa3-session-contract",
+        "label": "開盤半小時常出現當天高低點，有什麼特別嗎"
+      },
+      {
+        "id": "brooks-breakout-test",
+        "label": "等回測再進場比較好嗎？先算等不到的次數"
       }
     ]
   }
