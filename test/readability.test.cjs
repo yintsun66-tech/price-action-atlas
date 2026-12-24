@@ -2221,6 +2221,19 @@ test('兩本書的四節：次數、平常的比例與隨機模擬都可以重�
   has(figureText('correction-depths'), ['38.2%', '13 次', '14 次']); has(figureText('low-near-open-by-chance'), ['87%', '94%', '50%']); has(figureText('dropping-the-worst-weekday'), ['82%', '86%', '90%', '不賺不賠 73%']);
 });
 
+test('K 線型態的兩節：方向換成同一個問題，次數分組與運氣都可以重算', () => {
+  const {closesHigh, closesLow, shape, later, groups, luck, longLower} = require('../scripts/study-figures-batch159.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.deepEqual([closesHigh, closesLow], [[['錘子線', 45], ['吊人線', 35], ['高價配', 33]], [['低價配', 67], ['倒狀錘子', 64], ['流星', 50]]]);
+  assert.deepEqual([shape, later], [{lower:130, body:0, upper:20}, {next:-5, third:130}]);
+  has(words('brooks-candle-evidence', '錘子線和吊人線'), ['13,295 次', '上漲的有 45%', '21,717 次', '下跌的有 65%', '吊人線約 35%', '下影線長 130 元', '這個解釋並不完整', '書上沒有這樣寫', '沒有扣成本']);
+  assert.equal(groups.reduce((sum, row) => sum + row[1], 0), 88); assert.ok(groups.slice(1).every(row => row[2] >= 45 && row[3] <= 60));
+  assert.deepEqual([(luck.sixOfSeven * 100).toFixed(1), Math.round(luck.someOf17 * 100), longLower], ['6.3', 67, ['11-25']]);
+  has(words('practice-pattern-laboratory', '84%'), ['88 種 K 線型態', '701,402 次', '只出現過 7 次', '41% 到 84%', '全部平均是 51%', '約 6%', '約 67%', '不是 10,000 份獨立的證據']);
+  has(figureText('close-near-one-end'), ['45%', '35%', '67%', '50%']); has(figureText('rare-patterns-extreme-rates'), ['84%', '全部平均 51%']); has(figureText('one-bar-two-names'), ['錘子線', '吊人線']);
+});
+
 test('全形加號和後面的數字留在同一行', () => {
   const context = {};
   vm.runInNewContext(read('chinese-data.js'), context); vm.runInNewContext(read('chinese.js'), context);

@@ -4,6 +4,47 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "book-morris-candlestick",
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "isbn": "978-986-157-771-5",
+      "author": "Gregory L. Morris、Ryan Litchfield；黃嘉斌譯",
+      "title": "88 種 K 線型態的次數與成功率",
+      "originalTitle": "強力陰陽線完整版｜Candlestick Charting Explained, 3rd Edition",
+      "url": "https://openlibrary.org/books/OL3407546M",
+      "published": "2011-01",
+      "dateNote": "中譯本 2011 年 1 月初版；英文原書第三版 2006 年。書目連結是英文版。",
+      "summary": "書裡公布每種型態出現幾次、之後一到七天的成功率。全部平均 51%；最高的 84% 只出現過 7 次。錘子線和吊人線形狀一樣，隔天都是跌的比較多。",
+      "figure": {
+        "src": "images/study/rare-patterns-extreme-rates.svg",
+        "alt": "不到 100 次的型態，成功率從 41% 到 84%；100 次以上的都在 45% 到 60% 之間。",
+        "caption": "分組由本站整理，不是書裡的圖。"
+      },
+      "access": "實讀第 7 章與第 3 章的錘子線、吞噬、低價配等段落，第 57 到 111 頁的部分、第 343 到 375 頁。",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "review": {
+        "basis": "公布次數、期間、股票數與計算方法，可以核對。",
+        "learning": "看成功率之前，先看出現幾次、在算哪個方向。",
+        "limits": "沒有計入成本；是 1991 到 2004 年的美股。書裡兩組資料的數字不同，引用時要寫明是哪一組。",
+        "engagement": "讀者評價多半正面。學術研究對 K 線型態的結論不一致。"
+      },
+      "related": [
+        "brooks-candle-evidence",
+        "practice-pattern-laboratory",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "錘子線",
+        "吊人線",
+        "樣本數",
+        "書籍"
+      ],
+      "batch": 159,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "platform": "書籍",
       "kind": "author",
       "language": "zh-Hant",
@@ -5160,6 +5201,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 159,
+      "title": "第一百五十九批｜2026-12-24 K 線型態的次數"
+    },
+    {
       "batch": 158,
       "title": "第一百五十八批｜2026-12-24 兩本書裡的次數"
     },
@@ -5349,24 +5394,16 @@
     }
   ],
   "intro": {
-    "heading": "看到比例，先問旁邊和平常是多少",
-    "text": "2026-12-24 加入兩本出版書的摘要（附 ISBN 與頁碼），以及兩篇論文摘要。書裡公布的次數重新統計過，再和純粹靠運氣的結果比較。",
+    "heading": "看成功率之前，先看出現幾次",
+    "text": "2026-12-24 加入一本 K 線書的摘要（附 ISBN 與頁碼）。書裡公布 88 種型態的次數與成功率，本站重新分組，並把方向不同的數字換成同一個問題。",
     "links": [
       {
-        "id": "brooks-pullback-language",
-        "label": "回檔常常停在 38.2%、50%、61.8% 嗎"
+        "id": "brooks-candle-evidence",
+        "label": "錘子線和吊人線形狀一樣，之後也一樣嗎"
       },
       {
-        "id": "bp2-breakout-followthrough",
-        "label": "連漲三天了，明天比較容易跌嗎"
-      },
-      {
-        "id": "pp2-closed-higher-frame",
-        "label": "最低價離開盤很近的日子，87% 收高，可以拿來進場嗎"
-      },
-      {
-        "id": "pa3-research-register",
-        "label": "拿掉星期四，勝率從 82% 變 90%，是發現還是挑出來的"
+        "id": "practice-pattern-laboratory",
+        "label": "勝率 84% 的型態，為什麼不能用"
       }
     ]
   }

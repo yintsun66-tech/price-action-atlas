@@ -1,5 +1,102 @@
 [
   {
+    "id": "30448c1eaa4bdc095d16",
+    "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-superiority-of-standard-error-bands/",
+    "sourceTitle": "Why Band Trading Works: Part 3 — Superiority of Standard Error Bands",
+    "titleZh": "帶狀交易（三）：回歸誤差帶與趨勢整齊度",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Ali 以線性回歸與回歸誤差建立帶狀指標，將窄帶解讀為價格較整齊地跟隨趨勢，帶寬擴大則是雜訊增加的線索。這與把布林窄帶單純看作低波動的用法不同；回看期、平滑與倍率也會改變結果。",
+    "readScope": "已讀公開正文、帶寬解讀、參數示例與結語；未重新計算指標或重現圖表。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-post-33160"
+      },
+      {
+        "kind": "review",
+        "id": "ali-post-33160"
+      }
+    ],
+    "resourceIds": [
+      "ali-post-33160"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-post-33160",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "ali-post-33160",
+        "url": "https://www.brookstradingcourse.com/guest-traders/band-trading-superiority-of-standard-error-bands/",
+        "sourceTitle": "Why Band Trading Works: Part 3 — Superiority of Standard Error Bands",
+        "sourceTitleZh": "帶狀交易（三）：回歸誤差帶與趨勢整齊度",
+        "checked": "2026-10-30",
+        "published": "2014-12-14",
+        "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-26。",
+        "status": "body-summary",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "attributionNoteZh": "Ali 客座文章；優越性是作者題名與主張。",
+        "readScope": "已讀公開正文、帶寬解讀、參數示例與結語；未重新計算指標或重現圖表。",
+        "summaryZh": "Ali 以線性回歸與回歸誤差建立帶狀指標，將窄帶解讀為價格較整齊地跟隨趨勢，帶寬擴大則是雜訊增加的線索。這與把布林窄帶單純看作低波動的用法不同；回看期、平滑與倍率也會改變結果。",
+        "keyPointsZh": [
+          "作者列出的 21 期、3 期平滑與 ±2 是指標示例，不是本站最佳化結果。"
+        ],
+        "editorNotesZh": [
+          "本站統計用語校註：平均值的標準誤與回歸殘差標準誤不是同一量。文中把回歸線描述為兩側各半，也不是最小平方法的一般保證。這些敘述不能轉成未來方向機率。"
+        ],
+        "limitsZh": "較快、較準或更優越屬作者主張；未取得獨立樣本外比較，不能宣稱優於其他方法。",
+        "shortExcerpt": {
+          "en": "Selection of a calculation period is important in regression analysis.",
+          "zh": "在回歸分析中，計算期間的選擇很重要。",
+          "scope": "原文討論不同回看期如何影響所辨識的趨勢。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/guest-traders/band-trading-superiority-of-standard-error-bands/"
+          ],
+          "accessMethod": "實際讀取英文客座正文",
+          "scope": "回歸、標準誤、SE Bands 解讀、參數及 Summary；未複算指標。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "「有效」與「優越性」為作者原標題論點；本輪未讀正文，不是本站驗證。",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "published": "2014-12-14",
+    "dateNoteZh": "此頁刊登日；頁末註明原刊於 Van Tharp 電子報 2013-06-26。",
+    "keyPointsZh": [
+      "作者列出的 21 期、3 期平滑與 ±2 是指標示例，不是本站最佳化結果。"
+    ],
+    "limitsZh": "較快、較準或更優越屬作者主張；未取得獨立樣本外比較，不能宣稱優於其他方法。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/guest-traders/band-trading-superiority-of-standard-error-bands/"
+      ],
+      "accessMethod": "實際讀取英文客座正文",
+      "scope": "回歸、標準誤、SE Bands 解讀、參數及 Summary；未複算指標。"
+    },
+    "shortExcerpt": {
+      "en": "Selection of a calculation period is important in regression analysis.",
+      "zh": "在回歸分析中，計算期間的選擇很重要。",
+      "scope": "原文討論不同回看期如何影響所辨識的趨勢。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [
+      "本站統計用語校註：平均值的標準誤與回歸殘差標準誤不是同一量。文中把回歸線描述為兩側各半，也不是最小平方法的一般保證。這些敘述不能轉成未來方向機率。"
+    ],
+    "authorConfirmed": "Ali Moin-Afshari",
+    "attributionNoteZh": "Ali 客座文章；優越性是作者題名與主張。"
+  },
+  {
     "id": "306adb10b1769ca6acf9",
     "url": "https://www.brookstradingcourse.com/analysis/emini-strong-bull-breakout-on-daily/",
     "sourceTitle": "Emini Strong Bull Breakout on Daily",
@@ -8306,84 +8403,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Bruce Fraser"
-  },
-  {
-    "id": "69c23b9b5e0ff90fe537",
-    "url": "https://www.quantsystems.ca/course/bo-research",
-    "sourceTitle": "Breakouts Research",
-    "titleZh": "突破研究教材：公開介紹",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "Quant Systems 將此教材定位為突破概念研究與軟體工具套件，列有研究白皮書、技術文件及多個交易平台的指標。頁面說明它最初作為 Orlando 2022 工作坊的加贈內容；這些是教材構成資訊，尚不足以評估研究方法或交易優勢。",
-    "readScope": "已讀公開概述、教材清單、更新月份及作者介紹；未取得研究白皮書、技術文件、軟體或八小時教學內容。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "ali-bo"
-      },
-      {
-        "kind": "review",
-        "id": "ali-bo"
-      }
-    ],
-    "resourceIds": [
-      "ali-bo"
-    ],
-    "legacyObservations": [
-      {
-        "id": "ali-bo",
-        "scope": "公開課程介紹已核對；完整白皮書與課程未取得",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "ali-bo",
-        "url": "https://www.quantsystems.ca/course/bo-research",
-        "sourceTitle": "Breakouts Research",
-        "sourceTitleZh": "突破研究教材：公開介紹",
-        "checked": "2026-10-29",
-        "published": null,
-        "dateNoteZh": "頁面標示 Updated: June 2026；確切日期未列出。",
-        "status": "intro-only",
-        "readScope": "已讀公開概述、教材清單、更新月份及作者介紹；未取得研究白皮書、技術文件、軟體或八小時教學內容。",
-        "summaryZh": "Quant Systems 將此教材定位為突破概念研究與軟體工具套件，列有研究白皮書、技術文件及多個交易平台的指標。頁面說明它最初作為 Orlando 2022 工作坊的加贈內容；這些是教材構成資訊，尚不足以評估研究方法或交易優勢。",
-        "keyPointsZh": [
-          "應先取得研究樣本、條件與成本後，才能評估突破數據可否轉用。"
-        ],
-        "limitsZh": "僅銷售／課程介紹；不宣稱已讀研究、執行軟體或驗證獲利。Ali 自有研究不標成 Brooks 官方課程出處。",
-        "evidence": {
-          "urls": [
-            "https://www.quantsystems.ca/course/bo-research"
-          ],
-          "accessMethod": "實際讀取英文官方課程介紹",
-          "scope": "公開 overview、included、更新月份與作者欄位；登入後教材未取得。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": null,
-    "dateNoteZh": "頁面標示 Updated: June 2026；確切日期未列出。",
-    "keyPointsZh": [
-      "應先取得研究樣本、條件與成本後，才能評估突破數據可否轉用。"
-    ],
-    "limitsZh": "僅銷售／課程介紹；不宣稱已讀研究、執行軟體或驗證獲利。Ali 自有研究不標成 Brooks 官方課程出處。",
-    "evidence": {
-      "urls": [
-        "https://www.quantsystems.ca/course/bo-research"
-      ],
-      "accessMethod": "實際讀取英文官方課程介紹",
-      "scope": "公開 overview、included、更新月份與作者欄位；登入後教材未取得。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
   }
 ]

@@ -1,5 +1,91 @@
 [
   {
+    "id": "dd9605b32c4bdffc049b",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/",
+    "sourceTitle": "Emini Strong Reversal Up after 20% Correction",
+    "titleZh": "Brad Wolff｜2025-04-10 大漲之後看第二段向上，但先防回檔",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "前一天大漲 8%，作者認為夠意外，第二段向上的機會較高，但可能先回檔，當天不太會再收一根大漲棒。",
+    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-234282"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-context-hypothesis",
+        "index": 9
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-234282"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-234282"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-234282",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-234282",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/",
+        "sourceTitle": "Emini Strong Reversal Up after 20% Correction",
+        "sourceTitleZh": "Brad Wolff｜2025-04-10 大漲之後看第二段向上，但先防回檔",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2025-04-10",
+        "dateNoteZh": "頁面標示 2025-04-10；沒有修訂日。",
+        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+        "summaryZh": "前一天大漲 8%，作者認為夠意外，第二段向上的機會較高，但可能先回檔，當天不太會再收一根大漲棒。",
+        "keyPointsZh": [
+          "他說兩小時的區間有 75% 的機會出現；頁面沒有附統計。"
+        ],
+        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場價、停損與口數，不是績效紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/"
+          ],
+          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+          "scope": "日線與五分鐘書面盤勢。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2025-04-10",
+    "dateNoteZh": "頁面標示 2025-04-10；沒有修訂日。",
+    "keyPointsZh": [
+      "他說兩小時的區間有 75% 的機會出現；頁面沒有附統計。"
+    ],
+    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場價、停損與口數，不是績效紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/"
+      ],
+      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "日線與五分鐘書面盤勢。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
     "id": "dd9d2e2cccb7ab98c49b",
     "url": "https://www.quantsystems.ca/article-band-trading-part-4",
     "sourceTitle": "Articles: Band Trading - Part 4",
@@ -6015,39 +6101,5 @@
     "reviews": [],
     "courseRefs": [],
     "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "72ce74c836caf68fe3fa",
-    "url": "https://www.tradingview.com/script/bUk7gcA1-AG-Pro-Fair-Value-Gap-Engine-AGPro-Series/",
-    "sourceTitle": "AG Pro Fair Value Gap Engine [AGPro Series]",
-    "titleZh": "三棒失衡區品質評分不是經校準的價格機率",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者依形成、存續、回補與老化追蹤三棒失衡區域，再用大小、返回速度、相對量及觸及後反應評分。分數用於比較模型內事件；作者明說高分不保證方向結果，提醒也不是交易指令。",
-    "readScope": "已讀公開說明的辨識、追蹤、老化、回補、評分、提醒及限制；未讀程式碼、執行指標或驗證非重繪與績效。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "tv-fvg-score-not-probability"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "AGProLabs"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "作者依形成、存續、回補與老化追蹤三棒失衡區域，再用大小、返回速度、相對量及觸及後反應評分。分數用於比較模型內事件；作者明說高分不保證方向結果，提醒也不是交易指令。",
-      "readScope": "已讀公開說明的辨識、追蹤、老化、回補、評分、提醒及限制；未讀程式碼、執行指標或驗證非重繪與績效。",
-      "checked": "2026-10-29",
-      "translationScope": "第三方工具說明的短摘要與短句翻譯；不是 ICT 原課、程式全文或策略驗證。",
-      "cardId": "tv-fvg-score-not-probability"
-    },
-    "published": null,
-    "dateNoteZh": "頁面顯示 4 月 6 日、更新 6 月 13 日；年份未可靠核對，不補造完整日期。"
   }
 ]

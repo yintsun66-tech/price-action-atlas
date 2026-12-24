@@ -1,5 +1,86 @@
 [
   {
+    "id": "a6a6418f02a90888012a",
+    "url": "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns",
+    "sourceTitle": "Footprint Chart Patterns: Stacking, Absorption & Auction Types",
+    "titleZh": "ATAS｜足跡圖的堆疊、吸收與未完成拍賣",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "教材把吸收描述成某個價位成交量特別大、一方明顯較多，價格卻沒有移動。它寫明吸收是已發生的事實，不是預測：吸收的一方可能撐住，也可能耗盡後被突破。單獨一個圖形沒有前後文，不能當訊號。",
+    "readScope": "經網頁擷取實讀課文與測驗文字；圖表截圖未取得，數字取自頁面上的表格。",
+    "checked": "2026-12-23",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-absorption",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "atas-footprint-patterns"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "atas-footprint-patterns",
+        "url": "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns",
+        "sourceTitle": "Footprint Chart Patterns: Stacking, Absorption & Auction Types",
+        "sourceTitleZh": "ATAS｜足跡圖的堆疊、吸收與未完成拍賣",
+        "authorConfirmed": "ATAS 教學中心（未署名）",
+        "published": "",
+        "dateNoteZh": "頁面未標發布或更新日。",
+        "readScope": "經網頁擷取實讀課文與測驗文字；圖表截圖未取得，數字取自頁面上的表格。",
+        "summaryZh": "教材把吸收描述成某個價位成交量特別大、一方明顯較多，價格卻沒有移動。它寫明吸收是已發生的事實，不是預測：吸收的一方可能撐住，也可能耗盡後被突破。單獨一個圖形沒有前後文，不能當訊號。",
+        "keyPointsZh": [
+          "吸收之後兩種結果都可能。",
+          "頁面沒有給出量要多大才算吸收的門檻。"
+        ],
+        "limitsZh": "軟體公司的入門教材，附有產品推廣；沒有統計或樣本。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-23",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "Absorption is not a forecast, but an observed fact",
+          "zh": "吸收不是預測，而是已觀察到的事實。",
+          "scope": "吸收一節。"
+        },
+        "evidence": {
+          "urls": [
+            "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns"
+          ],
+          "accessMethod": "經網頁擷取實讀公開英文原文",
+          "scope": "課文與測驗文字。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁面未標發布或更新日。",
+    "keyPointsZh": [
+      "吸收之後兩種結果都可能。",
+      "頁面沒有給出量要多大才算吸收的門檻。"
+    ],
+    "limitsZh": "軟體公司的入門教材，附有產品推廣；沒有統計或樣本。",
+    "evidence": {
+      "urls": [
+        "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns"
+      ],
+      "accessMethod": "經網頁擷取實讀公開英文原文",
+      "scope": "課文與測驗文字。"
+    },
+    "shortExcerpt": {
+      "en": "Absorption is not a forecast, but an observed fact",
+      "zh": "吸收不是預測，而是已觀察到的事實。",
+      "scope": "吸收一節。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "ATAS 教學中心（未署名）"
+  },
+  {
     "id": "a6e1ef3fb1ca655e94d9",
     "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
     "sourceTitle": "Identifying a second Leg Trap",
@@ -8025,92 +8106,6 @@
     "evidence": {
       "urls": [
         "https://www.brookstradingcourse.com/analysis/emini-test-of-december-high/"
-      ],
-      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "dd9605b32c4bdffc049b",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/",
-    "sourceTitle": "Emini Strong Reversal Up after 20% Correction",
-    "titleZh": "Brad Wolff｜2025-04-10 大漲之後看第二段向上，但先防回檔",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "前一天大漲 8%，作者認為夠意外，第二段向上的機會較高，但可能先回檔，當天不太會再收一根大漲棒。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-234282"
-      },
-      {
-        "kind": "article-source",
-        "id": "practice-context-hypothesis",
-        "index": 9
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-234282"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-234282"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-234282",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-234282",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/",
-        "sourceTitle": "Emini Strong Reversal Up after 20% Correction",
-        "sourceTitleZh": "Brad Wolff｜2025-04-10 大漲之後看第二段向上，但先防回檔",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-04-10",
-        "dateNoteZh": "頁面標示 2025-04-10；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "前一天大漲 8%，作者認為夠意外，第二段向上的機會較高，但可能先回檔，當天不太會再收一根大漲棒。",
-        "keyPointsZh": [
-          "他說兩小時的區間有 75% 的機會出現；頁面沒有附統計。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場價、停損與口數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/"
-          ],
-          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-04-10",
-    "dateNoteZh": "頁面標示 2025-04-10；沒有修訂日。",
-    "keyPointsZh": [
-      "他說兩小時的區間有 75% 的機會出現；頁面沒有附統計。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場價、停損與口數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-strong-reversal-up-after-20-correction/"
       ],
       "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
       "scope": "日線與五分鐘書面盤勢。"

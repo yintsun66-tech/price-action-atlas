@@ -1,5 +1,84 @@
 [
   {
+    "id": "69c23b9b5e0ff90fe537",
+    "url": "https://www.quantsystems.ca/course/bo-research",
+    "sourceTitle": "Breakouts Research",
+    "titleZh": "突破研究教材：公開介紹",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "Quant Systems 將此教材定位為突破概念研究與軟體工具套件，列有研究白皮書、技術文件及多個交易平台的指標。頁面說明它最初作為 Orlando 2022 工作坊的加贈內容；這些是教材構成資訊，尚不足以評估研究方法或交易優勢。",
+    "readScope": "已讀公開概述、教材清單、更新月份及作者介紹；未取得研究白皮書、技術文件、軟體或八小時教學內容。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-bo"
+      },
+      {
+        "kind": "review",
+        "id": "ali-bo"
+      }
+    ],
+    "resourceIds": [
+      "ali-bo"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-bo",
+        "scope": "公開課程介紹已核對；完整白皮書與課程未取得",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "ali-bo",
+        "url": "https://www.quantsystems.ca/course/bo-research",
+        "sourceTitle": "Breakouts Research",
+        "sourceTitleZh": "突破研究教材：公開介紹",
+        "checked": "2026-10-29",
+        "published": null,
+        "dateNoteZh": "頁面標示 Updated: June 2026；確切日期未列出。",
+        "status": "intro-only",
+        "readScope": "已讀公開概述、教材清單、更新月份及作者介紹；未取得研究白皮書、技術文件、軟體或八小時教學內容。",
+        "summaryZh": "Quant Systems 將此教材定位為突破概念研究與軟體工具套件，列有研究白皮書、技術文件及多個交易平台的指標。頁面說明它最初作為 Orlando 2022 工作坊的加贈內容；這些是教材構成資訊，尚不足以評估研究方法或交易優勢。",
+        "keyPointsZh": [
+          "應先取得研究樣本、條件與成本後，才能評估突破數據可否轉用。"
+        ],
+        "limitsZh": "僅銷售／課程介紹；不宣稱已讀研究、執行軟體或驗證獲利。Ali 自有研究不標成 Brooks 官方課程出處。",
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/course/bo-research"
+          ],
+          "accessMethod": "實際讀取英文官方課程介紹",
+          "scope": "公開 overview、included、更新月份與作者欄位；登入後教材未取得。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "published": null,
+    "dateNoteZh": "頁面標示 Updated: June 2026；確切日期未列出。",
+    "keyPointsZh": [
+      "應先取得研究樣本、條件與成本後，才能評估突破數據可否轉用。"
+    ],
+    "limitsZh": "僅銷售／課程介紹；不宣稱已讀研究、執行軟體或驗證獲利。Ali 自有研究不標成 Brooks 官方課程出處。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/course/bo-research"
+      ],
+      "accessMethod": "實際讀取英文官方課程介紹",
+      "scope": "公開 overview、included、更新月份與作者欄位；登入後教材未取得。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": []
+  },
+  {
     "id": "6a365aedff5c9d2c9eff",
     "url": "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
     "sourceTitle": "Fair Value Gaps (HTF)",
@@ -9091,86 +9170,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "a6a6418f02a90888012a",
-    "url": "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns",
-    "sourceTitle": "Footprint Chart Patterns: Stacking, Absorption & Auction Types",
-    "titleZh": "ATAS｜足跡圖的堆疊、吸收與未完成拍賣",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "教材把吸收描述成某個價位成交量特別大、一方明顯較多，價格卻沒有移動。它寫明吸收是已發生的事實，不是預測：吸收的一方可能撐住，也可能耗盡後被突破。單獨一個圖形沒有前後文，不能當訊號。",
-    "readScope": "經網頁擷取實讀課文與測驗文字；圖表截圖未取得，數字取自頁面上的表格。",
-    "checked": "2026-12-23",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-absorption",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "atas-footprint-patterns"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "atas-footprint-patterns",
-        "url": "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns",
-        "sourceTitle": "Footprint Chart Patterns: Stacking, Absorption & Auction Types",
-        "sourceTitleZh": "ATAS｜足跡圖的堆疊、吸收與未完成拍賣",
-        "authorConfirmed": "ATAS 教學中心（未署名）",
-        "published": "",
-        "dateNoteZh": "頁面未標發布或更新日。",
-        "readScope": "經網頁擷取實讀課文與測驗文字；圖表截圖未取得，數字取自頁面上的表格。",
-        "summaryZh": "教材把吸收描述成某個價位成交量特別大、一方明顯較多，價格卻沒有移動。它寫明吸收是已發生的事實，不是預測：吸收的一方可能撐住，也可能耗盡後被突破。單獨一個圖形沒有前後文，不能當訊號。",
-        "keyPointsZh": [
-          "吸收之後兩種結果都可能。",
-          "頁面沒有給出量要多大才算吸收的門檻。"
-        ],
-        "limitsZh": "軟體公司的入門教材，附有產品推廣；沒有統計或樣本。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-23",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "Absorption is not a forecast, but an observed fact",
-          "zh": "吸收不是預測，而是已觀察到的事實。",
-          "scope": "吸收一節。"
-        },
-        "evidence": {
-          "urls": [
-            "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns"
-          ],
-          "accessMethod": "經網頁擷取實讀公開英文原文",
-          "scope": "課文與測驗文字。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "頁面未標發布或更新日。",
-    "keyPointsZh": [
-      "吸收之後兩種結果都可能。",
-      "頁面沒有給出量要多大才算吸收的門檻。"
-    ],
-    "limitsZh": "軟體公司的入門教材，附有產品推廣；沒有統計或樣本。",
-    "evidence": {
-      "urls": [
-        "https://learn.atas.net/volume-basics/volume-analysis/footprint-patterns"
-      ],
-      "accessMethod": "經網頁擷取實讀公開英文原文",
-      "scope": "課文與測驗文字。"
-    },
-    "shortExcerpt": {
-      "en": "Absorption is not a forecast, but an observed fact",
-      "zh": "吸收不是預測，而是已觀察到的事實。",
-      "scope": "吸收一節。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "ATAS 教學中心（未署名）"
   }
 ]

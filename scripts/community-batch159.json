@@ -1,0 +1,40 @@
+[
+  {
+    "id": "book-morris-candlestick",
+    "platform": "書籍",
+    "kind": "author",
+    "language": "zh-Hant",
+    "isbn": "978-986-157-771-5",
+    "author": "Gregory L. Morris、Ryan Litchfield；黃嘉斌譯",
+    "title": "88 種 K 線型態的次數與成功率",
+    "originalTitle": "強力陰陽線完整版｜Candlestick Charting Explained, 3rd Edition",
+    "url": "https://openlibrary.org/books/OL3407546M",
+    "published": "2011-01",
+    "dateNote": "中譯本 2011 年 1 月初版；英文原書第三版 2006 年。書目連結是英文版。",
+    "summary": "書裡公布每種型態出現幾次、之後一到七天的成功率。全部平均 51%；最高的 84% 只出現過 7 次。錘子線和吊人線形狀一樣，隔天都是跌的比較多。",
+    "figure": {
+      "src": "images/study/rare-patterns-extreme-rates.svg",
+      "alt": "不到 100 次的型態，成功率從 41% 到 84%；100 次以上的都在 45% 到 60% 之間。",
+      "caption": "分組由本站整理，不是書裡的圖。"
+    },
+    "access": "實讀第 7 章與第 3 章的錘子線、吞噬、低價配等段落，第 57 到 111 頁的部分、第 343 到 375 頁。",
+    "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+    "review": {
+      "basis": "公布次數、期間、股票數與計算方法，可以核對。",
+      "learning": "看成功率之前，先看出現幾次、在算哪個方向。",
+      "limits": "沒有計入成本；是 1991 到 2004 年的美股。書裡兩組資料的數字不同，引用時要寫明是哪一組。",
+      "engagement": "讀者評價多半正面。學術研究對 K 線型態的結論不一致。"
+    },
+    "related": [
+      "brooks-candle-evidence",
+      "practice-pattern-laboratory",
+      "pa3-winrate-uncertainty"
+    ],
+    "tags": [
+      "錘子線",
+      "吊人線",
+      "樣本數",
+      "書籍"
+    ]
+  }
+]

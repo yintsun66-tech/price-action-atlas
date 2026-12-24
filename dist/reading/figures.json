@@ -2855,6 +2855,52 @@
       "mobileHeight": 460,
       "synthetic": false,
       "afterSection": 9
+    },
+    {
+      "id": "close-near-one-end",
+      "article": "brooks-candle-evidence",
+      "title": "同樣的形狀，隔天都比較容易跌",
+      "alt": "隔天收高的比例：錘子線 45%、吊人線 35%、高價配 33%；低價配 67%、倒狀錘子 64%、流星 50%。",
+      "caption": "2,277 檔美股，1991 年底到 2004 年。預期下跌的型態，用 100% 減去書上的成功率，平盤也算在裡面。",
+      "src": "images/study/close-near-one-end.svg",
+      "width": 640,
+      "height": 510,
+      "mobileSrc": "images/study/close-near-one-end.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 510,
+      "synthetic": false,
+      "afterSection": 10
+    },
+    {
+      "id": "one-bar-two-names",
+      "article": "brooks-candle-evidence",
+      "title": "同一根棒，兩個名字",
+      "alt": "台積電 11/25 有很長的下影線。從 2,350 看是下跌後出現，從 2,000 看是上漲後出現。",
+      "caption": "由台積電日線畫成；名稱取決於前面的趨勢從哪一天算起。",
+      "src": "images/study/one-bar-two-names.svg",
+      "width": 640,
+      "height": 560,
+      "mobileSrc": "images/study/one-bar-two-names.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 560,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 10
+    },
+    {
+      "id": "rare-patterns-extreme-rates",
+      "article": "practice-pattern-laboratory",
+      "title": "出現次數越少，數字越極端",
+      "alt": "不到 100 次的 17 種型態，成功率從 41% 到 84%；100 次以上的三組都在 45% 到 60% 之間。",
+      "caption": "2,277 檔美股，1991 年底到 2004 年，一共 701,402 次。",
+      "src": "images/study/rare-patterns-extreme-rates.svg",
+      "width": 640,
+      "height": 520,
+      "mobileSrc": "images/study/rare-patterns-extreme-rates.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 520,
+      "synthetic": false,
+      "afterSection": 8
     }
   ]
 }
