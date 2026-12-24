@@ -2,6 +2,31 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch149-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "改寫八篇較難讀的文章，和改寫前逐節對照；補充說明兩個相近的例子不是兩份獨立的證據。",
+      "articles": [],
+      "referencedArticles": [
+        "community-three-bar-notes",
+        "school4-comparison",
+        "pa3-anti-playbook",
+        "community-failed-followthrough",
+        "practice-plan-not-stop-only",
+        "practice-replay-evidence",
+        "brooks-order-intent",
+        "louie-context-pairs",
+        "pp2-signal-gap"
+      ],
+      "sources": [],
+      "notes": [
+        "挑選方式：依句子長度與生硬用語排序，處理排在前面、不是授權翻譯的八篇。",
+        "更正：v1.112.0 新增的「等拉回再買」，和既有的「等回檔才買」用的是同一段台積電行情，原本沒有說明，這次補上。",
+        "沒有新增來源。TradingView 沒有取得開啟的許可，Reddit、PTT 與 Dcard 無法讀取。"
+      ]
+    },
+    {
       "id": "content-batch148-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",
