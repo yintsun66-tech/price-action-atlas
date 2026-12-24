@@ -3673,6 +3673,81 @@
     "editorNotesZh": []
   },
   {
+    "id": "107b88c5b390a9f4814b",
+    "url": "https://www.sierrachart.com/index.php?ID=356&Name=Relative_Volume&page=doc%2FStudiesReference.php",
+    "sourceTitle": "Relative Volume",
+    "titleZh": "Sierra Chart 官方文件｜相對成交量指標怎麼算",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "把每根棒的量，除以前幾天同一個開始時間的平均量，用百分比表示；不含當根。平均可以改成中位數。另一欄是累計到當時的量，除以前幾天同一時間的累計平均。",
+    "readScope": "實讀指標說明頁全文文字。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 17
+      },
+      {
+        "kind": "review",
+        "id": "sierra-doc-relative-volume"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-doc-relative-volume",
+        "url": "https://www.sierrachart.com/index.php?page=doc/StudiesReference.php&ID=356&Name=Relative_Volume",
+        "sourceTitle": "Relative Volume",
+        "sourceTitleZh": "Sierra Chart 官方文件｜相對成交量指標怎麼算",
+        "authorConfirmed": "Sierra Chart",
+        "published": "",
+        "dateNoteZh": "頁面標示最後修改日 2025-01-24。",
+        "readScope": "實讀指標說明頁全文文字。",
+        "summaryZh": "把每根棒的量，除以前幾天同一個開始時間的平均量，用百分比表示；不含當根。平均可以改成中位數。另一欄是累計到當時的量，除以前幾天同一時間的累計平均。",
+        "keyPointsZh": [
+          "「納入天數」算的是日曆天。",
+          "資料少於最低比例的日子不算，改用更早的一天；一天以 24 小時計，只交易 12 小時的市場建議設 30% 以下。",
+          "期貨跨越換月時，要用連續契約圖。"
+        ],
+        "limitsZh": "只適用固定時間長度的盤中圖。頁面沒有說明半日交易怎麼處理。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/StudiesReference.php&ID=356&Name=Relative_Volume"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀指標說明頁全文文字。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁面標示最後修改日 2025-01-24。",
+    "keyPointsZh": [
+      "「納入天數」算的是日曆天。",
+      "資料少於最低比例的日子不算，改用更早的一天；一天以 24 小時計，只交易 12 小時的市場建議設 30% 以下。",
+      "期貨跨越換月時，要用連續契約圖。"
+    ],
+    "limitsZh": "只適用固定時間長度的盤中圖。頁面沒有說明半日交易怎麼處理。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/StudiesReference.php&ID=356&Name=Relative_Volume"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀指標說明頁全文文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "12929c7d8e3d67a2ae96",
     "url": "https://www.brookstradingcourse.com/analysis/e-mini-hopeful-for-2nd-leg-down-after-trapped-bulls/",
     "sourceTitle": "E-mini Hopeful for 2nd Leg Down After Trapped Bulls",
@@ -8454,6 +8529,79 @@
     "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
   },
   {
+    "id": "33d4b5b5cbb5405193e2",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590",
+    "sourceTitle": "Cumulative Volume at Time of Day Relative to Prior X Days",
+    "titleZh": "Sierra Chart 支援板｜累計到現在的量，和前幾天同一時間比",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "使用者想知道今天累計到某個時間的量，比前幾天同一時間多或少。客服先給了單根棒相減的做法，使用者舉例說明那不是累計，工程人員確認後，在後來的版本加上累計的差額。",
+    "readScope": "實讀全串文字。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 18
+      },
+      {
+        "kind": "review",
+        "id": "sierra-support-34590"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-support-34590",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590",
+        "sourceTitle": "Cumulative Volume at Time of Day Relative to Prior X Days",
+        "sourceTitleZh": "Sierra Chart 支援板｜累計到現在的量，和前幾天同一時間比",
+        "authorConfirmed": "Sierra Chart 使用者與工程人員",
+        "published": "2018-05-17",
+        "dateNoteZh": "討論自 2018-05-17 到 2025-04-07。",
+        "readScope": "實讀全串文字。",
+        "summaryZh": "使用者想知道今天累計到某個時間的量，比前幾天同一時間多或少。客服先給了單根棒相減的做法，使用者舉例說明那不是累計，工程人員確認後，在後來的版本加上累計的差額。",
+        "keyPointsZh": [
+          "單根棒和累計是兩種不同的比較。",
+          "2025 年客服說明，這個指標不能指定過去某一段期間。"
+        ],
+        "limitsZh": "沒有談半日交易與缺資料的日子。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全串文字。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2018-05-17",
+    "dateNoteZh": "討論自 2018-05-17 到 2025-04-07。",
+    "keyPointsZh": [
+      "單根棒和累計是兩種不同的比較。",
+      "2025 年客服說明，這個指標不能指定過去某一段期間。"
+    ],
+    "limitsZh": "沒有談半日交易與缺資料的日子。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart 使用者與工程人員"
+  },
+  {
     "id": "341a8ad4f42ece3cf61c",
     "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-unlocking-the-mysteries-of-point-and-figure-charts/",
     "sourceTitle": "Unlocking the Mysteries of Point and Figure Charts",
@@ -8694,162 +8842,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Quant Data"
-  },
-  {
-    "id": "3889c07fadb42c09a7ce",
-    "url": "https://www.quantsystems.ca/article-visual-learning",
-    "sourceTitle": "Visual Learning",
-    "titleZh": "視覺化學習：把觀念接到決策與練習",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Ali 以自身經驗說明：盤後能分析圖表，不代表盤中能及時運用。他用流程圖顯示決策分支，再配合情境預演、限縮範圍的模擬、詳細復盤與修正，把分散的知識連接成可練習的反應。",
-    "readScope": "已讀 Ali 公開文章正文與訓練步驟；來源圖像未重製，未觀看文中提及的付費課程。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "ali-visual"
-      },
-      {
-        "kind": "review",
-        "id": "ali-visual"
-      }
-    ],
-    "resourceIds": [
-      "ali-visual"
-    ],
-    "legacyObservations": [
-      {
-        "id": "ali-visual",
-        "scope": "公開文章已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "ali-visual",
-        "url": "https://www.quantsystems.ca/article-visual-learning",
-        "sourceTitle": "Visual Learning",
-        "sourceTitleZh": "視覺化學習：把觀念接到決策與練習",
-        "checked": "2026-10-29",
-        "status": "body-summary",
-        "readScope": "已讀 Ali 公開文章正文與訓練步驟；來源圖像未重製，未觀看文中提及的付費課程。",
-        "summaryZh": "Ali 以自身經驗說明：盤後能分析圖表，不代表盤中能及時運用。他用流程圖顯示決策分支，再配合情境預演、限縮範圍的模擬、詳細復盤與修正，把分散的知識連接成可練習的反應。",
-        "keyPointsZh": [
-          "先指定要辨識的訊號、需要做的決策與隨後行動。",
-          "在模擬中集中練已預演的情境，再檢查自己的實際行為。",
-          "作者承認學習偏好不同，視覺化是他使用的方法。"
-        ],
-        "limitsZh": "這是作者經驗與教學論述。文中的壓力、記憶容量及訓練效果主張，本輪沒有另外查證研究；不是已驗證的交易績效。",
-        "evidence": {
-          "urls": [
-            "https://www.quantsystems.ca/article-visual-learning"
-          ],
-          "accessMethod": "web.open 原作者公開正文。",
-          "scope": "正文第 25–69 行；原頁表示 2022 年更新，未列確切更新日。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "先指定要辨識的訊號、需要做的決策與隨後行動。",
-      "在模擬中集中練已預演的情境，再檢查自己的實際行為。",
-      "作者承認學習偏好不同，視覺化是他使用的方法。"
-    ],
-    "limitsZh": "這是作者經驗與教學論述。文中的壓力、記憶容量及訓練效果主張，本輪沒有另外查證研究；不是已驗證的交易績效。",
-    "evidence": {
-      "urls": [
-        "https://www.quantsystems.ca/article-visual-learning"
-      ],
-      "accessMethod": "web.open 原作者公開正文。",
-      "scope": "正文第 25–69 行；原頁表示 2022 年更新，未列確切更新日。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "399454e2caeb10d21824",
-    "url": "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/",
-    "sourceTitle": "Wyckoff Trading Course (WTC-1) - Complete 10-Session Curriculum",
-    "titleZh": "Wyckoff Analytics｜公開課綱的棒幅與實體",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "第七單元把價棒最高減最低稱為棒幅。開盤到收盤的實體、收盤在價棒中的位置，分別用於描述方向及收線結果。",
-    "readScope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。",
-    "checked": "2026-12-14",
-    "inventoried": "2026-12-14",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "school4-comparison",
-        "index": 4
-      },
-      {
-        "kind": "article-source",
-        "id": "wyckoff-effort",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "wyckoff-analytics-session7-spread-and-body"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "status": "excerpt-summary",
-        "checked": "2026-12-14",
-        "inventoried": "2026-12-14",
-        "published": "",
-        "courseRefs": [],
-        "resourceId": "wyckoff-analytics-session7-spread-and-body",
-        "url": "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/",
-        "sourceTitle": "Wyckoff Trading Course (WTC-1) - Complete 10-Session Curriculum",
-        "sourceTitleZh": "Wyckoff Analytics｜公開課綱的棒幅與實體",
-        "authorConfirmed": "Wyckoff Analytics",
-        "dateNoteZh": "原頁未見第七單元的確切發布或修訂日。",
-        "readScope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。",
-        "summaryZh": "第七單元把價棒最高減最低稱為棒幅。開盤到收盤的實體、收盤在價棒中的位置，分別用於描述方向及收線結果。",
-        "limitsZh": "只讀公開課綱術語，未觀看付費課，未重刊其教材或主張算例是原課參數。",
-        "keyPointsZh": [
-          "只看棒幅的絕對大小，還需要同時記錄收盤位置與前段背景。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/"
-          ],
-          "accessMethod": "原作者或平台維護方的英文公開說明",
-          "scope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "原頁未見第七單元的確切發布或修訂日。",
-    "keyPointsZh": [
-      "只看棒幅的絕對大小，還需要同時記錄收盤位置與前段背景。"
-    ],
-    "limitsZh": "只讀公開課綱術語，未觀看付費課，未重刊其教材或主張算例是原課參數。",
-    "evidence": {
-      "urls": [
-        "https://www.wyckoffanalytics.com/wyckoff-trading-course-wtc-1-complete-10-session-curriculum/"
-      ],
-      "accessMethod": "原作者或平台維護方的英文公開說明",
-      "scope": "實讀第七單元 Bar Analysis 的 Spread、Body、Closing Position 與 Effort vs. Result 定義。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Wyckoff Analytics"
   }
 ]

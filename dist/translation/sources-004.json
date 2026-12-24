@@ -1,5 +1,249 @@
 [
   {
+    "id": "26e3244d33edc25b40bd",
+    "url": "https://www.tradingview.com/script/PqN9ejOj-FVG-IFVG-Pro-MTF-Fair-Value-Gap-and-Inverse-Fair-Value-Gap/",
+    "sourceTitle": "FVG 統計表：回補事件的百分比不是交易勝率",
+    "titleZh": "FVG 統計表：回補事件的百分比不是交易勝率",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "作者列出觸及、中線、完整回補及反轉後事件，並明示統計表只是描述圖上缺口行為，不是勝率。",
+    "readScope": "已讀公開腳本說明與統計欄位；沒有執行、審計或核發其非重繪聲明。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 0
+      },
+      {
+        "kind": "community",
+        "id": "tv-fvg-descriptive-stats"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Stable_Logic"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者列出觸及、中線、完整回補及反轉後事件，並明示統計表只是描述圖上缺口行為，不是勝率。",
+      "readScope": "已讀公開腳本說明與統計欄位；沒有執行、審計或核發其非重繪聲明。",
+      "checked": "2026-10-29",
+      "translationScope": "短句翻譯與摘要；屬作者自己的 ICT 風格實作，不是 ICT 原課翻譯。",
+      "cardId": "tv-fvg-descriptive-stats"
+    },
+    "published": null,
+    "dateNoteZh": "頁面只顯示相對時間；確切發布日未核對。"
+  },
+  {
+    "id": "3892838797764325e90f",
+    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/when-al-said-sometimes-on-a-possibility-what-percentage-it-is-up-to-al/",
+    "sourceTitle": "「sometimes」要翻成幾成？先辨認會員解讀",
+    "titleZh": "「sometimes」要翻成幾成？先辨認會員解讀",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "回答者指出「sometimes」沒有固定百分比，最後另將它解讀為少數可能；後者屬該會員判讀，本站不據此指定低於 50%。",
+    "readScope": "已讀公開提問及所列回答；官方詞彙表另以可見索引核對，直接頁面在查核時回應 403。",
+    "checked": "2026-10-28",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "brooks-forum-sometimes"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "提問 kenetrader；回覆 Zunquan（會員）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "回答者指出「sometimes」沒有固定百分比，最後另將它解讀為少數可能；後者屬該會員判讀，本站不據此指定低於 50%。",
+      "readScope": "已讀公開提問及所列回答；官方詞彙表另以可見索引核對，直接頁面在查核時回應 403。",
+      "checked": "2026-10-28",
+      "translationScope": "會員短句翻譯與摘要；不代表已觀看付費課。",
+      "cardId": "brooks-forum-sometimes"
+    },
+    "published": "2026-01-22",
+    "dateNoteZh": "提問 2026-01-22；所讀回答 2026-08-30；原頁時區未核對。"
+  },
+  {
+    "id": "556ebe1e576b291ac491",
+    "url": "https://en.wikibooks.org/w/index.php?oldid=3562704&title=Technical_Analysis%2FBasis_of_Technical_Analysis",
+    "sourceTitle": "技術分析的基礎：價格預測、價格移動與歷史案例",
+    "titleZh": "技術分析的基礎：價格預測、價格移動與歷史案例",
+    "titleCoverage": "existing-label",
+    "status": "licensed-excerpt",
+    "summaryZh": "原章先列基本面與技術分析，以及趨勢追蹤／預測的分類表；再以股票供需與「價格說明一切」的信念解釋價格和成交量，最後用 Satyam 醜聞作歷史例子。這是教材作者的解釋，未提供回測、因果識別或微台／BTC 的績效證據。",
+    "readScope": "「Technical Analysis／Basis of Technical Analysis」固定版本 3562704 的全部教學正文：「Price Forecasting」三句正文與五列表格，以及「Basis of Technical Analysis」「Price Movement」「Case Study」「Satyam Computer Scandal」的八段正文與一行圖說；五個小節標題依原順序保留。不含網站導覽、頁尾制式文字、來源圖片或外鏈內容。",
+    "checked": "2026-11-01",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "licensed-price-forecasting",
+        "index": 0
+      },
+      {
+        "kind": "licensed-excerpt",
+        "id": "licensed-price-forecasting"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "existingLicensed": [
+      {
+        "articleId": "licensed-price-forecasting",
+        "scope": "「Technical Analysis／Basis of Technical Analysis」固定版本 3562704 的全部教學正文：「Price Forecasting」三句正文與五列表格，以及「Basis of Technical Analysis」「Price Movement」「Case Study」「Satyam Computer Scandal」的八段正文與一行圖說；五個小節標題依原順序保留。不含網站導覽、頁尾制式文字、來源圖片或外鏈內容。",
+        "license": "CC BY-SA 4.0",
+        "revision": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "610f078cfecc628a0208",
+    "url": "https://www.tradingview.com/script/gjFSGRCo-Dynamic-Swing-Anchored-VWAP-STRAT-Zeiierman-PineIndicators/",
+    "sourceTitle": "歷史標籤的位置，當時還看不到",
+    "titleZh": "歷史標籤的位置，當時還看不到",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "腳本作者明示擺動標籤需等後續棒完成才定案，無法在回畫的歷史標籤位置實時成交。",
+    "readScope": "已讀英文公開說明與重繪警示；未執行或驗證策略回測。",
+    "checked": "2026-10-28",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "tv-repainting"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "PineIndicators；頁面致謝 Zeiierman"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "腳本作者明示擺動標籤需等後續棒完成才定案，無法在回畫的歷史標籤位置實時成交。",
+      "readScope": "已讀英文公開說明與重繪警示；未執行或驗證策略回測。",
+      "checked": "2026-10-28",
+      "translationScope": "僅短句與摘要，不重刊開源腳本全文。",
+      "cardId": "tv-repainting"
+    },
+    "published": "2025-09-09",
+    "dateNoteZh": "原頁發布日；只讀作者說明，未審查或執行程式碼。"
+  },
+  {
+    "id": "72ce74c836caf68fe3fa",
+    "url": "https://www.tradingview.com/script/bUk7gcA1-AG-Pro-Fair-Value-Gap-Engine-AGPro-Series/",
+    "sourceTitle": "AG Pro Fair Value Gap Engine [AGPro Series]",
+    "titleZh": "三棒失衡區品質評分不是經校準的價格機率",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者依形成、存續、回補與老化追蹤三棒失衡區域，再用大小、返回速度、相對量及觸及後反應評分。分數用於比較模型內事件；作者明說高分不保證方向結果，提醒也不是交易指令。",
+    "readScope": "已讀公開說明的辨識、追蹤、老化、回補、評分、提醒及限制；未讀程式碼、執行指標或驗證非重繪與績效。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "tv-fvg-score-not-probability"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "AGProLabs"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者依形成、存續、回補與老化追蹤三棒失衡區域，再用大小、返回速度、相對量及觸及後反應評分。分數用於比較模型內事件；作者明說高分不保證方向結果，提醒也不是交易指令。",
+      "readScope": "已讀公開說明的辨識、追蹤、老化、回補、評分、提醒及限制；未讀程式碼、執行指標或驗證非重繪與績效。",
+      "checked": "2026-10-29",
+      "translationScope": "第三方工具說明的短摘要與短句翻譯；不是 ICT 原課、程式全文或策略驗證。",
+      "cardId": "tv-fvg-score-not-probability"
+    },
+    "published": null,
+    "dateNoteZh": "頁面顯示 4 月 6 日、更新 6 月 13 日；年份未可靠核對，不補造完整日期。"
+  },
+  {
+    "id": "7c42076ddc983d88797a",
+    "url": "https://www.reddit.com/r/Daytrading/comments/1osewll/price_action_al_brooks_high_win_rate/",
+    "sourceTitle": "社群自報 68% 勝率：先讀適用範圍與缺項",
+    "titleZh": "社群自報 68% 勝率：先讀適用範圍與缺項",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "留言者自報當年自訂 Brooks 風格系統勝率 68%，僅交易 MES，並有風險篩選、限價未成交及保本退出；未提供本站可對帳的完整紀錄。",
+    "readScope": "已讀提問、該留言的限制及後續回覆；未取得原始交易資料。",
+    "checked": "2026-10-28",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "reddit-winrate"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "r/Daytrading；重點留言 T3RCX"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "留言者自報當年自訂 Brooks 風格系統勝率 68%，僅交易 MES，並有風險篩選、限價未成交及保本退出；未提供本站可對帳的完整紀錄。",
+      "readScope": "已讀提問、該留言的限制及後續回覆；未取得原始交易資料。",
+      "checked": "2026-10-28",
+      "translationScope": "短句對照與繁中摘要；不整篇搬運討論串。",
+      "cardId": "reddit-winrate"
+    },
+    "published": null,
+    "dateNoteZh": "正文僅顯示相對日期；精確發帖日期未核對。"
+  },
+  {
+    "id": "7dadb93f6cae6c0032f1",
+    "url": "https://bookmap.com/learning-center/en/order-flow-phenomena/order-flow-education/amzn-absorption-and-exhaustion",
+    "sourceTitle": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
+    "titleZh": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
+    "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "bookmap-absorption-faq"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Bookmap（公開課程頁）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
+      "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
+      "checked": "2026-10-29",
+      "translationScope": "公開短答翻譯與摘要；不是五分鐘影片的完整翻譯。",
+      "cardId": "bookmap-absorption-faq"
+    },
+    "published": null,
+    "dateNoteZh": "原頁未列可核對的發布日；AMZN 是案例商品，沒有視為當日行情。"
+  },
+  {
     "id": "91c65725042121b361d3",
     "url": "https://www.sierrachart.com/SupportBoard.php?PostID=222357",
     "sourceTitle": "吸收怎麼寫成條件：大 Delta 與價格進展",
@@ -3203,226 +3447,6 @@
     "legacyObservations": [
       {
         "id": "brad-post-245879",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0532446e88cc73809427",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-reversal-up-from-test-of-5500-round-number/",
-    "sourceTitle": "Emini Reversal up from Test of 5,500 Round Number",
-    "titleZh": "Brad 日內案例｜2024-07-02｜反轉與陷阱",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-211865"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-211865"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-211865",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "054163fbb71185779959",
-    "url": "https://www.youtube.com/watch?v=0802triShOo",
-    "sourceTitle": "Bitcoin Breakout Mode Pattern at the EMA on Daily Chart - July 19, 2026",
-    "titleZh": "Brooks 共享影片｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0802triShOo"
-      }
-    ],
-    "resourceIds": [
-      "yt-0802triShOo"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0802triShOo",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "056177ca2016d7afbeeb",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-03c-forex-basics/",
-    "sourceTitle": "外匯基礎",
-    "titleZh": "外匯基礎",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "外匯基礎"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "05761ca41e90cde98791",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-bears-likely-disappointment-soon/",
-    "sourceTitle": "Emini bears likely disappointment soon",
-    "titleZh": "Brad 日內案例｜2022-08-29｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-159161"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-159161"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-159161",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "058ec20c8be4338c609a",
-    "url": "https://www.youtube.com/watch?v=3xdT7lZx3XA",
-    "sourceTitle": "E-mini S&P 500 Wedge Top, Selloff then Tight Trading Range - October 2, 2026",
-    "titleZh": "Brooks 共享影片｜區間與通道／反轉與陷阱",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-3xdT7lZx3XA"
-      }
-    ],
-    "resourceIds": [
-      "yt-3xdT7lZx3XA"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-3xdT7lZx3XA",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "059b844e9f791bc7a024",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-july-16th-high-likely/",
-    "sourceTitle": "E-mini Test of July 16th High Likely",
-    "titleZh": "Brad 日內案例｜2025-07-21｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-245068"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-245068"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-245068",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "05a4c44995fda0b1a5a3",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-daily-chart-transitioning-into-trading-range/",
-    "sourceTitle": "Emini Daily Chart Transitioning into Trading Range",
-    "titleZh": "Brad 日內案例｜2024-06-25｜區間與通道",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-211431"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-211431"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-211431",
         "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
         "checked": "2026-10-22"
       }

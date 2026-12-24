@@ -8,7 +8,7 @@
   "mode": "guide",
   "translationStatus": "本網站繁體中文原創導讀；英文來源僅作有限摘要，不提供未授權完整譯文",
   "provenance": "原典定義與本站應用推論逐段區分。公開英文教材僅用於核對概念；股價與成交股數取自證交所公開的台積電資料；重播程序與測驗由本站自編。未觀看或轉載付費課程，未複製原站圖形，未宣稱已辨識操盤者、證實市場意圖或驗證收益。",
-  "revision": "2026-12-23",
+  "revision": "2026-12-24",
   "id": "wyckoff-effort",
   "topic": "成交量",
   "title": "努力與結果：成交量大、價格卻沒走多遠時怎麼讀",
@@ -67,7 +67,8 @@
       "paragraphs": [
         "台積電 11/27 成交約 4,251 萬股，12/16 約 4,114 萬股，兩天很接近。基準用各自前五個交易日的平均：11/27 之前平均約 6,031 萬股，12/16 之前約 3,272 萬股。五天是本站自訂的基準。",
         "用成交股數除以基準。11/27 是 4,251 ÷ 6,031，約 0.70 倍；12/16 是 4,114 ÷ 3,272，約 1.26 倍。11/27 收盤上漲 35 元，12/16 上漲 20 元。11/27 的價格進展較大，12/16 的活動相對它之前幾天較高，兩個欄位可以同時成立。",
-        "反例｜兩天若都用 6,031 萬股當基準，就會得到相近的 0.70 與 0.68，失去原本要比較的差異。如果 12/16 還沒收盤，當下量就不是全日量，先記為未完成。TradingView 的指標說明提供按期初偏移比量的思路；本站本題只用完整交易日，缺資料另記。"
+        "反例｜兩天若都用 6,031 萬股當基準，就會得到相近的 0.70 與 0.68，失去原本要比較的差異。如果 12/16 還沒收盤，當下量就不是全日量，先記為未完成。TradingView 的指標說明提供按期初偏移比量的思路；本站本題只用完整交易日，缺資料另記。",
+        "看盤中的成交量時，基準還要換成平常的同一個時段，做法見本篇最後一節。"
       ]
     },
     {
@@ -93,6 +94,17 @@
         "12/15 收盤時只能用前兩天的資料：6,529 ÷ 9,066，約 0.72 倍。到 12/18 週五收盤，整週才可用 19,482 ÷ 18,198，約 1.07 倍。後三天則是約 12,953 萬股，除以前兩週後三天的平均約 9,132 萬股，為 1.42 倍。前兩天清淡、整週略高於平均，可以同時成立。",
         "反例｜12/15 如果把前兩天的 6,529 除以整週的平均 18,198，雖然可以算出 0.36，卻回答「目前累積量占平常整週多少」，不能當成同進度的量比。反過來把週五才知道的整週量寫回 12/15，則用了當時還看不到的成交。",
         "TradingView 的圖表指標文件與篩選器文件各有定義。Sierra Chart 另分單棒與自時段開始的累積。XQ 的「量比」資料欄位以當日估計量對昨整日量，與本題的同進度觀察不同。使用「努力與結果」時，先記窗口、均量算法與樣本，再另外記價格進展。"
+      ]
+    },
+    {
+      "heading": "進階｜盤中成交量要和平常的同一個時段比",
+      "paragraphs": [
+        "一天裡每個時段平常的量本來就不同。假設某檔股票平常開盤後第一個小時成交 8,000 張，第三個小時 4,000 張。今天兩個時段都成交 6,000 張：第一個小時是 6,000 ÷ 8,000＝0.75 倍，第三個小時是 6,000 ÷ 4,000＝1.50 倍。兩段都拿 8,000 當基準，就會以為一樣清淡。這組張數是假設，公開日線沒有各時段的量。",
+        "台股的研究也看到各時段不同。Lee、Fok 與 Liu 2001 年的論文用台股委託資料，摘要說日內成交量呈 J 型；投資人在開盤和收盤都很想下單，但開盤的單比較保守，多半在排隊等價格優先。Chow、Lee 與 Liu 2004 年的摘要也說，開盤時委託量很大，成交量卻沒有特別高。Wang 與 Wang 2010 年談的是大盤報酬的波動，說它呈 L 型。這三篇本站只讀到摘要，摘要沒有列出各時段的數字。",
+        "三篇都早於 2020 年 3 月 23 日。那天起，台股 9:00 到 13:25 改成逐筆交易，開盤和收盤仍是集合競價。所以這些研究只能說明「各時段平常的量不同」；現在各時段是多少，要用自己的資料重算。",
+        "基準用平均還是中位數，答案也不同。台積電 11/27 成交約 4,251 萬股。前五個交易日約 8,818、6,936、1,321、8,491、4,589 萬股，其中 11/24 全天鎖在 2,230，只成交 1,321 萬股。五天平均約 6,031 萬股，11/27 是 0.70 倍；中位數約 6,936 萬股，11/27 是 0.61 倍。",
+        "Sierra Chart 的相對成交量指標（Relative Volume）可以選平均或中位數，拿每根棒和前幾天同一個開始時間的棒比；另有一欄比較累計到當時的量。文件說明，天數算的是日曆天，資料不夠的日子會改用更早的一天。2017 年有使用者把天數設成 1，卻比到兩天前；工程人員建議調低最低資料比例，討論串沒有確認是否解決。TradingView 上一個公開腳本的作者也提醒，各天的棒數不一致時，這種指標沒辦法算準。",
+        "反例｜11/27 的 0.70 倍和 0.61 倍都算對了，前提是寫明用哪一種。如果平常都看平均，這次為了讓量看起來更清淡才改用中位數，就是看到結果才換規則。比較之前先寫好：看哪個時段、往前幾天、平均或中位數，以及漲跌停和資料不足的日子怎麼算。"
       ]
     }
   ],
@@ -302,6 +314,102 @@
       "access": "2330 台積電 2026-11-13 至 12-22 的日成交資訊。官方開放資料只留最新一個交易日，較早的日線取自公開存檔 tw-market-opendata-daily 保存的官方原始檔，並核對檔案雜湊與第二份存檔。",
       "scope": "只取台積電的開高低收、漲跌價差、成交股數、成交金額與筆數。價格為原始成交價，未還原除權息；12-10 為除息日，每股配息 7 元。",
       "license": "政府資料開放授權條款－第1版；資料提供機關為臺灣證券交易所。"
+    },
+    {
+      "title": "用委託資料解釋台股的日內成交量｜J 型",
+      "originalTitle": "Explaining Intraday Pattern of Trading Volume from the Order Flow Data",
+      "url": "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html",
+      "author": "Yi-Tsung Lee、Robert C.W. Fok、Yu-Jane Liu",
+      "language": "英文",
+      "published": "2001",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀 RePEc 收錄的英文摘要",
+      "scope": "只讀摘要與書目；出版社全文沒有取得。 《Journal of Business Finance & Accounting》第 28 卷 1-2 期；頁面沒有標示月日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "日內資訊、交易量、與報酬率波動度的關係｜開盤委託多，成交沒有特別多",
+      "originalTitle": "Intraday Information, Trading Volume, and Return Volatility: Evidence from the Order Flows on the Taiwan Stock Exchange",
+      "url": "https://www.airitilibrary.com/Article/Detail/1018161x-200403-32-1-107-148-a",
+      "author": "周行一、李怡宗、劉玉珍",
+      "language": "英文",
+      "published": "2004-03",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的中英文摘要",
+      "scope": "只讀華藝頁面的中英文摘要與書目；全文沒有取得。 《經濟論文》第 32 卷第 1 期，2004 年 3 月。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "台灣大盤的日內波動型態｜L 型",
+      "originalTitle": "Intraday volatility patterns in the Taiwan stock market and the impact on volatility forecasting",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/f9ccba73-70cf-46bb-b32a-708c4970e3e1",
+      "author": "Y.-H. Wang、Y.-Y. Wang",
+      "language": "英文",
+      "published": "2010",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀臺大學術典藏的英文摘要",
+      "scope": "只讀摘要與書目；出版社全文沒有取得。 《Asia-Pacific Journal of Financial Studies》第 39 卷第 1 期；頁面沒有標示月日。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Sierra Chart 官方文件｜相對成交量指標怎麼算",
+      "originalTitle": "Relative Volume",
+      "url": "https://www.sierrachart.com/index.php?page=doc/StudiesReference.php&ID=356&Name=Relative_Volume",
+      "author": "Sierra Chart",
+      "language": "英文",
+      "published": "",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀指標說明頁全文文字。 頁面標示最後修改日 2025-01-24。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Sierra Chart 支援板｜累計到現在的量，和前幾天同一時間比",
+      "originalTitle": "Cumulative Volume at Time of Day Relative to Prior X Days",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590",
+      "author": "Sierra Chart 使用者與工程人員",
+      "language": "英文",
+      "published": "2018-05-17",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字。 討論自 2018-05-17 到 2025-04-07。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Sierra Chart 支援板｜想和昨天同一時段比，卻比到兩天前",
+      "originalTitle": "Intra day volume comparison to yesterday same period",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31217",
+      "author": "Sierra Chart 使用者與工程人員",
+      "language": "英文",
+      "published": "2017-12-03",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字。 討論自 2017-12-03 到 12-12。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "TradingView 公開腳本｜和平常同一時間的量比",
+      "originalTitle": "Volume+ (RVOL By Time of Day)",
+      "url": "https://www.tradingview.com/script/euPNMXQs-Volume-RVOL-By-Time-of-Day/",
+      "author": "ZenAndTheArtOfTrading",
+      "language": "英文",
+      "published": "2019-04-13",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀作者說明與更新紀錄；原始碼不公開，留言未讀。 2019-04-13 發布；頁面標示 2025-01-14 更新。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "證券市場即將於今年 3 月 23 日實施逐筆交易制度",
+      "originalTitle": "證券市場即將於今年3月23日實施逐筆交易制度，請投資人多利用擬真交易平台先行體驗",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202003120001&dtable=News",
+      "author": "金融監督管理委員會",
+      "language": "繁體中文",
+      "published": "2020-03-12",
+      "checked": "2026-12-24",
+      "access": "公開頁面實讀中文原文",
+      "scope": "實讀新聞稿全文。用於確認盤中改成逐筆交易的日期與時段。",
+      "license": "本站摘要及原文連結。"
     }
   ],
   "caseQuiz": [
@@ -384,6 +492,16 @@
       ],
       "answerIndex": 1,
       "explanation": "先用同進度的 6,529 ÷ 9,066，約 0.72 倍。0.36 混用了兩種窗口。1.07 倍是 12/18 收盤後才得到的整週比較。"
+    },
+    {
+      "question": "平常第一個小時成交 8,000 張，第三個小時 4,000 張。今天第三個小時成交 6,000 張，相對量是多少？",
+      "choices": [
+        "0.75 倍，用全天最活躍的時段當基準",
+        "1.50 倍，和平常的同一個時段比",
+        "1.00 倍，用兩個時段的平均 6,000 當基準"
+      ],
+      "answerIndex": 1,
+      "explanation": "6,000 ÷ 4,000＝1.50 倍。0.75 拿第一個小時當基準，1.00 拿兩個時段的平均當基準，都混用了不同的時段，看不出第三個小時比平常活躍。"
     }
   ],
   "contentRevisions": [
@@ -406,6 +524,11 @@
       "id": "content-batch136",
       "date": "2026-12-23",
       "note": "更正查核說明：股價取自證交所公開的台積電日線，先前還寫著虛構或合成價格；同時統一引號與用詞。"
+    },
+    {
+      "id": "content-batch141",
+      "date": "2026-12-24",
+      "note": "補回「成交量要和平常的同一個時段比」，並寫成一節：附台股研究摘要、平均與中位數的差別、一張圖與一題測驗。"
     }
   ]
 }

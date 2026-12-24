@@ -2,6 +2,41 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch141-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "逐篇比對換成台積電股價之前的版本，補回十處當時一起不見的說明；新增一節「盤中成交量要和平常的同一個時段比」。",
+      "articles": [],
+      "referencedArticles": [
+        "wyckoff-effort",
+        "bp2-failed-breakout",
+        "bp2-breakout-followthrough",
+        "pp2-closed-higher-frame",
+        "practice-pattern-laboratory",
+        "practice-risk-in-r",
+        "louie-context-pairs",
+        "ict-event-rates",
+        "school-same-chart",
+        "wyckoff-template-uncertainty"
+      ],
+      "sources": [
+        "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html",
+        "https://www.airitilibrary.com/Article/Detail/1018161x-200403-32-1-107-148-a",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/f9ccba73-70cf-46bb-b32a-708c4970e3e1",
+        "https://www.sierrachart.com/index.php?page=doc/StudiesReference.php&ID=356&Name=Relative_Volume",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=31217",
+        "https://www.tradingview.com/script/euPNMXQs-Volume-RVOL-By-Time-of-Day/"
+      ],
+      "notes": [
+        "拿 v1.90.1 和現在的 62 篇比對。數字因為換股價而不同，所以查的是說明、限制與來源名稱；多數都在，補回十處。",
+        "採用：台股日內成交量與波動的論文摘要三篇、Sierra Chart 官方文件一頁與支援板兩串、TradingView 公開腳本說明一頁、金管會新聞稿一則。",
+        "讀過沒有採用：Sierra Chart 支援板另兩串（內容重複或沒有結論）、台大一篇日內動能碩士論文摘要、一篇當沖研究（用的是日資料）。",
+        "取得失敗：臺灣博碩士論文系統要求輸入驗證碼，沒有繼續；三篇期刊論文只讀到摘要。"
+      ]
+    },
+    {
       "id": "content-batch140-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

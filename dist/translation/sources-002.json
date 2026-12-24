@@ -1,5 +1,866 @@
 [
   {
+    "id": "8079781d63397f66df43",
+    "url": "https://www.marketlife.com/firststeps",
+    "sourceTitle": "First Steps in Trading",
+    "titleZh": "交易入門第一步：公開課綱與學習範圍",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "官方介紹從風險、R、部位規模與系統開發開始，再連接歷史回測、前瞻測試和交易計畫；頁面列出 34 段影片及九類技巧，但課綱不等於完整教材。",
+    "readScope": "已讀官方介紹、六組課綱項目及頁尾聲明；另核對首頁的免費入門課說明。未註冊、播放 34 段影片或取得課程講義。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-adam-grimes-marketlife-1"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-risk-in-r",
+        "index": 0
+      },
+      {
+        "kind": "media",
+        "id": "v04"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "adam-grimes-marketlife",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "discovery-adam-grimes-marketlife-1"
+      }
+    ],
+    "resourceIds": [
+      "discovery-adam-grimes-marketlife-1"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-adam-grimes-marketlife-1",
+        "scope": "免費課程；由 MarketLife 首頁標示免費入門課，進入課程播放器可能需帳號。未代為註冊。 34 段預錄教學影片；理論與九類交易技巧，不是盤中直播。 公開頁列出風險、系統開發、back/forward testing、technical patterns、pullback patterns 等章節。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "discovery-adam-grimes-marketlife-1",
+        "url": "https://www.marketlife.com/firststeps",
+        "sourceTitle": "First Steps in Trading",
+        "sourceTitleZh": "交易入門第一步：公開課綱與學習範圍",
+        "authorConfirmed": "MarketLife（官方課程介紹頁；未列單篇署名）",
+        "checked": "2026-10-30",
+        "published": null,
+        "status": "intro-only",
+        "readScope": "已讀官方介紹、六組課綱項目及頁尾聲明；另核對首頁的免費入門課說明。未註冊、播放 34 段影片或取得課程講義。",
+        "summaryZh": "官方介紹從風險、R、部位規模與系統開發開始，再連接歷史回測、前瞻測試和交易計畫；頁面列出 34 段影片及九類技巧，但課綱不等於完整教材。",
+        "keyPointsZh": [
+          "風險與測試安排在技巧目錄之前，可作為學習順序的對照。",
+          "只說明公開課綱，未驗證課程方法的實際獲利。"
+        ],
+        "shortExcerpt": {
+          "en": "Back & Forward Testing",
+          "zh": "歷史回測與前瞻測試。",
+          "scope": "官方課綱中的題目；未讀取該課教學正文。"
+        },
+        "limitsZh": "MarketLife 同時銷售訂閱及進階課程；沒有取得獨立教學評分或可對帳績效。免費入門課不代表付費服務皆免費。未取得完整翻譯授權。",
+        "evidence": {
+          "urls": [
+            "https://www.marketlife.com/firststeps",
+            "https://www.marketlife.com/"
+          ],
+          "accessMethod": "實際讀取官方英文介紹及公開課綱",
+          "scope": "課程介紹與六組課綱；首頁僅核對免費入門定位及平台背景。影片及講義未讀。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Adam Grimes／MarketLife"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "風險與測試安排在技巧目錄之前，可作為學習順序的對照。",
+      "只說明公開課綱，未驗證課程方法的實際獲利。"
+    ],
+    "limitsZh": "MarketLife 同時銷售訂閱及進階課程；沒有取得獨立教學評分或可對帳績效。免費入門課不代表付費服務皆免費。未取得完整翻譯授權。",
+    "evidence": {
+      "urls": [
+        "https://www.marketlife.com/firststeps",
+        "https://www.marketlife.com/"
+      ],
+      "accessMethod": "實際讀取官方英文介紹及公開課綱",
+      "scope": "課程介紹與六組課綱；首頁僅核對免費入門定位及平台背景。影片及講義未讀。"
+    },
+    "shortExcerpt": {
+      "en": "Back & Forward Testing",
+      "zh": "歷史回測與前瞻測試。",
+      "scope": "官方課綱中的題目；未讀取該課教學正文。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "MarketLife（官方課程介紹頁；未列單篇署名）"
+  },
+  {
+    "id": "80a94739d33f743ed25c",
+    "url": "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+    "sourceTitle": "Glossary of terms for price action trading",
+    "titleZh": "Brooks 詞表續讀：方向判斷、突破與小實體棒",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "突破可先由棒高低越過重要價位辨識；收盤越過是強度資訊。把返回稱為回檔，也包含對原方向恢復的判斷。",
+    "readScope": "保留前批十二項詞條；新增方向判斷、棒回檔、突破、突破模式、突破回檔及小實體棒六項。其餘詞條仍未逐項完成。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "b-glossary"
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-candle-evidence",
+        "index": 4
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-pullback-language",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "b-glossary"
+      },
+      {
+        "kind": "review",
+        "id": "b-glossary"
+      },
+      {
+        "kind": "review",
+        "id": "b-glossary"
+      },
+      {
+        "kind": "review",
+        "id": "b-glossary"
+      }
+    ],
+    "resourceIds": [
+      "b-glossary"
+    ],
+    "legacyObservations": [
+      {
+        "id": "b-glossary",
+        "scope": "公開文章已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "b-glossary",
+        "url": "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+        "sourceTitle": "Glossary of terms for price action trading",
+        "sourceTitleZh": "價格行為術語表：背景、突破與方向機率選讀",
+        "checked": "2026-10-29",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "僅本次實讀頁首 always in 至 double top 一帶的詞條，包括 context、breakout 與 directional probability；其餘詞條未完成逐項整理。",
+        "summaryZh": "詞表把背景定義為左側價格、買賣壓力與支撐壓力對交易的支持或反對條件；突破則指越過先前有意義的價位。方向機率條目討論先到上方或下方指定距離的事件，與扣成本後的交易勝率不同。",
+        "keyPointsZh": [
+          "Always In 是作者判斷多空方向的框架，不是要求一直持有部位。",
+          "突破回檔的名稱含有延續預期；同一段走勢若預期失敗，作者會使用另一種描述。"
+        ],
+        "limitsZh": "指定詞條的部分摘要，並非整份詞表翻譯；詞條中的通常或較可能不能改寫成本站實測百分比。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/"
+          ],
+          "accessMethod": "實際讀取英文官方詞表指定詞條",
+          "scope": "頁首 always in 至 double top 一帶；其餘內容待續。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）",
+            "unit": "30A",
+            "topic": "交易方程式與機率",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+            "relation": "相關主題補讀；不是上述各詞條的確定付費課程出處。"
+          }
+        ]
+      },
+      {
+        "resourceId": "b-glossary",
+        "url": "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+        "sourceTitle": "Glossary of terms for price action trading",
+        "sourceTitleZh": "Brooks 詞表續讀：設定、訊號棒與進場棒",
+        "checked": "2026-10-30",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "保留前批背景、突破與方向機率選讀；本批續讀交易設定、訊號棒、進場棒、後續延續、第二次進場、風險距離六詞條。其餘詞條未逐項整理。",
+        "summaryZh": "詞表把設定放在左側背景中理解，再區分訊號棒、實際進場棒與後續延續。方向機率仍指先到指定距離的事件，不能替代扣成本後勝率；停損距離也不等於保證損失上限。",
+        "termNotes": [
+          {
+            "en": "setup",
+            "zh": "交易設定",
+            "note": "形成進場依據的型態，包含左側背景與訊號棒。"
+          },
+          {
+            "en": "signal bar",
+            "zh": "訊號棒",
+            "note": "實際進場棒之前的那根棒，是設定的最後一棒。"
+          },
+          {
+            "en": "entry bar",
+            "zh": "進場棒",
+            "note": "交易實際進場所發生的 K 棒。"
+          },
+          {
+            "en": "follow-through",
+            "zh": "後續延續",
+            "note": "突破等初始走勢後，延續該方向的一根或數根棒。"
+          },
+          {
+            "en": "second entry",
+            "zh": "第二次進場",
+            "note": "第一次後數棒內，依相同邏輯再次形成的進場機會；不是自動加碼。"
+          },
+          {
+            "en": "risk",
+            "zh": "風險距離",
+            "note": "進場至保護停損的跳動距離；滑價等因素可使實際損失更大。"
+          }
+        ],
+        "keyPointsZh": [
+          "Always In 為方向判斷框架，並非要求一直持倉。"
+        ],
+        "limitsZh": "六詞條的精簡語意整理，不是全詞表逐字翻譯；沒有新增數值機率。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+            "https://www.brookstradingcourse.com/trade-price-action/"
+          ],
+          "accessMethod": "實際讀取官方英文詞條，並核對主課程公開課綱及單元頁標題",
+          "scope": "指定六詞條；Main／共用基礎 08A、33A 僅核對公開題名，未觀看付費影片。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "08A",
+            "topic": "K 棒、交易設定與訊號棒",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
+            "relation": "相關主題補讀；詞條的確定文字出處是官方公開詞表，未宣稱來自付費影片。"
+          },
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "33A",
+            "topic": "保護停損",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
+            "relation": "相關主題補讀；僅核對公開課綱與單元標題，未觀看付費影片。"
+          }
+        ]
+      },
+      {
+        "resourceId": "b-glossary",
+        "url": "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+        "sourceTitle": "Glossary of terms for price action trading",
+        "sourceTitleZh": "Brooks 詞表續讀：回檔計數、內外包棒與失敗再失敗",
+        "checked": "2026-10-30",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "保留前批背景、方向機率及六個交易術語；本批新增高點／低點回檔計數、內包棒、外包棒、失敗再失敗與突破測試六項語意整理。其餘詞條仍未逐項完成。",
+        "summaryZh": "回檔計數須放在多空旗形或區間位置中理解，不是單純數同色 K 棒。內外包比較整根高低點，包含特定同價情況；突破失敗後若又沿原方向恢復，作者會重新視為突破回檔。",
+        "termNotes": [
+          {
+            "en": "high 1 / high 2",
+            "zh": "高點第一次／第二次嘗試",
+            "note": "多頭旗形或區間低處，棒高越過前棒高形成一次嘗試；其後先有較低棒高，再越過前棒高才續數。"
+          },
+          {
+            "en": "low 1 / low 2",
+            "zh": "低點第一次／第二次嘗試",
+            "note": "空頭旗形或區間高處對稱計數；一次下破後，先有較高棒低，再下破前棒低才續數。"
+          },
+          {
+            "en": "inside bar",
+            "zh": "內包棒",
+            "note": "棒高不高於前棒高，棒低不低於前棒低；Brooks 此定義允許等價。"
+          },
+          {
+            "en": "outside bar",
+            "zh": "外包棒",
+            "note": "高低範圍包住前棒；至少一端嚴格越過，另一端可相等。兩端都相等不算本詞條的外包。"
+          },
+          {
+            "en": "failed failure",
+            "zh": "失敗再失敗",
+            "note": "原突破失敗後，反向嘗試也失敗，價格恢復原突破方向；須依後續更新描述。"
+          },
+          {
+            "en": "breakout test",
+            "zh": "突破測試",
+            "note": "突破回檔接近原進場價，可能稍高或稍低，用來測試損益兩平停損附近。"
+          },
+          {
+            "en": "setup",
+            "zh": "交易設定",
+            "note": "形成進場依據的型態，包含左側背景與訊號棒。"
+          },
+          {
+            "en": "signal bar",
+            "zh": "訊號棒",
+            "note": "實際進場棒之前的那根棒，是設定的最後一棒。"
+          },
+          {
+            "en": "entry bar",
+            "zh": "進場棒",
+            "note": "交易實際進場所發生的 K 棒。"
+          },
+          {
+            "en": "follow-through",
+            "zh": "後續延續",
+            "note": "突破等初始走勢後，延續該方向的一根或數根棒。"
+          },
+          {
+            "en": "second entry",
+            "zh": "第二次進場",
+            "note": "第一次後數棒內，依相同邏輯再次形成的進場機會；不是自動加碼。"
+          },
+          {
+            "en": "risk",
+            "zh": "風險距離",
+            "note": "進場至保護停損的跳動距離；滑價等因素可使實際損失更大。"
+          }
+        ],
+        "keyPointsZh": [
+          "後六項保留前批整理；本批新增六項不代表全詞表翻譯完成。"
+        ],
+        "limitsZh": "指定詞條的精簡摘要；未觀看付費課，沒有將更可靠等語句補成數值勝率。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+            "https://www.brookstradingcourse.com/trade-price-action/"
+          ],
+          "accessMethod": "實際讀取官方英文詞條與公開課綱",
+          "scope": "本批六項詞條及前批六項保留；08B、09A、15A 僅核對公開課綱與題名。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "08B",
+            "topic": "K 棒、交易設定與訊號棒：內外包棒",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08b-candles-setups-signal-bars/",
+            "relation": "相關主題補讀；文字出處為公開詞表，未宣稱已觀看付費影片。"
+          },
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "09A",
+            "topic": "回檔與 K 棒計數",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
+            "relation": "相關主題補讀；只核對公開課綱及題名，不是確定的付費課逐字稿出處。"
+          },
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "15A",
+            "topic": "突破",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/",
+            "relation": "相關主題補讀；未觀看付費影片，沒有以課綱代替影片內容。"
+          }
+        ]
+      },
+      {
+        "resourceId": "b-glossary",
+        "url": "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+        "sourceTitle": "Glossary of terms for price action trading",
+        "sourceTitleZh": "Brooks 詞表續讀：方向判斷、突破與小實體棒",
+        "checked": "2026-10-30",
+        "published": null,
+        "status": "excerpt-summary",
+        "readScope": "保留前批十二項詞條；新增方向判斷、棒回檔、突破、突破模式、突破回檔及小實體棒六項。其餘詞條仍未逐項完成。",
+        "summaryZh": "突破可先由棒高低越過重要價位辨識；收盤越過是強度資訊。把返回稱為回檔，也包含對原方向恢復的判斷。",
+        "termNotes": [
+          {
+            "en": "high 1 / high 2",
+            "zh": "高點第一次／第二次嘗試",
+            "note": "多頭旗形或區間低處，棒高越過前棒高形成一次嘗試；其後先有較低棒高，再越過前棒高才續數。"
+          },
+          {
+            "en": "low 1 / low 2",
+            "zh": "低點第一次／第二次嘗試",
+            "note": "空頭旗形或區間高處對稱計數；一次下破後，先有較高棒低，再下破前棒低才續數。"
+          },
+          {
+            "en": "inside bar",
+            "zh": "內包棒",
+            "note": "棒高不高於前棒高，棒低不低於前棒低；Brooks 此定義允許等價。"
+          },
+          {
+            "en": "outside bar",
+            "zh": "外包棒",
+            "note": "高低範圍包住前棒；至少一端嚴格越過，另一端可相等。兩端都相等不算本詞條的外包。"
+          },
+          {
+            "en": "failed failure",
+            "zh": "失敗再失敗",
+            "note": "原突破失敗後，反向嘗試也失敗，價格恢復原突破方向；須依後續更新描述。"
+          },
+          {
+            "en": "breakout test",
+            "zh": "突破測試",
+            "note": "突破回檔接近原進場價，可能稍高或稍低，用來測試損益兩平停損附近。"
+          },
+          {
+            "en": "setup",
+            "zh": "交易設定",
+            "note": "形成進場依據的型態，包含左側背景與訊號棒。"
+          },
+          {
+            "en": "signal bar",
+            "zh": "訊號棒",
+            "note": "實際進場棒之前的那根棒，是設定的最後一棒。"
+          },
+          {
+            "en": "entry bar",
+            "zh": "進場棒",
+            "note": "交易實際進場所發生的 K 棒。"
+          },
+          {
+            "en": "follow-through",
+            "zh": "後續延續",
+            "note": "突破等初始走勢後，延續該方向的一根或數根棒。"
+          },
+          {
+            "en": "second entry",
+            "zh": "第二次進場",
+            "note": "第一次後數棒內，依相同邏輯再次形成的進場機會；不是自動加碼。"
+          },
+          {
+            "en": "risk",
+            "zh": "風險距離",
+            "note": "進場至保護停損的跳動距離；滑價等因素可使實際損失更大。"
+          },
+          {
+            "en": "always in",
+            "zh": "假設持續在場時的方向判斷",
+            "note": "假設必須選多或空時較有把握的方向；不等於要求永遠持倉。"
+          },
+          {
+            "en": "bar pullback",
+            "zh": "棒回檔",
+            "note": "上行中棒低低於前棒低；下行中棒高高於前棒高。"
+          },
+          {
+            "en": "breakout",
+            "zh": "突破",
+            "note": "價格越過先前重要價位；收盤越過屬較強情況，不是定義的必要條件。"
+          },
+          {
+            "en": "breakout mode",
+            "zh": "突破模式",
+            "note": "作者預期任一方向突破可延續的設定；不是保證雙向獲利。"
+          },
+          {
+            "en": "breakout pullback",
+            "zh": "突破回檔",
+            "note": "把突破後的小幅返回視為原方向恢復前的整理，帶有背景判斷。"
+          },
+          {
+            "en": "doji",
+            "zh": "小實體棒（十字線類）",
+            "note": "實體很小或近零，須相對圖表週期理解；不單憑名字宣告反轉。"
+          }
+        ],
+        "keyPointsZh": [
+          "十八項為指定詞條整理；不是全詞表或付費課翻譯完成。"
+        ],
+        "limitsZh": "只作指定詞條摘要，未觀看付費課；定性語氣不轉成數值勝率。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+            "https://www.brookstradingcourse.com/trade-price-action/",
+            "https://www.brookstradingcourse.com/website-sitemap/",
+            "https://www.brookstradingcourse.com/price-action-fundamentals/video-13a-always-in/"
+          ],
+          "accessMethod": "實讀公開英文詞表，另核對官方 Main 課綱、網站地圖與會員單元題名",
+          "scope": "六個新詞條與十二項既有整理；只核對 13A 公開題名及網址，未登入或觀看影片。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main（主課程）／共用價格行為基礎",
+            "unit": "13A",
+            "topic": "假設持續在場時的多空方向判斷",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-13a-always-in/",
+            "relation": "相關主題補讀；文字出處為公開詞表，只核對公開課綱及單元題名，未觀看付費影片。"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main（主課程）",
+        "unit": "30A",
+        "topic": "交易方程式與機率",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30a-traders-equation-probability/",
+        "relation": "相關主題補讀；不是上述各詞條的確定付費課程出處。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "08A",
+        "topic": "K 棒、交易設定與訊號棒",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08a-candles-setups-signal-bars/",
+        "relation": "相關主題補讀；詞條的確定文字出處是官方公開詞表，未宣稱來自付費影片。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "33A",
+        "topic": "保護停損",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-33a-protective-stops/",
+        "relation": "相關主題補讀；僅核對公開課綱與單元標題，未觀看付費影片。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "08B",
+        "topic": "K 棒、交易設定與訊號棒：內外包棒",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-08b-candles-setups-signal-bars/",
+        "relation": "相關主題補讀；文字出處為公開詞表，未宣稱已觀看付費影片。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "09A",
+        "topic": "回檔與 K 棒計數",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-09a-pullbacks-bar-counting/",
+        "relation": "相關主題補讀；只核對公開課綱及題名，不是確定的付費課逐字稿出處。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "15A",
+        "topic": "突破",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15a-breakouts/",
+        "relation": "相關主題補讀；未觀看付費影片，沒有以課綱代替影片內容。"
+      },
+      {
+        "version": "Main（主課程）／共用價格行為基礎",
+        "unit": "13A",
+        "topic": "假設持續在場時的多空方向判斷",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-13a-always-in/",
+        "relation": "相關主題補讀；文字出處為公開詞表，只核對公開課綱及單元題名，未觀看付費影片。"
+      }
+    ],
+    "titleNote": "",
+    "authors": [
+      "Al Brooks"
+    ],
+    "published": null,
+    "dateNoteZh": "",
+    "keyPointsZh": [
+      "十八項為指定詞條整理；不是全詞表或付費課翻譯完成。"
+    ],
+    "limitsZh": "只作指定詞條摘要，未觀看付費課；定性語氣不轉成數值勝率。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/price-action-trading-terms-glossary/",
+        "https://www.brookstradingcourse.com/trade-price-action/",
+        "https://www.brookstradingcourse.com/website-sitemap/",
+        "https://www.brookstradingcourse.com/price-action-fundamentals/video-13a-always-in/"
+      ],
+      "accessMethod": "實讀公開英文詞表，另核對官方 Main 課綱、網站地圖與會員單元題名",
+      "scope": "六個新詞條與十二項既有整理；只核對 13A 公開題名及網址，未登入或觀看影片。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [
+      {
+        "en": "high 1 / high 2",
+        "zh": "高點第一次／第二次嘗試",
+        "note": "多頭旗形或區間低處，棒高越過前棒高形成一次嘗試；其後先有較低棒高，再越過前棒高才續數。"
+      },
+      {
+        "en": "low 1 / low 2",
+        "zh": "低點第一次／第二次嘗試",
+        "note": "空頭旗形或區間高處對稱計數；一次下破後，先有較高棒低，再下破前棒低才續數。"
+      },
+      {
+        "en": "inside bar",
+        "zh": "內包棒",
+        "note": "棒高不高於前棒高，棒低不低於前棒低；Brooks 此定義允許等價。"
+      },
+      {
+        "en": "outside bar",
+        "zh": "外包棒",
+        "note": "高低範圍包住前棒；至少一端嚴格越過，另一端可相等。兩端都相等不算本詞條的外包。"
+      },
+      {
+        "en": "failed failure",
+        "zh": "失敗再失敗",
+        "note": "原突破失敗後，反向嘗試也失敗，價格恢復原突破方向；須依後續更新描述。"
+      },
+      {
+        "en": "breakout test",
+        "zh": "突破測試",
+        "note": "突破回檔接近原進場價，可能稍高或稍低，用來測試損益兩平停損附近。"
+      },
+      {
+        "en": "setup",
+        "zh": "交易設定",
+        "note": "形成進場依據的型態，包含左側背景與訊號棒。"
+      },
+      {
+        "en": "signal bar",
+        "zh": "訊號棒",
+        "note": "實際進場棒之前的那根棒，是設定的最後一棒。"
+      },
+      {
+        "en": "entry bar",
+        "zh": "進場棒",
+        "note": "交易實際進場所發生的 K 棒。"
+      },
+      {
+        "en": "follow-through",
+        "zh": "後續延續",
+        "note": "突破等初始走勢後，延續該方向的一根或數根棒。"
+      },
+      {
+        "en": "second entry",
+        "zh": "第二次進場",
+        "note": "第一次後數棒內，依相同邏輯再次形成的進場機會；不是自動加碼。"
+      },
+      {
+        "en": "risk",
+        "zh": "風險距離",
+        "note": "進場至保護停損的跳動距離；滑價等因素可使實際損失更大。"
+      },
+      {
+        "en": "always in",
+        "zh": "假設持續在場時的方向判斷",
+        "note": "假設必須選多或空時較有把握的方向；不等於要求永遠持倉。"
+      },
+      {
+        "en": "bar pullback",
+        "zh": "棒回檔",
+        "note": "上行中棒低低於前棒低；下行中棒高高於前棒高。"
+      },
+      {
+        "en": "breakout",
+        "zh": "突破",
+        "note": "價格越過先前重要價位；收盤越過屬較強情況，不是定義的必要條件。"
+      },
+      {
+        "en": "breakout mode",
+        "zh": "突破模式",
+        "note": "作者預期任一方向突破可延續的設定；不是保證雙向獲利。"
+      },
+      {
+        "en": "breakout pullback",
+        "zh": "突破回檔",
+        "note": "把突破後的小幅返回視為原方向恢復前的整理，帶有背景判斷。"
+      },
+      {
+        "en": "doji",
+        "zh": "小實體棒（十字線類）",
+        "note": "實體很小或近零，須相對圖表週期理解；不單憑名字宣告反轉。"
+      }
+    ],
+    "editorNotesZh": []
+  },
+  {
+    "id": "80d8c01a766ff9d6acf5",
+    "url": "https://www.tradingview.com/pine-script-docs/concepts/bar-states/",
+    "sourceTitle": "Bar states",
+    "titleZh": "TradingView Pine Script｜確認的是哪一根 K 棒？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "在 Pine Script 中，barstate.isconfirmed 在歷史棒及即時棒最後一次收線更新為真。官方提醒，不能在 request.security() 呼叫內用這個變數判定請求的棒是否已收線。",
+    "readScope": "實讀 Pine Script v6 官方文件的執行更新、收線狀態及跨資料請求限制。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "tv-pine-bar-confirmation"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-pine-bar-confirmation",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/bar-states/",
+        "sourceTitle": "Bar states",
+        "sourceTitleZh": "TradingView Pine Script｜確認的是哪一根 K 棒？",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Pine Script v6 官方文件的執行更新、收線狀態及跨資料請求限制。",
+        "summaryZh": "在 Pine Script 中，barstate.isconfirmed 在歷史棒及即時棒最後一次收線更新為真。官方提醒，不能在 request.security() 呼叫內用這個變數判定請求的棒是否已收線。",
+        "keyPointsZh": [
+          "先寫清楚要確認哪個週期的棒。圖表上的低週期棒已收線時，被請求的高週期棒可能仍在形成。"
+        ],
+        "limitsZh": "這是 Pine Script 的語意說明。教材未執行腳本，也未驗證特定跨週期實作或提醒設定。",
+        "dateNoteZh": "文件標示 Pine Script v6；該頁未見個別發布或修訂日期。",
+        "shortExcerpt": {
+          "en": "the last (closing) update of a realtime bar",
+          "zh": "即時 K 棒最後一次更新，也就是收線更新",
+          "scope": "說明目前即時棒何時被確認，適用範圍見同節的跨資料請求限制。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/pine-script-docs/concepts/bar-states/#barstateisconfirmed"
+          ],
+          "accessMethod": "直接讀取公開官方文件",
+          "scope": "收線狀態小節及其跨資料請求限制。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "文件標示 Pine Script v6；該頁未見個別發布或修訂日期。",
+    "keyPointsZh": [
+      "先寫清楚要確認哪個週期的棒。圖表上的低週期棒已收線時，被請求的高週期棒可能仍在形成。"
+    ],
+    "limitsZh": "這是 Pine Script 的語意說明。教材未執行腳本，也未驗證特定跨週期實作或提醒設定。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/pine-script-docs/concepts/bar-states/#barstateisconfirmed"
+      ],
+      "accessMethod": "直接讀取公開官方文件",
+      "scope": "收線狀態小節及其跨資料請求限制。"
+    },
+    "shortExcerpt": {
+      "en": "the last (closing) update of a realtime bar",
+      "zh": "即時 K 棒最後一次更新，也就是收線更新",
+      "scope": "說明目前即時棒何時被確認，適用範圍見同節的跨資料請求限制。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "818138e0d5801d41bd74",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246",
+    "sourceTitle": "Diagonal footprint/Volume imbalance & diagonal Delta",
+    "titleZh": "Sierra Chart 公開支援區｜足跡圖的對角比較、失衡與對角量差",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "使用者在 2014 年問：足跡圖能否把某價位的買價成交和高一檔的賣價成交斜著比較，量差能否改用斜向配對計算。署名 Al SC Developer 的回覆者（頁面未標身分）說，文字標色已能用名稱含「Auction」的方法做斜向比較，背景標色另行開發；以整根棒計算的量差只有一個數字，斜向配對沒有意義。之後有使用者認為設定看起來仍是同列比較。2015 年另一位使用者指出，只用百分比門檻時，3 比 1 與 300 比 100 都算 300%，差別卻很大；同一位回覆者說下一版會加入最小量門檻，買或賣其中一側至少達到設定值，比較才算數。",
+    "readScope": "實讀全部 14 則公開貼文。文中連到的官方說明頁未重讀；討論提到的版本 1093 與「下一版」功能，本站未安裝軟體核對。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "sierra-diagonal-imbalance-threshold"
+      },
+      {
+        "kind": "review",
+        "id": "sierra-thread-5246-diagonal-imbalance"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-thread-5246-diagonal-imbalance",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246",
+        "sourceTitle": "Diagonal footprint/Volume imbalance & diagonal Delta",
+        "sourceTitleZh": "Sierra Chart 公開支援區｜足跡圖的對角比較、失衡與對角量差",
+        "authorConfirmed": "發問者 Dom7364；回覆者含 Sierra Chart Engineering（版上標示為工程支援）、Al SC Developer（頁面未標身分）與多位使用者",
+        "published": "2014-01-22",
+        "dateNoteZh": "首帖 2014-01-22 09:38:37，末帖 2015-04-14 00:11:24（頁面格式為年-月-日，時區未標）；共 14 則，單頁。",
+        "readScope": "實讀全部 14 則公開貼文。文中連到的官方說明頁未重讀；討論提到的版本 1093 與「下一版」功能，本站未安裝軟體核對。",
+        "summaryZh": "使用者在 2014 年問：足跡圖能否把某價位的買價成交和高一檔的賣價成交斜著比較，量差能否改用斜向配對計算。署名 Al SC Developer 的回覆者（頁面未標身分）說，文字標色已能用名稱含「Auction」的方法做斜向比較，背景標色另行開發；以整根棒計算的量差只有一個數字，斜向配對沒有意義。之後有使用者認為設定看起來仍是同列比較。2015 年另一位使用者指出，只用百分比門檻時，3 比 1 與 300 比 100 都算 300%，差別卻很大；同一位回覆者說下一版會加入最小量門檻，買或賣其中一側至少達到設定值，比較才算數。",
+        "keyPointsZh": [
+          "斜向比較要先講清楚哪一檔的哪一欄除以哪一檔的哪一欄；版上就有使用者以為設定是同列比較。",
+          "只看比值會把 3 比 1 和 300 比 100 當成同樣的 300%；最小量門檻是使用者提出、回覆者答應在下一版加入的補充條件。",
+          "以整根棒計算的量差只有一個數字，與逐價位的斜向配對是不同的計算。"
+        ],
+        "limitsZh": "2014–2015 年的支援串，介面名稱與功能可能已改；「下一版會加入」只是當時的回覆，本站未核對後續版本。只說明軟體怎麼標色，不證明任何失衡門檻有交易優勢。版上的檢視數不當作評分。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "3 x 1 is a lot different the 300 x 100 if comparing 300%",
+          "zh": "比較 300% 時，3 比 1 和 300 比 100 差很多。",
+          "scope": "使用者 SgtJ 2015-04-12 的貼文，原文照錄（含原文的用字）。"
+        },
+        "termNotes": [
+          {
+            "en": "Diagonal comparison",
+            "zh": "對角比較",
+            "note": "某價位的一側成交量與相鄰價位另一側相比；先寫明配對方向。"
+          },
+          {
+            "en": "Minimum volume compare threshold",
+            "zh": "最小比較量門檻",
+            "note": "比值之外再要求成交量下限；本站練習用的「5」是自訂值。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246"
+          ],
+          "accessMethod": "實讀 Sierra Chart 公開支援區討論串",
+          "scope": "全部 14 則貼文；不含軟體實測與官方說明頁全文。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "發問者 Dom7364；回覆者含 Sierra Chart Engineering（版上標示為工程支援）、Al SC Developer（頁面未標身分）與多位使用者"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "2014 年使用者問足跡圖能否斜向比較相鄰價位的買賣成交；有回覆者說已能用名稱含「Auction」的標色方法，但也有使用者認為看起來仍是同列比較。2015 年使用者指出 3 比 1 與 300 比 100 都算 300%，回覆者答應下一版加入最小量門檻。",
+      "readScope": "實讀全部 14 則公開貼文；未在軟體實測，官方說明頁未重讀。",
+      "checked": "2026-12-17",
+      "translationScope": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "cardId": "sierra-diagonal-imbalance-threshold"
+    },
+    "published": "2014-01-22",
+    "dateNoteZh": "首帖 2014-01-22 09:38:37，末帖 2015-04-14 00:11:24（頁面格式為年-月-日，時區未標）；共 14 則，單頁。",
+    "keyPointsZh": [
+      "斜向比較要先講清楚哪一檔的哪一欄除以哪一檔的哪一欄；版上就有使用者以為設定是同列比較。",
+      "只看比值會把 3 比 1 和 300 比 100 當成同樣的 300%；最小量門檻是使用者提出、回覆者答應在下一版加入的補充條件。",
+      "以整根棒計算的量差只有一個數字，與逐價位的斜向配對是不同的計算。"
+    ],
+    "limitsZh": "2014–2015 年的支援串，介面名稱與功能可能已改；「下一版會加入」只是當時的回覆，本站未核對後續版本。只說明軟體怎麼標色，不證明任何失衡門檻有交易優勢。版上的檢視數不當作評分。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=5246"
+      ],
+      "accessMethod": "實讀 Sierra Chart 公開支援區討論串",
+      "scope": "全部 14 則貼文；不含軟體實測與官方說明頁全文。"
+    },
+    "shortExcerpt": {
+      "en": "3 x 1 is a lot different the 300 x 100 if comparing 300%",
+      "zh": "比較 300% 時，3 比 1 和 300 比 100 差很多。",
+      "scope": "使用者 SgtJ 2015-04-12 的貼文，原文照錄（含原文的用字）。"
+    },
+    "termNotes": [
+      {
+        "en": "Diagonal comparison",
+        "zh": "對角比較",
+        "note": "某價位的一側成交量與相鄰價位另一側相比；先寫明配對方向。"
+      },
+      {
+        "en": "Minimum volume compare threshold",
+        "zh": "最小比較量門檻",
+        "note": "比值之外再要求成交量下限；本站練習用的「5」是自訂值。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "發問者 Dom7364；回覆者含 Sierra Chart Engineering（版上標示為工程支援）、Al SC Developer（頁面未標身分）與多位使用者"
+  },
+  {
     "id": "81acb52ccb9c72c3f2c0",
     "url": "https://www.brookstradingcourse.com/how-to-trade-manual/day-trading-setup/",
     "sourceTitle": "My day trading setup",
@@ -5486,6 +6347,95 @@
     "authorConfirmed": "CME Group Client Systems Wiki"
   },
   {
+    "id": "ad4f16e70b199246f38f",
+    "url": "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html",
+    "sourceTitle": "Explaining Intraday Pattern of Trading Volume from the Order Flow Data",
+    "titleZh": "用委託資料解釋台股的日內成交量｜J 型",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者用台股的完整委託資料，研究成交量在一天裡怎麼變化。摘要說日內成交量呈 J 型，有資訊與沒有資訊的投資人，實際委託也都呈 J 型。",
+    "readScope": "只讀摘要與書目；出版社全文沒有取得。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 14
+      },
+      {
+        "kind": "community",
+        "id": "lee-fok-liu-taiwan-volume-2001"
+      },
+      {
+        "kind": "review",
+        "id": "lee-fok-liu-taiwan-volume-2001"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "lee-fok-liu-taiwan-volume-2001",
+        "url": "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html",
+        "sourceTitle": "Explaining Intraday Pattern of Trading Volume from the Order Flow Data",
+        "sourceTitleZh": "用委託資料解釋台股的日內成交量｜J 型",
+        "authorConfirmed": "Yi-Tsung Lee、Robert C.W. Fok、Yu-Jane Liu",
+        "published": "2001",
+        "dateNoteZh": "《Journal of Business Finance & Accounting》第 28 卷 1-2 期；頁面沒有標示月日。",
+        "readScope": "只讀摘要與書目；出版社全文沒有取得。",
+        "summaryZh": "作者用台股的完整委託資料，研究成交量在一天裡怎麼變化。摘要說日內成交量呈 J 型，有資訊與沒有資訊的投資人，實際委託也都呈 J 型。",
+        "keyPointsZh": [
+          "兩類投資人在開盤和收盤都很想下單。",
+          "開盤的委託比較保守，屬於排隊等價格優先的單。",
+          "資訊交易與流動性交易都能解釋這個型態，流動性交易的影響略大。"
+        ],
+        "limitsZh": "摘要沒有列出樣本期間、時間間隔與各時段的數字。早於 2020 年台股盤中改成逐筆交易。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html"
+          ],
+          "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要",
+          "scope": "只讀摘要與書目；出版社全文沒有取得。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Yi-Tsung Lee、Robert C.W. Fok、Yu-Jane Liu"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者用台股委託資料，說日內成交量呈 J 型。投資人在開盤和收盤都很想下單，但開盤的單比較保守，多半在排隊。",
+      "readScope": "只讀英文摘要，全文沒有取得。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "lee-fok-liu-taiwan-volume-2001"
+    },
+    "published": "2001",
+    "dateNoteZh": "《Journal of Business Finance & Accounting》第 28 卷 1-2 期；頁面沒有標示月日。",
+    "keyPointsZh": [
+      "兩類投資人在開盤和收盤都很想下單。",
+      "開盤的委託比較保守，屬於排隊等價格優先的單。",
+      "資訊交易與流動性交易都能解釋這個型態，流動性交易的影響略大。"
+    ],
+    "limitsZh": "摘要沒有列出樣本期間、時間間隔與各時段的數字。早於 2020 年台股盤中改成逐筆交易。",
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html"
+      ],
+      "accessMethod": "經網頁擷取實讀 RePEc 收錄的英文摘要",
+      "scope": "只讀摘要與書目；出版社全文沒有取得。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Yi-Tsung Lee、Robert C.W. Fok、Yu-Jane Liu"
+  },
+  {
     "id": "adcbb3d41652316034fb",
     "url": "https://www.sierrachart.com/index.php?ID=140&page=doc%2FStudiesReference.php",
     "sourceTitle": "Point and Figure Chart",
@@ -8002,433 +8952,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）"
-  },
-  {
-    "id": "bf39e30c98859b486e9b",
-    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
-    "sourceTitle": "Breakout Pullback",
-    "titleZh": "Brooks 公開論壇｜先定義區間突破，再談回檔",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "會員 Eric 以盤整區為例，先確認是哪個區域、收盤是否站到外側，再觀察回檔是否收回外側空間。後續討論把突破回檔的概念和實際進場方式分開。",
-    "readScope": "實讀原提問、Eric 兩則回覆及 joe 追問，引用範圍限於突破參考線、收盤與回檔。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "bp2-breakout-followthrough",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "brooks-forum-breakout-pullback-20261012"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "brooks-forum-breakout-pullback-20261012",
-        "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
-        "sourceTitle": "Breakout Pullback",
-        "sourceTitleZh": "Brooks 公開論壇｜先定義區間突破，再談回檔",
-        "authorConfirmed": "joe（提問）；Eric（會員回覆）",
-        "published": "2026-10-12",
-        "dateNoteZh": "頁面日期格式為日／月／年；提問 10 月 12 日，另讀 10 月 13 日的跟進討論。",
-        "readScope": "實讀原提問、Eric 兩則回覆及 joe 追問，引用範圍限於突破參考線、收盤與回檔。",
-        "summaryZh": "會員 Eric 以盤整區為例，先確認是哪個區域、收盤是否站到外側，再觀察回檔是否收回外側空間。後續討論把突破回檔的概念和實際進場方式分開。",
-        "keyPointsZh": [
-          "先把突破邊界、收盤與盤中回測分別記錄。"
-        ],
-        "limitsZh": "會員說法並非 Al Brooks 授課來源；未採用會員的概率或下單主張。15B 只作課綱核對的主題補讀。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
-            "https://www.brookstradingcourse.com/trade-price-action/",
-            "https://www.brookstradingcourse.com/trade-forex-price-action/"
-          ],
-          "accessMethod": "實讀公開論壇；另核對可見課綱及單元頁",
-          "scope": "論壇指定內容；課綱只用於補讀關係。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用基礎",
-            "unit": "15B",
-            "topic": "突破需要後續跟進",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
-            "relation": "相關主題補讀"
-          }
-        ],
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary"
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用基礎",
-        "unit": "15B",
-        "topic": "突破需要後續跟進",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-15b-breakouts/",
-        "relation": "相關主題補讀"
-      }
-    ],
-    "published": "2026-10-12",
-    "dateNoteZh": "頁面日期格式為日／月／年；提問 10 月 12 日，另讀 10 月 13 日的跟進討論。",
-    "keyPointsZh": [
-      "先把突破邊界、收盤與盤中回測分別記錄。"
-    ],
-    "limitsZh": "會員說法並非 Al Brooks 授課來源；未採用會員的概率或下單主張。15B 只作課綱核對的主題補讀。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
-        "https://www.brookstradingcourse.com/trade-price-action/",
-        "https://www.brookstradingcourse.com/trade-forex-price-action/"
-      ],
-      "accessMethod": "實讀公開論壇；另核對可見課綱及單元頁",
-      "scope": "論壇指定內容；課綱只用於補讀關係。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "joe（提問）；Eric（會員回覆）"
-  },
-  {
-    "id": "c02ff74b0b9077c20021",
-    "url": "https://www.marketlife.com/pullbacks",
-    "sourceTitle": "Unlock the Market's Hidden Patterns: Master Trading Pullbacks with Adam H. Grimes",
-    "titleZh": "Adam H. Grimes 回檔專題課：公開介紹與範圍",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "官方把回檔課程分為趨勢與變形、部位與選擇、進場、管理及多時間級別等八章，標示超過十一小時。市場分析與問答主要為預錄內容，不能把直播存檔當成當下訊號。",
-    "readScope": "已讀課程介紹、適用對象、八章課綱、預錄形式、站方選刊心得及退款限制；未播放影片、學員訪談或觀看付費課。",
-    "checked": "2026-10-30",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-adam-grimes-marketlife-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "adam-grimes-marketlife",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "discovery-adam-grimes-marketlife-3"
-      }
-    ],
-    "resourceIds": [
-      "discovery-adam-grimes-marketlife-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-adam-grimes-marketlife-3",
-        "scope": "付費獨立課程。 官方明列 pre-recorded live masterclass、預錄市場分析與 Q&A；是既有現場課的回放，不是目前正在直播。 官方列八章、超過 11 小時，涵蓋趨勢與拉回變形、進出場、部位與多時間級別。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "discovery-adam-grimes-marketlife-3",
-        "url": "https://www.marketlife.com/pullbacks",
-        "sourceTitle": "Unlock the Market's Hidden Patterns: Master Trading Pullbacks with Adam H. Grimes",
-        "sourceTitleZh": "Adam H. Grimes 回檔專題課：公開介紹與範圍",
-        "authorConfirmed": "MarketLife（課程講師 Adam H. Grimes）",
-        "checked": "2026-10-30",
-        "published": null,
-        "status": "intro-only",
-        "readScope": "已讀課程介紹、適用對象、八章課綱、預錄形式、站方選刊心得及退款限制；未播放影片、學員訪談或觀看付費課。",
-        "summaryZh": "官方把回檔課程分為趨勢與變形、部位與選擇、進場、管理及多時間級別等八章，標示超過十一小時。市場分析與問答主要為預錄內容，不能把直播存檔當成當下訊號。",
-        "keyPointsZh": [
-          "介紹涵蓋辨識、選擇與管理，沒有提供本次可驗證的完整進出場規則。",
-          "所有市場適用及高機率等文字屬銷售主張，不是微台或 BTC 的成效證據。"
-        ],
-        "shortExcerpt": {
-          "en": "All pre-recorded",
-          "zh": "全部為預錄內容。",
-          "scope": "說明此頁既有教材形式；頁面另提未來直播及更新權益，未驗證實際提供情況。"
-        },
-        "limitsZh": "付費課程銷售頁；Damian Clarke 心得由站方選刊，沒有獨立核實或對照組。未驗證高機率、所有市場適用及績效，亦未取得整篇翻譯授權。",
-        "evidence": {
-          "urls": [
-            "https://www.marketlife.com/pullbacks"
-          ],
-          "accessMethod": "實際讀取官方英文課程銷售頁",
-          "scope": "公開介紹、八章目錄、預錄形式、選刊心得及退款文字；影片與付費教材未讀。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Adam Grimes／MarketLife"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "介紹涵蓋辨識、選擇與管理，沒有提供本次可驗證的完整進出場規則。",
-      "所有市場適用及高機率等文字屬銷售主張，不是微台或 BTC 的成效證據。"
-    ],
-    "limitsZh": "付費課程銷售頁；Damian Clarke 心得由站方選刊，沒有獨立核實或對照組。未驗證高機率、所有市場適用及績效，亦未取得整篇翻譯授權。",
-    "evidence": {
-      "urls": [
-        "https://www.marketlife.com/pullbacks"
-      ],
-      "accessMethod": "實際讀取官方英文課程銷售頁",
-      "scope": "公開介紹、八章目錄、預錄形式、選刊心得及退款文字；影片與付費教材未讀。"
-    },
-    "shortExcerpt": {
-      "en": "All pre-recorded",
-      "zh": "全部為預錄內容。",
-      "scope": "說明此頁既有教材形式；頁面另提未來直播及更新權益，未驗證實際提供情況。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "MarketLife（課程講師 Adam H. Grimes）"
-  },
-  {
-    "id": "c0553d4a295ad2fd1da2",
-    "url": "https://www.quantsystems.ca/article-overcoming-overwhelm",
-    "sourceTitle": "Overcoming Overwhelm",
-    "titleZh": "克服學習時的資訊過載",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Ankit Khound 回顧學習價格行為時的資訊過載，描述重看錄影、由每天標記一筆候選交易開始，以及用逐字稿、圖表註記與筆記整理概念的過程。他轉述 Ali 的建議，將進步描述為需要時間與重複練習的個人經驗。",
-    "readScope": "已讀公開文章的個人經歷、練習方法與結語，核對作者及發布日期；未取得其付費輔導影片或審計帳戶。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "ali-overwhelm"
-      },
-      {
-        "kind": "review",
-        "id": "ali-overwhelm"
-      }
-    ],
-    "resourceIds": [
-      "ali-overwhelm"
-    ],
-    "legacyObservations": [
-      {
-        "id": "ali-overwhelm",
-        "scope": "公開文章已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "ali-overwhelm",
-        "url": "https://www.quantsystems.ca/article-overcoming-overwhelm",
-        "sourceTitle": "Overcoming Overwhelm",
-        "sourceTitleZh": "克服學習時的資訊過載",
-        "checked": "2026-10-29",
-        "published": "2023-08-16",
-        "status": "body-summary",
-        "authorCorrected": "Ankit Khound",
-        "attributionNoteZh": "原頁作者為 Ankit Khound，文中轉述 Ali 的建議；舊索引將作者歸為 Ali，本版已在閱讀呈現層更正。",
-        "readScope": "已讀公開文章的個人經歷、練習方法與結語，核對作者及發布日期；未取得其付費輔導影片或審計帳戶。",
-        "summaryZh": "Ankit Khound 回顧學習價格行為時的資訊過載，描述重看錄影、由每天標記一筆候選交易開始，以及用逐字稿、圖表註記與筆記整理概念的過程。他轉述 Ali 的建議，將進步描述為需要時間與重複練習的個人經驗。",
-        "keyPointsZh": [
-          "作者是學員本人，不能把文章視為 Ali 的親筆教材。",
-          "文中的盈虧圖與成長敘述屬自述，沒有在本站進行績效審計。"
-        ],
-        "limitsZh": "教育機構網站刊載的個人經驗，不能當成獨立課程成效研究或成功時間保證；文中引用的課程時間戳未由本站觀看核對。",
-        "evidence": {
-          "urls": [
-            "https://www.quantsystems.ca/article-overcoming-overwhelm"
-          ],
-          "accessMethod": "實際讀取英文原頁，核對標題下方作者、日期與全文",
-          "scope": "作者、個人經歷、三項練習方法與結語；未核對文中付費影片。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali Moin-Afshari"
-    ],
-    "published": "2023-08-16",
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "作者是學員本人，不能把文章視為 Ali 的親筆教材。",
-      "文中的盈虧圖與成長敘述屬自述，沒有在本站進行績效審計。"
-    ],
-    "limitsZh": "教育機構網站刊載的個人經驗，不能當成獨立課程成效研究或成功時間保證；文中引用的課程時間戳未由本站觀看核對。",
-    "evidence": {
-      "urls": [
-        "https://www.quantsystems.ca/article-overcoming-overwhelm"
-      ],
-      "accessMethod": "實際讀取英文原頁，核對標題下方作者、日期與全文",
-      "scope": "作者、個人經歷、三項練習方法與結語；未核對文中付費影片。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorCorrected": "Ankit Khound",
-    "attributionNoteZh": "原頁作者為 Ankit Khound，文中轉述 Ali 的建議；舊索引將作者歸為 Ali，本版已在閱讀呈現層更正。"
-  },
-  {
-    "id": "c0f01e186e5e7b3dd016",
-    "url": "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/",
-    "sourceTitle": "Fair Value Gap [LuxAlgo]",
-    "titleZh": "LuxAlgo｜同叫 FVG，指標還會檢查中間棒與寬度",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "在多頭範例中，作者的指標除了比較第一棒最高與第三棒最低，也要求第二棒收在第一棒最高之上，且缺口相對高度超過設定的門檻。指標另可顯示回補統計與平均所需棒數。",
-    "readScope": "實讀作者頁的 FVG 定義、寬度設定、回補顯示，以及頁面發布與改版標示。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-fvg",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "tv-luxalgo-fvg-definition"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "tv-luxalgo-fvg-definition",
-        "url": "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/",
-        "sourceTitle": "Fair Value Gap [LuxAlgo]",
-        "sourceTitleZh": "LuxAlgo｜同叫 FVG，指標還會檢查中間棒與寬度",
-        "authorConfirmed": "LuxAlgo",
-        "published": "2022-08-22",
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "readScope": "實讀作者頁的 FVG 定義、寬度設定、回補顯示，以及頁面發布與改版標示。",
-        "summaryZh": "在多頭範例中，作者的指標除了比較第一棒最高與第三棒最低，也要求第二棒收在第一棒最高之上，且缺口相對高度超過設定的門檻。指標另可顯示回補統計與平均所需棒數。",
-        "keyPointsZh": [
-          "比較兩份 FVG 統計前，先對齊形態入選條件，再對齊回補的價格欄位與期限。"
-        ],
-        "limitsZh": "這是作者在 TradingView 的獨立腳本說明。僅查核作者列出的文字條件，未審計原始碼、計算回補統計或驗證績效。頁面人氣不代表樣本外表現。",
-        "dateNoteZh": "原頁標示 2022-08-22；採用截至頁上 2023-07-28 可見的版本說明。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/"
-          ],
-          "accessMethod": "直接讀取作者公開的腳本說明",
-          "scope": "讀取正文定義與設定；未重刊程式或畫面。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2022-08-22",
-    "dateNoteZh": "原頁標示 2022-08-22；採用截至頁上 2023-07-28 可見的版本說明。",
-    "keyPointsZh": [
-      "比較兩份 FVG 統計前，先對齊形態入選條件，再對齊回補的價格欄位與期限。"
-    ],
-    "limitsZh": "這是作者在 TradingView 的獨立腳本說明。僅查核作者列出的文字條件，未審計原始碼、計算回補統計或驗證績效。頁面人氣不代表樣本外表現。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/script/jWY4Uiez-Fair-Value-Gap-LuxAlgo/"
-      ],
-      "accessMethod": "直接讀取作者公開的腳本說明",
-      "scope": "讀取正文定義與設定；未重刊程式或畫面。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "LuxAlgo"
-  },
-  {
-    "id": "c1eaf23170cbeff95cd3",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-resumption-above-june-11th-high/",
-    "sourceTitle": "Emini Bulls Want Resumption Above June 11th High",
-    "titleZh": "Brad Wolff｜2025-06-23 內包棒，等收盤",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "測試均線之後收內包棒。文中多半寫多方與空方各自希望什麼。本站的紀錄：沒有可用的句子。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-241406"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 43
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-241406"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-241406"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-241406",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-241406",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-bulls-want-resumption-above-june-11th-high/",
-        "sourceTitle": "Emini Bulls Want Resumption Above June 11th High",
-        "sourceTitleZh": "Brad Wolff｜2025-06-23 內包棒，等收盤",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-06-23",
-        "dateNoteZh": "頁面標示 2025-06-23；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "測試均線之後收內包棒。文中多半寫多方與空方各自希望什麼。本站的紀錄：沒有可用的句子。",
-        "keyPointsZh": [
-          "「希望」不是預測，記錄時分開。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-bulls-want-resumption-above-june-11th-high/"
-          ],
-          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-06-23",
-    "dateNoteZh": "頁面標示 2025-06-23；沒有修訂日。",
-    "keyPointsZh": [
-      "「希望」不是預測，記錄時分開。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-bulls-want-resumption-above-june-11th-high/"
-      ],
-      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
   }
 ]

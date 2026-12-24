@@ -4,6 +4,123 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "tv-volume-plus-rvol",
+      "platform": "TradingView 公開腳本說明",
+      "kind": "community",
+      "language": "en",
+      "author": "ZenAndTheArtOfTrading",
+      "title": "相對成交量什麼時候會算不準",
+      "originalTitle": "Volume+ (RVOL By Time of Day)",
+      "url": "https://www.tradingview.com/script/euPNMXQs-Volume-RVOL-By-Time-of-Day/",
+      "published": "2019-04-13",
+      "dateNote": "2019-04-13 發布，2025-01-14 更新。舊文新收錄。",
+      "summary": "腳本拿每根棒和前幾個交易日同一時間的平均量比較。作者在更新紀錄說明，假日或停機讓各天的棒數不一致時，指標會算不準。",
+      "figure": {
+        "src": "images/study/relative-volume-same-slot.svg",
+        "alt": "上：今天兩個時段都成交 6,000 張，和平常的 8,000 張比是 0.75 倍，和平常的 4,000 張比是 1.50 倍。下：台積電 11/27 約 4,251 萬股，和前五日平均 6,031 萬股比是 0.70 倍，和中位數 6,936 萬股比是 0.61 倍。",
+        "caption": "本站原創練習圖：成交量要先說清楚和誰比。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀作者說明與更新紀錄；原始碼不公開，留言未讀。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "作者把算法、適用週期和算不準的情況都寫出來。",
+        "learning": "先確認每天的棒數相同，再比較同一時間的量。",
+        "limits": "原始碼受保護，本站沒有核對算法，也沒有執行。",
+        "engagement": "頁面的按讚與使用次數不是準確率。"
+      },
+      "related": [
+        "wyckoff-effort",
+        "school-same-chart",
+        "pa3-session-contract"
+      ],
+      "tags": [
+        "成交量",
+        "指標",
+        "限制"
+      ],
+      "batch": 141,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "sierra-support-31217",
+      "platform": "Sierra Chart 公開支援板",
+      "kind": "community",
+      "language": "en",
+      "author": "Sierra Chart 使用者與工程人員",
+      "title": "想和昨天同一時段比，卻比到兩天前",
+      "originalTitle": "Intra day volume comparison to yesterday same period",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=31217",
+      "published": "2017-12-03",
+      "dateNote": "討論自 2017-12-03 到 12-12。舊文新收錄。",
+      "summary": "使用者把相對成交量的天數設成 1，指標卻拿兩天前的量來比。工程人員建議調低每日最低資料比例。",
+      "figure": {
+        "src": "images/study/relative-volume-same-slot.svg",
+        "alt": "上：今天兩個時段都成交 6,000 張，和平常的 8,000 張比是 0.75 倍，和平常的 4,000 張比是 1.50 倍。下：台積電 11/27 約 4,251 萬股，和前五日平均 6,031 萬股比是 0.70 倍，和中位數 6,936 萬股比是 0.61 倍。",
+        "caption": "本站原創練習圖：成交量要先說清楚和誰比。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀全串文字。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "使用者寫出設定與看到的結果，工程人員有回答。",
+        "learning": "用指標之前，先拿一根棒手算，確認它比的是哪一天。",
+        "limits": "討論串沒有確認調整後是否解決；介面可能已經改變。",
+        "engagement": "一位使用者與工程人員往返；這不是準確率。"
+      },
+      "related": [
+        "wyckoff-effort",
+        "school-same-chart",
+        "pa3-session-contract"
+      ],
+      "tags": [
+        "成交量",
+        "指標設定",
+        "核對"
+      ],
+      "batch": 141,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "lee-fok-liu-taiwan-volume-2001",
+      "platform": "RePEc 論文摘要頁",
+      "kind": "author",
+      "language": "en",
+      "author": "Yi-Tsung Lee、Robert C.W. Fok、Yu-Jane Liu",
+      "title": "台股一天裡的成交量呈 J 型",
+      "originalTitle": "Explaining Intraday Pattern of Trading Volume from the Order Flow Data",
+      "url": "https://ideas.repec.org/a/bla/jbfnac/v28y2001i1-2p199-230.html",
+      "published": "2001",
+      "dateNote": "2001 年刊出，頁面沒有標示月日。舊文新收錄。",
+      "summary": "作者用台股委託資料，說日內成交量呈 J 型。投資人在開盤和收盤都很想下單，但開盤的單比較保守，多半在排隊。",
+      "figure": {
+        "src": "images/study/relative-volume-same-slot.svg",
+        "alt": "上：今天兩個時段都成交 6,000 張，和平常的 8,000 張比是 0.75 倍，和平常的 4,000 張比是 1.50 倍。下：台積電 11/27 約 4,251 萬股，和前五日平均 6,031 萬股比是 0.70 倍，和中位數 6,936 萬股比是 0.61 倍。",
+        "caption": "本站原創練習圖：成交量要先說清楚和誰比。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "只讀英文摘要，全文沒有取得。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "用的是台股的完整委託資料，直接對應台股讀者的問題。",
+        "learning": "看盤中成交量，要和平常的同一個時段比，不要和全天平均比。",
+        "limits": "摘要沒有列出樣本期間與各時段數字；2020 年 3 月台股盤中改成逐筆交易，現在的型態要重算。",
+        "engagement": "頁面沒有可核對的讀者評分，本站不另造。"
+      },
+      "related": [
+        "wyckoff-effort",
+        "school-same-chart",
+        "pa3-session-contract"
+      ],
+      "tags": [
+        "成交量",
+        "台股",
+        "日內型態"
+      ],
+      "batch": 141,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "sierra-support-106716",
       "platform": "Sierra Chart 公開支援板",
       "kind": "community",
@@ -3585,6 +3702,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 141,
+      "title": "第一百四十一批｜2026-12-24 成交量要和同一個時段比"
+    },
+    {
       "batch": 139,
       "title": "第一百三十九批｜2026-12-24 先寫規則、處分效果與回放"
     },
@@ -3718,20 +3839,20 @@
     }
   ],
   "intro": {
-    "heading": "先把規則寫下來，再看結果",
-    "text": "2026-12-24 先公開判定規則，再讀完一個隨機抽到的月份；另加一篇台灣散戶的研究與 Sierra Chart 的回放討論。作者的看法、研究與使用者經驗分開標示。",
+    "heading": "成交量要先說清楚和誰比",
+    "text": "2026-12-24 加入一篇台股日內成交量的研究、一串 Sierra Chart 討論與一個 TradingView 公開腳本。作者的看法、研究與使用者經驗分開標示。",
     "links": [
+      {
+        "id": "wyckoff-effort",
+        "label": "和平常的同一個時段比"
+      },
+      {
+        "id": "school-same-chart",
+        "label": "成交筆數和成交股數不同"
+      },
       {
         "id": "pa3-podcast-to-hypothesis",
         "label": "先寫規則的預測紀錄"
-      },
-      {
-        "id": "practice-discretion-audit",
-        "label": "手動補一筆的影響"
-      },
-      {
-        "id": "brooks-psychology-audit",
-        "label": "先賣賺的、留下賠的"
       }
     ]
   }

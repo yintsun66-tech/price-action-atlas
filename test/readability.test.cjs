@@ -837,7 +837,7 @@ test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
   const weeks = [['11-30','12-04'], ['12-07','12-11'], ['12-14','12-18']].map(([from, to]) => tsmcSpan(from, to).map(bar => bar.shares));
   const add = values => values.reduce((sum, value) => sum + value, 0), part = pick => { const [x, y, now] = weeks.map(week => add(pick(week))); return (now / mean([x, y])).toFixed(2); };
   assert.deepEqual([part(week => week.slice(0, 2)), part(week => week.slice(2)), part(week => week)], ['0.72', '1.42', '1.07']);
-  assert.match(effort.caseQuiz.at(-1).explanation,/6,529 ÷ 9,066，約 0\.72 倍/);
+  assert.match(effort.caseQuiz.find(item => item.question.startsWith('12/15 收盤時')).explanation,/6,529 ÷ 9,066，約 0\.72 倍/);
   assert.match(session.caseQuiz.at(-1).explanation,/丙日資料缺漏須留在紀錄中/);
   const figures = JSON.parse(read('reading/figures.json')).figures;
   const originalRange = figures.find(item => item.id === 'wyckoff-close-vs-range');
@@ -1874,4 +1874,20 @@ test('相關閱讀寫到的數字在目標文章裡找得到，委託簿的圖�
   assert.deepEqual(guide.table.rows.map(row => row[0][0]), ['甲', '乙']);
   assert.ok(picture.includes('甲') && picture.includes('乙'));
   assert.doesNotMatch(JSON.stringify(guide), /[AB] 路徑|"[AB]：/);
+});
+
+test('盤中量和同一個時段比，平均與中位數的倍數由資料檔算出；換股價時不見的說明已補回', () => {
+  const lesson = id => articles.find(item => item.id === id), prose = id => lesson(id).sections.flatMap(section => section.paragraphs).join('');
+  const at = tsmc.bars.indexOf(tsmcDay('11-27')), before = tsmc.bars.slice(at - 5, at).map(bar => bar.shares / 1e4), now = tsmcDay('11-27').shares / 1e4;
+  const mean = before.reduce((sum, value) => sum + value, 0) / 5, median = [...before].sort((a, b) => a - b)[2];
+  assert.deepEqual([(now / mean).toFixed(2), (now / median).toFixed(2), 6000 / 8000, 6000 / 4000], ['0.70', '0.61', 0.75, 1.5]);
+  const section = lesson('wyckoff-effort').sections.find(item => item.heading.includes('同一個時段比')).paragraphs.join('');
+  for (const value of [...before.map(value => fmt(Math.round(value))), fmt(Math.round(mean)), fmt(Math.round(median)), '0.70 倍', '0.61 倍', '只讀到摘要', '2020 年 3 月 23 日']) assert.ok(section.includes(value), value);
+  const picture = figureText('relative-volume-same-slot');
+  for (const value of ['中位數 6,936', '平均 6,031', '0.75 倍', '1.50 倍']) assert.ok(picture.includes(value), value);
+  // The close back below 2,165 one day after closing above it.
+  const edge = tsmcDay('12-18').h, up = tsmcDay('12-21'), back = tsmcDay('12-22');
+  assert.ok(up.c > edge && back.l < edge && back.h > edge && back.c < edge);
+  assert.match(prose('bp2-failed-breakout'), /12\/18 的最高價 2,165：12\/21 收 2,195，登記突破；12\/22 最高 2,180、最低 2,135，收 2,145，記失敗/);
+  for (const [id, words] of [['practice-risk-in-r', '不需要再找別的圖形'], ['pp2-closed-higher-frame', '忽略這段延遲'], ['practice-pattern-laboratory', '當時還不知道的資訊'], ['louie-context-pairs', '區間中央，上下可能都有交易'], ['school-same-chart', '不是那段時間的成交量']]) assert.ok(prose(id).includes(words), id);
 });
