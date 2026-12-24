@@ -1729,7 +1729,7 @@
       "answer": "12/04 盤中沿用已生效的 2,275，也就是 2,280 的下一檔。最低 2,255 跌破它，當天觸發。收線後用 2,280 與 2,255 重算，候選值是 2,250，比 2,275 低，依只上移的規則不採用。"
     },
     "advancedFrom": 4,
-    "advancedLabel": "進階：比較設計與成本",
+    "advancedLabel": "進階｜比較設計、成本與兩個相反的測試",
     "related": [
       {
         "id": "pp2-time-exit",
@@ -1740,11 +1740,19 @@
         "label": "核對觸價順序與持倉狀態"
       }
     ],
-    "editorialUpdated": "2026-12-23",
+    "editorialUpdated": "2026-12-24",
     "sourceCards": [
       {
         "id": "ali-band-trading-part-1",
         "label": "勝率三成的系統怎麼賺錢"
+      },
+      {
+        "id": "tv-checkin-trailing-2181",
+        "label": "同樣 2,181 筆，追蹤停損比固定目標好"
+      },
+      {
+        "id": "finlab-atr-trailing-tw",
+        "label": "台股選股加上追蹤停損，反而變差"
       }
     ]
   },

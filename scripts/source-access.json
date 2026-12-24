@@ -1,9 +1,10 @@
 {
   "checked": "2026-12-24",
-  "note": "Each address was opened once on the checked date without signing in or paying. brooks-unit: every page showed only the unit title and a members-only notice. quantsystems-module: every page described a recorded-session, chart-archive or systems module; a price was seen on the pages opened in the browser and on the systems modules, the others use the same template.",
+  "note": "Each address was opened once on the checked date without signing in or paying. brooks-unit: every page showed only the unit title and a members-only notice. quantsystems-module: every page described a recorded-session, chart-archive or systems module; a price was seen on the pages opened in the browser and on the systems modules, the others use the same template. reddit: the browser used for this check may not open the site, so none of these discussions was read.",
   "scopes": {
     "brooks-unit": "公開頁只有單元標題與會員登入表單；影片沒有看，本站沒有登入。",
-    "quantsystems-module": "公開頁只有主題清單或模組說明；錄影、圖庫或課程要付費，沒有取得。"
+    "quantsystems-module": "公開頁只有主題清單或模組說明；錄影、圖庫或課程要付費，沒有取得。",
+    "reddit": "本次使用的瀏覽器不能開啟 Reddit，沒有讀到內容，也沒有改用其他方式取得。"
   },
   "pages": [
     {
@@ -1017,6 +1018,38 @@
     {
       "url": "https://www.quantsystems.ca/course/sa2i",
       "kind": "quantsystems-module"
+    },
+    {
+      "url": "https://www.reddit.com/r/Daytrading/comments/18wfq3m/adam_grimes_content/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/Daytrading/comments/1kigga4/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/Daytrading/comments/1nw2mnw/tom_hougaards_broker_statement_analysis_to_find/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/Daytrading/comments/1oicck6/al_brooks_live_trading_room/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/Daytrading/comments/1s521k9/smb_capital_training_programs/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/Daytrading/comments/ngmb0k/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/FuturesTrading/comments/1e1c0fy/macks_pats_trading_good/",
+      "kind": "reddit"
+    },
+    {
+      "url": "https://www.reddit.com/r/FuturesTrading/comments/1euty33/thomas_wade_trading_course/",
+      "kind": "reddit"
     }
   ]
 }

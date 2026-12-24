@@ -2348,6 +2348,21 @@
       "synthetic": false,
       "priceData": "twse-2330",
       "afterSection": 5
+    },
+    {
+      "id": "two-trailing-stop-tests",
+      "article": "pp2-target-trailing",
+      "title": "兩個追蹤停損測試，問的不是同一題",
+      "alt": "左：外匯與指數四小時圖，原本就有停損，固定 2R 合計 ＋88R，改用追蹤停損 ＋387R。右：台股每月選股，原本不設停損，年化 8.0%，加上追蹤停損變成 −3.6%。",
+      "caption": "本站整理兩位作者自述的結果；本站沒有重做測試，也不是台積電的績效。",
+      "src": "images/study/two-trailing-stop-tests.svg",
+      "width": 640,
+      "height": 590,
+      "mobileSrc": "images/study/two-trailing-stop-tests.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 590,
+      "synthetic": false,
+      "afterSection": 7
     }
   ]
 }

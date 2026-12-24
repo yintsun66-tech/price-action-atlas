@@ -2,6 +2,27 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch143-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "全站 170 字以上的長段落拆短，文字沒有改；改寫兩篇較生硬的教材；新增一節比較兩個結論相反的追蹤停損測試。",
+      "articles": [],
+      "referencedArticles": [
+        "pp2-target-trailing",
+        "pp2-closed-higher-frame",
+        "louie-wait-cancel"
+      ],
+      "sources": [
+        "https://www.tradingview.com/chart/GBPJPY/CpuEWbba-Trailing-Stop-vs-Fixed-Target-I-Tested-Both-on-2-181-Trades/"
+      ],
+      "notes": [
+        "45 篇共拆出 139 個段落。拆的時候由程式確認前後文字完全相同；授權譯文保留原文的段落。",
+        "採用：TradingView 文章一篇、FinLab 部落格文章一篇。",
+        "取得失敗：Reddit 8 則討論，這次使用的瀏覽器不能開啟，改列為目前無法取得；PTT 期權板四篇回應 403；一篇台指期移動停損的文章連線逾時；一篇限價成交的文章回應 404。都沒有改用其他方式取得，也不表示沒有新內容。"
+      ]
+    },
+    {
       "id": "content-batch142-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

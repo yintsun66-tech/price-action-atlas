@@ -7100,6 +7100,93 @@
     "authorConfirmed": "Nial Fuller"
   },
   {
+    "id": "6f3d1f5975e5f9cba7db",
+    "url": "https://www.tradingview.com/chart/GBPJPY/CpuEWbba-Trailing-Stop-vs-Fixed-Target-I-Tested-Both-on-2-181-Trades/",
+    "sourceTitle": "Trailing Stop vs Fixed Target: I Tested Both on 2,181 Trades",
+    "titleZh": "TradingView 文章｜同樣 2,181 筆，追蹤停損和固定目標的差別",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者用 27 個外匯與指數商品的四小時圖，測 2,181 筆趨勢線突破。進場和停損相同，固定 2R 合計約 ＋88R、固定 3R ＋153R、固定 5R ＋346R，漲到 1R 後用追蹤停損約 ＋387R。",
+    "readScope": "實讀文章文字；圖未看，留言未讀。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-target-trailing",
+        "index": 4
+      },
+      {
+        "kind": "community",
+        "id": "tv-checkin-trailing-2181"
+      },
+      {
+        "kind": "review",
+        "id": "tv-checkin-trailing-2181"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-checkin-trailing-2181",
+        "url": "https://www.tradingview.com/chart/GBPJPY/CpuEWbba-Trailing-Stop-vs-Fixed-Target-I-Tested-Both-on-2-181-Trades/",
+        "sourceTitle": "Trailing Stop vs Fixed Target: I Tested Both on 2,181 Trades",
+        "sourceTitleZh": "TradingView 文章｜同樣 2,181 筆，追蹤停損和固定目標的差別",
+        "authorConfirmed": "CheckInTrader",
+        "published": "",
+        "dateNoteZh": "頁面顯示 Nov 25，沒有年份；文中資料到 2026 年 10 月。",
+        "readScope": "實讀文章文字；圖未看，留言未讀。",
+        "summaryZh": "作者用 27 個外匯與指數商品的四小時圖，測 2,181 筆趨勢線突破。進場和停損相同，固定 2R 合計約 ＋88R、固定 3R ＋153R、固定 5R ＋346R，漲到 1R 後用追蹤停損約 ＋387R。",
+        "keyPointsZh": [
+          "作者說差別主要來自漲到 1R 卻到不了 2R 的單：固定目標會退回停損，追蹤停損會先小賠或打平出場。",
+          "固定 5R 的最長連敗是 32 筆，追蹤停損是 16 筆。"
+        ],
+        "limitsZh": "作者自述的回測，沒有附逐筆資料；成本只寫計入價差。只測四小時圖的趨勢線突破。頁面同時推銷付費指標。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/chart/GBPJPY/CpuEWbba-Trailing-Stop-vs-Fixed-Target-I-Tested-Both-on-2-181-Trades/"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀文章文字；圖未看，留言未讀。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "CheckInTrader"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "進場和停損都相同，只換出場。固定 2R 合計約 ＋88R，漲到 1R 後用追蹤停損約 ＋387R。作者說差別主要來自漲到 1R 卻到不了 2R 的單。",
+      "readScope": "實讀文章文字；圖未看，留言未讀。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "tv-checkin-trailing-2181"
+    },
+    "published": "",
+    "dateNoteZh": "頁面顯示 Nov 25，沒有年份；文中資料到 2026 年 10 月。",
+    "keyPointsZh": [
+      "作者說差別主要來自漲到 1R 卻到不了 2R 的單：固定目標會退回停損，追蹤停損會先小賠或打平出場。",
+      "固定 5R 的最長連敗是 32 筆，追蹤停損是 16 筆。"
+    ],
+    "limitsZh": "作者自述的回測，沒有附逐筆資料；成本只寫計入價差。只測四小時圖的趨勢線突破。頁面同時推銷付費指標。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/chart/GBPJPY/CpuEWbba-Trailing-Stop-vs-Fixed-Target-I-Tested-Both-on-2-181-Trades/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀文章文字；圖未看，留言未讀。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CheckInTrader"
+  },
+  {
     "id": "6fd0a5f60ad06b3b7d4e",
     "url": "https://www.tradingsetupsreview.com/3-price-action-examples-trapped-traders/",
     "sourceTitle": "3 Price Action Examples Of Trapped Traders",
@@ -8461,88 +8548,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "OpenTelemetry 專案貢獻者"
-  },
-  {
-    "id": "7c97139717793ca66ee3",
-    "url": "https://arxiv.org/abs/1011.6402",
-    "sourceTitle": "The Price Impact of Order Book Events",
-    "titleZh": "委託流失衡｜把掛單增減算進去，比只看成交更能解釋短時間的價格變動",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者用 50 檔標普 500 成分股 2010 年 4 月的最佳一檔報價與成交，定義委託流失衡（OFI）：買方掛單增加、賣方撤單與主動買進算正，反方向算負。以 10 秒為單位，它平均解釋 65% 的價格變動；只看主動成交的失衡平均解釋 32%。兩者一起放時，成交失衡幾乎沒有新增資訊。影響大小和掛單厚度成反比。",
-    "readScope": "實讀摘要、第一與第二節、第三節的資料與迴歸設定、第四節成交失衡與成交量的比較、第五節結論；日內型態與附錄未讀。",
-    "checked": "2026-12-23",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-absorption",
-        "index": 4
-      },
-      {
-        "kind": "review",
-        "id": "cont-kukanov-stoikov-ofi"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "cont-kukanov-stoikov-ofi",
-        "url": "https://arxiv.org/abs/1011.6402",
-        "sourceTitle": "The Price Impact of Order Book Events",
-        "sourceTitleZh": "委託流失衡｜把掛單增減算進去，比只看成交更能解釋短時間的價格變動",
-        "authorConfirmed": "Rama Cont、Arseniy Kukanov、Sasha Stoikov",
-        "published": "2010-11-29",
-        "dateNoteZh": "arXiv 首次提交 2010-11-29，第三版 2011-04-13；後刊於 Journal of Financial Econometrics 第 12 卷。",
-        "readScope": "實讀摘要、第一與第二節、第三節的資料與迴歸設定、第四節成交失衡與成交量的比較、第五節結論；日內型態與附錄未讀。",
-        "summaryZh": "作者用 50 檔標普 500 成分股 2010 年 4 月的最佳一檔報價與成交，定義委託流失衡（OFI）：買方掛單增加、賣方撤單與主動買進算正，反方向算負。以 10 秒為單位，它平均解釋 65% 的價格變動；只看主動成交的失衡平均解釋 32%。兩者一起放時，成交失衡幾乎沒有新增資訊。影響大小和掛單厚度成反比。",
-        "keyPointsZh": [
-          "成交量差只看成交，漏掉掛單增加與撤單。",
-          "掛單愈薄，同樣的失衡推動愈多。",
-          "這是同一個 10 秒內的關係，不是預測下一個 10 秒。"
-        ],
-        "limitsZh": "失衡的算法包含價格跳檔的事件；作者註明拿掉後，解釋力降到 35% 至 60%。只有一個月、最佳一檔、美股。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-23",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "price changes are mainly driven by the order flow imbalance",
-          "zh": "價格變動主要由委託流失衡推動。",
-          "scope": "摘要；指短時間內的同期關係。"
-        },
-        "evidence": {
-          "urls": [
-            "https://arxiv.org/abs/1011.6402"
-          ],
-          "accessMethod": "以 arXiv 摘要頁與 ar5iv 網頁版實讀英文原文",
-          "scope": "第一至五節指定部分。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2010-11-29",
-    "dateNoteZh": "arXiv 首次提交 2010-11-29，第三版 2011-04-13；後刊於 Journal of Financial Econometrics 第 12 卷。",
-    "keyPointsZh": [
-      "成交量差只看成交，漏掉掛單增加與撤單。",
-      "掛單愈薄，同樣的失衡推動愈多。",
-      "這是同一個 10 秒內的關係，不是預測下一個 10 秒。"
-    ],
-    "limitsZh": "失衡的算法包含價格跳檔的事件；作者註明拿掉後，解釋力降到 35% 至 60%。只有一個月、最佳一檔、美股。",
-    "evidence": {
-      "urls": [
-        "https://arxiv.org/abs/1011.6402"
-      ],
-      "accessMethod": "以 arXiv 摘要頁與 ar5iv 網頁版實讀英文原文",
-      "scope": "第一至五節指定部分。"
-    },
-    "shortExcerpt": {
-      "en": "price changes are mainly driven by the order flow imbalance",
-      "zh": "價格變動主要由委託流失衡推動。",
-      "scope": "摘要；指短時間內的同期關係。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Rama Cont、Arseniy Kukanov、Sasha Stoikov"
   }
 ]

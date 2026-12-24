@@ -721,7 +721,7 @@ test('回測守住與期限內失敗可在同一候選相繼出現，碰到前�
  // The paper exit: first close below the previous low after 12/01, filled at the next open.
  const held=tsmcSpan('11-30','12-07'),at=held.findIndex((bar,i)=>i>1&&bar.c<held[i-1].l);
  assert.equal(held[at].date,'2026-12-04');assert.equal(held[at+1].o-tsmcDay('12-01').o,-55);
- assert.match(failure.sections[6].paragraphs[1],/每股 −55 元，一張 −55,000 元/);
+ assert.match(failure.sections[6].paragraphs.join(''),/每股 −55 元，一張 −55,000 元/);
 });
 
 test('同期末權益仍有不同最大回撤，停用鐘點沿實際路徑判定',()=>{
@@ -859,9 +859,9 @@ test('候選期限與委託效期分開，筆記追加版本沿用同一組數�
   assert.equal('10:20' > '10:15', true);
   const wait = articles.find(article => article.id === 'louie-wait-cancel');
   const notes = articles.find(article => article.id === 'louie-chart-notes');
-  assert.match(wait.sections.at(-2).paragraphs[1], /IOC.*成交 1 張.*FOK.*成交 0 張.*ROD/);
-  assert.match(wait.sections.at(-2).paragraphs[2], /ROD 是當日有效/);
-  assert.match(wait.sections.at(-2).paragraphs[3], /ROD 只在委託申報的交易時段有效/);
+  assert.match(wait.sections.at(-2).paragraphs.join(''), /IOC.*成交 1 張.*FOK.*成交 0 張.*ROD/);
+  assert.match(wait.sections.at(-2).paragraphs.join(''), /ROD 是當日有效/);
+  assert.match(wait.sections.at(-2).paragraphs.join(''), /ROD 只在委託申報的交易時段有效/);
   assert.match(wait.caseQuiz.at(-3).explanation, /整筆取消/);
   assert.match(wait.caseQuiz.at(-2).explanation, /晚於 10:15/);
   assert.match(wait.sections.at(-1).paragraphs[0], /2018-01-11/);
@@ -1501,7 +1501,7 @@ test('相對強弱、縮量回測、三根棒與筆數股數的算例都能從�
   assert.deepEqual([(first.shares / event.shares * 100).toFixed(1), (second.shares / event.shares * 100).toFixed(1)], ['78.7', '46.7']);
   const recent = tsmcSpan('12-09', '12-15').reduce((sum, bar) => sum + bar.shares, 0) / 5;
   assert.equal((second.shares / recent).toFixed(2), '1.26');
-  assert.match(articles.find(item => item.id === 'wyckoff-spring').sections[5].paragraphs[2], /0\.47 倍.*1\.26 倍/);
+  assert.match(articles.find(item => item.id === 'wyckoff-spring').sections[5].paragraphs.join(''), /0\.47 倍.*1\.26 倍/);
 
   // Third bar trades above 2,135 and closes below it.
   const [x, y, z] = tsmcSpan('12-08', '12-10');
@@ -1511,7 +1511,7 @@ test('相對強弱、縮量回測、三根棒與筆數股數的算例都能從�
   // Trades and shares grow at different rates.
   const u = tsmcDay('12-14'), v = tsmcDay('12-15');
   assert.deepEqual([((v.trades / u.trades - 1) * 100).toFixed(1), ((v.shares / u.shares - 1) * 100).toFixed(1)], ['147.4', '24.1']);
-  assert.match(articles.find(item => item.id === 'school-same-chart').sections[5].paragraphs[0], /147\.4%.*24\.1%/);
+  assert.match(articles.find(item => item.id === 'school-same-chart').sections[5].paragraphs.join(''), /147\.4%.*24\.1%/);
 });
 
 test('看圖筆記、複盤與計畫的例子能從資料檔重算，新讀來源有短句與限制', () => {
@@ -1920,4 +1920,14 @@ test('搬來的缺口門檻、檔名統計與看法紀錄都由日線算出', ()
   for (const value of ['27 天', '有 15 天，其中 9 天', '占 60%', '有 12 天，占 44%']) assert.ok(words('practice-pattern-laboratory', '檔名').includes(value), value);
   const view = words('practice-context-hypothesis', '看到一半');
   for (const value of ['12/15 收 2,000', '最低 1,960，收 2,020', '12/17 收 2,090', '不能算成兩個']) assert.ok(view.includes(value), value);
+});
+
+test('長段落已拆短，兩個追蹤停損測試的數字在文章、圖與紀錄裡相同', () => {
+  for (const article of articles) if (article.mode !== 'licensed-section') for (const text of article.sections.flatMap(section => section.paragraphs)) assert.ok(text.length <= 260, article.id + '：' + text.slice(0, 20));
+  const lesson = articles.find(item => item.id === 'pp2-target-trailing').sections.find(section => section.heading.includes('結論為什麼相反')).paragraphs.join('');
+  const picture = figureText('two-trailing-stop-tests');
+  for (const value of ['＋88R', '＋387R', '50R', '37R', '8.0%', '−3.6%', '49.2%', '57.4%']) { assert.ok(lesson.includes(value), value); assert.ok(picture.includes(value), value); }
+  assert.match(lesson, /本站沒有重做這兩個測試/);
+  // Per-trade result recomputed from the totals the author gives.
+  assert.deepEqual([(88 / 2181).toFixed(2), (387 / 2181).toFixed(2)], ['0.04', '0.18']);
 });

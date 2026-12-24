@@ -4,6 +4,84 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "finlab-atr-trailing-tw",
+      "platform": "FinLab 部落格",
+      "kind": "author",
+      "language": "zh-Hant",
+      "author": "FinLab 量化研究團隊",
+      "title": "台股選股加上追蹤停損，反而變差",
+      "originalTitle": "ATR 停損有用嗎？台股實測 ATR 指標移動停損：動能策略年化 8% 變 -3.6% 的反面教材",
+      "url": "https://finlab.finance/blog/atr-trailing-stop-tw-backtest",
+      "published": "2026-06-10",
+      "dateNote": "頁面標示 2026-06-10 發布，2026 年 10 月更新。",
+      "summary": "每月挑 25 檔月營收年增率最高的台股。不設停損年化 8.0%，加上兩倍 ATR 的追蹤停損變成 −3.6%。作者認為原因包括賣在短期低點，以及出場後錯過反彈。",
+      "figure": {
+        "src": "images/study/two-trailing-stop-tests.svg",
+        "alt": "左：外匯與指數四小時圖，原本就有停損，固定 2R 合計 ＋88R，改用追蹤停損 ＋387R。右：台股每月選股，原本不設停損，年化 8.0%，加上追蹤停損變成 −3.6%。",
+        "caption": "本站整理兩位作者自述的結果；本站沒有重做測試。"
+      },
+      "access": "實讀全文文字。",
+      "translation": "中文文章，本站只做摘要。",
+      "review": {
+        "basis": "規則、期間、成本與結果都寫得出來，還換了九組參數重算。",
+        "learning": "多加一條停損，不一定會更好，要和不加的版本比。",
+        "limits": "作者說只試了少數參數，用同一段資料，沒有計入滑價。工具是作者自己的產品。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "pp2-target-trailing",
+        "pp2-structural-stop",
+        "pa3-research-register"
+      ],
+      "tags": [
+        "追蹤停損",
+        "台股",
+        "回測"
+      ],
+      "batch": 143,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-checkin-trailing-2181",
+      "platform": "TradingView",
+      "kind": "community",
+      "language": "en",
+      "author": "CheckInTrader",
+      "title": "同樣 2,181 筆，追蹤停損比固定目標好",
+      "originalTitle": "Trailing Stop vs Fixed Target: I Tested Both on 2,181 Trades",
+      "url": "https://www.tradingview.com/chart/GBPJPY/CpuEWbba-Trailing-Stop-vs-Fixed-Target-I-Tested-Both-on-2-181-Trades/",
+      "published": "",
+      "dateNote": "頁面顯示 Nov 25，沒有年份；文中資料到 2026 年 10 月。",
+      "summary": "進場和停損都相同，只換出場。固定 2R 合計約 ＋88R，漲到 1R 後用追蹤停損約 ＋387R。作者說差別主要來自漲到 1R 卻到不了 2R 的單。",
+      "figure": {
+        "src": "images/study/two-trailing-stop-tests.svg",
+        "alt": "左：外匯與指數四小時圖，原本就有停損，固定 2R 合計 ＋88R，改用追蹤停損 ＋387R。右：台股每月選股，原本不設停損，年化 8.0%，加上追蹤停損變成 −3.6%。",
+        "caption": "本站整理兩位作者自述的結果；本站沒有重做測試。"
+      },
+      "access": "實讀文章文字；圖未看，留言未讀。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "同一批進場比較四種出場，並列出勝率、回落與連敗。",
+        "learning": "先看原本有沒有停損，再看換掉的是哪一條規則。",
+        "limits": "作者自述的回測，沒有附逐筆資料；只測一種進場方法。頁面推銷付費指標。",
+        "engagement": "頁面的按讚與留言數不是準確率。"
+      },
+      "related": [
+        "pp2-target-trailing",
+        "pp2-time-exit",
+        "pa3-research-register"
+      ],
+      "tags": [
+        "追蹤停損",
+        "固定目標",
+        "回測"
+      ],
+      "batch": 143,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "qs-live-audience-2024",
       "platform": "Quant Systems｜Ali Moin-Afshari",
       "kind": "author",
@@ -3814,6 +3892,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 143,
+      "title": "第一百四十三批｜2026-12-24 兩個相反的追蹤停損測試"
+    },
+    {
       "batch": 142,
       "title": "第一百四十二批｜2026-12-24 門檻搬移、圖的命名與看法紀錄"
     },
@@ -3955,20 +4037,20 @@
     }
   ],
   "intro": {
-    "heading": "搬別人的規則之前，先用自己的資料算一次",
-    "text": "2026-12-24 加入 Ali Moin-Afshari 的三篇公開頁面：缺口怎麼分大小、逐棒記下看法怎麼改，以及在觀眾面前當沖的經驗。其中兩頁是招生或銷售頁，限制寫在各張卡片裡。",
+    "heading": "兩個測試結論相反，先看問的是不是同一題",
+    "text": "2026-12-24 加入 TradingView 與 FinLab 各一篇追蹤停損的回測。兩篇都是作者自述的結果，本站沒有重做。",
     "links": [
       {
+        "id": "pp2-target-trailing",
+        "label": "固定目標與追蹤停損"
+      },
+      {
         "id": "practice-tick-time-transfer",
-        "label": "小缺口的門檻能不能搬"
+        "label": "搬別人的門檻之前"
       },
       {
-        "id": "practice-pattern-laboratory",
-        "label": "把圖存成查得到的檔名"
-      },
-      {
-        "id": "practice-context-hypothesis",
-        "label": "盤型和偏向分開記"
+        "id": "wyckoff-effort",
+        "label": "成交量要和誰比"
       }
     ]
   }

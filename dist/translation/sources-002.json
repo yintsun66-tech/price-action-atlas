@@ -1,5 +1,88 @@
 [
   {
+    "id": "7c97139717793ca66ee3",
+    "url": "https://arxiv.org/abs/1011.6402",
+    "sourceTitle": "The Price Impact of Order Book Events",
+    "titleZh": "委託流失衡｜把掛單增減算進去，比只看成交更能解釋短時間的價格變動",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者用 50 檔標普 500 成分股 2010 年 4 月的最佳一檔報價與成交，定義委託流失衡（OFI）：買方掛單增加、賣方撤單與主動買進算正，反方向算負。以 10 秒為單位，它平均解釋 65% 的價格變動；只看主動成交的失衡平均解釋 32%。兩者一起放時，成交失衡幾乎沒有新增資訊。影響大小和掛單厚度成反比。",
+    "readScope": "實讀摘要、第一與第二節、第三節的資料與迴歸設定、第四節成交失衡與成交量的比較、第五節結論；日內型態與附錄未讀。",
+    "checked": "2026-12-23",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-absorption",
+        "index": 4
+      },
+      {
+        "kind": "review",
+        "id": "cont-kukanov-stoikov-ofi"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "cont-kukanov-stoikov-ofi",
+        "url": "https://arxiv.org/abs/1011.6402",
+        "sourceTitle": "The Price Impact of Order Book Events",
+        "sourceTitleZh": "委託流失衡｜把掛單增減算進去，比只看成交更能解釋短時間的價格變動",
+        "authorConfirmed": "Rama Cont、Arseniy Kukanov、Sasha Stoikov",
+        "published": "2010-11-29",
+        "dateNoteZh": "arXiv 首次提交 2010-11-29，第三版 2011-04-13；後刊於 Journal of Financial Econometrics 第 12 卷。",
+        "readScope": "實讀摘要、第一與第二節、第三節的資料與迴歸設定、第四節成交失衡與成交量的比較、第五節結論；日內型態與附錄未讀。",
+        "summaryZh": "作者用 50 檔標普 500 成分股 2010 年 4 月的最佳一檔報價與成交，定義委託流失衡（OFI）：買方掛單增加、賣方撤單與主動買進算正，反方向算負。以 10 秒為單位，它平均解釋 65% 的價格變動；只看主動成交的失衡平均解釋 32%。兩者一起放時，成交失衡幾乎沒有新增資訊。影響大小和掛單厚度成反比。",
+        "keyPointsZh": [
+          "成交量差只看成交，漏掉掛單增加與撤單。",
+          "掛單愈薄，同樣的失衡推動愈多。",
+          "這是同一個 10 秒內的關係，不是預測下一個 10 秒。"
+        ],
+        "limitsZh": "失衡的算法包含價格跳檔的事件；作者註明拿掉後，解釋力降到 35% 至 60%。只有一個月、最佳一檔、美股。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-23",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "price changes are mainly driven by the order flow imbalance",
+          "zh": "價格變動主要由委託流失衡推動。",
+          "scope": "摘要；指短時間內的同期關係。"
+        },
+        "evidence": {
+          "urls": [
+            "https://arxiv.org/abs/1011.6402"
+          ],
+          "accessMethod": "以 arXiv 摘要頁與 ar5iv 網頁版實讀英文原文",
+          "scope": "第一至五節指定部分。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2010-11-29",
+    "dateNoteZh": "arXiv 首次提交 2010-11-29，第三版 2011-04-13；後刊於 Journal of Financial Econometrics 第 12 卷。",
+    "keyPointsZh": [
+      "成交量差只看成交，漏掉掛單增加與撤單。",
+      "掛單愈薄，同樣的失衡推動愈多。",
+      "這是同一個 10 秒內的關係，不是預測下一個 10 秒。"
+    ],
+    "limitsZh": "失衡的算法包含價格跳檔的事件；作者註明拿掉後，解釋力降到 35% 至 60%。只有一個月、最佳一檔、美股。",
+    "evidence": {
+      "urls": [
+        "https://arxiv.org/abs/1011.6402"
+      ],
+      "accessMethod": "以 arXiv 摘要頁與 ar5iv 網頁版實讀英文原文",
+      "scope": "第一至五節指定部分。"
+    },
+    "shortExcerpt": {
+      "en": "price changes are mainly driven by the order flow imbalance",
+      "zh": "價格變動主要由委託流失衡推動。",
+      "scope": "摘要；指短時間內的同期關係。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Rama Cont、Arseniy Kukanov、Sasha Stoikov"
+  },
+  {
     "id": "7cf4cdb3ddfd7bf75f82",
     "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
     "sourceTitle": "How to use long and short position drawing tools",
@@ -8862,98 +8945,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "bb4e5faa5e7d44fde799",
-    "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/height-of-bo/",
-    "sourceTitle": "Height of BO",
-    "titleZh": "量突破高度時，影線要不要算？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "會員問：用突破的高度量目標時，突破棒的影線要不要算進去。兩天後他自己補充，看過一些圖後打算只用實體。",
-    "readScope": "實讀全串兩則，都是同一位會員；沒有其他人回覆。",
-    "checked": "2026-12-23",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "licensed-measured-move",
-        "index": 6
-      },
-      {
-        "kind": "community",
-        "id": "brooks-forum-height-of-bo"
-      },
-      {
-        "kind": "review",
-        "id": "brooks-forum-height-of-bo"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "brooks-forum-height-of-bo",
-        "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/height-of-bo/",
-        "sourceTitle": "Height of BO",
-        "sourceTitleZh": "量突破高度時，影線要不要算？",
-        "authorConfirmed": "Noah（會員）",
-        "published": "2024-08-04",
-        "dateNoteZh": "原頁以日／月／年標示：提問 2024-08-04，補充 2024-08-06。",
-        "readScope": "實讀全串兩則，都是同一位會員；沒有其他人回覆。",
-        "summaryZh": "會員問：用突破的高度量目標時，突破棒的影線要不要算進去。兩天後他自己補充，看過一些圖後打算只用實體。",
-        "keyPointsZh": [
-          "量法沒有寫清楚，同一次突破會得到不同目標。"
-        ],
-        "limitsZh": "沒有版主、講師或其他會員回答，不能當成 Brooks 的規則。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-23",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "I'm going to use just the Bodies",
-          "zh": "我打算只用實體。",
-          "scope": "發問者自己的做法。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/support-forum/20-measured-moves/height-of-bo/"
-          ],
-          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-          "scope": "全串兩則。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Noah（會員）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "會員問量目標時突破棒的影線算不算，兩天後自己決定只用實體。沒有其他人回答。",
-      "readScope": "已讀全串兩則。",
-      "checked": "2026-12-23",
-      "translationScope": "會員短句翻譯與摘要；不代表已觀看付費課。",
-      "cardId": "brooks-forum-height-of-bo"
-    },
-    "published": "2024-08-04",
-    "dateNoteZh": "原頁以日／月／年標示：提問 2024-08-04，補充 2024-08-06。",
-    "keyPointsZh": [
-      "量法沒有寫清楚，同一次突破會得到不同目標。"
-    ],
-    "limitsZh": "沒有版主、講師或其他會員回答，不能當成 Brooks 的規則。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/height-of-bo/"
-      ],
-      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-      "scope": "全串兩則。"
-    },
-    "shortExcerpt": {
-      "en": "I'm going to use just the Bodies",
-      "zh": "我打算只用實體。",
-      "scope": "發問者自己的做法。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Noah（會員）"
   }
 ]
