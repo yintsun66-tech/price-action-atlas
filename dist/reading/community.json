@@ -4,6 +4,45 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brad-april-2025",
+      "platform": "Brooks Trading Course 每日盤勢",
+      "kind": "author",
+      "language": "en",
+      "author": "Brad Wolff",
+      "title": "大跌那個月的 19 篇盤勢，看法怎麼改？",
+      "originalTitle": "Emini Large Gap Down on Open",
+      "url": "https://www.brookstradingcourse.com/analysis/emini-large-gap-down-on-open/",
+      "published": "2025-04-03",
+      "dateNote": "連結是 2025-04-03 那一篇；本站讀了 2025-04-01 到 04-29 收錄的 19 篇。舊文新收錄。",
+      "summary": "四天跌 800 點、隔天又大漲的那個月，作者每天寫下比較可能和比較不可能的走法，也寫出改看法的理由。",
+      "figure": {
+        "src": "images/study/april-2025-views.svg",
+        "alt": "2025 年 4 月八個日期的看法：4/1 看上、4/3 可能反彈、4/4 看下、4/7 到 5,000 可能反彈、4/9 不太會再大跌、4/10 看上、4/17 可能測 5,200、4/23 回到 4/9 高點。",
+        "caption": "本站依 Brad Wolff 的文章整理，不是原文的圖。"
+      },
+      "access": "實讀 19 篇的日線與五分鐘兩段文字；影片與圖表未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "同一位作者連續寫一個月，前一天的看法可以和隔天的描述對照。",
+        "learning": "改看法時寫下新的證據；沒有期限與機率，就不能算準確率。",
+        "limits": "只有一個月；沒有進場價、停損與交易紀錄，行情沒有另外核對。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "practice-context-hypothesis",
+        "pa3-podcast-to-hypothesis",
+        "pa3-bayes-evidence"
+      ],
+      "tags": [
+        "盤勢",
+        "更新看法",
+        "大跌"
+      ],
+      "batch": 150,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "brooks-forum-good-entries",
       "platform": "Brooks Trading Course 公開討論區",
       "kind": "community",
@@ -4422,6 +4461,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 150,
+      "title": "第一百五十批｜2026-12-24 大跌那個月的盤勢"
+    },
+    {
       "batch": 148,
       "title": "第一百四十八批｜2026-12-24 對照組、掛單與限價單"
     },
@@ -4583,20 +4626,20 @@
     }
   ],
   "intro": {
-    "heading": "看到勝率，先問對照組",
-    "text": "2026-12-24 加入七篇：彈簧與掃流動性的長期測試、美國證管機構的掛單統計，以及 Sierra Chart 和 Brooks 討論區的三串討論。",
+    "heading": "一個月裡，看法怎麼改？",
+    "text": "2026-12-24 加入 Brad Wolff 2025 年 4 月的盤勢。四天跌 800 點、隔天又大漲，每次改看法都寫了理由。",
     "links": [
+      {
+        "id": "practice-context-hypothesis",
+        "label": "大跌的那個月，他每天怎麼改看法"
+      },
       {
         "id": "ict-liquidity",
         "label": "掃過前高再收回，比隨便進場好嗎"
       },
       {
-        "id": "wyckoff-spring",
-        "label": "挑出最好的一組彈簧規則，後來還有用嗎"
-      },
-      {
-        "id": "pp2-signal-gap",
-        "label": "等拉回再買比較便宜，代價是什麼"
+        "id": "pa3-research-register",
+        "label": "加到第三個條件，隔天全漲，可以用了嗎"
       }
     ]
   }

@@ -2059,3 +2059,19 @@ test('彈簧次數、掃過前高、限價單與背離條件，都由資料重�
   has(words('flow-footprint', '背離警示'), ['=AND(ID1.SG1 > 0, C > O)', '量差小於 0', '只會選到甲', '乙和丁', '討論串裡沒有人提到']);
   for (const [name, values] of [['spring-lookback-count', ['3 次裡 1 次', '1 次裡 1 次']], ['sweep-against-random', ['−0.102R', '−0.197R']], ['posted-against-traded', ['3.2%', '38.7%']], ['delta-divergence-check', ['選到']], ['limit-fills-weaker-days', ['＋200', '−55', '一樣']]]) has(figureText(name), values);
 });
+
+test('大跌那個月的看法紀錄：日期都有實讀紀錄，數字和文章一致', () => {
+  const reviews = require('../scripts/zh-core-source-reviews-111.json'), {rows} = require('../scripts/study-figures-batch150.cjs');
+  const lesson = articles.find(item => item.id === 'practice-context-hypothesis'), words = lesson.sections.find(item => item.heading.includes('每天怎麼改看法')).paragraphs.join('');
+  assert.equal(reviews.length, 19);
+  assert.equal(new Set(reviews.map(item => item.published)).size, 19);
+  assert.ok(reviews.every(item => item.published.startsWith('2025-04-') && item.status === 'body-summary'));
+  const index = new Map(JSON.parse(read('translation/index.json')).sources.map(source => [source.url, source.status]));
+  assert.ok(reviews.every(item => index.get(item.url) === 'body-summary'));
+  assert.ok(5520 - 5200 === 320 && 320 * 50 === 16000);
+  for (const value of ['19 篇全部讀完', '230 點', '800 點', '超過 320 點', '16,000 美元', '75 次', '只有 3 篇', '在 4/10 寫 8%，在 4/11 寫 9%', '沒有另外核對行情']) assert.ok(words.includes(value), value);
+  for (const [date] of rows) assert.ok(figureText('april-2025-views').includes(date), date);
+  // Every quoted date is a source of the lesson.
+  const urls = lesson.sources.map(source => source.url);
+  for (const day of ['01', '03', '04', '07', '09', '10', '11', '17', '22', '23', '25']) assert.ok(urls.includes(reviews.find(item => item.published === '2025-04-' + day).url), day);
+});
