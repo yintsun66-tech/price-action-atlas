@@ -73,6 +73,19 @@
         "B 的甲組把一次成立報成 0.25，該筆是 0.5625；另外三筆沒成立，各是 0.0625。乙組有同樣一大三小的平方差，B 全部為 0.1875。C 的各組各有三筆 0.5625、一筆 0.0625，整體為 0.4375。",
         "在同一批候選裡，B 的分數最低。要看機率與實際比例是否貼合，還要回去看分組和樣本數。正式比較時，先在評估期以前固定基準機率與每一筆的事件、期限及缺資料處理。例中若有一筆後面五棒未觀察完，先記未知，另列被排除筆數，不當作 0；三套預測須用同一批可判定候選。分數不含成交、成本與損益。"
       ]
+    },
+    {
+      "heading": "進階｜模擬賺錢了，可以換真錢嗎？",
+      "paragraphs": [
+        "Brooks 公開討論區常有人問這個問題，回答的標準不一樣。2020 年那一串，會員 Eric Gott 說，三到六個月還不能讓模擬帳戶成長，就還沒準備好；他也建議學習期間每週用微型合約做一到兩天真單。管理員沒有給時間，只說要看經驗和模擬的結果：模擬賺錢的話，可以從微型合約開始；一口都覺得不自在，就再等一段時間。",
+        "2021 到 2022 年的另外兩串，說法又不同。Tarun Nagpal 說，在穩定獲利之前維持小部位，而他說的穩定，是勝率至少六到八成。",
+        "David Kalinov 建議選五到六種型態，照規則機械地做 20 到 30 筆。Michiel 說自己模擬做太久，是他犯的錯。這些都是會員的個人意見，沒有附統計，Al Brooks 本人沒有在這幾串回覆。",
+        "先看一件事：模擬賺錢，可能只是運氣。假設一套沒有優勢的做法，賺和賠的機會各一半，每次都是 1R，每筆成本 0.1R，長期平均每筆虧 0.1R。做完 20 筆，帳面仍是賺錢的機會約 25%。做完 50 筆約 24%，100 筆約 14%，200 筆約 7%。",
+        "所以「做了幾筆」比「做了幾個月」更有用。三個月只做 20 筆，和三個月做 200 筆，能說明的事差很多。20 到 30 筆適合檢查自己有沒有照規則做，要判斷賺不賺錢還太少。勝率也不能單獨當標準：第三節算過，勝率七成、平均贏 0.5R、平均輸 1R，扣掉成本仍是虧的。",
+        "模擬和真單還有三個差別。第一是成交：會員 Michael 提醒，TradingView 的回放只用收盤價買賣。第二是成本：手續費、稅和滑價都要扣。第三是金額：兩位會員都建議，模擬帳戶的本金要和真實帳戶一樣，否則張數和風險沒辦法比。",
+        "可以在開始之前先填好一張表：至少做幾筆、扣成本後平均每筆多少 R、最大回落不能超過多少、照計畫執行的比例。都達到了，再用最小的數量做真單，真單的紀錄另外算，不和模擬的合併。這些門檻要自己訂，本站沒有資料可以說哪個數字才夠。",
+        "反例｜每次虧錢就重設模擬帳戶，只留下賺錢的那一次。照上面的假設，每次做 20 筆，試四次裡至少一次賺錢的機會約 69%。所以重設過幾次也要記下來，不能只拿最後一次當成績。"
+      ]
     }
   ],
   "glossary": [
@@ -164,6 +177,54 @@
       "access": "實讀英文官方文件或原作者公開頁",
       "scope": "實讀分數定義、尺度參數與公式，核對二元事件慣用 0–1 的說法。已讀 stable 文件，頁面未核對到初版發布日。",
       "license": "本站繁中選段摘要及原文連結。"
+    },
+    {
+      "title": "Brooks 公開討論區｜什麼時候可以開始用真錢",
+      "originalTitle": "When to start trading ..?",
+      "url": "https://www.brookstradingcourse.com/support-forum/how-long-to-become-profitable/when-to-start-trading/",
+      "author": "No One、Eric Gott、BTC Admin 等",
+      "language": "英文",
+      "published": "2020-06-15",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字。 討論自 2020-06-15 到 2022-10-17。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brooks 公開討論區｜新手求助",
+      "originalTitle": "Newbie SOS",
+      "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/newbie-sos/",
+      "author": "Axel Shaw、Tarun Nagpal、Marcus、Michiel 等",
+      "language": "英文",
+      "published": "2022-12-10",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串 9 則文字。 討論自 2022-12-10 到 12-15。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brooks 公開討論區｜上完課之後怎麼練",
+      "originalTitle": "Steps to proceed after the course?",
+      "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/steps-to-proceed-after-the-course/",
+      "author": "Ceylonite、Chris Vedral、Kevin、Andrew Stanton 等",
+      "language": "英文",
+      "published": "2024-08-22",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串 13 則文字；附圖未看。 討論自 2024-08-22 到 11-25。",
+      "license": "本站繁中摘要及原文連結。"
+    },
+    {
+      "title": "Brooks 公開討論區｜越做越差怎麼辦",
+      "originalTitle": "Frustration",
+      "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/frustration/",
+      "author": "Riembaus、Abir Chatterjee、David Kalinov 等",
+      "language": "英文",
+      "published": "2021-12-16",
+      "checked": "2026-12-24",
+      "access": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串 14 則文字。 討論自 2021-12-16 到 2022-02-10。",
+      "license": "本站繁中摘要及原文連結。"
     }
   ],
   "courseRefs": [],
@@ -231,6 +292,16 @@
       ],
       "answerIndex": 0,
       "explanation": "這一筆結果是 1，所以（0.25 − 1）²＝0.5625。B 的 0.1875 是全部八筆平方差的平均。"
+    },
+    {
+      "question": "一套做法長期平均每筆虧 0.1R，做 20 筆後帳面賺錢的機會約 25%。有人重設四次模擬帳戶，終於有一次賺錢。這說明了什麼？",
+      "choices": [
+        "已經找到會賺錢的做法",
+        "四次裡至少一次賺錢的機會本來就約 69%，還不能說明做法有效",
+        "再多重設幾次，結果會更可靠"
+      ],
+      "answerIndex": 1,
+      "explanation": "每次約有 75% 的機會不賺錢，四次都不賺錢約是 0.75 的四次方，也就是 31% 左右，所以至少一次賺錢約 69%。重設的次數要一起記，才看得出是不是運氣。"
     }
   ],
   "contentRevisions": [
@@ -258,6 +329,11 @@
       "id": "content-batch142",
       "date": "2026-12-24",
       "note": "用詞校正：「原圖」「原題」改成讀者看得懂的說法；內容不變。"
+    },
+    {
+      "id": "content-batch145",
+      "date": "2026-12-24",
+      "note": "新增一節：模擬賺錢了可以換真錢嗎？對照討論區的說法，並算出會虧錢的做法在 20 筆後仍有約 25% 的機會帳面賺錢。"
     }
   ]
 }

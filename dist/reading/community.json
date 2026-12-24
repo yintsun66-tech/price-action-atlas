@@ -4,6 +4,84 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brooks-forum-steps-after-course-2024",
+      "platform": "Brooks Trading Course 公開支援論壇",
+      "kind": "community",
+      "language": "en",
+      "author": "Ceylonite、Chris Vedral、Kevin、Andrew Stanton 等",
+      "title": "上完課之後怎麼練？會員各自的做法",
+      "originalTitle": "Steps to proceed after the course?",
+      "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/steps-to-proceed-after-the-course/",
+      "published": "2024-08-22",
+      "dateNote": "討論自 2024-08-22 到 11-25。 舊文新收錄。",
+      "summary": "有人先練一種設定和一個週期，有人逐根揭開日線，有人把截圖依型態分資料夾。也有人提醒，TradingView 的回放只用收盤價買賣。",
+      "figure": {
+        "src": "images/study/sim-profit-by-luck.svg",
+        "alt": "沒有優勢的做法，賺賠各半、每筆成本 0.1R。做完 10、20、50、100、200 筆，帳面賺錢的機會約為 38%、25%、24%、14%、7%。",
+        "caption": "本站試算的例子，用的是假設的勝率與成本，不是論壇的統計。"
+      },
+      "access": "實讀全串 13 則文字；附圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "十三則回覆，寫出各自的練習步驟和工具限制。",
+        "learning": "挑一種做法先練，並記下回放的成交和真實有什麼差別。",
+        "limits": "個人經驗，沒有附學習成效，也沒有課程團隊的回覆。",
+        "engagement": "回覆數與瀏覽數不是準確率。"
+      },
+      "related": [
+        "practice-replay-evidence",
+        "practice-pattern-laboratory",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "練習方法",
+        "回放",
+        "日誌"
+      ],
+      "batch": 145,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "brooks-forum-when-to-start-2020",
+      "platform": "Brooks Trading Course 公開支援論壇",
+      "kind": "community",
+      "language": "en",
+      "author": "No One、Eric Gott、BTC Admin 等",
+      "title": "模擬做到什麼程度，才用真錢？",
+      "originalTitle": "When to start trading ..?",
+      "url": "https://www.brookstradingcourse.com/support-forum/how-long-to-become-profitable/when-to-start-trading/",
+      "published": "2020-06-15",
+      "dateNote": "討論自 2020-06-15 到 2022-10-17。 舊文新收錄。",
+      "summary": "有會員說三到六個月，管理員說要看經驗和模擬的結果。大家都建議從微型合約開始，但沒有人說明要做幾筆才夠。",
+      "figure": {
+        "src": "images/study/sim-profit-by-luck.svg",
+        "alt": "沒有優勢的做法，賺賠各半、每筆成本 0.1R。做完 10、20、50、100、200 筆，帳面賺錢的機會約為 38%、25%、24%、14%、7%。",
+        "caption": "本站試算的例子，用的是假設的勝率與成本，不是論壇的統計。"
+      },
+      "access": "實讀全串文字。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "問題是初學者最常問的，回答有會員也有管理員。",
+        "learning": "先訂好筆數、每筆平均和最大回落，再決定要不要換真單。",
+        "limits": "個人意見，沒有附統計；Al Brooks 本人沒有回覆。",
+        "engagement": "回覆數與瀏覽數不是準確率。"
+      },
+      "related": [
+        "pa3-winrate-uncertainty",
+        "practice-replay-evidence",
+        "practice-risk-in-r"
+      ],
+      "tags": [
+        "模擬",
+        "真單",
+        "樣本數"
+      ],
+      "batch": 145,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "finlab-atr-trailing-tw",
       "platform": "FinLab 部落格",
       "kind": "author",
@@ -3892,6 +3970,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 145,
+      "title": "第一百四十五批｜2026-12-24 模擬做到什麼程度才用真錢"
+    },
+    {
       "batch": 143,
       "title": "第一百四十三批｜2026-12-24 兩個相反的追蹤停損測試"
     },
@@ -4037,20 +4119,20 @@
     }
   ],
   "intro": {
-    "heading": "兩個測試結論相反，先看問的是不是同一題",
-    "text": "2026-12-24 加入 TradingView 與 FinLab 各一篇追蹤停損的回測。兩篇都是作者自述的結果，本站沒有重做。",
+    "heading": "模擬賺錢，可能只是運氣",
+    "text": "2026-12-24 加入 Brooks 公開討論區的兩串：什麼時候可以用真錢，以及上完課之後怎麼練。都是會員的個人經驗，沒有附統計。",
     "links": [
       {
-        "id": "pp2-target-trailing",
-        "label": "固定目標與追蹤停損"
+        "id": "pa3-winrate-uncertainty",
+        "label": "模擬賺錢了，可以換真錢嗎"
       },
       {
-        "id": "practice-tick-time-transfer",
-        "label": "搬別人的門檻之前"
+        "id": "practice-replay-evidence",
+        "label": "回放和真實成交的差別"
       },
       {
-        "id": "wyckoff-effort",
-        "label": "成交量要和誰比"
+        "id": "practice-risk-in-r",
+        "label": "先算每筆風險"
       }
     ]
   }

@@ -1,5 +1,87 @@
 [
   {
+    "id": "7adae090d59a65aee059",
+    "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+    "sourceTitle": "Logs Data Model",
+    "titleZh": "OpenTelemetry｜分開記事件時間與觀測時間",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "原始系統的事件時間記為 Timestamp；收集系統實際觀察事件的時間記為 ObservedTimestamp。若原始事件時間不詳，可以保留空值。兩個時間可以一致，也可以因資料來自外部而不同。",
+    "readScope": "實讀欄位表、Timestamp 及 ObservedTimestamp；對照專案的簡中日誌概念頁。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "practice-journal-before-after",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "otel-log-time-fields"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "otel-log-time-fields",
+        "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+        "sourceTitle": "Logs Data Model",
+        "sourceTitleZh": "OpenTelemetry｜分開記事件時間與觀測時間",
+        "authorConfirmed": "OpenTelemetry 專案貢獻者",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "公開規格頁標為 Stable；未核實個別發布／修訂日期。",
+        "readScope": "實讀欄位表、Timestamp 及 ObservedTimestamp；對照專案的簡中日誌概念頁。",
+        "summaryZh": "原始系統的事件時間記為 Timestamp；收集系統實際觀察事件的時間記為 ObservedTimestamp。若原始事件時間不詳，可以保留空值。兩個時間可以一致，也可以因資料來自外部而不同。",
+        "keyPointsZh": [
+          "保留時間由哪一套時鐘記下。引入行情觀察時，事件何時發生與本機何時取得資料是兩個欄位。"
+        ],
+        "limitsZh": "這是日誌資料模型；本站另加日誌寫入時間。此教材未部署 OpenTelemetry，也未測量任何行情來源的延遲。",
+        "shortExcerpt": {
+          "en": "Time when the event was observed by the collection system.",
+          "zh": "收集系統觀察到事件的時間。",
+          "scope": "規格對 ObservedTimestamp 的定義。"
+        },
+        "evidence": {
+          "urls": [
+            "https://opentelemetry.io/docs/specs/otel/logs/data-model/#field-observedtimestamp",
+            "https://opentelemetry.io/zh/docs/concepts/signals/logs/"
+          ],
+          "accessMethod": "直接讀取公開英文規格及簡中對照",
+          "scope": "欄位定義，未搬用規格全文。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開規格頁標為 Stable；未核實個別發布／修訂日期。",
+    "keyPointsZh": [
+      "保留時間由哪一套時鐘記下。引入行情觀察時，事件何時發生與本機何時取得資料是兩個欄位。"
+    ],
+    "limitsZh": "這是日誌資料模型；本站另加日誌寫入時間。此教材未部署 OpenTelemetry，也未測量任何行情來源的延遲。",
+    "evidence": {
+      "urls": [
+        "https://opentelemetry.io/docs/specs/otel/logs/data-model/#field-observedtimestamp",
+        "https://opentelemetry.io/zh/docs/concepts/signals/logs/"
+      ],
+      "accessMethod": "直接讀取公開英文規格及簡中對照",
+      "scope": "欄位定義，未搬用規格全文。"
+    },
+    "shortExcerpt": {
+      "en": "Time when the event was observed by the collection system.",
+      "zh": "收集系統觀察到事件的時間。",
+      "scope": "規格對 ObservedTimestamp 的定義。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "OpenTelemetry 專案貢獻者"
+  },
+  {
     "id": "7c97139717793ca66ee3",
     "url": "https://arxiv.org/abs/1011.6402",
     "sourceTitle": "The Price Impact of Order Book Events",
@@ -5155,6 +5237,79 @@
     "authorConfirmed": "Sierra Chart"
   },
   {
+    "id": "a1afe0289a9b2c6c996a",
+    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/newbie-sos/",
+    "sourceTitle": "Newbie SOS",
+    "titleZh": "Brooks 公開討論區｜新手求助",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "會員的建議不一：有人說每學一課就去模擬，有人說自己模擬做太久是錯誤，也有人說五分鐘圖的模擬用處不大。",
+    "readScope": "實讀全串 9 則文字。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-newbie-sos-2022"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-newbie-sos-2022",
+        "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/newbie-sos/",
+        "sourceTitle": "Newbie SOS",
+        "sourceTitleZh": "Brooks 公開討論區｜新手求助",
+        "authorConfirmed": "Axel Shaw、Tarun Nagpal、Marcus、Michiel 等",
+        "published": "2022-12-10",
+        "dateNoteZh": "討論自 2022-12-10 到 12-15。",
+        "readScope": "實讀全串 9 則文字。",
+        "summaryZh": "會員的建議不一：有人說每學一課就去模擬，有人說自己模擬做太久是錯誤，也有人說五分鐘圖的模擬用處不大。",
+        "keyPointsZh": [
+          "Tarun Nagpal 說，穩定獲利之前維持小部位；他說的穩定是勝率至少六到八成。",
+          "Michiel 建議每月先訂好能虧多少，虧完就回去模擬。"
+        ],
+        "limitsZh": "個人意見，沒有附統計，也沒有課程團隊的回覆。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/newbie-sos/"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全串 9 則文字。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2022-12-10",
+    "dateNoteZh": "討論自 2022-12-10 到 12-15。",
+    "keyPointsZh": [
+      "Tarun Nagpal 說，穩定獲利之前維持小部位；他說的穩定是勝率至少六到八成。",
+      "Michiel 建議每月先訂好能虧多少，虧完就回去模擬。"
+    ],
+    "limitsZh": "個人意見，沒有附統計，也沒有課程團隊的回覆。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/newbie-sos/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串 9 則文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Axel Shaw、Tarun Nagpal、Marcus、Michiel 等"
+  },
+  {
     "id": "a1b9ad0e3b10676d855d",
     "url": "https://www.brookstradingcourse.com/analysis/emini-pullback-likely-on-daily/",
     "sourceTitle": "Emini Pullback Likely on Daily",
@@ -8760,190 +8915,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "CME Group Client Systems Wiki"
-  },
-  {
-    "id": "ba75a0a9c3bb01bd0e3b",
-    "url": "https://www.brookstradingcourse.com/trade-price-action/",
-    "sourceTitle": "Brooks Trading Course Videos Index",
-    "titleZh": "Brooks 主課程公開課綱：基礎部分選讀",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "公開課綱由術語、圖表、市場與個人準備開始，再進入訊號棒、回檔計數、買賣壓力、缺口及市場週期。單元標題可用來尋找相關補讀，但標題本身無法證明某個外部交易規則或機率數字出自該影片。",
-    "readScope": "本次讀取課綱頁首、01–11 及 12A–13A 起始項目的標題與主題；未逐項翻譯全部課綱或觀看付費影片。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "b-index"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "brooks",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "b-index"
-      }
-    ],
-    "resourceIds": [
-      "b-index"
-    ],
-    "legacyObservations": [
-      {
-        "id": "b-index",
-        "scope": "公開目錄已核對",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "b-index",
-        "url": "https://www.brookstradingcourse.com/trade-price-action/",
-        "sourceTitle": "Brooks Trading Course Videos Index",
-        "sourceTitleZh": "Brooks 主課程公開課綱：基礎部分選讀",
-        "checked": "2026-10-29",
-        "published": null,
-        "status": "intro-only",
-        "readScope": "本次讀取課綱頁首、01–11 及 12A–13A 起始項目的標題與主題；未逐項翻譯全部課綱或觀看付費影片。",
-        "summaryZh": "公開課綱由術語、圖表、市場與個人準備開始，再進入訊號棒、回檔計數、買賣壓力、缺口及市場週期。單元標題可用來尋找相關補讀，但標題本身無法證明某個外部交易規則或機率數字出自該影片。",
-        "keyPointsZh": [
-          "主課程與 Forex 版本分別查核；字幕供應公告不等於本站已取得字幕。"
-        ],
-        "limitsZh": "僅公開課綱指定部分摘要；付費影片、逐字稿與其餘課綱仍需另行處理。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/trade-price-action/"
-          ],
-          "accessMethod": "實際讀取英文官方公開課綱",
-          "scope": "Getting Started、Charting Analysis、Market Cycle 起始項目；未宣稱全課綱已讀完。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main（主課程）／共用價格行為基礎",
-            "unit": "12A",
-            "topic": "市場週期",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
-            "relation": "相關主題補讀；課綱可核對單元標題，不代表已觀看影片。"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main（主課程）／共用價格行為基礎",
-        "unit": "12A",
-        "topic": "市場週期",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-12a-market-cycle/",
-        "relation": "相關主題補讀；課綱可核對單元標題，不代表已觀看影片。"
-      }
-    ],
-    "titleNote": "",
-    "authors": [
-      "Al Brooks"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [
-      "主課程與 Forex 版本分別查核；字幕供應公告不等於本站已取得字幕。"
-    ],
-    "limitsZh": "僅公開課綱指定部分摘要；付費影片、逐字稿與其餘課綱仍需另行處理。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/trade-price-action/"
-      ],
-      "accessMethod": "實際讀取英文官方公開課綱",
-      "scope": "Getting Started、Charting Analysis、Market Cycle 起始項目；未宣稱全課綱已讀完。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "baedc242668c452e67ea",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-weak-high-1-buy-signal-bar-8/",
-    "sourceTitle": "Emini Weak High 1 Buy Signal Bar",
-    "titleZh": "Brad Wolff｜2025-07-09 漲勢後段的 High 1 訊號",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "內包棒形成 High 1，但出現在漲勢後段。作者預期高點上方有賣方。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-243677"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 53
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-243677"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-243677"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-243677",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-243677",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-weak-high-1-buy-signal-bar-8/",
-        "sourceTitle": "Emini Weak High 1 Buy Signal Bar",
-        "sourceTitleZh": "Brad Wolff｜2025-07-09 漲勢後段的 High 1 訊號",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-07-09",
-        "dateNoteZh": "頁面標示 2025-07-09；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "內包棒形成 High 1，但出現在漲勢後段。作者預期高點上方有賣方。",
-        "keyPointsZh": [
-          "只用來判定 6 月的結果，不計分。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-weak-high-1-buy-signal-bar-8/"
-          ],
-          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-07-09",
-    "dateNoteZh": "頁面標示 2025-07-09；沒有修訂日。",
-    "keyPointsZh": [
-      "只用來判定 6 月的結果，不計分。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-weak-high-1-buy-signal-bar-8/"
-      ],
-      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
   }
 ]

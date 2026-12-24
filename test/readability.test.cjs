@@ -605,9 +605,9 @@ test('同平均機率仍能得到不同校準點與二元分數',()=>{
   assert.deepEqual([pA,pB,pC].map(mean),[.5,.5,.5]);
   assert.deepEqual([pA,pB,pC].map(brier),[.25,.1875,.4375]);
   assert.deepEqual([.25,.75].map(p=>mean(y.filter((_,i)=>pC[i]===p))),[.75,.25]);
-  assert.equal(event.sections.at(-1).paragraphs[0],scoreArticle.sections.at(-1).paragraphs[0]);
+  assert.equal(event.sections.at(-1).paragraphs[0],scoreArticle.sections.filter(section => !section.heading.includes('可以換真錢嗎')).at(-1).paragraphs[0]);
   assert.match(event.caseQuiz.at(-1).explanation,/3／4 成立，為 75%/);
-  assert.match(scoreArticle.caseQuiz.at(-1).explanation,/0\.5625.*0\.1875/);
+  assert.match(scoreArticle.caseQuiz.filter(quiz => !quiz.question.includes('重設四次模擬帳戶')).at(-1).explanation,/0\.5625.*0\.1875/);
   const figures=JSON.parse(read('reading/figures.json'));
   const figure=figures.figures.find(item=>item.id==='forecast-calibration-eight-candidates');
   assert.equal(figure.afterSection,event.sections.length-1);
@@ -1953,4 +1953,15 @@ test('連到一張選讀卡時只多顯示那一張', () => {
   assert.deepEqual(cards.filter(card => !card.hidden).map(card => card.id), ['community-c0', 'community-c1', 'community-c2', 'community-c3', 'community-c8']);
   assert.ok(cards[8].seen);
   assert.match(parts.status.textContent, /顯示 5 \/ 10/);
+});
+
+test('模擬賺錢的機率由二項分布算出，文章、圖與自測相同', () => {
+  const {profitable} = require('../scripts/study-figures-batch145.cjs');
+  const shown = [10, 20, 50, 100, 200].map(count => Math.round(profitable(count) * 100) + '%');
+  assert.deepEqual(shown, ['38%', '25%', '24%', '14%', '7%']);
+  assert.equal(Math.round((1 - (1 - profitable(20)) ** 4) * 100), 69);
+  const lesson = articles.find(item => item.id === 'pa3-winrate-uncertainty'), text = lesson.sections.find(section => section.heading.includes('可以換真錢嗎')).paragraphs.join('');
+  for (const value of [...shown.slice(1), '69%', '沒有附統計', 'Al Brooks 本人沒有']) assert.ok(text.includes(value), value);
+  for (const value of shown) assert.ok(figureText('sim-profit-by-luck').includes(value), value);
+  assert.match(lesson.caseQuiz.at(-1).explanation, /69%/);
 });

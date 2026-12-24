@@ -1,5 +1,91 @@
 [
   {
+    "id": "355da209ad51e5736fe9",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-bull-flag-on-daily-chart/",
+    "sourceTitle": "Emini Bull Flag on Daily Chart",
+    "titleZh": "Brad Wolff｜2025-06-03 區間在均線之上，看成多方旗形",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "前一天收在高點附近，作者把均線上方的區間看成旗形；就算當天令人失望，低點下方可能仍有人買。本站的紀錄：附條件。",
+    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-239818"
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-podcast-to-hypothesis",
+        "index": 30
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-239818"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-239818"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-239818",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-239818",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-bull-flag-on-daily-chart/",
+        "sourceTitle": "Emini Bull Flag on Daily Chart",
+        "sourceTitleZh": "Brad Wolff｜2025-06-03 區間在均線之上，看成多方旗形",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2025-06-03",
+        "dateNoteZh": "頁面標示 2025-06-03；沒有修訂日。",
+        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+        "summaryZh": "前一天收在高點附近，作者把均線上方的區間看成旗形；就算當天令人失望，低點下方可能仍有人買。本站的紀錄：附條件。",
+        "keyPointsZh": [
+          "「就算……也可能」是附條件的說法，條件沒出現就不能核對。"
+        ],
+        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-bull-flag-on-daily-chart/"
+          ],
+          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+          "scope": "日線與五分鐘書面盤勢。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2025-06-03",
+    "dateNoteZh": "頁面標示 2025-06-03；沒有修訂日。",
+    "keyPointsZh": [
+      "「就算……也可能」是附條件的說法，條件沒出現就不能核對。"
+    ],
+    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-bull-flag-on-daily-chart/"
+      ],
+      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "日線與五分鐘書面盤勢。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
     "id": "35e2e313c230833b36e5",
     "url": "https://quantdata.uk/research/al-brooks-price-action-tested",
     "sourceTitle": "Al Brooks price action, tested against 3,946 trading days",
@@ -8466,87 +8552,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Al Brooks"
-  },
-  {
-    "id": "7adae090d59a65aee059",
-    "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
-    "sourceTitle": "Logs Data Model",
-    "titleZh": "OpenTelemetry｜分開記事件時間與觀測時間",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "原始系統的事件時間記為 Timestamp；收集系統實際觀察事件的時間記為 ObservedTimestamp。若原始事件時間不詳，可以保留空值。兩個時間可以一致，也可以因資料來自外部而不同。",
-    "readScope": "實讀欄位表、Timestamp 及 ObservedTimestamp；對照專案的簡中日誌概念頁。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-journal-before-after",
-        "index": 1
-      },
-      {
-        "kind": "review",
-        "id": "otel-log-time-fields"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "otel-log-time-fields",
-        "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
-        "sourceTitle": "Logs Data Model",
-        "sourceTitleZh": "OpenTelemetry｜分開記事件時間與觀測時間",
-        "authorConfirmed": "OpenTelemetry 專案貢獻者",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "公開規格頁標為 Stable；未核實個別發布／修訂日期。",
-        "readScope": "實讀欄位表、Timestamp 及 ObservedTimestamp；對照專案的簡中日誌概念頁。",
-        "summaryZh": "原始系統的事件時間記為 Timestamp；收集系統實際觀察事件的時間記為 ObservedTimestamp。若原始事件時間不詳，可以保留空值。兩個時間可以一致，也可以因資料來自外部而不同。",
-        "keyPointsZh": [
-          "保留時間由哪一套時鐘記下。引入行情觀察時，事件何時發生與本機何時取得資料是兩個欄位。"
-        ],
-        "limitsZh": "這是日誌資料模型；本站另加日誌寫入時間。此教材未部署 OpenTelemetry，也未測量任何行情來源的延遲。",
-        "shortExcerpt": {
-          "en": "Time when the event was observed by the collection system.",
-          "zh": "收集系統觀察到事件的時間。",
-          "scope": "規格對 ObservedTimestamp 的定義。"
-        },
-        "evidence": {
-          "urls": [
-            "https://opentelemetry.io/docs/specs/otel/logs/data-model/#field-observedtimestamp",
-            "https://opentelemetry.io/zh/docs/concepts/signals/logs/"
-          ],
-          "accessMethod": "直接讀取公開英文規格及簡中對照",
-          "scope": "欄位定義，未搬用規格全文。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "公開規格頁標為 Stable；未核實個別發布／修訂日期。",
-    "keyPointsZh": [
-      "保留時間由哪一套時鐘記下。引入行情觀察時，事件何時發生與本機何時取得資料是兩個欄位。"
-    ],
-    "limitsZh": "這是日誌資料模型；本站另加日誌寫入時間。此教材未部署 OpenTelemetry，也未測量任何行情來源的延遲。",
-    "evidence": {
-      "urls": [
-        "https://opentelemetry.io/docs/specs/otel/logs/data-model/#field-observedtimestamp",
-        "https://opentelemetry.io/zh/docs/concepts/signals/logs/"
-      ],
-      "accessMethod": "直接讀取公開英文規格及簡中對照",
-      "scope": "欄位定義，未搬用規格全文。"
-    },
-    "shortExcerpt": {
-      "en": "Time when the event was observed by the collection system.",
-      "zh": "收集系統觀察到事件的時間。",
-      "scope": "規格對 ObservedTimestamp 的定義。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "OpenTelemetry 專案貢獻者"
   }
 ]
