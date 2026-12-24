@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="t d">
+<title id="t">18 天裡，有 2 天收在通道外</title>
+<desc id="d">台積電 11/27 到 12/22 的收盤，和前十天收盤算出的布林通道（上下各兩倍標準差）。12/11 收 2,010，低於下緣 2,053；12/21 收 2,195，高於上緣 2,183。其餘 16 天都在通道內。</desc>
+<rect width="640" height="560" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">18 天裡，有 2 天收在通道外</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">台積電；通道用前十天的收盤計算，不含當天</text>
+<rect x="22" y="100" width="596" height="356" rx="16" fill="#fff"/>
+<polygon points="92,164.4 121.4,205.5 150.8,190 180.2,170.9 209.6,148.2 239,127.6 268.4,136.9 297.8,155.3 327.2,153.6 356.6,151.2 386,148.5 415.4,133.2 444.8,142.3 474.2,154 503.6,184.7 533,231.2 562.4,268.8 591.8,254.6 591.8,406.7 562.4,399.5 533,419.9 503.6,437.9 474.2,431.8 444.8,407.9 415.4,387.9 386,350.9 356.6,343.8 327.2,337.6 297.8,323.2 268.4,355.6 239,397.8 209.6,404.5 180.2,399 150.8,393.9 121.4,386.6 92,406.1" fill="#dbe7f2"/>
+<line x1="84" y1="384.6" x2="604" y2="384.6" stroke="#a9bccc" stroke-dasharray="3 6"/><text x="78" y="390.6" font-size="17" text-anchor="end" fill="#4b5d6e">2,000</text>
+<line x1="84" y1="257.7" x2="604" y2="257.7" stroke="#a9bccc" stroke-dasharray="3 6"/><text x="78" y="263.7" font-size="17" text-anchor="end" fill="#4b5d6e">2,200</text>
+<line x1="84" y1="130.7" x2="604" y2="130.7" stroke="#a9bccc" stroke-dasharray="3 6"/><text x="78" y="136.7" font-size="17" text-anchor="end" fill="#4b5d6e">2,400</text>
+<polyline points="92,270.3 121.4,206.9 150.8,206.9 180.2,187.8 209.6,184.7 239,219.6 268.4,295.7 297.8,302.1 327.2,308.4 356.6,314.8 386,378.3 415.4,352.9 444.8,384.6 474.2,371.9 503.6,327.5 533,305.3 562.4,260.8 591.8,292.6" fill="none" stroke="#1f5d99" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="386" cy="378.3" r="9" fill="#9b4a12"/>
+<circle cx="562.4" cy="260.8" r="9" fill="#9b4a12"/>
+<text x="92" y="444" font-size="17" text-anchor="middle" fill="#4b5d6e">11/27</text>
+<text x="239" y="444" font-size="17" text-anchor="middle" fill="#4b5d6e">12/04</text>
+<text x="386" y="444" font-size="17" text-anchor="middle" fill="#4b5d6e">12/11</text>
+<text x="562.4" y="444" font-size="17" text-anchor="middle" fill="#4b5d6e">12/21</text>
+<text x="416" y="422.3" font-size="18" text-anchor="middle" fill="#9b4a12" font-weight="700">12/11 收 2,010</text>
+<text x="574.4" y="226.8" font-size="18" text-anchor="end" fill="#9b4a12" font-weight="700">12/21 收 2,195</text>
+<text x="30" y="492" font-size="19">淺色：上下各兩倍標準差的範圍。</text>
+<text x="30" y="536" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>

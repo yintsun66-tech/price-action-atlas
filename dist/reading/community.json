@@ -4,6 +4,161 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "platform": "PTT Option",
+      "kind": "community",
+      "id": "ptt-friday-the-thirteenth",
+      "author": "ETHZ",
+      "title": "13 號星期五：27 次平均漲 11 點，夠不夠？",
+      "originalTitle": "Fw: [心得] 13號星期五的迷思~~~",
+      "url": "https://www.ptt.cc/bbs/Option/M.1463039567.A.51B.html",
+      "published": "2016-05-12",
+      "dateNote": "2016-05-12 發文，由 Trading 板轉錄到 Option 板。舊文新收錄。",
+      "summary": "作者統計 2001 年起 27 個 13 號星期五的台指期漲跌，並在推文列出每一次的點數。平均約漲 11 點，但靠少數幾次撐著。",
+      "figure": {
+        "src": "images/study/friday-the-thirteenth.svg",
+        "alt": "27 次平均 ＋10.9 點；拿掉漲最多的兩次，平均 ＋0.3 點。",
+        "caption": "點數由原作者列出，平均由本站計算，不是原文的圖。"
+      },
+      "access": "實讀轉錄文與頁面上的推文。",
+      "related": [
+        "pa3-winrate-uncertainty",
+        "brooks-candle-evidence",
+        "school-market-fit"
+      ],
+      "tags": [
+        "樣本數",
+        "標準誤",
+        "台指期"
+      ],
+      "language": "zh-Hant",
+      "translation": "中文文章，本站只做摘要。",
+      "review": {
+        "basis": "列出全部 27 個數字，別人可以重算。",
+        "learning": "平均是正的，還要看次數和每次差多少。",
+        "limits": "沒有平常日子的對照，也沒有扣成本；本站沒有另外核對。",
+        "engagement": "推文多半是玩笑。推文數不當成證明。"
+      },
+      "batch": 156,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "PTT Option",
+      "kind": "community",
+      "id": "ptt-bollinger-95",
+      "author": "ETHZ",
+      "title": "布林通道的兩倍標準差，不是 95% 的機率",
+      "originalTitle": "[心得] 關於布林通道背後統計學原理的謬誤",
+      "url": "https://www.ptt.cc/bbs/Option/M.1349970765.A.2CE.html",
+      "published": "2012-10-11",
+      "dateNote": "2012-10-11 發文，10-12 編輯。舊文新收錄。",
+      "summary": "作者說明，95% 要有可以重複測量的樣本才算得出來，股價沒有這個條件。他不評論這種做法能不能賺錢，只說理由不對。",
+      "figure": {
+        "src": "images/study/band-of-ten-closes.svg",
+        "alt": "台積電 11/27 到 12/22 的收盤和前十天算出的布林通道，12/11 收在下緣之下，12/21 收在上緣之上。",
+        "caption": "本站原創練習圖：18 天裡，有 2 天收在通道外。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀正文與頁面上的推文。",
+      "related": [
+        "bp2-trend-channel",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "布林通道",
+        "標準差",
+        "機率"
+      ],
+      "language": "zh-Hant",
+      "translation": "中文文章，本站只做摘要。",
+      "review": {
+        "basis": "寫出推論的步驟與前提。",
+        "learning": "指標裡有標準差，不代表可以直接換成機率。",
+        "limits": "沒有回測數字；「遠大於 5%」是作者的估計。",
+        "engagement": "推文有人補充柴比雪夫不等式，也有人說會賺錢就好。推文數不當成證明。"
+      },
+      "batch": 156,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "PTT Option",
+      "kind": "community",
+      "id": "ptt-fixed-ten-point-stop",
+      "author": "M0NSTER",
+      "title": "停損固定 10 點，三次都先被掃出場",
+      "originalTitle": "[問題] 新手當沖請益",
+      "url": "https://www.ptt.cc/bbs/Option/M.1414573498.A.22D.html",
+      "published": "2014-10-29",
+      "dateNote": "2014-10-29 發文。舊文新收錄。",
+      "summary": "作者看現貨一分鐘 K 線做台指期，三次進場後都先跌 10 到 15 點，停損出場後才上漲。推文討論停損太近、進場點不好，還是事後才這樣想。",
+      "figure": {
+        "src": "images/study/fixed-stop-touched.svg",
+        "alt": "每天開盤買進：停損 10 元，27 天有 25 天碰到，看對的 11 天有 10 天先出場；20 元 20 天與 6 天；30 元 14 天與 0 天；40 元 11 天與 0 天。",
+        "caption": "本站原創練習圖：停損太近，看對也會被掃出場。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀正文與頁面上的推文。",
+      "related": [
+        "pp2-structural-stop",
+        "practice-plan-not-stop-only",
+        "pa3-stop-execution"
+      ],
+      "tags": [
+        "停損",
+        "當沖",
+        "台指期"
+      ],
+      "language": "zh-Hant",
+      "translation": "中文文章，本站只做摘要。",
+      "review": {
+        "basis": "寫出進場方法、三次進場價與停損點數。",
+        "learning": "停損的距離，要和平常會走的距離比。",
+        "limits": "只有一天、三次交易；沒有對帳單。",
+        "engagement": "推文意見不同：有人建議看前幾根低點，有人說問題在進場。推文數不當成證明。"
+      },
+      "batch": 156,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "PTT Option",
+      "kind": "community",
+      "id": "ptt-made-up-levels",
+      "author": "ETHZ",
+      "title": "五分鐘想出的點位，比每天公布的更接近高低點",
+      "originalTitle": "[心得] \"當沖簡易參考點\"的簡單算法",
+      "url": "https://www.ptt.cc/bbs/Option/M.1356717988.A.372.html",
+      "published": "2012-12-29",
+      "dateNote": "2012-12-29 發文；前一篇是 2012-12-28。舊文新收錄。",
+      "summary": "作者記錄 121 天公布的支撐與壓力，和最高、最低價平均差 28.85 與 25.71 點。他自己用開盤價加減 30 點，只差 18.27 與 15.91 點。",
+      "figure": {
+        "src": "images/study/made-up-levels.svg",
+        "alt": "台指期 121 天：公布的參考點平均差 28.85 與 25.71 點，開盤價加減 30 點差 18.27 與 15.91 點。台積電 26 天：樞軸點差 35.8 與 42.3 元，開盤價加減 30 元差 13.1 與 17.1 元。",
+        "caption": "本站原創練習圖：亂算的點位，誤差反而小。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀前後兩篇正文與推文，以及 KissSad 2013-03-13 的回文。",
+      "related": [
+        "licensed-support-resistance",
+        "practice-pattern-laboratory",
+        "pa3-research-register"
+      ],
+      "tags": [
+        "支撐壓力",
+        "對照組",
+        "台指期"
+      ],
+      "language": "zh-Hant",
+      "translation": "中文文章，本站只做摘要。",
+      "review": {
+        "basis": "寫出誤差的算法、天數，以及自己的公式。",
+        "learning": "說點位很準之前，先和隨便算的點位比。",
+        "limits": "沒有附逐日資料；本站沒有另外核對。有人回文反對這個量法。",
+        "engagement": "推文多數贊成，也有人說參考點不是這樣用。推文數不當成證明。"
+      },
+      "batch": 156,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "ptt-program-trading-2025",
       "platform": "PTT Stock",
       "kind": "community",
@@ -4762,6 +4917,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 156,
+      "title": "第一百五十六批｜2026-12-24 PTT 期權板的四篇舊文"
+    },
+    {
       "batch": 155,
       "title": "第一百五十五批｜2026-12-24 中文作者的統計"
     },
@@ -4939,20 +5098,24 @@
     }
   ],
   "intro": {
-    "heading": "看到勝率，先問平常的日子是多少",
-    "text": "2026-12-24 加入五篇中文文章：兩篇 K 線型態統計，三篇 PTT 的回測與年報。都有自己的數字，也有可以核對的地方。",
+    "heading": "說很準之前，先和隨便算的比",
+    "text": "2026-12-24 加入四篇 PTT 期權板的舊文：公布的點位、固定 10 點的停損、布林通道的 95%，以及 13 號星期五。數字都重算過。",
     "links": [
       {
-        "id": "brooks-candle-evidence",
-        "label": "錘子線有 68% 會漲，比隨便挑一天好嗎"
+        "id": "licensed-support-resistance",
+        "label": "亂算的點位比較接近高低點，代表什麼"
       },
       {
-        "id": "school-market-fit",
-        "label": "台指多單一直換月二十年，賺了多少"
+        "id": "pp2-structural-stop",
+        "label": "停損固定 10 點，為什麼看對還是被掃出場"
       },
       {
-        "id": "pa3-stop-execution",
-        "label": "滑價設 4 點還是 10 點，結果差多少"
+        "id": "bp2-trend-channel",
+        "label": "布林通道的兩倍標準差，是不是 95%"
+      },
+      {
+        "id": "pa3-winrate-uncertainty",
+        "label": "27 次平均賺 11 點，能不能當成規律"
       }
     ]
   }

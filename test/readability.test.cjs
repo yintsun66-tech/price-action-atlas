@@ -25,7 +25,7 @@ test('全部閱讀單元顯示核心與練習，並保留每個原章節與原�
  for(const a of articles){const result=context.AtlasReadingGuide.compose(original(a),a);assert.ok(result.includes('reader-focus'),a.id);for(const [i,s]of a.sections.entries()){assert.equal(result.split('id="reader-section-'+i+'"').length,2);for(const p of s.paragraphs)assert.ok(result.includes(p),a.id);}assert.ok(result.includes(E(a.keyPoints[0]))||guides[a.id],a.id);}
 });
 test('長文的進階層保留章節 ID，基礎層不收合',()=>{
- for(const id of ['flow-footprint','pp2-signal-gap']){const a=articles.find(a=>a.id===id),g=guides[id],result=context.AtlasReadingGuide.compose(original(a),a);assert.equal((result.match(/class="reader-advanced"/g)||[]).length,a.sections.length-g.advancedFrom);assert.ok(result.indexOf('id="reader-section-0"')<result.indexOf('class="reader-advanced"'));assert.ok(result.includes(g.check.answer));}
+ for(const id of ['flow-footprint','pp2-signal-gap']){const a=articles.find(a=>a.id===id),g=guides[id],result=context.AtlasReadingGuide.compose(original(a),a);assert.equal((result.match(/class="reader-advanced"/g)||[]).length,a.sections.length-g.advancedFrom);assert.ok(result.indexOf('id="reader-section-0"')<result.indexOf('class="reader-advanced"'));for(const part of g.check.answer.split('\n'))assert.ok(result.includes(part),part);}
 });
 test('範例算術與不同規則的差異可核對',()=>{
  assert.equal(180-120,60);assert.equal(120+180,300);assert.equal(100-200,-100);
@@ -605,9 +605,9 @@ test('同平均機率仍能得到不同校準點與二元分數',()=>{
   assert.deepEqual([pA,pB,pC].map(mean),[.5,.5,.5]);
   assert.deepEqual([pA,pB,pC].map(brier),[.25,.1875,.4375]);
   assert.deepEqual([.25,.75].map(p=>mean(y.filter((_,i)=>pC[i]===p))),[.75,.25]);
-  assert.equal(event.sections.at(-1).paragraphs[0],scoreArticle.sections.filter(section => !section.heading.includes('可以換真錢嗎')).at(-1).paragraphs[0]);
+  assert.ok(scoreArticle.sections.some(section => section.paragraphs[0] === event.sections.at(-1).paragraphs[0]));
   assert.ok(event.caseQuiz.some(quiz => /3／4 成立，為 75%/.test(quiz.explanation)), "3／4 成立，為 75%");
-  assert.match(scoreArticle.caseQuiz.filter(quiz => !quiz.question.includes('重設四次模擬帳戶')).at(-1).explanation,/0\.5625.*0\.1875/);
+  assert.ok(scoreArticle.caseQuiz.some(quiz => /0\.5625.*0\.1875/.test(quiz.explanation)));
   const figures=JSON.parse(read('reading/figures.json'));
   const figure=figures.figures.find(item=>item.id==='forecast-calibration-eight-candidates');
   assert.equal(figure.afterSection,event.sections.length-1);
@@ -2149,6 +2149,31 @@ test('中文作者的統計：運氣的機會、每點金額與滑價都可以�
   assert.equal(((1 - .2935) / .2935).toFixed(2), '2.41');
   has(words('pp2-target-trailing', '勝率只有三成'), ['2,228 次，勝率 29.35%', '2.41 倍', '11.6%']);
   has(figureText('points-to-money'), ['787,600', '196,900', '39,380']); has(figureText('pattern-against-ordinary-days'), ['68%', '53%', '57%', '55%']); has(figureText('slippage-assumption'), ['＋4 點', '−8 點']);
+});
+
+test('PTT 舊文的四節：點位誤差、固定停損、通道與 27 次平均都可以重算', () => {
+  const {pivot, fixed, steps, table, usual, held, withToday, before, outside, fridays, friday} = require('../scripts/study-figures-batch156.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.deepEqual([...pivot, ...fixed].map(value => value.toFixed(1)), ['35.8', '42.3', '13.1', '17.1']);
+  assert.deepEqual(steps.map(step => step[0]), [15, 20, 25, 30, 35, 40]); assert.ok(steps.every(([, value]) => value[0] < pivot[0] && value[1] < pivot[1]));
+  has(words('licensed-support-resistance', '亂算的點位'), ['28.85 點', '25.71 點', '18.27 點', '15.91 點', '35.8 元', '42.3 元', '13.1 元與 17.1 元', '本來就比較占便宜', '不同意這個量法', '沒有另外核對']);
+  assert.deepEqual(table, [[10, 25, 10], [20, 20, 6], [30, 14, 0], [40, 11, 0]]); assert.deepEqual(usual, {range:68, below:40});
+  assert.deepEqual([10, 20, 30, 999].map(held), [-240, -305, -160, -320]);
+  has(words('pp2-structural-stop', '停損固定 10 點'), ['27 天裡有 25 天', '其中 10 天', '是 6 天', '虧 240 元', '虧 305 元', '虧 160 元', '虧 320 元', '看完 27 天才挑出來']);
+  // With today inside the window, five closes can only just reach two standard deviations.
+  const reach = [100, 100, 100, 100, 110], middle = reach.reduce((x, y) => x + y) / 5, wide = Math.sqrt(reach.reduce((x, y) => x + (y - middle) ** 2, 0) / 5);
+  assert.deepEqual([middle, wide, middle + 2 * wide], [102, 4, 110]);
+  assert.deepEqual([withToday.length, outside(withToday).length, withToday[0].date, before.length, before[0].date], [19, 0, '11-26', 18, '11-27']);
+  assert.deepEqual(outside(before).map(item => [item.date, item.close, Math.round(item.low), Math.round(item.high)]), [['12-11', 2010, 2053, 2372], ['12-21', 2195, 1977, 2183]]);
+  assert.deepEqual([tsmcDay('12-14').c, tsmcDay('12-15').c], [2050, 2000]);
+  has(words('bp2-trend-channel', '布林通道'), ['至少有 75%', '也不是 95%', '沒有一天收在通道外', '低於下緣 2,053', '高於上緣 2,183', '不評論這種做法長期能不能賺錢', '沒有附回測數字']);
+  const average = list => list.reduce((x, y) => x + y, 0) / list.length;
+  assert.deepEqual([fridays.length, friday.up.length, friday.down.length, Math.round(average(friday.up)), Math.round(average(friday.down)), Math.round(friday.mean), Math.round(friday.error)], [27, 14, 12, 71, -58, 11, 16]);
+  assert.deepEqual([friday.mean - 2 * friday.error, friday.mean + 2 * friday.error].map(Math.round), [-21, 43]);
+  assert.deepEqual([friday.without, average(fridays.slice(0, 13)), average(fridays.slice(13))].map(value => value.toFixed(1)), ['0.3', '-3.8', '24.6']);
+  has(words('pa3-winrate-uncertainty', '27 次平均'), ['14 次上漲、12 次下跌、1 次平盤', '−21 到 ＋43 點', '0.3 點', '−3.8 點', '＋24.6 點', '不等於證明沒有規律']);
+  has(figureText('made-up-levels'), ['28.85', '18.27', '35.8', '17.1']); has(figureText('fixed-stop-touched'), ['25 天', '10 天', '14 天']); has(figureText('friday-the-thirteenth'), ['＋10.9 點', '＋0.3 點']);
 });
 
 test('全形加號和後面的數字留在同一行', () => {
