@@ -1,5 +1,62 @@
 [
   {
+    "id": "8dd6f4e1776b474cb308",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119196969",
+    "sourceTitle": "The Evaluation and Optimization of Trading Strategies, 2nd Edition",
+    "titleZh": "交易策略評估與最佳化（第二版）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "pardo"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "91c65725042121b361d3",
+    "url": "https://www.sierrachart.com/SupportBoard.php?PostID=222357",
+    "sourceTitle": "吸收怎麼寫成條件：大 Delta 與價格進展",
+    "titleZh": "吸收怎麼寫成條件：大 Delta 與價格進展",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "留言者以較大 Delta 卻沒有相應價格進展討論吸收，並建議把價位成交量與價格條件一起用於提醒。",
+    "readScope": "已讀指定貼文文字，沒有重製其他回覆或原圖。",
+    "checked": "2026-10-28",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "sierra-absorption"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "binaryduke（自述為工具開發者與訂單流講師）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "留言者以較大 Delta 卻沒有相應價格進展討論吸收，並建議把價位成交量與價格條件一起用於提醒。",
+      "readScope": "已讀指定貼文文字，沒有重製其他回覆或原圖。",
+      "checked": "2026-10-28",
+      "translationScope": "短句翻譯與摘要；留言不等於 Sierra 官方定義。",
+      "cardId": "sierra-absorption"
+    },
+    "published": "2020-06-07",
+    "dateNoteZh": "貼文時間 2020-06-07 14:12:25；原頁未明確標示該貼文時區。"
+  },
+  {
     "id": "92593d7c123abe08b70e",
     "url": "https://www.wiley.com/en-ie/the-art-and-science-of-technical-analysis-market-structure-price-action-and-trading-strategies-p-9781118115121",
     "sourceTitle": "The Art and Science of Technical Analysis",
@@ -3238,61 +3295,5 @@
     "authors": [
       "Brad Wolff"
     ]
-  },
-  {
-    "id": "054163fbb71185779959",
-    "url": "https://www.youtube.com/watch?v=0802triShOo",
-    "sourceTitle": "Bitcoin Breakout Mode Pattern at the EMA on Daily Chart - July 19, 2026",
-    "titleZh": "Brooks 共享影片｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0802triShOo"
-      }
-    ],
-    "resourceIds": [
-      "yt-0802triShOo"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0802triShOo",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "056177ca2016d7afbeeb",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-03c-forex-basics/",
-    "sourceTitle": "外匯基礎",
-    "titleZh": "外匯基礎",
-    "titleCoverage": "existing-label",
-    "status": "members-only",
-    "summaryZh": "",
-    "readScope": "公開頁只有單元標題與會員登入表單；影片沒有看，本站沒有登入。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "外匯基礎"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "accessChecked": "2026-12-24"
   }
 ]

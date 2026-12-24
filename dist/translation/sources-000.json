@@ -5156,6 +5156,93 @@
     "authorConfirmed": "NeilPatel84 提問，John（SC Support）回覆"
   },
   {
+    "id": "1b3317ad80c20ab5ef28",
+    "url": "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/",
+    "sourceTitle": "What’s the difference between stop orders and limit orders?",
+    "titleZh": "Brooks 討論區｜停止單和限價單差在哪裡？",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "管理員說明：要買時，停止單的價格和現價一樣或更高，限價單一樣或更低；要賣則相反。會員 Pratik 說明，事先掛好單比看到突破再按市價快，也不會提早按錯。",
+    "readScope": "實讀全串七則文字；附圖未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 12
+      },
+      {
+        "kind": "community",
+        "id": "brooks-forum-stop-versus-limit"
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-stop-versus-limit"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-stop-versus-limit",
+        "url": "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/",
+        "sourceTitle": "What’s the difference between stop orders and limit orders?",
+        "sourceTitleZh": "Brooks 討論區｜停止單和限價單差在哪裡？",
+        "authorConfirmed": "Tom Tabaczynski、BTC Admin、Adam、Pratik",
+        "published": "2021-12-10",
+        "dateNoteZh": "討論自 2021-12-10 到 12-11，2023-06-25 到 06-27 又有回覆。",
+        "readScope": "實讀全串七則文字；附圖未看。",
+        "summaryZh": "管理員說明：要買時，停止單的價格和現價一樣或更高，限價單一樣或更低；要賣則相反。會員 Pratik 說明，事先掛好單比看到突破再按市價快，也不會提早按錯。",
+        "keyPointsZh": [
+          "最早發問的人用的軟體沒有停止單，只有「條件委託」。",
+          "Adam 問，現價 38 時掛 40 的買進限價單會怎樣，討論串裡沒有人直接回答。"
+        ],
+        "limitsZh": "討論區在第 32 單元「委託」分區；回答的是管理員與會員，不是 Al Brooks。本站沒有看課程影片。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀全串七則文字；附圖未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Tom Tabaczynski、BTC Admin、Adam、Pratik"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "要買時，停止單掛在現價上方，限價單掛在下方；要賣則相反。有人把兩種搞混，因為他用的軟體沒有「停止單」這個名稱。",
+      "readScope": "實讀全串七則文字；附圖未看。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "brooks-forum-stop-versus-limit"
+    },
+    "published": "2021-12-10",
+    "dateNoteZh": "討論自 2021-12-10 到 12-11，2023-06-25 到 06-27 又有回覆。",
+    "keyPointsZh": [
+      "最早發問的人用的軟體沒有停止單，只有「條件委託」。",
+      "Adam 問，現價 38 時掛 40 的買進限價單會怎樣，討論串裡沒有人直接回答。"
+    ],
+    "limitsZh": "討論區在第 32 單元「委託」分區；回答的是管理員與會員，不是 Al Brooks。本站沒有看課程影片。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全串七則文字；附圖未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Tom Tabaczynski、BTC Admin、Adam、Pratik"
+  },
+  {
     "id": "1bfcbf5b124352285b86",
     "url": "https://www.brookstradingcourse.com/analysis/emini-in-tight-trading-range-bom/",
     "sourceTitle": "Emini in Tight Trading Range — Breakout Mode",
@@ -6096,6 +6183,77 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Riembaus、Abir Chatterjee、David Kalinov 等"
+  },
+  {
+    "id": "20c880ec79cc92c2217e",
+    "url": "https://ideas.repec.org/a/cup/jfinqa/v35y2000i04p529-551_00.html",
+    "sourceTitle": "The Accuracy of Trade Classification Rules: Evidence from Nasdaq",
+    "titleZh": "Ellis、Michaely、O’Hara｜判斷主動買賣的規則有多準",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "用那斯達克記有真正方向的資料，檢查三種判斷規則。用報價判斷的正確率是 76.4%，用價格升降是 77.66%，Lee-Ready 規則是 81.05%。",
+    "readScope": "只讀公開摘要；論文全文沒有讀。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 18
+      },
+      {
+        "kind": "review",
+        "id": "ellis-trade-classification-2000"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "ellis-trade-classification-2000",
+        "url": "https://ideas.repec.org/a/cup/jfinqa/v35y2000i04p529-551_00.html",
+        "sourceTitle": "The Accuracy of Trade Classification Rules: Evidence from Nasdaq",
+        "sourceTitleZh": "Ellis、Michaely、O’Hara｜判斷主動買賣的規則有多準",
+        "authorConfirmed": "Katrina Ellis、Roni Michaely、Maureen O’Hara",
+        "published": "2000-12",
+        "dateNoteZh": "Journal of Financial and Quantitative Analysis 第 35 卷第 4 期，2000 年 12 月。",
+        "readScope": "只讀公開摘要；論文全文沒有讀。",
+        "summaryZh": "用那斯達克記有真正方向的資料，檢查三種判斷規則。用報價判斷的正確率是 76.4%，用價格升降是 77.66%，Lee-Ready 規則是 81.05%。",
+        "keyPointsZh": [
+          "摘要說，在買賣報價之間成交的單，各種規則都很難判斷。"
+        ],
+        "limitsZh": "只有摘要；摘要沒有寫樣本日期。那斯達克當時的交易方式和現在不同。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://ideas.repec.org/a/cup/jfinqa/v35y2000i04p529-551_00.html"
+          ],
+          "accessMethod": "經網頁擷取閱讀公開摘要",
+          "scope": "只讀公開摘要。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2000-12",
+    "dateNoteZh": "Journal of Financial and Quantitative Analysis 第 35 卷第 4 期，2000 年 12 月。",
+    "keyPointsZh": [
+      "摘要說，在買賣報價之間成交的單，各種規則都很難判斷。"
+    ],
+    "limitsZh": "只有摘要；摘要沒有寫樣本日期。那斯達克當時的交易方式和現在不同。",
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/a/cup/jfinqa/v35y2000i04p529-551_00.html"
+      ],
+      "accessMethod": "經網頁擷取閱讀公開摘要",
+      "scope": "只讀公開摘要。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Katrina Ellis、Roni Michaely、Maureen O’Hara"
   },
   {
     "id": "20d0d6f65dd0da00922e",
@@ -8722,177 +8880,5 @@
     ],
     "authorConfirmed": "Ali Moin-Afshari",
     "attributionNoteZh": "Ali 客座文章；優越性是作者題名與主張。"
-  },
-  {
-    "id": "306adb10b1769ca6acf9",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-strong-bull-breakout-on-daily/",
-    "sourceTitle": "Emini Strong Bull Breakout on Daily",
-    "titleZh": "Brad Wolff｜2025-06-27 強勢突破，預期幾天內到歷史高點",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "作者說接近歷史高點，未來幾天可能碰到。7/7 的文章寫已經越過 2024 年 12 月的高點。本站的紀錄：符合。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-241415"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 47
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-241415"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-241415"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-241415",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-241415",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-strong-bull-breakout-on-daily/",
-        "sourceTitle": "Emini Strong Bull Breakout on Daily",
-        "sourceTitleZh": "Brad Wolff｜2025-06-27 強勢突破，預期幾天內到歷史高點",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-06-27",
-        "dateNoteZh": "頁面標示 2025-06-27；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "作者說接近歷史高點，未來幾天可能碰到。7/7 的文章寫已經越過 2024 年 12 月的高點。本站的紀錄：符合。",
-        "keyPointsZh": [
-          "目標是一個明確價位，所以容易核對。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-strong-bull-breakout-on-daily/"
-          ],
-          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-06-27",
-    "dateNoteZh": "頁面標示 2025-06-27；沒有修訂日。",
-    "keyPointsZh": [
-      "目標是一個明確價位，所以容易核對。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-strong-bull-breakout-on-daily/"
-      ],
-      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "3082ede9e0164f2d73b9",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-below-yesterdays-weak-reversal-bar-2/",
-    "sourceTitle": "Emini Buyers Below Yesterday’s Weak Reversal Bar",
-    "titleZh": "Brad Wolff｜2025-06-17 弱反轉棒下方，預期有人買",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "作者說前一天的反轉棒偏弱，低點下方可能有人買。隔天的文章只寫 6/17 收在低點。本站的紀錄：無法核對。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-241223"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 40
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-241223"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-241223"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-241223",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-241223",
-        "url": "https://www.brookstradingcourse.com/analysis/emini-buyers-below-yesterdays-weak-reversal-bar-2/",
-        "sourceTitle": "Emini Buyers Below Yesterday’s Weak Reversal Bar",
-        "sourceTitleZh": "Brad Wolff｜2025-06-17 弱反轉棒下方，預期有人買",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2025-06-17",
-        "dateNoteZh": "頁面標示 2025-06-17；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "作者說前一天的反轉棒偏弱，低點下方可能有人買。隔天的文章只寫 6/17 收在低點。本站的紀錄：無法核對。",
-        "keyPointsZh": [
-          "後續文章沒有說買方在哪裡出現，只能記無法核對。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/emini-buyers-below-yesterdays-weak-reversal-bar-2/"
-          ],
-          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2025-06-17",
-    "dateNoteZh": "頁面標示 2025-06-17；沒有修訂日。",
-    "keyPointsZh": [
-      "後續文章沒有說買方在哪裡出現，只能記無法核對。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/emini-buyers-below-yesterdays-weak-reversal-bar-2/"
-      ],
-      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
   }
 ]

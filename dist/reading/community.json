@@ -4,6 +4,45 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brooks-forum-stop-versus-limit",
+      "platform": "Brooks Trading Course 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "Tom Tabaczynski、BTC Admin、Adam、Pratik",
+      "title": "想在更高的價位買，該用哪種單？",
+      "originalTitle": "What’s the difference between stop orders and limit orders?",
+      "url": "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/",
+      "published": "2021-12-10",
+      "dateNote": "討論自 2021-12-10 開始，2023 年 6 月又有回覆。舊文新收錄。",
+      "summary": "要買時，停止單掛在現價上方，限價單掛在下方；要賣則相反。有人把兩種搞混，因為他用的軟體沒有「停止單」這個名稱。",
+      "figure": {
+        "src": "images/study/order-side-of-price.svg",
+        "alt": "現價 2,165。上方是買進停止單與賣出限價單 2,205；下方是買進限價單與賣出停止單 2,135。12/22 最高 2,180，買進停止單 2,205 不會成交。",
+        "caption": "本站原創練習圖：停止單和限價單，在現價的不同邊。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀全串七則文字；附圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "管理員列出各種單的定義，會員說明實際使用時的差別。",
+        "learning": "下單前先看：這張單在現價的哪一邊。",
+        "limits": "回答的是管理員與會員，不是 Al Brooks；本站沒有看課程影片。",
+        "engagement": "四位使用者參與；頁面的觀看數不當成證明。"
+      },
+      "related": [
+        "brooks-order-intent",
+        "pa3-stop-execution",
+        "pp2-signal-gap"
+      ],
+      "tags": [
+        "停止單",
+        "限價單",
+        "委託"
+      ],
+      "batch": 154,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "tv-range-break-distance",
       "platform": "TradingView 公開指標",
       "kind": "community",
@@ -131,7 +170,7 @@
       "url": "https://www.brookstradingcourse.com/support-forum/trading-journals/good-entries-but-still-not-profitable/",
       "published": "2025-03-04",
       "dateNote": "討論自 2025-03-04 到 03-12。舊文新收錄。",
-      "summary": "提問者不設停利，等反向訊號才反手，獲利常常變成打平。會員逐根說明，那天是區間，用停損單追買再反手，容易兩邊都虧。",
+      "summary": "提問者不設停利，等反向訊號才反手，獲利常常變成打平。會員逐根說明，那天是區間，用觸發式進場追買，再反手，容易兩邊都虧。",
       "access": "實讀全串文字；附圖未看。",
       "translation": "提供繁中摘要，沒有全文翻譯。",
       "review": {
@@ -160,12 +199,12 @@
       "kind": "community",
       "language": "en",
       "author": "Peyman、Kevin、Kevvy",
-      "title": "停損單進場，還是掛限價等拉回？",
+      "title": "突破才進場，還是掛限價等拉回？",
       "originalTitle": "Stop order vs Limit order",
       "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/",
       "published": "2024-09-04",
       "dateNote": "討論自 2024-09-04 到 09-05。舊文新收錄。",
-      "summary": "一天 8 筆空單用停損單進場，幾乎沒賺；換一個趨勢日掛限價單，整天沒有成交。兩位會員說明自己怎麼選。",
+      "summary": "一天 8 筆空單都用觸發式進場（stop entry），幾乎沒賺；換一個趨勢日掛限價單，整天沒有成交。兩位會員說明自己怎麼選。",
       "figure": {
         "src": "images/study/limit-fills-weaker-days.svg",
         "alt": "限價單買到的 12/04、12/09、12/10、12/22，收盤都比強勢棒低；沒買到的 11/24、11/30、12/17、12/18 收得更高，12/01 一樣。",
@@ -186,7 +225,7 @@
       ],
       "tags": [
         "限價單",
-        "停損單",
+        "觸發式進場",
         "進場"
       ],
       "batch": 148,
@@ -4539,6 +4578,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 154,
+      "title": "第一百五十四批｜2026-12-24 停止單與限價單"
+    },
+    {
       "batch": 152,
       "title": "第一百五十二批｜2026-12-24 TradingView 的兩份對照統計"
     },
@@ -4708,20 +4751,20 @@
     }
   ],
   "intro": {
-    "heading": "基準不一定是 50%",
-    "text": "2026-12-24 加入兩篇 TradingView 的公開統計。作者都附了對照組：一篇看訂單區塊，一篇看區間突破與彈簧。",
+    "heading": "想在更高的價位買，該用哪種單？",
+    "text": "2026-12-24 加入 Brooks 討論區第 32 單元分區的一串問答：停止單和限價單，各掛在現價的哪一邊。",
     "links": [
+      {
+        "id": "brooks-order-intent",
+        "label": "想等突破才買，掛更高的限價單可以嗎"
+      },
+      {
+        "id": "flow-footprint",
+        "label": "分類有八成是對的，量差會差多少"
+      },
       {
         "id": "ict-event-rates",
         "label": "勝率 54%，為什麼可能比隨便進場差"
-      },
-      {
-        "id": "bp2-failed-breakout",
-        "label": "剛收在區間外，和收得很遠，哪個容易跌回來"
-      },
-      {
-        "id": "practice-context-hypothesis",
-        "label": "大跌的那個月，他每天怎麼改看法"
       }
     ]
   }

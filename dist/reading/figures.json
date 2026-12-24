@@ -2547,6 +2547,37 @@
       "mobileHeight": 520,
       "synthetic": false,
       "afterSection": 10
+    },
+    {
+      "id": "order-side-of-price",
+      "article": "brooks-order-intent",
+      "title": "停止單和限價單，在現價的不同邊",
+      "alt": "現價 2,165。上方是買進停止單與賣出限價單 2,205；下方是買進限價單與賣出停止單 2,135。12/22 最高 2,180，買進停止單 2,205 不會成交。",
+      "caption": "價格是台積電真實日線；委託與成交是假設。",
+      "src": "images/study/order-side-of-price.svg",
+      "width": 640,
+      "height": 610,
+      "mobileSrc": "images/study/order-side-of-price.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 610,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 8
+    },
+    {
+      "id": "misclassified-delta",
+      "article": "flow-footprint",
+      "title": "分類錯兩成，量差可以差很多",
+      "alt": "真實量差 ＋60；兩邊都錯兩成變 ＋36；只有買的錯兩成變 −12；只有賣的錯兩成變 ＋108。總量都是 300 張。",
+      "caption": "張數與錯誤比例都是假設。",
+      "src": "images/study/misclassified-delta.svg",
+      "width": 640,
+      "height": 500,
+      "mobileSrc": "images/study/misclassified-delta.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 500,
+      "synthetic": true,
+      "afterSection": 13
     }
   ]
 }

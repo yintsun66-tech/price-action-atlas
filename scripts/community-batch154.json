@@ -1,0 +1,38 @@
+[
+  {
+    "id": "brooks-forum-stop-versus-limit",
+    "platform": "Brooks Trading Course 公開討論區",
+    "kind": "community",
+    "language": "en",
+    "author": "Tom Tabaczynski、BTC Admin、Adam、Pratik",
+    "title": "想在更高的價位買，該用哪種單？",
+    "originalTitle": "What’s the difference between stop orders and limit orders?",
+    "url": "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/",
+    "published": "2021-12-10",
+    "dateNote": "討論自 2021-12-10 開始，2023 年 6 月又有回覆。舊文新收錄。",
+    "summary": "要買時，停止單掛在現價上方，限價單掛在下方；要賣則相反。有人把兩種搞混，因為他用的軟體沒有「停止單」這個名稱。",
+    "figure": {
+      "src": "images/study/order-side-of-price.svg",
+      "alt": "現價 2,165。上方是買進停止單與賣出限價單 2,205；下方是買進限價單與賣出停止單 2,135。12/22 最高 2,180，買進停止單 2,205 不會成交。",
+      "caption": "本站用台積電真實日線整理；委託與成交是假設，不是原文的圖。"
+    },
+    "access": "實讀全串七則文字；附圖未看。",
+    "translation": "提供繁中摘要，沒有全文翻譯。",
+    "review": {
+      "basis": "管理員列出各種單的定義，會員說明實際使用時的差別。",
+      "learning": "下單前先看：這張單在現價的哪一邊。",
+      "limits": "回答的是管理員與會員，不是 Al Brooks；本站沒有看課程影片。",
+      "engagement": "四位使用者參與；頁面的觀看數不當成證明。"
+    },
+    "related": [
+      "brooks-order-intent",
+      "pa3-stop-execution",
+      "pp2-signal-gap"
+    ],
+    "tags": [
+      "停止單",
+      "限價單",
+      "委託"
+    ]
+  }
+]

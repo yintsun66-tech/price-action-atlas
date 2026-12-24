@@ -2,6 +2,72 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch154-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "新增兩節：想等突破才買時該掛哪種單，以及主動買賣分類的誤差對量差的影響。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-order-intent",
+        "flow-footprint"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/support-forum/32-orders/whats-the-difference-between-stop-orders-and-limit-orders/",
+        "https://ideas.repec.org/a/cup/jfinqa/v35y2000i04p529-551_00.html"
+      ],
+      "notes": [
+        "採用：Brooks 討論區第 32 單元分區一串、Ellis 等人 2000 年論文的公開摘要。",
+        "略過：Brooks 討論區另外三串談區間與限價單的討論，回覆太少，沒有可以核對的內容。",
+        "沒有找到：台指期開盤區間突破的中文回測，搜尋結果只有新聞與單日盤勢。"
+      ]
+    },
+    {
+      "id": "content-batch153-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "更正「stop entry」的譯名、統一八個術語的中文名稱，並改寫多篇文章的開頭導讀。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-pullback-language",
+        "bp2-second-entry",
+        "brooks-scalp-math",
+        "pa3-research-register",
+        "pa3-bayes-evidence",
+        "ict-event-rates",
+        "louie-replay-audit",
+        "wyckoff-cycle",
+        "pa3-session-contract",
+        "brooks-candle-evidence",
+        "brooks-order-intent",
+        "school-same-chart",
+        "practice-risk-in-r",
+        "wyckoff-spring",
+        "community-three-bar-notes",
+        "bp2-breakout-followthrough",
+        "pa3-winrate-uncertainty",
+        "practice-journal-before-after",
+        "pp2-intrabar-path",
+        "bp2-range-location",
+        "practice-replay-evidence",
+        "practice-plan-not-stop-only",
+        "practice-tick-time-transfer",
+        "louie-wait-cancel",
+        "brooks-breakout-test",
+        "flow-footprint",
+        "pp2-signal-gap",
+        "ict-liquidity",
+        "louie-context-pairs"
+      ],
+      "sources": [],
+      "notes": [
+        "更正：v1.111.0 與 v1.112.0 新增的內容，把進場用的「stop entry」寫成「停損單進場」。它的用途是進場，已改為「觸發式進場（stop entry）」，包括兩篇文章、兩張選讀卡與兩筆來源摘要。",
+        "後續延續、開高低收、彈簧、偷看未來偏誤、逐單委託資料、失效條件、對帳、觸發，八個術語在不同文章原本有不同的中文名稱，現在一致。",
+        "開頭導讀支援分段；依句子長度排序，改寫排在前面的各篇。"
+      ]
+    },
+    {
       "id": "content-batch152-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

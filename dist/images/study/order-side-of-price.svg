@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="610" viewBox="0 0 640 610" role="img" aria-labelledby="t d">
+<title id="t">停止單和限價單，在現價的不同邊</title>
+<desc id="d">現價 2,165。上方有買進停止單 2,205，漲上來才買；賣出限價單 2,205，漲上來才賣。下方有買進限價單 2,135，跌下來才買；賣出停止單 2,135，跌下來才賣，常用來保護持股。</desc>
+<rect width="640" height="610" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">停止單和限價單，在現價的不同邊</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">以台積電 12/22 開盤價 2,165 元為現價</text>
+<rect x="30" y="104" width="278" height="104" rx="16" fill="#fff"/>
+<text x="48" y="138" font-size="20" font-weight="700" fill="#1f5d99">買進停止單</text>
+<text x="48" y="168" font-size="19">觸發價 2,205</text>
+<text x="48" y="194" font-size="17" fill="#4b5d6e">漲上來才買</text>
+<rect x="332" y="104" width="278" height="104" rx="16" fill="#fff"/>
+<text x="350" y="138" font-size="20" font-weight="700" fill="#9b4a12">賣出限價單</text>
+<text x="350" y="168" font-size="19">限價 2,205</text>
+<text x="350" y="194" font-size="17" fill="#4b5d6e">漲上來才賣</text>
+<line x1="30" y1="252" x2="610" y2="252" stroke="#18394f" stroke-width="3"/>
+<rect x="236" y="230" width="168" height="44" rx="16" fill="#18394f"/>
+<text x="320" y="259" font-size="20" text-anchor="middle" font-weight="700" style="fill:#fff">現價 2,165</text>
+<rect x="30" y="296" width="278" height="104" rx="16" fill="#fff"/>
+<text x="48" y="330" font-size="20" font-weight="700" fill="#1f5d99">買進限價單</text>
+<text x="48" y="360" font-size="19">限價 2,135</text>
+<text x="48" y="386" font-size="17" fill="#4b5d6e">跌下來才買</text>
+<rect x="332" y="296" width="278" height="104" rx="16" fill="#fff"/>
+<text x="350" y="330" font-size="20" font-weight="700" fill="#9b4a12">賣出停止單</text>
+<text x="350" y="360" font-size="19">觸發價 2,135</text>
+<text x="350" y="386" font-size="17" fill="#4b5d6e">跌下來才賣，保護持股</text>
+<text x="30" y="444" font-size="20">12/22 最高 2,180：2,205 的買進停止單不會成交。</text>
+<text x="30" y="476" font-size="20" font-weight="700" fill="#9b4a12">誤掛成限價 2,205，開盤就買在 2,165。</text>
+<text x="30" y="508" font-size="20">當天收 2,145，每股虧 20 元，突破沒有發生。</text>
+<text x="30" y="548" font-size="17" fill="#4b5d6e">委託與成交是假設。</text>
+<text x="30" y="580" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>

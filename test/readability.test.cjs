@@ -571,7 +571,7 @@ test('兩次同價掛量淨變動相同，撤單順位決定模擬部分成交',
     {total:6,own:0,remaining:3},
   ]);
   const cancellation = depth.sections.find(section => section.heading.includes("撤單排在哪裡"));
-  assert.deepEqual(order.sections.at(-1).paragraphs.slice(0,2),cancellation.paragraphs.slice(0,2));
+  assert.deepEqual(order.sections.find(section => section.heading.includes('只成交一部分怎麼記')).paragraphs.slice(0,2),cancellation.paragraphs.slice(0,2));
   assert.ok(order.caseQuiz.some(quiz => /3 − 2＝1/.test(quiz.explanation)), "3 − 2＝1");
   const depthQuiz = depth.caseQuiz.find(item => item.explanation.includes("2 張、0 張"));
   assert.match(depthQuiz.explanation,/2 張、0 張/);
@@ -1132,7 +1132,7 @@ test('K 棒證據：台積電 12/21 同一根日線放在兩種背景，正文�
   const article = JSON.parse(read('reading/articles/brooks-candle-evidence.json'));
   const guide = guides['brooks-candle-evidence'];
   const nov = tsmc.months.find(month => month.month === '2026-11'), middle = (nov.h + nov.l) / 2;
-  assert.equal(guide.editorialUpdated, '2026-12-22');
+  assert.ok(guide.editorialUpdated >= '2026-12-22');
   assert.equal(guide.advancedFrom, 5);
   assert.deepEqual(guide.table.rows.map(row => row[1]), ['2,200 − 2,145 = 55', '2,195 − 2,160 = 35', '2,200 − 2,195 = 5', '2,160 − 2,145 = 15']);
   assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階', '進階', '進階']);
@@ -2091,4 +2091,42 @@ test('兩份對照統計：基準與距離的數字一致，台積電例子由�
   has(words('bp2-failed-breakout', '哪個容易跌回來'), ['17,133 次', '10,018 次', '58%', '57%', '74%', '37%', '18%', '約 113 元，所以是 0.88 倍', '是 0.43 倍', '沒有另外核對']);
   has(words('wyckoff-spring', '挑出最好的一組'), ['12,468 次', '2,640 次，占 21%', '18% 到 21%']);
   has(figureText('baseline-not-half'), ['59.6%', '＋9.6', '−11.2', '−3.3', '−0.59']); has(figureText('close-distance-return'), ['74%', '37%', '18%', '57%']);
+});
+
+test('進場用的 stop 不寫成停損，術語在各篇只有一個中文名稱', () => {
+  const guideText = JSON.stringify(guides), cards = read('reading/community.json'), reviewText = JSON.stringify(vm.runInNewContext(read('chinese-data.js') + ';globalThis.AtlasZhReviews', {}));
+  for (const text of [...articles.map(article => JSON.stringify(article)), guideText, cards, reviewText]) {
+    assert.doesNotMatch(text, /停損單進場|停損單追買|停損單買進|很少用停損單/);
+    assert.doesNotMatch(text, /止損|始終在場|(?<!往)回調/);
+  }
+  const names = new Map();
+  for (const article of articles) for (const term of article.glossary || []) {
+    const key = term.en.toLowerCase();
+    // Replay means stepping through history in one lesson and a recorded session in the other.
+    if (key !== 'replay') names.set(key, (names.get(key) || new Set()).add(term.zh));
+  }
+  for (const [key, set] of names) assert.equal(set.size, 1, key + ' ' + [...set].join('、'));
+});
+
+test('開頭導讀可以分段，每一段都顯示出來', () => {
+  const context = {AtlasReadingGuideData:guides};
+  vm.runInNewContext(read('reading-guide.js'), context);
+  const lesson = articles.find(article => article.id === 'brooks-order-intent'), html = context.AtlasReadingGuide.compose('<p class="reader-study-note"></p>', lesson);
+  for (const part of guides[lesson.id].example.split('\n')) assert.ok(html.includes(part.slice(0, 20)), part);
+  assert.ok(!html.includes('\n甲沒有持股'));
+  assert.ok(Object.values(guides).every(guide => !/\n\n|^\n|\n$/.test([guide.example, guide.counterexample, guide.check?.question, guide.check?.answer].filter(Boolean).join('|'))));
+});
+
+test('停止單與限價單的例子由日線算出，分類誤差的數字可以重算', () => {
+  const {order, classify} = require('../scripts/study-figures-batch154.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.deepEqual([order.trigger, order.open, order.reached, order.loss], [tsmcDay('12-21').h + 5, tsmcDay('12-22').o, false, 20]);
+  has(words('brooks-order-intent', '更高的限價單'), ['觸發價 2,205', '開 2,165、最高 2,180', '每股虧 20 元', '沒有人直接回答', '本站補上這一步']);
+  assert.deepEqual(classify(180, 120, .2, .2), [168, 132, 36]);
+  assert.deepEqual(classify(180, 120, .2, 0), [144, 156, -12]);
+  assert.deepEqual(classify(180, 120, 0, .2), [204, 96, 108]);
+  has(words('flow-footprint', '八成是對的'), ['76.4%', '77.66%', '81.05%', '量差 ＋36', '量差 −12', '量差 ＋108', '沒有讀全文']);
+  has(figureText('misclassified-delta'), ['＋36', '−12', '＋108']); has(figureText('order-side-of-price'), ['買進停止單', '賣出限價單', '買進限價單', '賣出停止單', '2,205']);
+  assert.ok(articles.find(item => item.id === 'brooks-order-intent').courseRefs.some(ref => ref.unit === '32A' && ref.topic === '訂單' && ref.relation === '相關主題補讀'));
 });

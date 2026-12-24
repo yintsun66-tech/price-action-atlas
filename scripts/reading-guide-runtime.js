@@ -4,15 +4,17 @@
  const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  // In the narrow columns of a phone table, a price stays on the same line as its one-character label or its sign (收 2,125, ＋70).
  const cell=v=>E(v).replace(/(^|[^\u4e00-\u9fff])([開高低收約]) (?=−?\d)(?!\d\d\/)/g,'$1$2\u00a0').replace(/[＋+](?=\d)|UTC−(?=\d)/g,'$&\u2060');
+ // A line break in a guide text starts a new paragraph.
+ const P=(v,attributes='',lead='')=>String(v??'').split('\n').map((x,i)=>'<p'+attributes+'>'+(i?'':lead)+E(x)+'</p>').join('');
  const guides=globalThis.AtlasReadingGuideData||{};
  function compose(html,a){
   const g=guides[a.id]||{}, takeaway=g.takeaway||a.keyPoints[0];
   const table=g.table?'<div class="reader-table-wrap"><table class="reader-lesson-table"><caption>'+E(g.table.caption)+'</caption><thead><tr>'+g.table.headers.map(h=>'<th scope="col">'+E(h)+'</th>').join('')+'</tr></thead><tbody>'+g.table.rows.map(r=>'<tr>'+r.map((v,i)=>'<'+(i?'td':'th scope="row"')+'>'+cell(v)+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</tbody></table></div>':'';
-  const check=g.check?'<aside class="reader-selfcheck"><h3>先試著回答</h3><p>'+E(g.check.question)+'</p><details><summary>展開答案與理由</summary><p>'+E(g.check.answer)+'</p></details></aside>':'';
+  const check=g.check?'<aside class="reader-selfcheck"><h3>先試著回答</h3>'+P(g.check.question)+'<details><summary>展開答案與理由</summary>'+P(g.check.answer)+'</details></aside>':'';
   const terms=a.glossary?.length?'<details class="reader-term-preview"><summary>需要術語說明？先看 '+a.glossary.length+' 個關鍵詞</summary><dl>'+a.glossary.map(t=>'<dt><strong>'+E(t.zh)+'（<span lang="en">'+E(t.en)+'</span>）</strong></dt><dd>'+E(t.note)+'</dd>').join('')+'</dl></details>':'';
   const figure=g.figure&&/^images\/study\/[a-z0-9-]+\.svg$/.test(g.figure.src)?'<figure class="reader-guide-figure"><a href="'+E(g.figure.src)+'" target="_blank" rel="noopener noreferrer"><img src="'+E(g.figure.src)+'" alt="'+E(g.figure.alt)+'" loading="lazy"></a><figcaption>'+E(g.figure.caption)+'</figcaption></figure>':'';
   const practice=a.caseQuiz?.some(question=>question.afterBar!=null)?'<p><button type="button" class="btn secondary" data-open-replay>先做逐步練習 →</button></p>':"";
-  const example=g.example?'<p>'+E(g.example)+'</p>'+table+figure+'<p class="reader-counterexample"><strong>反例與界線：</strong>'+E(g.counterexample)+'</p>':'<p class="reader-first-task"><strong>讀完做這一步：</strong>'+E(a.exercise.steps[0])+'</p>';
+  const example=g.example?P(g.example)+table+figure+P(g.counterexample,' class="reader-counterexample"','<strong>反例與界線：</strong>'):'<p class="reader-first-task"><strong>讀完做這一步：</strong>'+E(a.exercise.steps[0])+'</p>';
   const recap=practice?'<details class="reader-overview"><summary>展開完整例題與圖解</summary>'+example+check+'</details>':example;
   const lead='<aside class="reader-compass" aria-label="本篇閱讀重點"><span class="reader-label">這篇先學會一件事</span><h2 id="reader-focus">'+E(g.question||a.title)+'</h2><p><strong>'+E(takeaway)+'</strong></p>'+practice+recap+(practice?"":check)+terms+(g.related?.length?'<nav class="reader-prerequisite" aria-label="相關閱讀"><strong>相關閱讀</strong><ul>'+g.related.map(r=>'<li><a href="#read/'+E(r.id)+'">'+E(r.label)+' →</a></li>').join('')+'</ul></nav>':'')+'</aside>';
   if(Number.isInteger(g.advancedFrom)){

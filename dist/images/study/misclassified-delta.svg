@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img" aria-labelledby="t d">
+<title id="t">分類錯兩成，量差可以差很多</title>
+<desc id="d">真實是主動買 180、賣 120，差 ＋60。兩邊都錯兩成，變成 168、132，差 ＋36。只有買的錯兩成，變成 144、156，差 −12。只有賣的錯兩成，變成 204、96，差 ＋108。</desc>
+<rect width="640" height="500" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">分類錯兩成，量差可以差很多</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">同樣 300 張，分類錯誤之後看到的數字</text>
+<rect x="22" y="100" width="596" height="302" rx="16" fill="#fff"/>
+<text x="42" y="136" font-size="18" fill="#4b5d6e"></text>
+<text x="330" y="136" font-size="18" text-anchor="end" fill="#4b5d6e">主動買</text>
+<text x="446" y="136" font-size="18" text-anchor="end" fill="#4b5d6e">主動賣</text>
+<text x="598" y="136" font-size="18" text-anchor="end" fill="#4b5d6e">量差</text>
+<line x1="42" y1="152" x2="598" y2="152" stroke="#c3d0da" stroke-width="2"/>
+<text x="42" y="196" font-size="19.5" font-weight="700">真實</text>
+<text x="330" y="196" font-size="20" text-anchor="end">180</text>
+<text x="446" y="196" font-size="20" text-anchor="end">120</text>
+<text x="598" y="196" font-size="21" text-anchor="end" font-weight="700" fill="#1f5d99">＋60</text>
+<text x="42" y="252" font-size="19.5" font-weight="700">兩邊都錯兩成</text>
+<text x="330" y="252" font-size="20" text-anchor="end">168</text>
+<text x="446" y="252" font-size="20" text-anchor="end">132</text>
+<text x="598" y="252" font-size="21" text-anchor="end" font-weight="700" fill="#1f5d99">＋36</text>
+<text x="42" y="308" font-size="19.5" font-weight="700">只有買的錯兩成</text>
+<text x="330" y="308" font-size="20" text-anchor="end">144</text>
+<text x="446" y="308" font-size="20" text-anchor="end">156</text>
+<text x="598" y="308" font-size="21" text-anchor="end" font-weight="700" fill="#9b4a12">−12</text>
+<text x="42" y="364" font-size="19.5" font-weight="700">只有賣的錯兩成</text>
+<text x="330" y="364" font-size="20" text-anchor="end">204</text>
+<text x="446" y="364" font-size="20" text-anchor="end">96</text>
+<text x="598" y="364" font-size="21" text-anchor="end" font-weight="700" fill="#1f5d99">＋108</text>
+<text x="30" y="440" font-size="20" font-weight="700">總量都是 300 張，方向卻可能相反。</text>
+<text x="30" y="478" font-size="17" fill="#4b5d6e">張數與錯誤比例都是假設，用來說明影響，不是任何軟體的實測。</text>
+</g>
+</svg>

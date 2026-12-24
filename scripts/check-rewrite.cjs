@@ -49,4 +49,13 @@ for (const file of changed) {
   const guide = item => flat([item?.question, item?.takeaway, item?.example, item?.table, item?.counterexample, item?.check]);
   if (oldGuides[id]) flagged += compare('開頭導讀', guide(oldGuides[id]), guide(newGuides[id]));
 }
+for (const id of Object.keys(newGuides)) {
+  // Lessons whose opening guide changed while the lesson file did not.
+  if (changed.some(file => path.basename(file, '.json') === id) || (only.length && !only.includes(id)) || !oldGuides[id]) continue;
+  const guide = item => flat([item?.question, item?.takeaway, item?.example, item?.table, item?.counterexample, item?.check]);
+  if (guide(oldGuides[id]) === guide(newGuides[id])) continue;
+  lessons++;
+  console.log(id + ' (guide only)');
+  flagged += compare('開頭導讀', guide(oldGuides[id]), guide(newGuides[id]));
+}
 console.log(lessons + ' lessons compared, ' + range + '; ' + flagged + ' places to read again.');

@@ -1,5 +1,177 @@
 [
   {
+    "id": "a6e1ef3fb1ca655e94d9",
+    "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
+    "sourceTitle": "Identifying a second Leg Trap",
+    "titleZh": "Brooks 論壇｜怎麼看出第二段陷阱",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "會員問，兩張圖都是區間裡的多方突破棒，為什麼一張可以買、另一張不行。另一位會員回答，要看第二段走到區間的哪裡：走進上方或下方三分之一，另一邊通常會在那裡進場。",
+    "readScope": "實讀全串兩則；兩張附圖未看到。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "bp2-range-location",
+        "index": 7
+      },
+      {
+        "kind": "community",
+        "id": "brooks-forum-second-leg-trap"
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-second-leg-trap"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-second-leg-trap",
+        "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
+        "sourceTitle": "Identifying a second Leg Trap",
+        "sourceTitleZh": "Brooks 論壇｜怎麼看出第二段陷阱",
+        "authorConfirmed": "Sudeep、Jeff（會員）",
+        "published": "2024-02-02",
+        "dateNoteZh": "原頁以日／月／年標示：提問 2024-02-02，回覆 2024-02-04。",
+        "readScope": "實讀全串兩則；兩張附圖未看到。",
+        "summaryZh": "會員問，兩張圖都是區間裡的多方突破棒，為什麼一張可以買、另一張不行。另一位會員回答，要看第二段走到區間的哪裡：走進上方或下方三分之一，另一邊通常會在那裡進場。",
+        "keyPointsZh": [
+          "同樣是突破棒，位置不同，剩下的空間就不同。"
+        ],
+        "limitsZh": "兩位都是會員，沒有課程團隊確認；問題沒有標示解決。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [
+          {
+            "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+            "unit": "18A",
+            "topic": "交易區間：定義與特徵",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+            "relation": "論壇分區編號為 18；相關主題補讀，本站未觀看付費影片。"
+          }
+        ],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "全串兩則文字。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+        "unit": "18A",
+        "topic": "交易區間：定義與特徵",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
+        "relation": "論壇分區編號為 18；相關主題補讀，本站未觀看付費影片。"
+      }
+    ],
+    "authors": [
+      "Sudeep、Jeff（會員）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "會員比較兩張圖：同樣是多方突破棒，一張可以買，一張不行。另一位會員說，要看第二段走到區間的哪個三分之一。",
+      "readScope": "實讀全串兩則；兩張附圖未看到。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "brooks-forum-second-leg-trap"
+    },
+    "published": "2024-02-02",
+    "dateNoteZh": "原頁以日／月／年標示：提問 2024-02-02，回覆 2024-02-04。",
+    "keyPointsZh": [
+      "同樣是突破棒，位置不同，剩下的空間就不同。"
+    ],
+    "limitsZh": "兩位都是會員，沒有課程團隊確認；問題沒有標示解決。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全串兩則文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sudeep、Jeff（會員）"
+  },
+  {
+    "id": "a734111ff9a48550aa9d",
+    "url": "https://docs.python.org/3/library/zoneinfo.html",
+    "sourceTitle": "zoneinfo — IANA time zone support",
+    "titleZh": "Python｜使用時區資料區分重複的當地時刻",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
+    "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 10
+      },
+      {
+        "kind": "review",
+        "id": "python-zoneinfo-fold"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "python-zoneinfo-fold",
+        "url": "https://docs.python.org/3/library/zoneinfo.html",
+        "sourceTitle": "zoneinfo — IANA time zone support",
+        "sourceTitleZh": "Python｜使用時區資料區分重複的當地時刻",
+        "authorConfirmed": "Python 文件團隊",
+        "published": null,
+        "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
+        "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
+        "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
+        "keyPointsZh": [
+          "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
+        ],
+        "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
+        "evidence": {
+          "urls": [
+            "https://docs.python.org/3/library/zoneinfo.html"
+          ],
+          "accessMethod": "實讀官方英文技術文件",
+          "scope": "fold 與資料來源指定段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
+    "keyPointsZh": [
+      "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
+    ],
+    "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
+    "evidence": {
+      "urls": [
+        "https://docs.python.org/3/library/zoneinfo.html"
+      ],
+      "accessMethod": "實讀官方英文技術文件",
+      "scope": "fold 與資料來源指定段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Python 文件團隊"
+  },
+  {
     "id": "a892a9caba03e37c3bd5",
     "url": "https://www.brookstradingcourse.com/how-to-trade-manual/perfect-trade-setup/",
     "sourceTitle": "Is there a perfect trade setup when trading online?",
@@ -6306,7 +6478,7 @@
     "titleZh": "Brooks 討論區｜突破後延續不夠強，方向算改變了嗎？",
     "titleCoverage": "reviewed-title",
     "status": "body-summary",
-    "summaryZh": "提問者問，反彈收在前高之上，但下一根很弱，始終在場（Always In）的方向算不算改變。會員 Eric 沒有直接給答案，請他重看第 13 單元，並說這個概念看的是方向的強度，不是線型。",
+    "summaryZh": "提問者問，反彈收在前高之上，但下一根很弱，持續方向判斷（Always In）算不算改變。會員 Eric 沒有直接給答案，請他重看第 13 單元，並說這個概念看的是方向的強度，不是線型。",
     "readScope": "實讀全串文字；附圖未看。",
     "checked": "2026-12-24",
     "inventoried": "2026-11-11",
@@ -6328,9 +6500,9 @@
         "published": "2025-05-19",
         "dateNoteZh": "2025-05-19 當天的五則討論。",
         "readScope": "實讀全串文字；附圖未看。",
-        "summaryZh": "提問者問，反彈收在前高之上，但下一根很弱，始終在場（Always In）的方向算不算改變。會員 Eric 沒有直接給答案，請他重看第 13 單元，並說這個概念看的是方向的強度，不是線型。",
+        "summaryZh": "提問者問，反彈收在前高之上，但下一根很弱，持續方向判斷（Always In）算不算改變。會員 Eric 沒有直接給答案，請他重看第 13 單元，並說這個概念看的是方向的強度，不是線型。",
         "keyPointsZh": [
-          "Eric 的說法：始終在場有偏向時，往那一邊走的機率大於 50%。"
+          "Eric 的說法：持續方向判斷有偏向時，往那一邊走的機率大於 50%。"
         ],
         "limitsZh": "會員的解讀，沒有統計；圖沒有標日期。",
         "status": "body-summary",
@@ -6350,7 +6522,7 @@
     "published": "2025-05-19",
     "dateNoteZh": "2025-05-19 當天的五則討論。",
     "keyPointsZh": [
-      "Eric 的說法：始終在場有偏向時，往那一邊走的機率大於 50%。"
+      "Eric 的說法：持續方向判斷有偏向時，往那一邊走的機率大於 50%。"
     ],
     "limitsZh": "會員的解讀，沒有統計；圖沒有標日期。",
     "evidence": {
@@ -8045,151 +8217,5 @@
       "機率語氣校註：文中較近支撐阻力是較可能觸及的目標，屬作者的相對、定性判斷；沒有數值估計或實測分母，不能補成固定勝率。"
     ],
     "authorConfirmed": "Galen Woods"
-  },
-  {
-    "id": "dfafe0282e69d429a562",
-    "url": "https://www.youtube.com/watch?v=guYhIhMkTv8",
-    "sourceTitle": "Brad Wolff - Brooks Trading Room Open House November 1, 2024",
-    "titleZh": "Brad Wolff：Brooks 交易室開放日，2024 年 11 月 1 日（既有標題待影片頁重核）",
-    "titleCoverage": "reviewed-title",
-    "status": "unavailable",
-    "summaryZh": "本輪無法取得內容，尚未完成影片摘要。既有標題只保留為查找線索，不由標題推定片中觀點。",
-    "readScope": "本輪直接開啟影片頁失敗；以精確影片 ID 搜尋無結果。未取得影片說明、字幕或內容。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-guYhIhMkTv8"
-      },
-      {
-        "kind": "review",
-        "id": "yt-guYhIhMkTv8"
-      }
-    ],
-    "resourceIds": [
-      "yt-guYhIhMkTv8"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-guYhIhMkTv8",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "yt-guYhIhMkTv8",
-        "url": "https://www.youtube.com/watch?v=guYhIhMkTv8",
-        "sourceTitle": "Brad Wolff - Brooks Trading Room Open House November 1, 2024",
-        "sourceTitleZh": "Brad Wolff：Brooks 交易室開放日，2024 年 11 月 1 日（既有標題待影片頁重核）",
-        "checked": "2026-10-29",
-        "status": "unavailable",
-        "readScope": "本輪直接開啟影片頁失敗；以精確影片 ID 搜尋無結果。未取得影片說明、字幕或內容。",
-        "summaryZh": "本輪無法取得內容，尚未完成影片摘要。既有標題只保留為查找線索，不由標題推定片中觀點。",
-        "keyPointsZh": [],
-        "limitsZh": "不能稱已看完整場次；官方交易室頁的公開樣片名單不能替代這支影片的內容。",
-        "evidence": {
-          "urls": [
-            "https://www.youtube.com/watch?v=guYhIhMkTv8"
-          ],
-          "accessMethod": "web.open 失敗；精確 ID 搜尋無結果。",
-          "scope": "沒有新取得的影片內容；英文標題沿用既有索引，非本輪影片頁驗證。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": null,
-    "dateNoteZh": "",
-    "keyPointsZh": [],
-    "limitsZh": "不能稱已看完整場次；官方交易室頁的公開樣片名單不能替代這支影片的內容。",
-    "evidence": {
-      "urls": [
-        "https://www.youtube.com/watch?v=guYhIhMkTv8"
-      ],
-      "accessMethod": "web.open 失敗；精確 ID 搜尋無結果。",
-      "scope": "沒有新取得的影片內容；英文標題沿用既有索引，非本輪影片頁驗證。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": []
-  },
-  {
-    "id": "e0033164317708b28e96",
-    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
-    "sourceTitle": "SIM Bar by Bar backtest / Replay Trade Through the Level",
-    "titleZh": "Sierra Chart 支援答覆：回放觸價與排隊估計",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "使用者發現，逐棒模擬與自行要求穿過限價的版本，得到不同結果。官方支援在該回放問題中說明，內建模擬的成交依適用的最佳買價或賣價判定，這類回放不套用排隊位置估計。文件也把內建回放和伺服器模擬服務分開。",
-    "readScope": "實讀第 1 至 4 則貼文，採用第 2 則的支援答覆，並對照產品文件的回放與限價小節。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-12-12",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "brooks-order-intent",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b75-sierra-108175"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b75-sierra-108175",
-        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
-        "sourceTitle": "SIM Bar by Bar backtest / Replay Trade Through the Level",
-        "sourceTitleZh": "Sierra Chart 支援答覆：回放觸價與排隊估計",
-        "authorConfirmed": "John（SC Support）；提問者 Nkrastins",
-        "published": "2026-11-30",
-        "checked": "2026-12-12",
-        "inventoried": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "實讀第 1 至 4 則貼文，採用第 2 則的支援答覆，並對照產品文件的回放與限價小節。",
-        "summaryZh": "使用者發現，逐棒模擬與自行要求穿過限價的版本，得到不同結果。官方支援在該回放問題中說明，內建模擬的成交依適用的最佳買價或賣價判定，這類回放不套用排隊位置估計。文件也把內建回放和伺服器模擬服務分開。",
-        "keyPointsZh": [
-          "比較模擬結果前，記錄是逐棒、回放或伺服器模擬，再核對限價採用的報價及排隊假設。"
-        ],
-        "limitsZh": "限於該平台的指定回放及文件條件。未採用發帖者自述績效、互動數或對交易所所有委託單種的概括。",
-        "dateNoteZh": "論壇列首帖及第 2 則回覆為 2026-11-30，第 3、4 則為 2026-12-03。日期沿用原站顯示。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
-            "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php"
-          ],
-          "accessMethod": "公開支援論壇與官方文件",
-          "scope": "第 2 則支援答覆及《Trade Simulation》的 Using Trade Simulation During Replays、Limit Orders。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2026-11-30",
-    "dateNoteZh": "論壇列首帖及第 2 則回覆為 2026-11-30，第 3、4 則為 2026-12-03。日期沿用原站顯示。",
-    "keyPointsZh": [
-      "比較模擬結果前，記錄是逐棒、回放或伺服器模擬，再核對限價採用的報價及排隊假設。"
-    ],
-    "limitsZh": "限於該平台的指定回放及文件條件。未採用發帖者自述績效、互動數或對交易所所有委託單種的概括。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?ThreadID=108175",
-        "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php"
-      ],
-      "accessMethod": "公開支援論壇與官方文件",
-      "scope": "第 2 則支援答覆及《Trade Simulation》的 Using Trade Simulation During Replays、Limit Orders。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "John（SC Support）；提問者 Nkrastins"
   }
 ]

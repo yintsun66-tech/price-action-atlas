@@ -1,5 +1,226 @@
 [
   {
+    "id": "6a365aedff5c9d2c9eff",
+    "url": "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
+    "sourceTitle": "Fair Value Gaps (HTF)",
+    "titleZh": "TradeSymbiotic｜FVG 的三種回補標記條件",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者列出影線先觸區、收盤留在區內及到達遠端三種條件。設定會改變區塊何時轉為已回補。",
+    "readScope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "ict-fvg",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "tradesymbiotic-fvg-htf-three-mitigation-rules"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "courseRefs": [],
+        "resourceId": "tradesymbiotic-fvg-htf-three-mitigation-rules",
+        "url": "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/",
+        "sourceTitle": "Fair Value Gaps (HTF)",
+        "sourceTitleZh": "TradeSymbiotic｜FVG 的三種回補標記條件",
+        "authorConfirmed": "TradeSymbiotic",
+        "published": "",
+        "dateNoteZh": "未核對發布或修訂的確切日。",
+        "readScope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。",
+        "summaryZh": "作者列出影線先觸區、收盤留在區內及到達遠端三種條件。設定會改變區塊何時轉為已回補。",
+        "limitsZh": "僅讀公開說明，未執行腳本或核驗防重繪宣稱。這些參數是該工具的設計。",
+        "keyPointsZh": [
+          "三種回補狀態由所選設定決定，不能互換。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/"
+          ],
+          "accessMethod": "原作者或平台的公開英文說明",
+          "scope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "未核對發布或修訂的確切日。",
+    "keyPointsZh": [
+      "三種回補狀態由所選設定決定，不能互換。"
+    ],
+    "limitsZh": "僅讀公開說明，未執行腳本或核驗防重繪宣稱。這些參數是該工具的設計。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/ELzQQMm1-Fair-Value-Gaps-HTF/"
+      ],
+      "accessMethod": "原作者或平台的公開英文說明",
+      "scope": "實讀腳本作者的 Mitigation trigger 與三種條件說明。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradeSymbiotic"
+  },
+  {
+    "id": "6b27f6a92edb0bb28ab8",
+    "url": "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf",
+    "sourceTitle": "Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market",
+    "titleZh": "臺灣當沖研究續讀：門檻敏感性與結語",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "第 4.7 節改變納入樣本的交易次數門檻，作者指出平均虧損結論仍相似；結語仍將結果限定於歷史制度所辨識的當沖者。這是門檻敏感性檢查，不代表每種交易方法都無效。",
+    "readScope": "延續前批摘要、導言及第 3、4.1–4.6 節指定文字；新增實讀第 4.7 節與結語（PDF 第 22–23 頁）。附表、全部圖及其餘頁未逐項核對，維持部分摘要。",
+    "checked": "2026-10-30",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "r-traders"
+      },
+      {
+        "kind": "review",
+        "id": "r-traders"
+      },
+      {
+        "kind": "review",
+        "id": "r-traders"
+      },
+      {
+        "kind": "review",
+        "id": "r-traders"
+      }
+    ],
+    "resourceIds": [
+      "r-traders"
+    ],
+    "legacyObservations": [
+      {
+        "id": "r-traders",
+        "scope": "作者公開論文已核對",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "r-traders",
+        "url": "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf",
+        "sourceTitle": "Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market",
+        "sourceTitleZh": "臺灣期貨日內交易者研究：摘要與導言選讀",
+        "checked": "2026-10-29",
+        "published": "2013-04-03",
+        "dateNoteZh": "日期為 PDF 首頁明列的作者版本日，不是正式期刊出版日。",
+        "status": "excerpt-summary",
+        "readScope": "實讀 37 頁作者版本的 PDF 第 1–6 頁（零起算頁 0–5）：摘要、導言及其資料限制；未讀完整實證章節與表格。",
+        "summaryZh": "Kuo 與 Lin 利用事前指定當沖委託的制度辨識交易者。文中 3,470 名個人在 2007 年 10 月至 2008 年 9 月平均累計虧損，扣成本後約 61,500 元、扣成本前約 26,700 元；這是該樣本期間每名交易者的結果，並非每筆虧損。",
+        "keyPointsZh": [
+          "作者未取得詳細保證金帳戶資料；文中報酬代理不能當作每個帳戶的實際資金報酬率。",
+          "過度自信是作者依研究設計作出的解釋，不是單靠一筆虧損就能診斷個人。"
+        ],
+        "limitsZh": "歷史樣本不代表目前所有當沖者、微台或價格行為策略；完整方法與統計仍待續讀，未做本站複算。",
+        "evidence": {
+          "urls": [
+            "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf"
+          ],
+          "accessMethod": "實際讀取大學典藏的英文作者版本 PDF",
+          "scope": "PDF 第 1–6 頁文字；未核對後續全部表格或正式出版版。"
+        },
+        "courseRefs": []
+      },
+      {
+        "resourceId": "r-traders",
+        "url": "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf",
+        "sourceTitle": "Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market",
+        "sourceTitleZh": "臺灣期貨當沖研究續讀：樣本定義、成本與口數",
+        "checked": "2026-10-30",
+        "published": "2013-04-03",
+        "dateNoteZh": "作者版本日，不是正式期刊出版日。",
+        "status": "excerpt-summary",
+        "readScope": "保留前批 PDF 第 1–6 頁；本批續讀第 3 節與第 4.1–4.6 節指定文字（PDF 第 9–21 頁一帶）。未核對全部附表、4.7 節及其後內容，維持部分摘要。",
+        "summaryZh": "Kuo 與 Lin 研究 2007/10/08–2008/09/30 事前指定當沖委託，並只納入期間完成超過五次當沖的交易者。原文一次來回交易以淨部位歸零為界，可能包含多口；不能把來回、單口與每名交易者的累計損益混為一談。",
+        "keyPointsZh": [
+          "3,470 名個人的期間平均累計淨損失約 61,500 元；不是每筆或每口虧損。",
+          "增加口數與獲利在不同績效群組有不同關聯；這不是證明加碼會造成獲利的隨機實驗。",
+          "未取得詳細保證金帳戶，報酬代理不是實際帳戶報酬；機構樣本也不足以作強結論。"
+        ],
+        "limitsZh": "歷史樣本，不是今日微台或特定價格行為策略的獲利機率；未重算統計或逐表核驗，不標全文完成。",
+        "evidence": {
+          "urls": [
+            "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf"
+          ],
+          "accessMethod": "實際續讀大學典藏英文作者版本的資料、績效與交易活動段落",
+          "scope": "第 3 節、4.1–4.6 指定文字；表格及後續章節仍待續讀。"
+        },
+        "courseRefs": []
+      },
+      {
+        "resourceId": "r-traders",
+        "url": "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf",
+        "sourceTitle": "Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market",
+        "sourceTitleZh": "臺灣當沖研究續讀：門檻敏感性與結語",
+        "checked": "2026-10-30",
+        "published": "2013-04-03",
+        "dateNoteZh": "作者版本日，非正式期刊出版日期。",
+        "status": "excerpt-summary",
+        "readScope": "延續前批摘要、導言及第 3、4.1–4.6 節指定文字；新增實讀第 4.7 節與結語（PDF 第 22–23 頁）。附表、全部圖及其餘頁未逐項核對，維持部分摘要。",
+        "summaryZh": "第 4.7 節改變納入樣本的交易次數門檻，作者指出平均虧損結論仍相似；結語仍將結果限定於歷史制度所辨識的當沖者。這是門檻敏感性檢查，不代表每種交易方法都無效。",
+        "keyPointsZh": [
+          "保留前批單位：3,470 名個人的期間平均累計淨損失約 61,500 元，不是每筆或每口。",
+          "交易量與獲利的群組關聯不是加碼的因果證據，也不是隨機實驗；未取得詳細保證金帳戶。"
+        ],
+        "editorNotesZh": [
+          "原文 4.1 節寫超過五次，4.7 節卻寫至少五次，門檻文字不一致；本摘要不自行判定哪個才是實作條件，重現時須另核對。"
+        ],
+        "limitsZh": "2007–2008 歷史樣本，不等於現今微台、BTC 或個人的成功率；尚未逐表核驗及複算，不標全文完成。",
+        "evidence": {
+          "urls": [
+            "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf"
+          ],
+          "accessMethod": "實際續讀大學典藏英文作者版本",
+          "scope": "4.7 交易次數門檻敏感性與第 5 節結語文字；附表與全部圖未逐項核對。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Kuo / Lin"
+    ],
+    "published": "2013-04-03",
+    "dateNoteZh": "作者版本日，非正式期刊出版日期。",
+    "keyPointsZh": [
+      "保留前批單位：3,470 名個人的期間平均累計淨損失約 61,500 元，不是每筆或每口。",
+      "交易量與獲利的群組關聯不是加碼的因果證據，也不是隨機實驗；未取得詳細保證金帳戶。"
+    ],
+    "limitsZh": "2007–2008 歷史樣本，不等於現今微台、BTC 或個人的成功率；尚未逐表核驗及複算，不標全文完成。",
+    "evidence": {
+      "urls": [
+        "https://hub.hku.hk/bitstream/10722/184789/1/content.pdf"
+      ],
+      "accessMethod": "實際續讀大學典藏英文作者版本",
+      "scope": "4.7 交易次數門檻敏感性與第 5 節結語文字；附表與全部圖未逐項核對。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [
+      "原文 4.1 節寫超過五次，4.7 節卻寫至少五次，門檻文字不一致；本摘要不自行判定哪個才是實作條件，重現時須另核對。"
+    ]
+  },
+  {
     "id": "6cce17bb101b9f8a0fc2",
     "url": "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/",
     "sourceTitle": "Al Brooks Trading Room Session Recap",
@@ -4072,10 +4293,10 @@
     "id": "89086c85208e435b029e",
     "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/",
     "sourceTitle": "Stop order vs Limit order",
-    "titleZh": "Brooks 討論區｜停損單進場，還是掛限價等拉回？",
+    "titleZh": "Brooks 討論區｜突破才進場，還是掛限價等拉回？",
     "titleCoverage": "reviewed-title",
     "status": "body-summary",
-    "summaryZh": "提問者一天 8 筆空單都用停損單進場，幾乎沒賺；在別的趨勢日掛限價單，卻整天沒有成交。兩位會員說自己很少用停損單，強勢棒收盤就用市價，或等拉回。",
+    "summaryZh": "提問者一天 8 筆空單都用觸發式進場（stop entry），幾乎沒賺；在別的趨勢日掛限價單，卻整天沒有成交。兩位會員說自己很少用觸發式進場，強勢棒收盤就用市價，或等拉回。",
     "readScope": "實讀全串文字；附圖未看。",
     "checked": "2026-12-24",
     "inventoried": "2026-11-11",
@@ -4101,12 +4322,12 @@
         "resourceId": "brooks-forum-stop-or-limit",
         "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/",
         "sourceTitle": "Stop order vs Limit order",
-        "sourceTitleZh": "Brooks 討論區｜停損單進場，還是掛限價等拉回？",
+        "sourceTitleZh": "Brooks 討論區｜突破才進場，還是掛限價等拉回？",
         "authorConfirmed": "Peyman、Kevin、Kevvy",
         "published": "2024-09-04",
         "dateNoteZh": "討論自 2024-09-04 到 09-05。",
         "readScope": "實讀全串文字；附圖未看。",
-        "summaryZh": "提問者一天 8 筆空單都用停損單進場，幾乎沒賺；在別的趨勢日掛限價單，卻整天沒有成交。兩位會員說自己很少用停損單，強勢棒收盤就用市價，或等拉回。",
+        "summaryZh": "提問者一天 8 筆空單都用觸發式進場（stop entry），幾乎沒賺；在別的趨勢日掛限價單，卻整天沒有成交。兩位會員說自己很少用觸發式進場，強勢棒收盤就用市價，或等拉回。",
         "keyPointsZh": [
           "Kevin 看的條件包括：前幾根重疊少、收在高點附近、前方沒有壓力、不是趨勢末段。"
         ],
@@ -4129,7 +4350,7 @@
       "Peyman、Kevin、Kevvy"
     ],
     "existingExcerpt": {
-      "summaryZh": "一天 8 筆空單用停損單進場，幾乎沒賺；換一個趨勢日掛限價單，整天沒有成交。兩位會員說明自己怎麼選。",
+      "summaryZh": "一天 8 筆空單都用觸發式進場（stop entry），幾乎沒賺；換一個趨勢日掛限價單，整天沒有成交。兩位會員說明自己怎麼選。",
       "readScope": "實讀全串文字；附圖未看。",
       "checked": "2026-12-24",
       "translationScope": "提供繁中摘要，沒有全文翻譯。",
@@ -8951,177 +9172,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "ATAS 教學中心（未署名）"
-  },
-  {
-    "id": "a6e1ef3fb1ca655e94d9",
-    "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
-    "sourceTitle": "Identifying a second Leg Trap",
-    "titleZh": "Brooks 論壇｜怎麼看出第二段陷阱",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "會員問，兩張圖都是區間裡的多方突破棒，為什麼一張可以買、另一張不行。另一位會員回答，要看第二段走到區間的哪裡：走進上方或下方三分之一，另一邊通常會在那裡進場。",
-    "readScope": "實讀全串兩則；兩張附圖未看到。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "bp2-range-location",
-        "index": 7
-      },
-      {
-        "kind": "community",
-        "id": "brooks-forum-second-leg-trap"
-      },
-      {
-        "kind": "review",
-        "id": "brooks-forum-second-leg-trap"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "brooks-forum-second-leg-trap",
-        "url": "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/",
-        "sourceTitle": "Identifying a second Leg Trap",
-        "sourceTitleZh": "Brooks 論壇｜怎麼看出第二段陷阱",
-        "authorConfirmed": "Sudeep、Jeff（會員）",
-        "published": "2024-02-02",
-        "dateNoteZh": "原頁以日／月／年標示：提問 2024-02-02，回覆 2024-02-04。",
-        "readScope": "實讀全串兩則；兩張附圖未看到。",
-        "summaryZh": "會員問，兩張圖都是區間裡的多方突破棒，為什麼一張可以買、另一張不行。另一位會員回答，要看第二段走到區間的哪裡：走進上方或下方三分之一，另一邊通常會在那裡進場。",
-        "keyPointsZh": [
-          "同樣是突破棒，位置不同，剩下的空間就不同。"
-        ],
-        "limitsZh": "兩位都是會員，沒有課程團隊確認；問題沒有標示解決。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [
-          {
-            "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
-            "unit": "18A",
-            "topic": "交易區間：定義與特徵",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
-            "relation": "論壇分區編號為 18；相關主題補讀，本站未觀看付費影片。"
-          }
-        ],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/"
-          ],
-          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
-          "scope": "全串兩則文字。"
-        }
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
-        "unit": "18A",
-        "topic": "交易區間：定義與特徵",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
-        "relation": "論壇分區編號為 18；相關主題補讀，本站未觀看付費影片。"
-      }
-    ],
-    "authors": [
-      "Sudeep、Jeff（會員）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "會員比較兩張圖：同樣是多方突破棒，一張可以買，一張不行。另一位會員說，要看第二段走到區間的哪個三分之一。",
-      "readScope": "實讀全串兩則；兩張附圖未看到。",
-      "checked": "2026-12-24",
-      "translationScope": "提供繁中摘要，沒有全文翻譯。",
-      "cardId": "brooks-forum-second-leg-trap"
-    },
-    "published": "2024-02-02",
-    "dateNoteZh": "原頁以日／月／年標示：提問 2024-02-02，回覆 2024-02-04。",
-    "keyPointsZh": [
-      "同樣是突破棒，位置不同，剩下的空間就不同。"
-    ],
-    "limitsZh": "兩位都是會員，沒有課程團隊確認；問題沒有標示解決。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/support-forum/18-trading-ranges/identifying-a-second-leg-trap/"
-      ],
-      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
-      "scope": "全串兩則文字。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sudeep、Jeff（會員）"
-  },
-  {
-    "id": "a734111ff9a48550aa9d",
-    "url": "https://docs.python.org/3/library/zoneinfo.html",
-    "sourceTitle": "zoneinfo — IANA time zone support",
-    "titleZh": "Python｜使用時區資料區分重複的當地時刻",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
-    "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 10
-      },
-      {
-        "kind": "review",
-        "id": "python-zoneinfo-fold"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "courseRefs": [],
-        "resourceId": "python-zoneinfo-fold",
-        "url": "https://docs.python.org/3/library/zoneinfo.html",
-        "sourceTitle": "zoneinfo — IANA time zone support",
-        "sourceTitleZh": "Python｜使用時區資料區分重複的當地時刻",
-        "authorConfirmed": "Python 文件團隊",
-        "published": null,
-        "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
-        "readScope": "實讀 fold 的前後偏移範例、從 UTC 轉入地區時區，以及時區資料來源。",
-        "summaryZh": "同一當地時鐘在切換前後可以對應不同偏移。zoneinfo 從有明確瞬間的 UTC 轉入地區時區時，會標出對應的 fold 值。它依賴系統時區資料庫或 tzdata 套件。",
-        "keyPointsZh": [
-          "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
-        ],
-        "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
-        "evidence": {
-          "urls": [
-            "https://docs.python.org/3/library/zoneinfo.html"
-          ],
-          "accessMethod": "實讀官方英文技術文件",
-          "scope": "fold 與資料來源指定段落。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "公開 Python 文件，指定段落未標個別發布或修訂日。",
-    "keyPointsZh": [
-      "折返時，fold=0 指較早一次，fold=1 指較晚一次。"
-    ],
-    "limitsZh": "文件以洛杉磯說明行為，本站例題另用紐約；未用此 Python 套件回填行情或實測交易。",
-    "evidence": {
-      "urls": [
-        "https://docs.python.org/3/library/zoneinfo.html"
-      ],
-      "accessMethod": "實讀官方英文技術文件",
-      "scope": "fold 與資料來源指定段落。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Python 文件團隊"
   }
 ]
