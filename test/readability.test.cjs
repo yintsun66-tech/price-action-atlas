@@ -59,7 +59,7 @@ test('FVG 自測只在收線後確認，圖表使用同一組邊界',()=>{
  assert.ok(tsmcDay('11-27').c>first.h&&tsmcDay('11-27').c<third.l);
  // 12/10 opens above the first bar's high and closes the day with a lower low: the candidate goes away.
  assert.ok(tsmcDay('12-10').o>tsmcDay('12-08').h&&tsmcDay('12-10').l<tsmcDay('12-08').h);
- assert.ok(g.check.answer.includes('不符合'));assert.ok(g.check.answer.includes('不能沿用較早的 2,160'));
+ assert.ok(g.check.answer.includes('不符合'));assert.ok(g.check.answer.includes('不能拿較早的 2,160，回頭補成確認或成交'));
  // Weekly third bar: the gap shrinks between Monday's close and Friday's close.
  const firstWeekLow=lowOf(tsmcSpan('11-30','12-04'));
  assert.deepEqual([firstWeekLow-tsmcDay('12-14').h,firstWeekLow-topOf(tsmcSpan('12-14','12-18'))],[125,40]);
@@ -197,7 +197,7 @@ test('停損觸發、價格R與限價未成交保持不同協定，基礎層保�
  const g=guides['pa3-stop-execution'],a=articles.find(a=>a.id==='pa3-stop-execution');
  const entry=tsmcDay('12-10').o,stop=tsmcDay('12-09').l-5,open=tsmcDay('12-11').o;
  assert.deepEqual([entry,stop,open,((entry-open)/(entry-stop)).toFixed(2)],[2160,2095,2010,'2.31']);
- assert.ok(g.check.answer.includes('先核對委託是否送出'));assert.ok(g.check.answer.includes('可能仍持有'));
+ assert.ok(g.check.answer.includes('先查委託有沒有送出、被接受'));assert.ok(g.check.answer.includes('部位可能還在'));
  const h=context.AtlasReadingGuide.compose(original(a),a);assert.equal((h.match(/class="reader-advanced"/g)||[]).length,3);
  assert.ok(h.indexOf('id="reader-section-4"')<h.indexOf('class="reader-advanced"'));
  // Same day, two trigger sources: the low passes 1,970, the close does not.
@@ -820,7 +820,7 @@ test('同一筆公開賣出可對應三種獨立帳戶紀錄', () => {
   const short = tsmcDay('12-08').o;
   assert.deepEqual([tsmcDay('12-07').h + 5 - short, short - tsmcDay('11-25').l], [115, 105]);
   assert.match(depth.caseQuiz.at(-1).explanation, /賣方是否平倉以及開倉成本未知/);
-  assert.match(depth.sections.at(-1).paragraphs.at(-1), /公開行情的證據範圍/);
+  assert.match(depth.sections.at(-1).paragraphs.at(-1), /公開行情能證明的事不同/);
 });
 
 test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
@@ -1308,10 +1308,10 @@ test('停損觸發之後：限價等待的取捨用 12/11 至 12/17 的日線算
   assert.ok(waiting.every(bar => bar.h < limit) && filled.h >= limit && tsmcDay('12-10').l > 2095);
   assert.deepEqual([inR(tsmcDay('12-11').o), inR(tsmcDay('12-11').l), inR(lowOf(waiting)), inR(limit)], ['2.31', '2.46', '3.08', '1.15']);
   const third = article.sections.find(section => section.heading === '三、改成限價，仍有未成交的風險');
-  assert.equal(third.paragraphs.length, 4);
-  assert.match(third.paragraphs[1], /帳面虧損每股 150 元，約 2\.31R/);
-  assert.match(third.paragraphs[2], /200 元、約 3\.08R/);
-  assert.match(third.paragraphs[3], /限價保護的是成交價，不是虧損上限/);
+  const waited = third.paragraphs.join('');
+  assert.match(waited, /帳面虧損每股 150 元，約 2\.31R/);
+  assert.match(waited, /200 元、約 3\.08R/);
+  assert.match(waited, /限價保護的是成交價，不是虧損的上限/);
   assert.match(article.sections[0].paragraphs[0], /CME Group 的教材/);
   assert.match(article.sections[0].paragraphs[2], /美國金融業監管局/);
   assert.equal(article.caseQuiz.length, 5);
@@ -1485,7 +1485,7 @@ test('三棒缺口的回補率由全部日線重算，觀察未滿的另列；�
   const median = (bodies[9] + bodies[10]) / 2;
   assert.equal(median, 22.5);
   assert.ok(tsmcDay('12-17').c - tsmcDay('12-17').o < median * 1.5);
-  assert.match(articles.find(item => item.id === 'ict-structure').sections[3].paragraphs[0], /中位數是 22\.5 元/);
+  assert.match(articles.find(item => item.id === 'ict-structure').sections[3].paragraphs.join(''), /中位數是 22\.5 元/);
 });
 
 test('相對強弱、縮量回測、三根棒與筆數股數的算例都能從資料檔重算', () => {
@@ -1861,4 +1861,17 @@ test('先寫規則的預測紀錄：挑句子的程式照規則檔運作，日�
   assert.ok(bars[at('12-07')].l <= 2200 && bars[at('12-07')].o > 2200 && bars.slice(at('12-17')).every(bar => bar.l > 1955));
   // 首頁與文章不留站內用語。
   for (const source of [read('index.html'), JSON.stringify(articles.map(({contentRevisions, ...rest}) => rest)), JSON.stringify(guides)]) assert.doesNotMatch(source, /既有專案|共同驗收|分開驗收|本引擎|實盤提示/);
+});
+
+test('相關閱讀寫到的數字在目標文章裡找得到，委託簿的圖與表用同一組名稱', () => {
+  for (const [id, guide] of Object.entries(guides)) for (const link of guide.related || []) {
+    const target = articles.find(item => item.id === link.id);
+    if (!target) continue;
+    const text = JSON.stringify(target) + JSON.stringify({...guides[link.id], related:0});
+    for (const value of link.label.match(/\d[\d,.:/]*/g) || []) assert.ok(text.includes(value), id + ' → ' + link.id + '：' + value);
+  }
+  const guide = guides['flow-depth'], picture = figureText('flow-depth-table');
+  assert.deepEqual(guide.table.rows.map(row => row[0][0]), ['甲', '乙']);
+  assert.ok(picture.includes('甲') && picture.includes('乙'));
+  assert.doesNotMatch(JSON.stringify(guide), /[AB] 路徑|"[AB]：/);
 });

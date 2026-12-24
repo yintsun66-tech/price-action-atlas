@@ -2,6 +2,35 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch140-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "把十篇句子最擠的教材改寫成較短、較白話的句子，並逐節和改寫前的版本對照，確認事實、數字、條件與限制沒有少。",
+      "articles": [],
+      "referencedArticles": [
+        "flow-footprint",
+        "flow-depth",
+        "flow-absorption",
+        "ict-liquidity",
+        "ict-structure",
+        "ict-fvg",
+        "pp2-time-exit",
+        "pp2-intrabar-path",
+        "pa3-stop-execution",
+        "wyckoff-spring",
+        "brooks-order-intent"
+      ],
+      "sources": [],
+      "notes": [
+        "改寫訂單流三篇、ICT 三篇、回測成交兩篇、時間退出與 Spring，共十篇；內容、數字與來源不變。",
+        "修正委託簿那篇的兩處不一致：表的 A、B 和圖的甲、乙不同，以及相關閱讀留著換股價之前的 106 元。",
+        "新增改寫對照工具，列出每一節少掉的數字、英文名稱與限制語，再由人對照原文。",
+        "用同一支工具回頭檢查 v1.90.1 的全站改寫：62 篇沒有少掉數字或名稱；限制語變少的 38 節逐句讀過，只有一句說得比原文肯定，而那句在換成台積電例子時已經重寫。",
+        "這一批沒有新增來源或圖。"
+      ]
+    },
+    {
       "id": "content-batch139-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",
