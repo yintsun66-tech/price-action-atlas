@@ -934,9 +934,9 @@ test('主線第一篇與交易日誌：圖、表與自測共用同一組數字�
   assert.match(context.caseQuiz[0].explanation, /收盤 2,125 要到 13:30 才知道/);
   assert.ok(context.caseQuiz.some(quiz => quiz.question.includes('這根週線要到 12/04 才收')));
   assert.ok(context.courseRefs.some(ref => ref.unit === '08A' && /未觀看付費影片/.test(ref.relation)));
-  assert.match(context.provenance, /五節基礎正文、兩節進階延伸/);
+  assert.match(context.provenance, /五節基礎正文、三節進階延伸/);
   assert.equal(context.sections.filter(section => !section.heading.startsWith('進階')).length, 5);
-  assert.equal(context.sections.filter(section => section.heading.startsWith('進階')).length, 2);
+  assert.equal(context.sections.filter(section => section.heading.startsWith('進階')).length, 3);
   for (const unit of context.courseRefs.map(ref => ref.unit)) assert.ok(context.provenance.includes(unit), unit);
   const journalSvg = read(journalFigure.src);
   for (const text of ['2330:20261221:D:LONG:v1', '收 2,195', '收 2,145', '交易損益：不適用', '仍是 1']) assert.ok(journalSvg.includes(text), text);
@@ -2174,6 +2174,31 @@ test('PTT 舊文的四節：點位誤差、固定停損、通道與 27 次平均
   assert.deepEqual([friday.without, average(fridays.slice(0, 13)), average(fridays.slice(13))].map(value => value.toFixed(1)), ['0.3', '-3.8', '24.6']);
   has(words('pa3-winrate-uncertainty', '27 次平均'), ['14 次上漲、12 次下跌、1 次平盤', '−21 到 ＋43 點', '0.3 點', '−3.8 點', '＋24.6 點', '不等於證明沒有規律']);
   has(figureText('made-up-levels'), ['28.85', '18.27', '35.8', '17.1']); has(figureText('fixed-stop-touched'), ['25 天', '10 天', '14 天']); has(figureText('friday-the-thirteenth'), ['＋10.9 點', '＋0.3 點']);
+});
+
+test('三本書的五節：規則用日線走一遍，統計與平常比較，書附有效的 ISBN', () => {
+  const {trap, twoB, pooled, usual, three, gain, daily, runs} = require('../scripts/study-figures-batch157.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.deepEqual([trap.middle, tsmcDay(trap.first).l, tsmcDay(trap.strong).l, tsmcDay(trap.back).h], [2100, 2100, 2000, 2200]);
+  assert.deepEqual([trap.short - tsmcDay('12-16').l, trap.top - trap.short], [50, 170]);
+  has(words('bp2-failed-breakout', '多頭陷阱'), ['起始確認', '強勁確認', '12/09 最低 2,100', '12/11 最低 2,000', '每股虧 170 元', '沒有列出統計數字', '要在進場前選好']);
+  assert.ok(twoB.peak.h > twoB.top && twoB.peak.c < twoB.top && twoB.next.c > twoB.peak.h && twoB.dip.l < twoB.floor && twoB.dip.c > twoB.floor);
+  assert.equal(tsmcDay('11-16').h, tsmcDay('12-02').h); assert.equal(2170 - twoB.peak.c, 45); assert.ok(pooled < usual);
+  has(words('bp2-reversal-evidence', '前高之下'), ['41,702 組', '平均就會跌 10%', '只有 42%', '約跌 8.4%', '每股虧 45 元', '一次對、一次錯', '不是放空可以賺到的']);
+  assert.deepEqual([three.line, gain.fromLow, gain.fromSignal, gain.lost], [2110, 19.3, 3.1, 65]);
+  assert.ok(['12-01', '12-02', '12-03', '12-04'].every(date => tsmcDay(date).l > three.rally) && tsmcDay('12-07').o < three.rally);
+  assert.deepEqual([Math.round(74 / 101 * 100), Math.round(29 / 67 * 100)], [73, 43]);
+  has(words('bp2-reversal-evidence', '1-2-3'), ['2,390', '2,110', '74 個（73%）', '29 個（43%）', '19.3%', '3.1%', '每股虧 65 元', '沒有說明樣本怎麼挑']);
+  assert.deepEqual([daily.all, daily.broke, daily.from, daily.to], [{count:21, up:100.2, down:99.8, edge:1}, {count:2, up:67.5, down:117.5, edge:.57}, '11-18', '12-16']);
+  has(words('brooks-context-first', '隨便進場'), ['1.27', '1.20', '1.33', '七萬筆', '0.57', '只有兩次', '沒有計入成本']);
+  assert.deepEqual(runs, {total:100, better:17, both:7}); assert.equal((1.169 ** 10.5).toFixed(2), '5.15');
+  has(words('pa3-research-register', '擲銅板'), ['每年賺 16.9%', '每年虧 20%', '32.46%', '有 17 次', '其中 7 次', '約 515 萬', '總共試了幾個版本']);
+  const valid = value => { const digits = [...value.replace(/-/g, '')].map(Number); return digits.length === 10 ? digits.reduce((sum, item, i) => sum + item * (10 - i), 0) % 11 === 0 : digits.reduce((sum, item, i) => sum + item * (i % 2 ? 3 : 1), 0) % 10 === 0; };
+  const books = JSON.parse(read('reading/community.json')).items.filter(item => item.platform === '書籍');
+  assert.ok(books.length >= 3);
+  for (const card of books) { const codes = card.isbn.match(/\d[\d-]{11,16}/g); assert.ok(codes?.length && codes.every(valid), card.id); assert.match(card.access, /第 \d+ 到 \d+ 頁/); assert.match(card.translation, /沒有收錄書裡的圖或段落/); }
+  has(figureText('second-peak-drop'), ['16%', '平常 10%', '6,456 次']); has(figureText('direction-before-signal'), ['1.20', '1.27', '1.33']); has(figureText('three-conditions-then-new-low'), ['19.3%', '3.1%']);
 });
 
 test('全形加號和後面的數字留在同一行', () => {

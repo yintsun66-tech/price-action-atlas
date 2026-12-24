@@ -4,6 +4,167 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "bulkowski-2b-tops",
+      "platform": "ThePatternSite",
+      "kind": "author",
+      "language": "en",
+      "author": "Thomas N. Bulkowski",
+      "title": "2B 型態：41,702 組高點的統計",
+      "originalTitle": "Bulkowski on the 2B Pattern",
+      "url": "https://thepatternsite.com/2B.html",
+      "published": "2025-06-10",
+      "dateNote": "頁面標示 2025-06-10 更新；最早發布日沒有寫。",
+      "summary": "第二個高點略高於第一個時，之後平均跌得比較深；可是和每一檔股票平常的跌幅比，跌得更多的只有 42%。",
+      "figure": {
+        "src": "images/study/second-peak-drop.svg",
+        "alt": "第二個高點高 4% 到不到 1%，之後平均跌 16% 到 7%；平常的高點平均跌 10%。",
+        "caption": "本站依公布的表格整理，不是原文的圖。"
+      },
+      "access": "實讀頁面文字到低點統計的前半；十個範例圖沒有看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "列出股票數、期間、次數，並和平常的高點比。",
+        "learning": "型態之後平均會跌，還要問平常會跌多少。",
+        "limits": "跌幅從最高點量到最低點，不是交易結果；期間避開空頭市場與疫情。",
+        "engagement": "作者販售自己的書；頁面有聯盟連結。"
+      },
+      "related": [
+        "bp2-reversal-evidence",
+        "ict-event-rates",
+        "brooks-candle-evidence"
+      ],
+      "tags": [
+        "2B",
+        "統計",
+        "對照組"
+      ],
+      "batch": 157,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-faith-way-of-the-turtle",
+      "isbn": "978-986-157-466-0",
+      "author": "Curtis M. Faith；劉復苓譯",
+      "title": "擲銅板進場，可以測出方向值多少",
+      "originalTitle": "海龜投資法則｜Way of the Turtle",
+      "url": "https://openlibrary.org/books/OL23088725M/Hai_gui_tou_zi_fa_ze",
+      "published": "2007",
+      "dateNote": "中譯本 2007 年出版。",
+      "summary": "第 5 章用隨機進場當對照，比較方向和突破訊號各有多少幫助。第 11 章把隨機進場做 100 次，看運氣能讓成績差多少。",
+      "figure": {
+        "src": "images/study/direction-before-signal.svg",
+        "alt": "優勢比：擲銅板約 1.0，突破訊號 1.20，只看方向 1.27，兩者一起 1.33。",
+        "caption": "本站依書裡的數字畫成，不是書裡的圖。"
+      },
+      "access": "實讀第 5 章與第 11 章的相關段落，第 93 到 102 頁、第 189 到 196 頁。",
+      "related": [
+        "brooks-context-first",
+        "pa3-research-register",
+        "pp2-target-trailing"
+      ],
+      "tags": [
+        "優勢比",
+        "隨機進場",
+        "回測",
+        "書籍"
+      ],
+      "review": {
+        "basis": "先測隨機進場，再比較規則，並公布次數和期間。",
+        "learning": "測一個訊號之前，先測隨便進場會怎樣。",
+        "limits": "沒有附程式和逐筆資料；中譯本有幾處筆誤，例如把優勢比低於 1 寫成低於零。書上最好一次的最大虧損和 MAR 對不上，本站沒有採用那個數字。",
+        "engagement": "作者自稱是海龜成員裡績效最好的，Michael Covel 公開反對，雙方說法不同。本站只用書裡的測試，不用他的績效。"
+      },
+      "batch": 157,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-sperandeo-trader-vic",
+      "isbn": "957-8457-18-9",
+      "author": "Victor Sperandeo、T. Sullivan Brown；俞濟群譯",
+      "title": "2B 與 1-2-3：怎麼看出趨勢可能變了",
+      "originalTitle": "專業投機原理 I｜Trader Vic—Methods of a Wall Street Master",
+      "url": "https://openlibrary.org/books/OL1867505M/Trader_Vic--_methods_of_a_Wall_Street_master",
+      "published": "1997-10",
+      "dateNote": "中譯本 1997 年 10 月初版，讀的是 2007 年 9 月的印刷；英文原書 1991 年。書目連結是英文版。",
+      "summary": "第 7 章用三個條件判斷趨勢改變，再用 2B 提早進場。作者說，看錯要馬上出場，當天沖銷的成功機會大約只有一半。",
+      "figure": {
+        "src": "images/study/two-b-both-ways.svg",
+        "alt": "台積電：12/16 跌破 1,970 後收回 2,020，之後上漲；12/18 超過 2,160 後收 2,125，下一個交易日又創新高。",
+        "caption": "本站原創練習圖：同一個規則，一次對，一次錯。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀第 7 章前半，第 113 到 134 頁。",
+      "related": [
+        "bp2-reversal-evidence",
+        "bp2-failed-breakout",
+        "bp2-trend-channel"
+      ],
+      "tags": [
+        "2B",
+        "1-2-3",
+        "趨勢反轉",
+        "書籍"
+      ],
+      "review": {
+        "basis": "規則寫得具體，後來有人用大量資料測試過。",
+        "learning": "規則說得清楚，才有辦法拿資料檢查。",
+        "limits": "書裡沒有附統計；Bulkowski 的測試顯示，2B 跌得比平常多的不到一半。",
+        "engagement": "常被後來的書和網站引用。本站沒有找到經過查核的作者績效，也不採用。"
+      },
+      "batch": 157,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-schwager-technical",
+      "isbn": "957-8457-52-9（上冊）、957-8457-53-7（下冊）",
+      "author": "Jack D. Schwager；寰宇財務顧問公司譯",
+      "title": "突破失敗之後，跌回多深才算數",
+      "originalTitle": "史瓦格期貨技術分析（上）｜Schwager on Futures: Technical Analysis",
+      "url": "https://openlibrary.org/books/OL7598649M/Schwager_on_Futures",
+      "published": "1998",
+      "dateNote": "中譯本初版 1998 年，讀的是後來的印刷；英文原書 1996 年版。書目連結是英文版。",
+      "summary": "第 11 章專講失敗的訊號：突破後沒有繼續走，反而跌回。書裡用跌回中央、跌到另一邊、時間三種方法確認，也寫了什麼時候要承認看錯。",
+      "figure": {
+        "src": "images/study/trap-how-far-back.svg",
+        "alt": "台積電 11/25 到 12/22：突破 2,180 後最高到 2,350，12/09 跌到區間中央 2,100，12/11 跌破下緣 2,020，12/21 又超過 2,180。",
+        "caption": "本站原創練習圖：跌回中央、跌到另一邊、又回來。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀上冊第 11 章，第 223 到 281 頁的正文；多數圖只看說明。",
+      "related": [
+        "bp2-failed-breakout",
+        "community-failed-followthrough",
+        "wyckoff-spring"
+      ],
+      "tags": [
+        "多頭陷阱",
+        "失敗訊號",
+        "書籍"
+      ],
+      "review": {
+        "basis": "把確認和失效的條件都寫清楚，可以照著檢查。",
+        "learning": "進場前先選好：跌回哪裡算確認，漲回哪裡算看錯。",
+        "limits": "可靠性來自作者的經驗，這一章沒有統計。例子是 1990 年代的期貨。",
+        "engagement": "1997 年 8 月《Technical Analysis of Stocks & Commodities》專欄引用過這一章。本站沒有找到獨立的測試。"
+      },
+      "batch": 157,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "platform": "PTT Option",
       "kind": "community",
       "id": "ptt-friday-the-thirteenth",
@@ -4917,6 +5078,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 157,
+      "title": "第一百五十七批｜2026-12-24 三本書與兩份統計"
+    },
+    {
       "batch": 156,
       "title": "第一百五十六批｜2026-12-24 PTT 期權板的四篇舊文"
     },
@@ -5098,24 +5263,24 @@
     }
   ],
   "intro": {
-    "heading": "說很準之前，先和隨便算的比",
-    "text": "2026-12-24 加入四篇 PTT 期權板的舊文：公布的點位、固定 10 點的停損、布林通道的 95%，以及 13 號星期五。數字都重算過。",
+    "heading": "書裡的規則，拿資料檢查一次",
+    "text": "2026-12-24 加入三本出版書的摘要（附 ISBN 與頁碼）和一份 2B 型態的統計。每個規則都用台積電日線走一遍，也寫出看錯的例子。",
     "links": [
       {
-        "id": "licensed-support-resistance",
-        "label": "亂算的點位比較接近高低點，代表什麼"
+        "id": "bp2-failed-breakout",
+        "label": "突破後要跌回多深，才算多頭陷阱"
       },
       {
-        "id": "pp2-structural-stop",
-        "label": "停損固定 10 點，為什麼看對還是被掃出場"
+        "id": "bp2-reversal-evidence",
+        "label": "創新高又跌回前高之下，趨勢就反轉了嗎"
       },
       {
-        "id": "bp2-trend-channel",
-        "label": "布林通道的兩倍標準差，是不是 95%"
+        "id": "brooks-context-first",
+        "label": "看對方向、隨便進場，會比只等突破訊號差嗎"
       },
       {
-        "id": "pa3-winrate-uncertainty",
-        "label": "27 次平均賺 11 點，能不能當成規律"
+        "id": "pa3-research-register",
+        "label": "擲銅板做 100 次，最好的一次賺多少"
       }
     ]
   }

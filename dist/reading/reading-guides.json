@@ -164,7 +164,13 @@
       "src": "images/study/brooks-context-first-map.svg",
       "alt": "事前上緣 2,160。12/18 最高 2,165、收 2,125；第 1 版寫事實、解讀、行動與改判條件。12/21 收 2,195 後，第 2 版依事前條件追加，改為偏向延續，第 1 版不改。",
       "caption": "台積電真實日線，與上方三欄表及「圖例與測驗」共用數字。右側淺色的 12/21 要等收線後才知道，作答前先遮住。"
-    }
+    },
+    "sourceCards": [
+      {
+        "id": "book-faith-way-of-the-turtle",
+        "label": "方向和訊號，各有多少幫助"
+      }
+    ]
   },
   "pp2-signal-gap": {
     "question": "訊號不變，為什麼晚一點進場可能讓交易不再合格？",
@@ -1302,6 +1308,10 @@
       {
         "id": "qs-context-filters",
         "label": "篩選條件最多幾個，至少剩幾天"
+      },
+      {
+        "id": "book-faith-way-of-the-turtle",
+        "label": "隨機進場做 100 次的結果"
       }
     ],
     "related": [
@@ -2445,6 +2455,10 @@
       {
         "id": "tv-range-break-distance",
         "label": "收在區間外多遠，會不會跌回來"
+      },
+      {
+        "id": "book-schwager-technical",
+        "label": "突破失敗後，跌回多深才算數"
       }
     ]
   },
@@ -2509,7 +2523,17 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 6,
-    "advancedLabel": "進階｜把新證據逐筆追加"
+    "advancedLabel": "進階｜把新證據逐筆追加",
+    "sourceCards": [
+      {
+        "id": "book-sperandeo-trader-vic",
+        "label": "2B 與 1-2-3 準則"
+      },
+      {
+        "id": "bulkowski-2b-tops",
+        "label": "2B 型態的統計"
+      }
+    ]
   },
   "pa3-anti-playbook": {
     "question": "下一個開盤跳到 2,225，取消之後行情仍上漲，這筆該怎麼記？",

@@ -10,7 +10,7 @@
   const picture = mobileSrc
     ? '<picture><source media="(max-width: 600px)" srcset="'+esc(mobileSrc)+'" width="'+f.mobileWidth+'" height="'+f.mobileHeight+'">'+img+'</picture>'
     : img;
-  return '<figure class="atlas-reading-figure" data-study-figure="'+esc(f.id)+'"><div class="atlas-figure-label">' + (f.priceData==="twse-2330" ? "本站原創整理圖 · 台積電真實股價" : f.synthetic===false ? "本站原創整理圖 · 公開資料摘記" : "本站原創整理圖 · 合成教學資料") + '</div><h3>'+esc(f.title)+'</h3><div class="atlas-figure-viewport"'+(mobileSrc?' data-adaptive':'')+'><a href="'+esc(f.src)+'" target="_blank" rel="noopener noreferrer" aria-label="開啟完整整理圖：'+esc(f.title)+'">'+picture+'</a></div><figcaption>'+esc(f.caption)+' <a href="'+esc(f.src)+'" target="_blank" rel="noopener noreferrer">開啟完整圖 ↗</a></figcaption></figure>';
+  return '<figure class="atlas-reading-figure" data-study-figure="'+esc(f.id)+'"><div class="atlas-figure-label">' + (f.priceData==="twse-2330" ? "本站原創整理圖 · 台積電真實股價" : f.synthetic===false ? "本站原創整理圖 · 依來源數字整理" : "本站原創整理圖 · 合成教學資料") + '</div><h3>'+esc(f.title)+'</h3><div class="atlas-figure-viewport"'+(mobileSrc?' data-adaptive':'')+'><a href="'+esc(f.src)+'" target="_blank" rel="noopener noreferrer" aria-label="開啟完整整理圖：'+esc(f.title)+'">'+picture+'</a></div><figcaption>'+esc(f.caption)+' <a href="'+esc(f.src)+'" target="_blank" rel="noopener noreferrer">開啟完整圖 ↗</a></figcaption></figure>';
  }
  // The reading guide already shows this image beside its worked example, unless the guide folds it into a replay recap.
  function guideSrc(a){

@@ -2,6 +2,32 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch157-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "讀了三本出版書的相關章節與兩頁獨立統計，新增五節，每個規則都用台積電日線或書裡的數字驗算。",
+      "articles": [],
+      "referencedArticles": [
+        "bp2-failed-breakout",
+        "bp2-reversal-evidence",
+        "brooks-context-first",
+        "pa3-research-register"
+      ],
+      "sources": [
+        "https://openlibrary.org/books/OL7598649M/Schwager_on_Futures",
+        "https://openlibrary.org/books/OL1867505M/Trader_Vic--_methods_of_a_Wall_Street_master",
+        "https://openlibrary.org/books/OL23088725M/Hai_gui_tou_zi_fa_ze",
+        "https://thepatternsite.com/2B.html",
+        "https://www.thepatternsite.com/123tc.html"
+      ],
+      "notes": [
+        "採用：《史瓦格期貨技術分析》上冊第 11 章、《專業投機原理 I》第 7 章、《海龜投資法則》第 5 章與第 11 章，都核對過 ISBN；Bulkowski 的 2B 與 1-2-3 兩頁。",
+        "略過：Katsanos 的 1-2-3 系統頁面只有測試條件，沒有看到結果數字，而且是付費產品。",
+        "沒有找到：Schwager 失敗訊號的獨立測試；三本中譯本的專門書評。"
+      ]
+    },
+    {
       "id": "content-batch156-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

@@ -1,5 +1,70 @@
 [
   {
+    "id": "7dadb93f6cae6c0032f1",
+    "url": "https://bookmap.com/learning-center/en/order-flow-phenomena/order-flow-education/amzn-absorption-and-exhaustion",
+    "sourceTitle": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
+    "titleZh": "吸收是否一定反轉？先讀官方 FAQ 的否定回答",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
+    "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
+    "checked": "2026-10-29",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "bookmap-absorption-faq"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Bookmap（公開課程頁）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "AMZN 案例頁 FAQ 明示吸收不一定造成反轉，還需後續證據。這輪只整理公開文字，沒有聲稱看過影片。",
+      "readScope": "已讀公開介紹及 FAQ；未取得完整影片、逐字稿或成交紀錄。",
+      "checked": "2026-10-29",
+      "translationScope": "公開短答翻譯與摘要；不是五分鐘影片的完整翻譯。",
+      "cardId": "bookmap-absorption-faq"
+    },
+    "published": null,
+    "dateNoteZh": "原頁未列可核對的發布日；AMZN 是案例商品，沒有視為當日行情。"
+  },
+  {
+    "id": "87dc37ff9a2ee6c0a789",
+    "url": "https://www.goodreads.com/author/show/1090259.Al_Brooks",
+    "sourceTitle": "Trading Price Action Trends",
+    "titleZh": "價格行為交易：趨勢（中文主題譯名）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "brooks-trends"
+      },
+      {
+        "kind": "book-review",
+        "id": "brooks-ranges"
+      },
+      {
+        "kind": "book-review",
+        "id": "brooks-reversals"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "8dd6f4e1776b474cb308",
     "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119196969",
     "sourceTitle": "The Evaluation and Optimization of Trading Strategies, 2nd Edition",
@@ -3228,72 +3293,6 @@
     "courseRefs": [],
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "051266c51d7d1a365173",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-2nd-leg-down-after-yesterdays-outside-down-bar/",
-    "sourceTitle": "E-mini 2nd Leg Down After Yesterday’s Outside Down Bar",
-    "titleZh": "Brad 日內案例｜2025-07-30｜回檔與第二段",
-    "titleCoverage": "existing-label",
-    "status": "daily-note",
-    "summaryZh": "",
-    "readScope": "Brad Wolff 的每日盤勢，這一篇沒有讀；中文標題是依原題整理的主題。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-245879"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-245879"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-245879",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0532446e88cc73809427",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-reversal-up-from-test-of-5500-round-number/",
-    "sourceTitle": "Emini Reversal up from Test of 5,500 Round Number",
-    "titleZh": "Brad 日內案例｜2024-07-02｜反轉與陷阱",
-    "titleCoverage": "existing-label",
-    "status": "daily-note",
-    "summaryZh": "",
-    "readScope": "Brad Wolff 的每日盤勢，這一篇沒有讀；中文標題是依原題整理的主題。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-211865"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-211865"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-211865",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
     ]
   }
 ]
