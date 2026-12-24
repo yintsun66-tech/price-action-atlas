@@ -2,6 +2,34 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch147-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "新增兩節：停損移近後能加多少、篩選條件加越多剩下幾天；每日盤勢以外的 60 個待讀網頁全部開過並分類。",
+      "articles": [],
+      "referencedArticles": [
+        "practice-risk-in-r",
+        "pa3-research-register",
+        "practice-pattern-laboratory"
+      ],
+      "sources": [
+        "https://www.brookstradingcourse.com/guest-traders/emini-position-sizing-calculator/",
+        "https://www.quantsystems.ca/course/cad-essentials",
+        "https://www.quantsystems.ca/course/cad-standard",
+        "https://www.quantsystems.ca/course/charts",
+        "https://bettersystemtrader.com/055-adam-grimes-market-behavior/",
+        "https://www.toptradersunplugged.com/podcast/137-years-of-trend-what-the-evidence-really-shows-ft-yoav-git/",
+        "https://www.brookstradingcourse.com/price-action/mastering-price-action-trading-will-make-you-profitable/",
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public"
+      ],
+      "notes": [
+        "每日盤勢以外的 60 個待讀網頁都開過了：8 個寫成摘要，42 個是入口、課程介紹、書籍或評分頁，沒有教學內容，1 個要會員登入，9 個打不開。",
+        "來源數量改成分開計算：Brad Wolff 的每日盤勢還有 1,043 篇沒有讀，單獨列出，不再混在「待讀的文章與網頁」裡。",
+        "取得失敗：Forex Peace Army、NexusFi、Wiley Online Library 拒絕讀取；Goodreads 四頁回傳空白；Rayner Teo 一頁已不存在。"
+      ]
+    },
+    {
       "id": "content-batch146-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

@@ -4336,6 +4336,84 @@
     "authorConfirmed": "StockCharts ChartSchool（頁面未列個人署名）"
   },
   {
+    "id": "161deed1aed62faf9bb7",
+    "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public",
+    "sourceTitle": "Public - Futures (USDⓈ-M) WebSocket Market Streams",
+    "titleZh": "Binance 官方文件｜委託簿變動的即時資料欄位",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "每則更新列出價位與新的掛單量，並附三個編號：這則的第一個、最後一個，以及上一則的最後一個。用編號可以看出中間有沒有漏接。",
+    "readScope": "只讀委託簿變動（Diff. Book Depth）一節。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school-market-fit",
+        "index": 2
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "binance-usdm-diff-depth"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "binance-usdm-diff-depth",
+        "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public",
+        "sourceTitle": "Public - Futures (USDⓈ-M) WebSocket Market Streams",
+        "sourceTitleZh": "Binance 官方文件｜委託簿變動的即時資料欄位",
+        "authorConfirmed": "Binance",
+        "published": "",
+        "dateNoteZh": "頁面沒有標示更新日。",
+        "readScope": "只讀委託簿變動（Diff. Book Depth）一節。",
+        "summaryZh": "每則更新列出價位與新的掛單量，並附三個編號：這則的第一個、最後一個，以及上一則的最後一個。用編號可以看出中間有沒有漏接。",
+        "keyPointsZh": [
+          "文件註明，散戶價格改善（RPI）委託不會出現在這份資料裡。",
+          "說明文字寫 250、500、100 毫秒，參數表只列 100 與 500 毫秒。"
+        ],
+        "limitsZh": "這一頁沒有寫怎麼用快照重建整本委託簿。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public"
+          ],
+          "accessMethod": "經網頁擷取閱讀公開文件",
+          "scope": "只讀委託簿變動（Diff. Book Depth）一節。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "頁面沒有標示更新日。",
+    "keyPointsZh": [
+      "文件註明，散戶價格改善（RPI）委託不會出現在這份資料裡。",
+      "說明文字寫 250、500、100 毫秒，參數表只列 100 與 500 毫秒。"
+    ],
+    "limitsZh": "這一頁沒有寫怎麼用快照重建整本委託簿。",
+    "evidence": {
+      "urls": [
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public"
+      ],
+      "accessMethod": "經網頁擷取閱讀公開文件",
+      "scope": "只讀委託簿變動（Diff. Book Depth）一節。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Binance"
+  },
+  {
     "id": "1776fb224e4a08199530",
     "url": "https://ideas.repec.org/a/eee/pacfin/v26y2014icp65-78.html",
     "sourceTitle": "The profitability of candlestick charting in the Taiwan stock market",
@@ -8757,86 +8835,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Sierra Chart 使用者與工程人員"
-  },
-  {
-    "id": "341a8ad4f42ece3cf61c",
-    "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-unlocking-the-mysteries-of-point-and-figure-charts/",
-    "sourceTitle": "Unlocking the Mysteries of Point and Figure Charts",
-    "titleZh": "Bruce Fraser｜點數圖從右往左數，頭尾都用下行欄",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者先在一般 K 線圖標出威科夫的事件，再搬到點數圖上，從最後支撐點往左數到賣出高潮，頭尾都落在下行欄。道瓊的例子數到 15 欄，乘上 3 格與每格 50 點，得到 2,250 點；分別加在整理區最低點與計數線上，目標是一個範圍，不是一個價位。",
-    "readScope": "經網頁擷取實讀全文文字；圖表影像未取得，欄數以文字所述為準。",
-    "checked": "2026-12-23",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-template-uncertainty",
-        "index": 9
-      },
-      {
-        "kind": "review",
-        "id": "fraser-unlocking-pnf-2016"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "fraser-unlocking-pnf-2016",
-        "url": "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-unlocking-the-mysteries-of-point-and-figure-charts/",
-        "sourceTitle": "Unlocking the Mysteries of Point and Figure Charts",
-        "sourceTitleZh": "Bruce Fraser｜點數圖從右往左數，頭尾都用下行欄",
-        "authorConfirmed": "Bruce Fraser",
-        "published": "2016-01-08",
-        "dateNoteZh": "依原頁標示日期。",
-        "readScope": "經網頁擷取實讀全文文字；圖表影像未取得，欄數以文字所述為準。",
-        "summaryZh": "作者先在一般 K 線圖標出威科夫的事件，再搬到點數圖上，從最後支撐點往左數到賣出高潮，頭尾都落在下行欄。道瓊的例子數到 15 欄，乘上 3 格與每格 50 點，得到 2,250 點；分別加在整理區最低點與計數線上，目標是一個範圍，不是一個價位。",
-        "keyPointsZh": [
-          "計數由右往左，從最後一個低點到第一個低點。",
-          "目標用最低點與計數線各算一次，成為範圍。"
-        ],
-        "limitsZh": "文章只示範上漲的計數，沒有說明計數線怎麼挑，也沒有統計。頁面附有課程與會員推廣。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-23",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "Think last low, to first low.",
-          "zh": "從最後一個低點，數到第一個低點。",
-          "scope": "計數起訖的說明。"
-        },
-        "evidence": {
-          "urls": [
-            "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-unlocking-the-mysteries-of-point-and-figure-charts/"
-          ],
-          "accessMethod": "經網頁擷取實讀公開英文原文",
-          "scope": "全文文字。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2016-01-08",
-    "dateNoteZh": "依原頁標示日期。",
-    "keyPointsZh": [
-      "計數由右往左，從最後一個低點到第一個低點。",
-      "目標用最低點與計數線各算一次，成為範圍。"
-    ],
-    "limitsZh": "文章只示範上漲的計數，沒有說明計數線怎麼挑，也沒有統計。頁面附有課程與會員推廣。",
-    "evidence": {
-      "urls": [
-        "https://articles.stockcharts.com/article/articles-wyckoff-2016-01-unlocking-the-mysteries-of-point-and-figure-charts/"
-      ],
-      "accessMethod": "經網頁擷取實讀公開英文原文",
-      "scope": "全文文字。"
-    },
-    "shortExcerpt": {
-      "en": "Think last low, to first low.",
-      "zh": "從最後一個低點，數到第一個低點。",
-      "scope": "計數起訖的說明。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Bruce Fraser"
   }
 ]

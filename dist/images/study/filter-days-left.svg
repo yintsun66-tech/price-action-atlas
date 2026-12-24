@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="t d">
+<title id="t">條件越多，剩下的日子越少</title>
+<desc id="d">台積電 11/17 到 12/21 共 25 天。依序加上四個條件，剩下 12、7、3、0 天；隔天收漲的比例是 48%、50%、57%、100%，最後沒有資料。</desc>
+<rect width="640" height="640" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">條件越多，剩下的日子越少</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">台積電 11/17 到 12/21，每加一個條件還剩幾天</text>
+<rect x="22" y="100" width="596" height="412" rx="16" fill="#fff"/>
+<text x="42" y="140" font-size="18.5" font-weight="700">全部日子</text>
+<rect x="42" y="150" width="280" height="26" rx="6" fill="#7fa9cf"/>
+<text x="334" y="170" font-size="19" font-weight="700">25 天</text>
+<text x="598" y="142" font-size="17" text-anchor="end" fill="#4b5d6e">隔天收漲</text>
+<text x="598" y="170" font-size="19" text-anchor="end" font-weight="700">12 天，48%</text>
+<text x="42" y="217" font-size="18.5" font-weight="700">＋ 當天收漲</text>
+<rect x="42" y="227" width="134.4" height="26" rx="6" fill="#7fa9cf"/>
+<text x="188.39999999999998" y="247" font-size="19" font-weight="700">12 天</text>
+<text x="598" y="219" font-size="17" text-anchor="end" fill="#4b5d6e">隔天收漲</text>
+<text x="598" y="247" font-size="19" text-anchor="end" font-weight="700">6 天，50%</text>
+<text x="42" y="294" font-size="18.5" font-weight="700">＋ 收在高低中點之上</text>
+<rect x="42" y="304" width="78.4" height="26" rx="6" fill="#7fa9cf"/>
+<text x="132.39999999999998" y="324" font-size="19" font-weight="700">7 天</text>
+<text x="598" y="296" font-size="17" text-anchor="end" fill="#4b5d6e">隔天收漲</text>
+<text x="598" y="324" font-size="19" text-anchor="end" font-weight="700">4 天，57%</text>
+<text x="42" y="371" font-size="18.5" font-weight="700">＋ 前一天收跌</text>
+<rect x="42" y="381" width="33.6" height="26" rx="6" fill="#e0a878"/>
+<text x="87.6" y="401" font-size="19" font-weight="700">3 天</text>
+<text x="598" y="373" font-size="17" text-anchor="end" fill="#4b5d6e">隔天收漲</text>
+<text x="598" y="401" font-size="19" text-anchor="end" font-weight="700" fill="#9b4a12">3 天，100%</text>
+<text x="42" y="448" font-size="18.5" font-weight="700">＋ 開盤高於前一天收盤</text>
+<rect x="42" y="458" width="3" height="26" rx="6" fill="#7fa9cf"/>
+<text x="57" y="478" font-size="19" font-weight="700">0 天</text>
+<text x="598" y="450" font-size="17" text-anchor="end" fill="#4b5d6e">隔天收漲</text>
+<text x="598" y="478" font-size="19" text-anchor="end" font-weight="700">算不出來</text>
+<text x="30" y="548" font-size="20" fill="#9b4a12" font-weight="700">100% 只來自 3 天。</text>
+<text x="30" y="580" font-size="20">再加一個條件，就沒有資料了。</text>
+<text x="30" y="618" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>

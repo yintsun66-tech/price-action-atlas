@@ -2393,6 +2393,38 @@
       "mobileHeight": 540,
       "synthetic": false,
       "afterSection": 9
+    },
+    {
+      "id": "filter-days-left",
+      "article": "pa3-research-register",
+      "title": "條件越多，剩下的日子越少",
+      "alt": "台積電 25 天依序加上四個條件，剩 12、7、3、0 天；隔天收漲的比例為 48%、50%、57%、100%，最後沒有資料可算。",
+      "caption": "天數由台積電日線逐日算出；條件是本站為了練習挑的，不是交易規則。",
+      "src": "images/study/filter-days-left.svg",
+      "width": 640,
+      "height": 640,
+      "mobileSrc": "images/study/filter-days-left.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 640,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 7
+    },
+    {
+      "id": "add-after-stop-moved",
+      "article": "practice-risk-in-r",
+      "title": "停損移近後加碼，風險又接近預算",
+      "alt": "預算 1,000 元：11/30 買 10 股風險約 933 元；12/03 停損移近剩約 283 元；再買 11 股後合計約 982 元。",
+      "caption": "價格是台積電真實日線；買賣、停損與成交都是假設。",
+      "src": "images/study/add-after-stop-moved.svg",
+      "width": 640,
+      "height": 640,
+      "mobileSrc": "images/study/add-after-stop-moved.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 640,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 7
     }
   ]
 }

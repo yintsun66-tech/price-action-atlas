@@ -1,10 +1,13 @@
 {
   "checked": "2026-12-24",
-  "note": "Each address was opened once on the checked date without signing in or paying. brooks-unit: every page showed only the unit title and a members-only notice. quantsystems-module: every page described a recorded-session, chart-archive or systems module; a price was seen on the pages opened in the browser and on the systems modules, the others use the same template. reddit: the browser used for this check may not open the site, so none of these discussions was read.",
+  "note": "Each address was opened once on the checked date without signing in or paying. brooks-unit: every page showed only the unit title and a members-only notice. quantsystems-module: every page described a recorded-session, chart-archive or systems module; a price was seen on the pages opened in the browser and on the systems modules, the others use the same template. reddit: the browser used for this check may not open the site, so none of these discussions was read. entry-page and book-or-rating: the page opened, and its own text teaches no trading method. not-opened: HTTP 403 (forexpeacearmy, nexusfi, onlinelibrary.wiley), an empty HTTP 202 (four Goodreads pages) or 404 (tradingwithrayner upat-home); not retried another way.",
   "scopes": {
     "brooks-unit": "公開頁只有單元標題與會員登入表單；影片沒有看，本站沒有登入。",
     "quantsystems-module": "公開頁只有主題清單或模組說明；錄影、圖庫或課程要付費，沒有取得。",
-    "reddit": "本次使用的瀏覽器不能開啟 Reddit，沒有讀到內容，也沒有改用其他方式取得。"
+    "reddit": "本次使用的瀏覽器不能開啟 Reddit，沒有讀到內容，也沒有改用其他方式取得。",
+    "entry-page": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "book-or-rating": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "not-opened": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。"
   },
   "pages": [
     {
@@ -1050,6 +1053,214 @@
     {
       "url": "https://www.reddit.com/r/FuturesTrading/comments/1euty33/thomas_wade_trading_course/",
       "kind": "reddit"
+    },
+    {
+      "url": "https://www.brookstradingcourse.com/price-action-fundamentals/03a-forex-basics/",
+      "kind": "brooks-unit"
+    },
+    {
+      "url": "https://www.tradingsetupsreview.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.tradingsetupsreview.com/course/info/overview/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.tradingsetupsreview.com/course/info/reviews/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://priceactiontradingsystem.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://priceactiontradingsystem.com/free-posts-filter/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.learntotradethemarket.com/forex-trading-course",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.learntotradethemarket.com/forex-university",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://support.smbtraining.com/support/solutions/articles/44002792391-what-is-included-in-the-smb-inside-access-subscription-",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://support.smbtraining.com/support/solutions/articles/44002792399-does-smb-training-offer-any-free-content-",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.marketlife.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.marketlife.com/subscriptions",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://wadetradingacademy.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://tradertom.com/youtube/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://chatwithtraders.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://bettersystemtrader.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.toptradersunplugged.com/podcasts/systematic-investor/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.theinnercircletrader.com/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://en.wikibooks.org/wiki/Wikibooks:Copyrights",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://en.wikibooks.org/w/index.php?oldid=4622060&title=Wikibooks%3ACopyrights",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.quantsystems.ca/course/flashcards",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.quantsystems.ca/course/twm",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.quantsystems.ca/course/twm-temp",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.quantsystems.ca/course/sa2-coaching-2024-bj",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.brookstradingcourse.com/trading-strategies/trading-systems-design/",
+      "kind": "entry-page"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/quantsystems.ca",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.smbtraining.com",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.brookstradingcourse.com",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/learntotradethemarket.com",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://uk.trustpilot.com/review/tradingwithrayner.com",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/chat-with-traders/id957265404",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/top-traders-unplugged/id888420325",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/better-system-trader/id985870258",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.goodreads.com/shelf/show/technical-analysis",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.goodreads.com/shelf/show/trading",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.goodreads.com/en/book/show/13838135-the-art-and-science-of-technical-analysis",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.goodreads.com/en/book/show/23428489-understanding-price-action",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.penguinrandomhouse.com/books/350650/japanese-candlestick-charting-techniques-by-steve-nison/",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://books.google.com/books/about/Understanding_Price_Action.html?id=xjThoQEACAAJ",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.wiley.com/en-ie/the-art-and-science-of-technical-analysis-market-structure-price-action-and-trading-strategies-p-9781118115121",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trading-price-action-trading-ranges-978-1-118-06667-6",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.harriman-house.com/authors/tom-hougaard/best-loser-wins/9780857198228",
+      "kind": "book-or-rating"
+    },
+    {
+      "url": "https://www.tradingwithrayner.com/upat-home/",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://www.forexpeacearmy.com/forex-reviews/7097/www.learntotradethemarket.com",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://nexusfi.com/showthread.php?p=842796&t=56978",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://www.goodreads.com/author/show/1090259.Al_Brooks",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://www.goodreads.com/book/show/60141564-trading-in-the-zone",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://www.goodreads.com/book/show/1579920.The_Evaluation_and_Optimization_of_Trading_Strategies",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://www.goodreads.com/book/show/203967.Evidence_Based_Technical_Analysis",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119196969",
+      "kind": "not-opened"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781118268315",
+      "kind": "not-opened"
     }
   ]
 }

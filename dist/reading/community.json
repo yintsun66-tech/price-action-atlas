@@ -4,6 +4,118 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "bst-grimes-hundred-by-hand",
+      "platform": "Better System Trader",
+      "kind": "author",
+      "language": "en",
+      "author": "Andrew Swanscott 整理；Adam Grimes 受訪",
+      "title": "寫系統之前，先用筆做一百筆",
+      "originalTitle": "Quant vs Discretionary Trading: What Actually Works with Adam Grimes",
+      "url": "https://bettersystemtrader.com/055-adam-grimes-market-behavior/",
+      "published": "2016-08-07",
+      "dateNote": "頁面標示 2016-08-07，Podcast 第 55 集。舊文新收錄。",
+      "summary": "Adam Grimes 建議，把圖印出來，用筆照規則做 100 筆，標出進場、停損和目標，再決定要不要寫成程式。他只研究少數幾種型態，因為人在雜訊裡也看得出圖案。",
+      "access": "實讀公開整理文章的主要段落；影片沒有看，完整逐字稿要另購。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "做法具體，也說明為什麼要限制型態的數量。",
+        "learning": "先弄清楚規則在圖上會遇到哪些狀況，再交給程式統計。",
+        "limits": "這是主持人的整理，不是逐字稿；沒有樣本數或績效。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "practice-pattern-laboratory",
+        "louie-replay-audit",
+        "pa3-research-register"
+      ],
+      "tags": [
+        "手動複盤",
+        "規則",
+        "樣本"
+      ],
+      "batch": 147,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "qs-context-filters",
+      "platform": "Quant Systems 產品頁",
+      "kind": "author",
+      "language": "en",
+      "author": "Ali Moin-Afshari、James Regan",
+      "title": "篩選條件最多幾個，至少剩幾天？",
+      "originalTitle": "Context Analysis Dashboard: Essentials",
+      "url": "https://www.quantsystems.ca/course/cad-essentials",
+      "published": "",
+      "dateNote": "頁面沒有標示發布日。",
+      "summary": "使用說明建議先用一個條件，再加最多兩到三個；篩選後至少要剩 100 個交易日。條件太多會過度配適，樣本也不夠。",
+      "figure": {
+        "src": "images/study/filter-days-left.svg",
+        "alt": "台積電 25 天依序加上四個條件，剩 12、7、3、0 天；隔天收漲的比例為 48%、50%、57%、100%，最後沒有資料可算。",
+        "caption": "本站原創練習圖：條件越多，剩下的日子越少。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀公開產品頁的文字；工具要付費，沒有使用。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "寫出加條件的順序、上限與最少天數。",
+        "learning": "每加一個條件，都要寫下還剩幾天。",
+        "limits": "頁面的目的是銷售工具，100 天沒有附計算過程。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "pa3-research-register",
+        "pa3-winrate-uncertainty",
+        "practice-pattern-laboratory"
+      ],
+      "tags": [
+        "樣本",
+        "條件",
+        "過度配適"
+      ],
+      "batch": 147,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "ali-position-calculator-2015",
+      "platform": "Brooks Trading Course 客座文章",
+      "kind": "author",
+      "language": "en",
+      "author": "Ali Moin-Afshari",
+      "title": "停損移近後，再加四口的算法",
+      "originalTitle": "Emini position sizing calculator",
+      "url": "https://www.brookstradingcourse.com/guest-traders/emini-position-sizing-calculator/",
+      "published": "2015-07-28",
+      "dateNote": "頁面標示 2015-07-28。舊文新收錄。",
+      "summary": "作者先用 4 點停損做 4 口，行情往他的方向走之後，停損移近到 2.5 點，再加 4 口，總風險仍是帳戶的 1%。他提醒新手不要這樣做。",
+      "figure": {
+        "src": "images/study/add-after-stop-moved.svg",
+        "alt": "預算 1,000 元：11/30 買 10 股風險約 933 元；12/03 停損移近剩約 283 元；再買 11 股後合計約 982 元。",
+        "caption": "本站原創練習圖：停損移近後加碼，風險又接近預算。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀全文文字；圖片與 Excel 檔沒有下載。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "有帳戶金額、停損點數、口數與風險百分比，可以回算。",
+        "learning": "加碼之前，先把舊部位的停損一起移近，再算整體風險。",
+        "limits": "百分比是作者的經驗，沒有統計推導，也沒有交易結果。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "practice-risk-in-r",
+        "pp2-target-trailing",
+        "pp2-structural-stop"
+      ],
+      "tags": [
+        "部位大小",
+        "加碼",
+        "停損"
+      ],
+      "batch": 147,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "ilovefutures-txf-rollover",
       "platform": "我愛期貨",
       "kind": "author",
@@ -4047,6 +4159,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 147,
+      "title": "第一百四十七批｜2026-12-24 加碼與篩選條件"
+    },
+    {
       "batch": 146,
       "title": "第一百四十六批｜2026-12-24 換月與調整後的歷史價格"
     },
@@ -4200,20 +4316,20 @@
     }
   ],
   "intro": {
-    "heading": "同一天的價格，調整前後可能差一倍",
-    "text": "2026-12-24 加入 Sierra Chart 支援板的一串討論與一篇台指期換月的說明。看歷史圖之前，先確認圖有沒有調整過。",
+    "heading": "三天全漲，可以說 100% 嗎？",
+    "text": "2026-12-24 加入三篇：停損移近後怎麼加碼、篩選條件最多幾個，以及寫系統之前先用筆做一百筆。",
     "links": [
+      {
+        "id": "pa3-research-register",
+        "label": "加到第三個條件，隔天全漲，可以用了嗎"
+      },
+      {
+        "id": "practice-risk-in-r",
+        "label": "停損移近之後，可以再加多少"
+      },
       {
         "id": "pa3-session-contract",
         "label": "調整過的價格能不能算漲跌幅"
-      },
-      {
-        "id": "pa3-winrate-uncertainty",
-        "label": "模擬賺錢了，可以換真錢嗎"
-      },
-      {
-        "id": "practice-tick-time-transfer",
-        "label": "搬別人的門檻之前"
       }
     ]
   }

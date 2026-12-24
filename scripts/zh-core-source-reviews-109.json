@@ -1,0 +1,217 @@
+[
+  {
+    "resourceId": "ali-post-41314",
+    "url": "https://www.brookstradingcourse.com/guest-traders/emini-position-sizing-calculator/",
+    "sourceTitle": "Emini position sizing calculator",
+    "sourceTitleZh": "Ali Moin-Afshari｜用一張表查部位大小，停損移近後再加碼",
+    "authorConfirmed": "Ali Moin-Afshari",
+    "published": "2015-07-28",
+    "dateNoteZh": "頁面標示 2015-07-28；作者在 Brooks 網站的客座文章。",
+    "readScope": "實讀全文文字；圖片與 Excel 檔沒有下載。",
+    "summaryZh": "作者用一張 Excel 表，把停損點數和口數對應到帳戶風險。例子是 100,000 美元帳戶做 ES：停損 2 點、風險 2%，查到 20 口；停損約 4 點、風險 1%，取 4 口，停損移近到 2.5 點後再加 4 口。",
+    "keyPointsZh": [
+      "他認為多數系統每筆不該超過 2%，經驗較少的人不超過 1%，新手只做最小單位。",
+      "獲利大小越平均，可以冒的風險越高；獲利主要靠少數幾筆大賺的人，應該冒得最少。",
+      "依保證金算出的最大口數，不能拿來當部位大小。",
+      "他自己的部位通常比表上算的小。"
+    ],
+    "limitsZh": "作者說明不談統計推導，百分比是他的經驗。文章沒有加碼方式的交易結果，保證金是 2015 年的數字。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/guest-traders/emini-position-sizing-calculator/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全文文字；圖片與 Excel 檔沒有下載。"
+    }
+  },
+  {
+    "resourceId": "qs-cad-essentials",
+    "url": "https://www.quantsystems.ca/course/cad-essentials",
+    "sourceTitle": "Context Analysis Dashboard: Essentials",
+    "sourceTitleZh": "Quant Systems｜背景查詢：條件最多幾個，至少剩幾天",
+    "authorConfirmed": "Ali Moin-Afshari、James Regan",
+    "published": "",
+    "dateNoteZh": "頁面沒有標示發布日。",
+    "readScope": "實讀公開產品頁的文字；查詢工具要付費訂閱，沒有使用。",
+    "summaryZh": "產品頁的使用說明：先用一個條件，看各項機率怎麼變，再加最多兩到三個。篩選後至少要有 100 個交易日，條件總共三到四個。",
+    "keyPointsZh": [
+      "盤中使用時，保留一個大週期的條件，再加最近變動的兩項，不要每出現一個特徵就加一個。",
+      "目的是了解各種結果的可能，不是找出和今天一模一樣的過去。"
+    ],
+    "limitsZh": "頁面的目的是銷售工具。100 天與三到四個條件沒有附計算過程。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/course/cad-essentials"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀公開產品頁的文字；查詢工具要付費訂閱，沒有使用。"
+    }
+  },
+  {
+    "resourceId": "qs-cad-standard",
+    "url": "https://www.quantsystems.ca/course/cad-standard",
+    "sourceTitle": "Context Analysis Dashboard: Standard",
+    "sourceTitleZh": "Quant Systems｜背景查詢標準版的使用說明",
+    "authorConfirmed": "Ali Moin-Afshari",
+    "published": "",
+    "dateNoteZh": "頁面沒有標示發布日。",
+    "readScope": "只整理使用說明段落，沒有逐字核對全頁；工具要付費，沒有使用。",
+    "summaryZh": "做法和 Essentials 版相近：先篩選，再逐步加條件，並把符合的圖印出來比較結構。條件同樣限三到四個。",
+    "keyPointsZh": [
+      "當天的條件用來看盤中結果；前一天的條件用來看昨天怎麼影響今天。"
+    ],
+    "limitsZh": "這一頁沒有寫最少要剩幾天。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/course/cad-standard"
+      ],
+      "accessMethod": "經網頁擷取整理公開頁面的使用說明段落",
+      "scope": "只整理使用說明段落，沒有逐字核對全頁；工具要付費，沒有使用。"
+    }
+  },
+  {
+    "resourceId": "qs-charts",
+    "url": "https://www.quantsystems.ca/course/charts",
+    "sourceTitle": "QuantSystem's Charts Archive",
+    "sourceTitleZh": "Quant Systems｜圖庫總頁：缺口、開盤區間與盤型的分類",
+    "authorConfirmed": "Ali Moin-Afshari",
+    "published": "",
+    "dateNoteZh": "頁面沒有標示發布日。",
+    "readScope": "實讀公開說明頁的文字；圖庫要付費，沒有取得。",
+    "summaryZh": "圖庫收 2015 到 2025 年 2,759 天的 ES 五分鐘圖。缺口分類與檔名規則和 2021 年的分頁相同；總頁多列了各種盤型的縮寫。",
+    "keyPointsZh": [
+      "第一個小時約八成的日子至少反轉一次，這是作者的說法，頁面沒有附統計。",
+      "開盤走勢分三種：從第一根就走趨勢、反轉一次、突破開盤區間。"
+    ],
+    "limitsZh": "頁面的目的是銷售圖庫；八成怎麼算的沒有說明。",
+    "status": "intro-only",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/course/charts"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀公開說明頁的文字；圖庫要付費，沒有取得。"
+    }
+  },
+  {
+    "resourceId": "bst-055-grimes",
+    "url": "https://bettersystemtrader.com/055-adam-grimes-market-behavior/",
+    "sourceTitle": "Quant vs Discretionary Trading: What Actually Works with Adam Grimes",
+    "sourceTitleZh": "Better System Trader｜寫系統之前，先用筆做一百筆",
+    "authorConfirmed": "Andrew Swanscott（整理）、Adam Grimes（受訪）",
+    "published": "2016-08-07",
+    "dateNoteZh": "頁面標示 2016-08-07，Podcast 第 55 集。",
+    "readScope": "實讀公開整理文章的主要段落；影片沒有看，完整逐字稿要另購。",
+    "summaryZh": "主持人整理 Adam Grimes 的看法：寫程式之前，先把圖印出來，用筆照規則做 100 筆，標出進場、停損和目標。只研究少數幾種型態，因為人在雜訊裡也看得出圖案。",
+    "keyPointsZh": [
+      "Keltner 通道用 K 棒的平均真實波幅，布林通道用價格報酬的標準差。",
+      "內包日的整天範圍都在前一天之內，所以界線很清楚。",
+      "改用系統交易，情緒問題不會消失，會變成連虧時想關掉系統。"
+    ],
+    "limitsZh": "這是主持人的整理，不是逐字稿；文章沒有提供樣本數或績效。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://bettersystemtrader.com/055-adam-grimes-market-behavior/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀公開整理文章的主要段落；影片沒有看，完整逐字稿要另購。"
+    }
+  },
+  {
+    "resourceId": "ttu-137-years-trend",
+    "url": "https://www.toptradersunplugged.com/podcast/137-years-of-trend-what-the-evidence-really-shows-ft-yoav-git/",
+    "sourceTitle": "137 Years of Trend: What the Evidence Really Shows ft. Yoav Git",
+    "sourceTitleZh": "Top Traders Unplugged｜137 年的趨勢研究說了什麼",
+    "authorConfirmed": "Niels Kaastrup-Larsen（主持）、Yoav Git（來賓）",
+    "published": "2026-09-05",
+    "dateNoteZh": "頁面以 05 | 09 | 2026 標示日期，節目中說是九月初錄音。",
+    "readScope": "讀了公開逐字稿的前半；後半沒有逐字讀，也沒有聽節目。",
+    "summaryZh": "來賓介紹一篇趨勢追蹤研究：約 67 個市場的月報酬，1880 到 2016 年每個十年都是正報酬。他也說明分散的作用：各市場不同步，整體波動會下降，平均報酬不變。",
+    "keyPointsZh": [
+      "主持人提到，這個行業近 20 到 25 年的報酬比 1970、1980 年代低，受到批評。",
+      "部位大小會依波動與市場之間的相關性調整。"
+    ],
+    "limitsZh": "講的是分散持有很多市場的基金，不是單一商品的日內交易。論文本身沒有讀。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.toptradersunplugged.com/podcast/137-years-of-trend-what-the-evidence-really-shows-ft-yoav-git/"
+      ],
+      "accessMethod": "經網頁擷取閱讀公開逐字稿的前半，並以瀏覽器核對引用段落",
+      "scope": "讀了公開逐字稿的前半；後半沒有逐字讀，也沒有聽節目。"
+    }
+  },
+  {
+    "resourceId": "brooks-desire-to-trade-2025",
+    "url": "https://www.brookstradingcourse.com/price-action/mastering-price-action-trading-will-make-you-profitable/",
+    "sourceTitle": "Mastering Price Action Trading Will Make You Profitable",
+    "sourceTitleZh": "Brooks 官網｜Etienne Crete 訪談 Al Brooks 的主題清單",
+    "authorConfirmed": "BTC Admin（貼文）、Etienne Crete（訪談）",
+    "published": "2025-09-05",
+    "dateNoteZh": "頁面標示 2025-09-05；影片 27 分 45 秒。",
+    "readScope": "只有主題與時間點清單；影片沒有看，沒有逐字稿。",
+    "summaryZh": "介紹頁列出訪談的主題，包括型態的機率、40% 到 60% 的機率、報酬風險比，以及新手與有經驗者的保護停損。頁面沒有寫 Al Brooks 怎麼回答。",
+    "keyPointsZh": [],
+    "limitsZh": "只有標題，不能當成他的主張。",
+    "status": "intro-only",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/price-action/mastering-price-action-trading-will-make-you-profitable/"
+      ],
+      "accessMethod": "經網頁擷取閱讀公開介紹頁",
+      "scope": "只有主題與時間點清單；影片沒有看，沒有逐字稿。"
+    }
+  },
+  {
+    "resourceId": "binance-usdm-diff-depth",
+    "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public",
+    "sourceTitle": "Public - Futures (USDⓈ-M) WebSocket Market Streams",
+    "sourceTitleZh": "Binance 官方文件｜委託簿變動的即時資料欄位",
+    "authorConfirmed": "Binance",
+    "published": "",
+    "dateNoteZh": "頁面沒有標示更新日。",
+    "readScope": "只讀委託簿變動（Diff. Book Depth）一節。",
+    "summaryZh": "每則更新列出價位與新的掛單量，並附三個編號：這則的第一個、最後一個，以及上一則的最後一個。用編號可以看出中間有沒有漏接。",
+    "keyPointsZh": [
+      "文件註明，散戶價格改善（RPI）委託不會出現在這份資料裡。",
+      "說明文字寫 250、500、100 毫秒，參數表只列 100 與 500 毫秒。"
+    ],
+    "limitsZh": "這一頁沒有寫怎麼用快照重建整本委託簿。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/ws-streams/public"
+      ],
+      "accessMethod": "經網頁擷取閱讀公開文件",
+      "scope": "只讀委託簿變動（Diff. Book Depth）一節。"
+    }
+  }
+]

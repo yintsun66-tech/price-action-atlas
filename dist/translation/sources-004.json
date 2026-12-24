@@ -1,5 +1,727 @@
 [
   {
+    "id": "f73b6bee5471e032ee01",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+    "sourceTitle": "Emini Breakout below Bear Channel",
+    "titleZh": "Brad Wolff｜離開空頭通道後仍要查前波段低點",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Brad 分開記錄跌出日線空頭通道，以及跌勢到達更早的較高低點。他同時描述兩種可能：通道外的跌破若失敗，可能回測通道；先前跌勢仍緊密，也可能讓回升只形成盤整的一段。",
+    "readScope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-192906"
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-trend-channel",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-192906"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-192906"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-192906",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-192906",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+        "sourceTitle": "Emini Breakout below Bear Channel",
+        "sourceTitleZh": "Brad Wolff｜離開空頭通道後仍要查前波段低點",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2023-10-27",
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "readScope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。",
+        "summaryZh": "Brad 分開記錄跌出日線空頭通道，以及跌勢到達更早的較高低點。他同時描述兩種可能：通道外的跌破若失敗，可能回測通道；先前跌勢仍緊密，也可能讓回升只形成盤整的一段。",
+        "keyPointsZh": [
+          "通道的斜線、已形成的波段低點與後續收線可分欄保存。跌破其中一項並未確定其餘條件。"
+        ],
+        "limitsZh": "歷史圖表的文字解讀。本文未比對原作者使用的行情、重播進場或確認回測。",
+        "dateNoteZh": "文章標 2023-10-27。未核實修訂日。",
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+            "https://www.brookstradingcourse.com/trade-price-action/",
+            "https://www.brookstradingcourse.com/trade-forex-price-action/"
+          ],
+          "accessMethod": "直接讀取公開分析文字與官方課綱索引",
+          "scope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。"
+        },
+        "courseRefs": [
+          {
+            "version": "Main／Forex 共用基礎",
+            "unit": "16D",
+            "topic": "通道：緊通道與寬通道",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+            "relation": "相關主題補讀"
+          }
+        ]
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "Main／Forex 共用基礎",
+        "unit": "16D",
+        "topic": "通道：緊通道與寬通道",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-16d-channels/",
+        "relation": "相關主題補讀"
+      }
+    ],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2023-10-27",
+    "dateNoteZh": "文章標 2023-10-27。未核實修訂日。",
+    "keyPointsZh": [
+      "通道的斜線、已形成的波段低點與後續收線可分欄保存。跌破其中一項並未確定其餘條件。"
+    ],
+    "limitsZh": "歷史圖表的文字解讀。本文未比對原作者使用的行情、重播進場或確認回測。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-breakout-below-bear-channel/",
+        "https://www.brookstradingcourse.com/trade-price-action/",
+        "https://www.brookstradingcourse.com/trade-forex-price-action/"
+      ],
+      "accessMethod": "直接讀取公開分析文字與官方課綱索引",
+      "scope": "實讀日線的跌出通道、波段低點與可能反彈，並對照五分鐘段落的隔夜區間位置。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
+    "id": "f7418f4a22f45a98229f",
+    "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
+    "sourceTitle": "What is the default trigger method for my Stop order?",
+    "titleZh": "Interactive Brokers 的停止單觸發方法",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "IBKR 的說明依商品區分觸發方式。期貨的預設採文件定義的最新成交價（Last），而美國選擇權有雙次買賣報價條件。TWS 的設定適用於 IBKR 模擬的停止單，交易所原生處理的單可能依交易所方式判斷。",
+    "readScope": "實讀官方 FAQ 正文，包含依商品區分觸發依據、調整方式及券商模擬與交易所原生委託的差異。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-12-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "brooks-order-intent",
+        "index": 8
+      },
+      {
+        "kind": "review",
+        "id": "source-b63-ibkr-stop-trigger"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b63-ibkr-stop-trigger",
+        "url": "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253",
+        "sourceTitle": "What is the default trigger method for my Stop order?",
+        "sourceTitleZh": "Interactive Brokers 的停止單觸發方法",
+        "authorConfirmed": "Interactive Brokers",
+        "published": null,
+        "checked": "2026-12-11",
+        "inventoried": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀官方 FAQ 正文，包含依商品區分觸發依據、調整方式及券商模擬與交易所原生委託的差異。",
+        "summaryZh": "IBKR 的說明依商品區分觸發方式。期貨的預設採文件定義的最新成交價（Last），而美國選擇權有雙次買賣報價條件。TWS 的設定適用於 IBKR 模擬的停止單，交易所原生處理的單可能依交易所方式判斷。",
+        "keyPointsZh": [
+          "核對實際接單方與觸發資料。Last 在這裡指最新成交價，與收盤價欄位要按語境區分。"
+        ],
+        "shortExcerpt": {
+          "en": "handled natively by the exchange",
+          "zh": "由交易所原生處理。",
+          "scope": "描述交易所處理的委託，其觸發規則可能不採 TWS 設定。"
+        },
+        "limitsZh": "券商的操作規格。未登入平台實測，未將設定套用至微台或 Binance。無獨立績效評價。",
+        "dateNoteZh": "正文未列發布及修訂日期。",
+        "evidence": {
+          "urls": [
+            "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253"
+          ],
+          "accessMethod": "公開 FAQ",
+          "scope": "依商品的預設方式、設定範圍與例外。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "正文未列發布及修訂日期。",
+    "keyPointsZh": [
+      "核對實際接單方與觸發資料。Last 在這裡指最新成交價，與收盤價欄位要按語境區分。"
+    ],
+    "limitsZh": "券商的操作規格。未登入平台實測，未將設定套用至微台或 Binance。無獨立績效評價。",
+    "evidence": {
+      "urls": [
+        "https://www.interactivebrokers.com/support/faq/content/default-trigger-method-stop-order-50654253"
+      ],
+      "accessMethod": "公開 FAQ",
+      "scope": "依商品的預設方式、設定範圍與例外。"
+    },
+    "shortExcerpt": {
+      "en": "handled natively by the exchange",
+      "zh": "由交易所原生處理。",
+      "scope": "描述交易所處理的委託，其觸發規則可能不採 TWS 設定。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Interactive Brokers"
+  },
+  {
+    "id": "f7e6b9fc6126dd614026",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-above-june-11th-high/",
+    "sourceTitle": "Emini Breakout above June 11th High",
+    "titleZh": "Brad Wolff｜2025-06-24 突破 6/11 高點，空方想做楔形頂",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "跳空越過 6/11 高點。作者說楔形頂在這裡機會不高，反轉棒越弱，下方越可能有人買。本站的紀錄：無法核對。",
+    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-241409"
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-podcast-to-hypothesis",
+        "index": 44
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-241409"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-241409"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-241409",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-241409",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-breakout-above-june-11th-high/",
+        "sourceTitle": "Emini Breakout above June 11th High",
+        "sourceTitleZh": "Brad Wolff｜2025-06-24 突破 6/11 高點，空方想做楔形頂",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2025-06-24",
+        "dateNoteZh": "頁面標示 2025-06-24；沒有修訂日。",
+        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+        "summaryZh": "跳空越過 6/11 高點。作者說楔形頂在這裡機會不高，反轉棒越弱，下方越可能有人買。本站的紀錄：無法核對。",
+        "keyPointsZh": [
+          "「越弱越可能」是比較，沒有說會發生什麼。"
+        ],
+        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-breakout-above-june-11th-high/"
+          ],
+          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+          "scope": "日線與五分鐘書面盤勢。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2025-06-24",
+    "dateNoteZh": "頁面標示 2025-06-24；沒有修訂日。",
+    "keyPointsZh": [
+      "「越弱越可能」是比較，沒有說會發生什麼。"
+    ],
+    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-breakout-above-june-11th-high/"
+      ],
+      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "日線與五分鐘書面盤勢。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
+    "id": "f87823fec8810fde2654",
+    "url": "https://www.brookstradingcourse.com/analysis/emini-sideways-at-daily-moving-average/",
+    "sourceTitle": "Emini Sideways at Daily Moving Average",
+    "titleZh": "Brad Wolff｜2025-06-20 碰到均線之後，預期續走區間",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "價格 15 個交易日以來第一次測試均線。作者認為空方還沒有收在均線之下，比較可能繼續橫盤。本站的紀錄：沒有可用的句子（程式跳過）。",
+    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "brad-post-241229"
+      },
+      {
+        "kind": "article-source",
+        "id": "pa3-podcast-to-hypothesis",
+        "index": 42
+      },
+      {
+        "kind": "review",
+        "id": "brad-post-241229"
+      }
+    ],
+    "resourceIds": [
+      "brad-post-241229"
+    ],
+    "legacyObservations": [
+      {
+        "id": "brad-post-241229",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "brad-post-241229",
+        "url": "https://www.brookstradingcourse.com/analysis/emini-sideways-at-daily-moving-average/",
+        "sourceTitle": "Emini Sideways at Daily Moving Average",
+        "sourceTitleZh": "Brad Wolff｜2025-06-20 碰到均線之後，預期續走區間",
+        "authorConfirmed": "Brad Wolff",
+        "published": "2025-06-20",
+        "dateNoteZh": "頁面標示 2025-06-20；沒有修訂日。",
+        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
+        "summaryZh": "價格 15 個交易日以來第一次測試均線。作者認為空方還沒有收在均線之下，比較可能繼續橫盤。本站的紀錄：沒有可用的句子（程式跳過）。",
+        "keyPointsZh": [
+          "原文漏了一個句點，挑句子的程式把兩句併成一句而跳過。"
+        ],
+        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/analysis/emini-sideways-at-daily-moving-average/"
+          ],
+          "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+          "scope": "日線與五分鐘書面盤勢。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Brad Wolff"
+    ],
+    "published": "2025-06-20",
+    "dateNoteZh": "頁面標示 2025-06-20；沒有修訂日。",
+    "keyPointsZh": [
+      "原文漏了一個句點，挑句子的程式把兩句併成一句而跳過。"
+    ],
+    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/analysis/emini-sideways-at-daily-moving-average/"
+      ],
+      "accessMethod": "在作者網站開啟公開頁面，抽出文字後實讀英文原文",
+      "scope": "日線與五分鐘書面盤勢。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Brad Wolff"
+  },
+  {
+    "id": "f898e22125109019f95b",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=33116",
+    "sourceTitle": "Rollover back adjustment issue",
+    "titleZh": "Sierra Chart 支援板｜換月日的大缺口，原因是缺資料",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "使用者看到德國公債期貨換月日有很大的缺口，以為是調整方式的問題。工程人員說真正的原因是缺少日線資料；使用者重新下載後恢復正常。",
+    "readScope": "實讀全串文字；附件未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-session-contract",
+        "index": 12
+      },
+      {
+        "kind": "review",
+        "id": "sierra-support-33116"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-support-33116",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=33116",
+        "sourceTitle": "Rollover back adjustment issue",
+        "sourceTitleZh": "Sierra Chart 支援板｜換月日的大缺口，原因是缺資料",
+        "authorConfirmed": "Usermb、Sierra Chart Engineering",
+        "published": "2018-03-08",
+        "dateNoteZh": "2018-03-08 當天的三則討論。",
+        "readScope": "實讀全串文字；附件未看。",
+        "summaryZh": "使用者看到德國公債期貨換月日有很大的缺口，以為是調整方式的問題。工程人員說真正的原因是缺少日線資料；使用者重新下載後恢復正常。",
+        "keyPointsZh": [
+          "當時的紀錄顯示，調整金額用的是開盤價。"
+        ],
+        "limitsZh": "2018 年的版本；工程人員沒有重現問題。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=33116"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全串文字；附件未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2018-03-08",
+    "dateNoteZh": "2018-03-08 當天的三則討論。",
+    "keyPointsZh": [
+      "當時的紀錄顯示，調整金額用的是開盤價。"
+    ],
+    "limitsZh": "2018 年的版本；工程人員沒有重現問題。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=33116"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全串文字；附件未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Usermb、Sierra Chart Engineering"
+  },
+  {
+    "id": "f898f69f79dcf259c36e",
+    "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/",
+    "sourceTitle": "Video 20A: Slide 3, When to move the stop if trade going against you",
+    "titleZh": "Brooks 論壇｜還沒碰到停損，能不能先出場",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "會員問停損放得很遠時，要不要等它觸發。另一位會員把原始停損和提早出場分開：停損放在想法失效的價位並一直留著；只有後來的走勢推翻想法，才提早離場。發問者認為這個說法合理。",
+    "readScope": "實讀全串五則；附圖與投影片未看到。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-structural-stop",
+        "index": 6
+      },
+      {
+        "kind": "community",
+        "id": "brooks-forum-20a-exit-before-stop"
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-20a-exit-before-stop"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-20a-exit-before-stop",
+        "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/",
+        "sourceTitle": "Video 20A: Slide 3, When to move the stop if trade going against you",
+        "sourceTitleZh": "Brooks 論壇｜還沒碰到停損，能不能先出場",
+        "authorConfirmed": "Rafael、Zunquan（會員）",
+        "published": "2026-08-26",
+        "dateNoteZh": "原頁以日／月／年標示：提問 2026-08-26。",
+        "readScope": "實讀全串五則；附圖與投影片未看到。",
+        "summaryZh": "會員問停損放得很遠時，要不要等它觸發。另一位會員把原始停損和提早出場分開：停損放在想法失效的價位並一直留著；只有後來的走勢推翻想法，才提早離場。發問者認為這個說法合理。",
+        "keyPointsZh": [
+          "提早出場要有理由，理由是想法失效，不是帳面虧損。"
+        ],
+        "limitsZh": "兩位都是會員，沒有課程團隊確認。沒有價格可以核對。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [
+          {
+            "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+            "unit": "20A",
+            "topic": "量度目標",
+            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
+            "relation": "討論串標題引用這一單元的第 3 張投影片；本站未觀看付費影片。"
+          }
+        ],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "全串五則文字。"
+        }
+      }
+    ],
+    "courseRefs": [
+      {
+        "version": "主課程版（Main）與外匯課程版（Forex）共用基礎",
+        "unit": "20A",
+        "topic": "量度目標",
+        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
+        "relation": "討論串標題引用這一單元的第 3 張投影片；本站未觀看付費影片。"
+      }
+    ],
+    "authors": [
+      "Rafael、Zunquan（會員）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "會員問停損很遠時要不要等它觸發。另一位會員回答：停損放在想法失效的價位並留著；後來的走勢推翻想法時，才提早離場。",
+      "readScope": "實讀全串五則；附圖與投影片未看到。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "brooks-forum-20a-exit-before-stop"
+    },
+    "published": "2026-08-26",
+    "dateNoteZh": "原頁以日／月／年標示：提問 2026-08-26。",
+    "keyPointsZh": [
+      "提早出場要有理由，理由是想法失效，不是帳面虧損。"
+    ],
+    "limitsZh": "兩位都是會員，沒有課程團隊確認。沒有價格可以核對。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/video-20a-slide-3-when-to-move-the-stop-if-trade-going-against-you/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "全串五則文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Rafael、Zunquan（會員）"
+  },
+  {
+    "id": "f8bea3b3c5e664d33a63",
+    "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+    "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+    "titleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+    "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-footprint",
+        "index": 13
+      },
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 10
+      },
+      {
+        "kind": "review",
+        "id": "databento-cme-implied-and-fill-deletions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "databento-cme-implied-and-fill-deletions",
+        "url": "https://databento.com/docs/examples/futures/futures-introduction?lang=python",
+        "sourceTitle": "Futures: Intro | Fetch all futures contract expirations",
+        "sourceTitleZh": "Databento｜CME 期貨的隱含流動性與異步更新",
+        "authorConfirmed": "Databento",
+        "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+        "readScope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。",
+        "summaryZh": "文件指出 CME 的成交和相關刪減委託訊息可分時發布。部分成交若由隱含委託承接，資料商仍可列出完整成交量，但直掛委託的成交明細只含該部分。",
+        "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+        "keyPointsZh": [
+          "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+          ],
+          "accessMethod": "官方公開英文文件",
+          "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見確切發布或修訂年月日。",
+    "keyPointsZh": [
+      "該文件亦說明，完全來自隱含撮合的成交使用方向代碼 N。"
+    ],
+    "limitsZh": "未測試特定商品或資料日期。教材的算例刻意只包含直接委託，不能用該算例推導隱含市場的拆解。",
+    "evidence": {
+      "urls": [
+        "https://databento.com/docs/examples/futures/futures-introduction?lang=python"
+      ],
+      "accessMethod": "官方公開英文文件",
+      "scope": "實讀 CME Globex 特殊慣例中的成交、刪減委託及隱含流動性段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Databento"
+  },
+  {
+    "id": "f96a172213f6efdc73d4",
+    "url": "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/",
+    "sourceTitle": "Wyckoff Schematics broken down",
+    "titleZh": "TradingView 社群文章｜威科夫累積圖逐段拆解",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者逐段介紹威科夫累積圖：A 階段賣壓減緩，賣出高潮後的自動反彈畫出區間上緣；二次測試的量與波動通常較低，低點常比賣出高潮高，但不一定。B 階段可能有多次測試，向上或向下短暫越界。C 階段的典型事件是彈簧（跌破支撐後收回），作者也寫明支撐有時守住、彈簧根本沒出現，整個圖式仍然成立。D 階段量與波動明顯增加，常有最後支撐點，之後越過壓力出現強勢訊號；E 階段離開區間。",
+    "readScope": "實讀正文：前言、累積圖 A 到 E 各階段說明、結語與免責聲明。附圖只見圖片，讀不到數值；文末連到作者其他貼文與社群帳號，未讀。題目寫各種圖式，正文只談累積，派發的分辨線索作者註明不在本文。",
+    "checked": "2026-12-17",
+    "inventoried": "2026-12-17",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-cycle",
+        "index": 5
+      },
+      {
+        "kind": "review",
+        "id": "tv-mayfair-wyckoff-schematics-2022"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-mayfair-wyckoff-schematics-2022",
+        "url": "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/",
+        "sourceTitle": "Wyckoff Schematics broken down",
+        "sourceTitleZh": "TradingView 社群文章｜威科夫累積圖逐段拆解",
+        "authorConfirmed": "Mayfair_Ventures（TradingView 使用者名稱）",
+        "published": "2022-08-18",
+        "dateNoteZh": "頁面日期寫 Aug 18, 2022；未見修訂日。",
+        "readScope": "實讀正文：前言、累積圖 A 到 E 各階段說明、結語與免責聲明。附圖只見圖片，讀不到數值；文末連到作者其他貼文與社群帳號，未讀。題目寫各種圖式，正文只談累積，派發的分辨線索作者註明不在本文。",
+        "summaryZh": "作者逐段介紹威科夫累積圖：A 階段賣壓減緩，賣出高潮後的自動反彈畫出區間上緣；二次測試的量與波動通常較低，低點常比賣出高潮高，但不一定。B 階段可能有多次測試，向上或向下短暫越界。C 階段的典型事件是彈簧（跌破支撐後收回），作者也寫明支撐有時守住、彈簧根本沒出現，整個圖式仍然成立。D 階段量與波動明顯增加，常有最後支撐點，之後越過壓力出現強勢訊號；E 階段離開區間。",
+        "keyPointsZh": [
+          "累積圖各階段的事件順序是教學整理，作者也承認某些事件可能缺席。",
+          "作者寫彈簧沒出現時圖式仍然成立；本站據此提醒：缺少事件要記成未出現，並另寫可核對的撤回條件。",
+          "前言提到作者早先在比特幣約 60k 處看出派發、隨後喊單成功，這是作者自述，文中沒有紀錄或數據。"
+        ],
+        "limitsZh": "社群作者的教學整理，不是威科夫原典或威科夫教學機構的說法。正文只談累積，題目所說的派發分辨線索沒有寫出。「綜合人累積最多籌碼」等句子沒有提出證據；喊單成功屬作者自述。附圖未取得數值，本站不重建。按讚與觀看數不當作教學評分或獲利證明。",
+        "status": "body-summary",
+        "checked": "2026-12-17",
+        "inventoried": "2026-12-17",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "In some cases, however, the support levels manage to hold, and the Spring simply does not occur.",
+          "zh": "不過在某些情況下，支撐守住了，彈簧根本沒有出現。",
+          "scope": "C 階段段落；作者接著寫，此時整個圖式仍然成立。"
+        },
+        "termNotes": [
+          {
+            "en": "Spring",
+            "zh": "彈簧（區間下緣假突破回收）",
+            "note": "跌破區間下緣後又收回的事件；作者認為它可能缺席。"
+          },
+          {
+            "en": "Last Point of Support (LPS)",
+            "zh": "最後支撐點",
+            "note": "作者放在 D 階段，可能出現不只一次。"
+          },
+          {
+            "en": "Sign of Strength (SOS)",
+            "zh": "強勢訊號",
+            "note": "作者描述為越過壓力的向上推進。"
+          }
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/"
+          ],
+          "accessMethod": "實讀 TradingView 公開社群文章正文",
+          "scope": "文章正文與免責聲明；不含附圖數值、留言與作者其他貼文。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2022-08-18",
+    "dateNoteZh": "頁面日期寫 Aug 18, 2022；未見修訂日。",
+    "keyPointsZh": [
+      "累積圖各階段的事件順序是教學整理，作者也承認某些事件可能缺席。",
+      "作者寫彈簧沒出現時圖式仍然成立；本站據此提醒：缺少事件要記成未出現，並另寫可核對的撤回條件。",
+      "前言提到作者早先在比特幣約 60k 處看出派發、隨後喊單成功，這是作者自述，文中沒有紀錄或數據。"
+    ],
+    "limitsZh": "社群作者的教學整理，不是威科夫原典或威科夫教學機構的說法。正文只談累積，題目所說的派發分辨線索沒有寫出。「綜合人累積最多籌碼」等句子沒有提出證據；喊單成功屬作者自述。附圖未取得數值，本站不重建。按讚與觀看數不當作教學評分或獲利證明。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/chart/BTCUSD/CGbQ6dWK-Wyckoff-Schematics-broken-down/"
+      ],
+      "accessMethod": "實讀 TradingView 公開社群文章正文",
+      "scope": "文章正文與免責聲明；不含附圖數值、留言與作者其他貼文。"
+    },
+    "shortExcerpt": {
+      "en": "In some cases, however, the support levels manage to hold, and the Spring simply does not occur.",
+      "zh": "不過在某些情況下，支撐守住了，彈簧根本沒有出現。",
+      "scope": "C 階段段落；作者接著寫，此時整個圖式仍然成立。"
+    },
+    "termNotes": [
+      {
+        "en": "Spring",
+        "zh": "彈簧（區間下緣假突破回收）",
+        "note": "跌破區間下緣後又收回的事件；作者認為它可能缺席。"
+      },
+      {
+        "en": "Last Point of Support (LPS)",
+        "zh": "最後支撐點",
+        "note": "作者放在 D 階段，可能出現不只一次。"
+      },
+      {
+        "en": "Sign of Strength (SOS)",
+        "zh": "強勢訊號",
+        "note": "作者描述為越過壓力的向上推進。"
+      }
+    ],
+    "editorNotesZh": [],
+    "authorConfirmed": "Mayfair_Ventures（TradingView 使用者名稱）"
+  },
+  {
     "id": "f9b20dd5e323fb0edbd1",
     "url": "https://www.brookstradingcourse.com/trading-strategies/rules-for-scalping/",
     "sourceTitle": "Scalping series: #01 Rules for scalping",
@@ -893,6 +1615,94 @@
     "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）"
   },
   {
+    "id": "02e275803e017bd43a9e",
+    "url": "https://www.trustpilot.com/review/quantsystems.ca",
+    "sourceTitle": "Trustpilot：Quant Systems 用戶評論與回覆",
+    "titleZh": "Trustpilot：Quant Systems 用戶評論與回覆",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "quant",
+        "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "0544d69da503c16d63c1",
+    "url": "https://www.tradingsetupsreview.com/",
+    "sourceTitle": "免費價格行為圖文索引",
+    "titleZh": "免費價格行為圖文索引",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-galen-woods-1"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "galen-woods",
+        "index": 0
+      }
+    ],
+    "resourceIds": [
+      "discovery-galen-woods-1"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-galen-woods-1",
+        "scope": "已核對官方公開頁面與入口；未完整觀看全部影片或付費課程。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Galen Woods／Trading Setups Review"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "0684d6712465d5118cec",
+    "url": "https://www.forexpeacearmy.com/forex-reviews/7097/www.learntotradethemarket.com",
+    "sourceTitle": "Forex Peace Army：LearnToTradeTheMarket.com Review（評論來源）",
+    "titleZh": "Forex Peace Army：LearnToTradeTheMarket.com Review（評論來源）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "nial-fuller",
+        "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "0d43f2702fd32e12670a",
     "url": "https://www.reddit.com/r/FuturesTrading/comments/1euty33/thomas_wade_trading_course/",
     "sourceTitle": "Reddit：Thomas Wade Trading Course（評論來源）",
@@ -907,6 +1717,30 @@
       {
         "kind": "discovery-review",
         "id": "thomas-wade",
+        "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "1019ccbc7cdd5eff5e8d",
+    "url": "https://www.trustpilot.com/review/www.smbtraining.com",
+    "sourceTitle": "Trustpilot：SMB Capital／smbtraining.com（評論來源）",
+    "titleZh": "Trustpilot：SMB Capital／smbtraining.com（評論來源）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "smb-capital",
         "index": 0
       }
     ],
@@ -932,6 +1766,96 @@
         "kind": "discovery-review",
         "id": "smb-capital",
         "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "1539eae6506543178e58",
+    "url": "https://podcasts.apple.com/us/podcast/chat-with-traders/id957265404",
+    "sourceTitle": "交易者訪談・平台評分頁",
+    "titleZh": "交易者訪談・平台評分頁",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media-review",
+        "id": "p01"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "1883241cce1e6b687236",
+    "url": "https://en.wikibooks.org/w/index.php?oldid=4622060&title=Wikibooks%3ACopyrights",
+    "sourceTitle": "Wikibooks 文字重用政策",
+    "titleZh": "Wikibooks 文字重用政策",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "licensed-measured-move",
+        "index": 1
+      },
+      {
+        "kind": "article-source",
+        "id": "licensed-trends",
+        "index": 1
+      },
+      {
+        "kind": "article-source",
+        "id": "licensed-range-consolidation",
+        "index": 1
+      },
+      {
+        "kind": "article-source",
+        "id": "licensed-continuation-reversal",
+        "index": 1
+      },
+      {
+        "kind": "article-source",
+        "id": "licensed-price-forecasting",
+        "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "1ac4443212c24772af77",
+    "url": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+    "sourceTitle": "Technical Analysis of the Financial Markets",
+    "titleZh": "金融市場技術分析（上、下）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "murphy"
       }
     ],
     "resourceIds": [],
@@ -980,6 +1904,67 @@
     "dateNoteZh": "文件沒有標示發布日；查核的是目前可讀的 v6 文件。"
   },
   {
+    "id": "1edbebeb9d5d81291deb",
+    "url": "https://www.quantsystems.ca/course/flashcards",
+    "sourceTitle": "QuantSystem's Flash Cards",
+    "titleZh": "Flash Cards｜價格行為複習卡",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-flashcards"
+      }
+    ],
+    "resourceIds": [
+      "qs-flashcards"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-flashcards",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "20c7ca51da0aa8bdbae6",
+    "url": "https://www.goodreads.com/shelf/show/technical-analysis",
+    "sourceTitle": "Technical Analysis of the Financial Markets",
+    "titleZh": "金融市場技術分析（上、下）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "murphy"
+      },
+      {
+        "kind": "book-review",
+        "id": "nison"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "223ed9e47d26a4e68640",
     "url": "https://www.adamhgrimes.com/breakouts-and-breakout-failures-real-world-trading/",
     "sourceTitle": "突破失敗後沒有續跌：重新檢查大背景",
@@ -1017,6 +2002,40 @@
     },
     "published": "2021-04-09",
     "dateNoteZh": "原頁明列發布日；舊文新收錄。"
+  },
+  {
+    "id": "22728d86e13d530290d2",
+    "url": "https://www.quantsystems.ca/course/twm",
+    "sourceTitle": "QuantSystem's Trade With Me",
+    "titleZh": "TWM｜Quant Systems 課程頁",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-twm"
+      }
+    ],
+    "resourceIds": [
+      "qs-twm"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-twm",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "accessChecked": "2026-12-24"
   },
   {
     "id": "2617ab025c0fe09d104e",
@@ -1097,6 +2116,140 @@
     "dateNoteZh": "頁面只顯示相對時間；確切發布日未核對。"
   },
   {
+    "id": "27d31598266008314bf2",
+    "url": "https://www.goodreads.com/en/book/show/13838135-the-art-and-science-of-technical-analysis",
+    "sourceTitle": "The Art and Science of Technical Analysis",
+    "titleZh": "關鍵買賣點：突破實戰交易的科學與藝術",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "grimes"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "2f502575959eab1ca598",
+    "url": "https://www.trustpilot.com/review/www.brookstradingcourse.com",
+    "sourceTitle": "Trustpilot：Brooks 用戶評論",
+    "titleZh": "Trustpilot：Brooks 用戶評論",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "brooks",
+        "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "31f86e07b6a62f73d799",
+    "url": "https://priceactiontradingsystem.com/free-posts-filter/",
+    "sourceTitle": "Free Posts Filter：官方免費文章與課堂入口",
+    "titleZh": "免費文章篩選：官方免費文章與課堂入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-mack-pats-3"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "mack-pats",
+        "index": 2
+      }
+    ],
+    "resourceIds": [
+      "discovery-mack-pats-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-mack-pats-3",
+        "scope": "免費；頁面以 Non Member Articles 按鈕與篩選器載入內容。 文章／概念及圖表教材索引，與付費會員文章分開。 本次確認入口可取回；動態篩選器的每一篇未逐一核對。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Mack／PATs（Price Action Trading System）"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "37bc2406580f30bfbb88",
+    "url": "https://en.wikibooks.org/wiki/Wikibooks:Copyrights",
+    "sourceTitle": "Wikibooks:Copyrights — 文字重用政策",
+    "titleZh": "Wikibooks:Copyrights — 文字重用政策",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "licensed-support-resistance",
+        "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "386ad46eb8aafb762337",
+    "url": "https://www.goodreads.com/en/book/show/23428489-understanding-price-action",
+    "sourceTitle": "Understanding Price Action: Practical Analysis of the 5-minute Time Frame",
+    "titleZh": "理解價格行為：五分鐘週期的實務分析（本報告譯名）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "volman"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "3892838797764325e90f",
     "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/when-al-said-sometimes-on-a-possibility-what-percentage-it-is-up-to-al/",
     "sourceTitle": "「sometimes」要翻成幾成？先辨認會員解讀",
@@ -1129,6 +2282,168 @@
     },
     "published": "2026-01-22",
     "dateNoteZh": "提問 2026-01-22；所讀回答 2026-08-30；原頁時區未核對。"
+  },
+  {
+    "id": "3c9d9b8678b293b549c8",
+    "url": "https://www.quantsystems.ca/course/twm-temp",
+    "sourceTitle": "TWM_Template",
+    "titleZh": "TWM｜另一個公開課程入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-twm-temp"
+      }
+    ],
+    "resourceIds": [
+      "qs-twm-temp"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-twm-temp",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "3d54f028da3a6cf07808",
+    "url": "https://nexusfi.com/showthread.php?p=842796&t=56978",
+    "sourceTitle": "NexusFi：MarketLife site（評論來源）",
+    "titleZh": "NexusFi：MarketLife site（評論來源）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "adam-grimes-marketlife",
+        "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "3e2cc94a915d64979600",
+    "url": "https://www.learntotradethemarket.com/forex-university",
+    "sourceTitle": "Beginners Forex Trading Introduction Course",
+    "titleZh": "初學者外匯交易入門課程",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-nial-fuller-3"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "nial-fuller",
+        "index": 2
+      }
+    ],
+    "resourceIds": [
+      "discovery-nial-fuller-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-nial-fuller-3",
+        "scope": "免費公開課程索引。 Forex 入門圖文課；非即時交易室。 適合先補外匯與圖表基礎，但不是期貨合約、保證金與交易所微結構教材。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Nial Fuller／Learn To Trade The Market"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "3ecfb5600bba78f3a3c6",
+    "url": "https://www.tradingsetupsreview.com/course/info/reviews/",
+    "sourceTitle": "官網推薦文與免責說明（作者自選）",
+    "titleZh": "官網推薦文與免責說明（作者自選）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "galen-woods",
+        "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "46c3de3604f904500882",
+    "url": "https://support.smbtraining.com/support/solutions/articles/44002792391-what-is-included-in-the-smb-inside-access-subscription-",
+    "sourceTitle": "SMB Inside Access：直播與回放範圍",
+    "titleZh": "SMB 內部觀摩：直播與回放範圍",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-smb-capital-3"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "smb-capital",
+        "index": 2
+      }
+    ],
+    "resourceIds": [
+      "discovery-smb-capital-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-smb-capital-3",
+        "scope": "付費訂閱有效期間內存取。 Morning Game Plan、Trader Development、Scalping and Tape Reading、PlayBook Checkup 等排定現場會議；各類近期錄影與完整 archive。 會議不等於全日執行直播。官方說 Positions 僅顯示 long／short／flat，不提供 entry／exit price。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "SMB Capital／SMB Training（Mike Bellafiore 等）"
+    ],
+    "accessChecked": "2026-12-24"
   },
   {
     "id": "4def9acf240800f16321",
@@ -1179,6 +2494,29 @@
     "accessChecked": "2026-12-24"
   },
   {
+    "id": "54fca5c99901052d8efd",
+    "url": "https://www.marketlife.com/",
+    "sourceTitle": "交易入門第一步・官方入口",
+    "titleZh": "交易入門第一步・官方入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media-access",
+        "id": "v04"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "556ebe1e576b291ac491",
     "url": "https://en.wikibooks.org/w/index.php?oldid=3562704&title=Technical_Analysis%2FBasis_of_Technical_Analysis",
     "sourceTitle": "技術分析的基礎：價格預測、價格移動與歷史案例",
@@ -1214,6 +2552,76 @@
     ]
   },
   {
+    "id": "55f575c0ce55a59ab399",
+    "url": "https://bettersystemtrader.com/",
+    "sourceTitle": "Better System Trader",
+    "titleZh": "改善系統化交易",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media",
+        "id": "p02"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "575dd6c1b703820b2dfc",
+    "url": "https://www.harriman-house.com/authors/tom-hougaard/best-loser-wins/9780857198228",
+    "sourceTitle": "Best Loser Wins",
+    "titleZh": "操盤手的秘訣：最懂輸的人才能成為贏家",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "hougaard"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "5a760dc635d06a9bffcc",
+    "url": "https://uk.trustpilot.com/review/tradingwithrayner.com",
+    "sourceTitle": "Trustpilot：Tradingwithrayner（評論來源）",
+    "titleZh": "Trustpilot：Tradingwithrayner（評論來源）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "rayner-teo",
+        "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "5deb8886ba6376ecbaaf",
     "url": "https://www.reddit.com/r/Daytrading/comments/ngmb0k/",
     "sourceTitle": "Reddit：What are some of your favorite youtube traders to learn from?（評論來源）",
@@ -1229,6 +2637,29 @@
         "kind": "discovery-review",
         "id": "rayner-teo",
         "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "5fc3c5ec5ca37f2ce9fa",
+    "url": "https://www.penguinrandomhouse.com/books/350650/japanese-candlestick-charting-techniques-by-steve-nison/",
+    "sourceTitle": "Japanese Candlestick Charting Techniques, 2nd Edition",
+    "titleZh": "陰線陽線（增訂第二版）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "nison"
       }
     ],
     "resourceIds": [],
@@ -1272,6 +2703,149 @@
     "dateNoteZh": "原頁發布日；只讀作者說明，未審查或執行程式碼。"
   },
   {
+    "id": "6c6190f9befc27aa8040",
+    "url": "https://support.smbtraining.com/support/solutions/articles/44002792399-does-smb-training-offer-any-free-content-",
+    "sourceTitle": "SMB 官方免費資源說明",
+    "titleZh": "SMB 官方免費資源說明",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-smb-capital-1"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "smb-capital",
+        "index": 0
+      }
+    ],
+    "resourceIds": [
+      "discovery-smb-capital-1"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-smb-capital-1",
+        "scope": "免費 YouTube、每日短片與文章；部分電子郵件內容需註冊。 預錄策略／市場分析、real trade reviews 與每週交易計畫；未承諾免費完整交易日直播。 官方直接指向 youtube.com/smbcapital；不能把每一部公開影片都稱完整回放。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "SMB Capital／SMB Training（Mike Bellafiore 等）"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "6eaa722f24f5f57ff0a4",
+    "url": "https://books.google.com/books/about/Understanding_Price_Action.html?id=xjThoQEACAAJ",
+    "sourceTitle": "Understanding Price Action: Practical Analysis of the 5-minute Time Frame",
+    "titleZh": "理解價格行為：五分鐘週期的實務分析（本報告譯名）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "volman"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "6fd5a89c4e5f2bdf7123",
+    "url": "https://priceactiontradingsystem.com/",
+    "sourceTitle": "Mack 官方教材入口",
+    "titleZh": "Mack 官方教材入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-mack-pats-1"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "mack-pats",
+        "index": 0
+      }
+    ],
+    "resourceIds": [
+      "discovery-mack-pats-1"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-mack-pats-1",
+        "scope": "公開教材概覽；manual、premium membership、部分工具付費。 教材銷售與概念介紹；首頁單筆 Live ES Trade 不能代表完整交易日。 官方明列 second entries 與 two-legged pullbacks；首頁的通用性或獲利行銷措辭不作實證背書。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Mack／PATs（Price Action Trading System）"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "6fe3c1658fed4fc5c730",
+    "url": "https://www.tradingwithrayner.com/upat-home/",
+    "sourceTitle": "The Ultimate Price Action Trader",
+    "titleZh": "終極價格行為交易者",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-rayner-teo-3"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "rayner-teo",
+        "index": 2
+      }
+    ],
+    "resourceIds": [
+      "discovery-rayner-teo-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-rayner-teo-3",
+        "scope": "付費課程銷售頁；方案／開課檔期可能變動。 自學課搭配 coaching、支援等方案；live coaching 是教學互動，不能逕稱盤中實盤直播。 與免費 academy 為不同產品，不應混用評價或存取標示。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Rayner Teo／TradingwithRayner"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "720f2cce6fa545dd251f",
     "url": "https://www.reddit.com/r/Daytrading/comments/1oicck6/al_brooks_live_trading_room/",
     "sourceTitle": "Reddit：交易室正反體驗",
@@ -1287,6 +2861,29 @@
         "kind": "discovery-review",
         "id": "brooks",
         "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "7227ee8abf1ac7c559ba",
+    "url": "https://podcasts.apple.com/us/podcast/top-traders-unplugged/id888420325",
+    "sourceTitle": "系統化投資者・平台評分頁",
+    "titleZh": "系統化投資者・平台評分頁",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media-review",
+        "id": "p04"
       }
     ],
     "resourceIds": [],
@@ -1422,6 +3019,60 @@
     "dateNoteZh": "原頁未列可核對的發布日；AMZN 是案例商品，沒有視為當日行情。"
   },
   {
+    "id": "87dc37ff9a2ee6c0a789",
+    "url": "https://www.goodreads.com/author/show/1090259.Al_Brooks",
+    "sourceTitle": "Trading Price Action Trends",
+    "titleZh": "價格行為交易：趨勢（中文主題譯名）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "brooks-trends"
+      },
+      {
+        "kind": "book-review",
+        "id": "brooks-ranges"
+      },
+      {
+        "kind": "book-review",
+        "id": "brooks-reversals"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "8dd6f4e1776b474cb308",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119196969",
+    "sourceTitle": "The Evaluation and Optimization of Trading Strategies, 2nd Edition",
+    "titleZh": "交易策略評估與最佳化（第二版）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "pardo"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "91c65725042121b361d3",
     "url": "https://www.sierrachart.com/SupportBoard.php?PostID=222357",
     "sourceTitle": "吸收怎麼寫成條件：大 Delta 與價格進展",
@@ -1456,6 +3107,144 @@
     "dateNoteZh": "貼文時間 2020-06-07 14:12:25；原頁未明確標示該貼文時區。"
   },
   {
+    "id": "92593d7c123abe08b70e",
+    "url": "https://www.wiley.com/en-ie/the-art-and-science-of-technical-analysis-market-structure-price-action-and-trading-strategies-p-9781118115121",
+    "sourceTitle": "The Art and Science of Technical Analysis",
+    "titleZh": "關鍵買賣點：突破實戰交易的科學與藝術",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "grimes"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "93636f6b16cd11eb0066",
+    "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trading-price-action-trading-ranges-978-1-118-06667-6",
+    "sourceTitle": "Trading Price Action Trading Ranges",
+    "titleZh": "高級波段技術分析：價格行為交易系統之區間分析（簡體書）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "brooks-ranges"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "a549c73322953dec2d02",
+    "url": "https://www.goodreads.com/book/show/60141564-trading-in-the-zone",
+    "sourceTitle": "Trading in the Zone",
+    "titleZh": "賺錢，再自然不過",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "douglas"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "a8203cdafde92f21ba4d",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781118268315",
+    "sourceTitle": "Evidence-Based Technical Analysis",
+    "titleZh": "EBTA：讓證據說話的技術分析（上、下）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book",
+        "id": "aronson"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "b68fb1c259b2ec1459b4",
+    "url": "https://www.goodreads.com/book/show/1579920.The_Evaluation_and_Optimization_of_Trading_Strategies",
+    "sourceTitle": "The Evaluation and Optimization of Trading Strategies, 2nd Edition",
+    "titleZh": "交易策略評估與最佳化（第二版）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "pardo"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "c5400144bdcc92d3b6bb",
+    "url": "https://www.goodreads.com/book/show/203967.Evidence_Based_Technical_Analysis",
+    "sourceTitle": "Evidence-Based Technical Analysis",
+    "titleZh": "EBTA：讓證據說話的技術分析（上、下）",
+    "titleCoverage": "existing-label",
+    "status": "unavailable",
+    "summaryZh": "",
+    "readScope": "網站拒絕讀取、回傳空白或頁面不存在，沒有取得內容，也沒有改用其他方式。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "aronson"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "c7752b12ef719210329b",
     "url": "https://www.reddit.com/r/Daytrading/comments/18wfq3m/adam_grimes_content/",
     "sourceTitle": "Reddit：Adam Grimes Content（評論來源）",
@@ -1471,6 +3260,279 @@
         "kind": "discovery-review",
         "id": "adam-grimes-marketlife",
         "index": 1
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "c800071a664890818c46",
+    "url": "https://www.marketlife.com/subscriptions",
+    "sourceTitle": "Daily Insight／Live Trade Rooms／Vault 內容說明",
+    "titleZh": "每日觀點、即時交易室與資料庫內容說明",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-adam-grimes-marketlife-2"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "adam-grimes-marketlife",
+        "index": 1
+      }
+    ],
+    "resourceIds": [
+      "discovery-adam-grimes-marketlife-2"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-adam-grimes-marketlife-2",
+        "scope": "付費訂閱；試用與價格以現行方案為準。 Daily Insight 明列每個交易日後發布；另每月兩次 live sessions 並提供 replay。Vault 為歷史日評與直播存檔。 不得把日評影片標成全交易日 live execution。完整存檔與透明度為官方自述，未登入逐檔確認。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Adam Grimes／MarketLife"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "c8019364ae9f42cbe62b",
+    "url": "https://wadetradingacademy.com/",
+    "sourceTitle": "Wade Trading Academy 官方入口",
+    "titleZh": "Wade 交易學院官方入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-thomas-wade-3"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 0
+      },
+      {
+        "kind": "discovery-material",
+        "id": "thomas-wade",
+        "index": 2
+      }
+    ],
+    "resourceIds": [
+      "discovery-thomas-wade-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-thomas-wade-3",
+        "scope": "免費訓練入口；premium 會員付費，首頁本次標示 37 美元／月，方案以結帳頁為準。 付費預錄教育、社群、市場分析與 Q&A；首頁說明 live trading community，但未核對固定直播時間或完整回放權限。 使用無 www 的可取回官網；www 版本本次工具無法存取。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Thomas Wade／Wade Trading Academy"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "cf30f5b7c526b0d3ecfd",
+    "url": "https://www.quantsystems.ca/course/sa2-coaching-2024-bj",
+    "sourceTitle": "QuantSystem's Systems Academy Coaching",
+    "titleZh": "Systems Academy｜2024 教練課入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-sa2-coaching-2024-bj"
+      }
+    ],
+    "resourceIds": [
+      "qs-sa2-coaching-2024-bj"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-sa2-coaching-2024-bj",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "d0248cce1a1760b577a6",
+    "url": "https://tradertom.com/youtube/",
+    "sourceTitle": "TraderTom YouTube 直播與錄影索引",
+    "titleZh": "TraderTom 的 YouTube 直播與錄影索引",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-tradertom-2"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "tradertom",
+        "index": 1
+      }
+    ],
+    "resourceIds": [
+      "discovery-tradertom-2"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-tradertom-2",
+        "scope": "免費公開入口。 可選 Live Streaming／Day Trading／Scalping／Psychology 等；搜尋擷取列出多個約 1–2 小時以上錄影。 屬可觀察盤中連續流程的候選；未確認每部都涵蓋整個 EU 或 US 交易時段。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Tom Hougaard／TraderTom"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "d29a96a4a7163beba1a4",
+    "url": "https://www.goodreads.com/shelf/show/trading",
+    "sourceTitle": "Trading in the Zone",
+    "titleZh": "賺錢，再自然不過",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "book-review",
+        "id": "douglas"
+      },
+      {
+        "kind": "book-review",
+        "id": "hougaard"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "d4281baf58d0b8f788be",
+    "url": "https://chatwithtraders.com/",
+    "sourceTitle": "Chat With Traders",
+    "titleZh": "交易者訪談",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media",
+        "id": "p01"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "d4b4e7b4bbb29d8af8a8",
+    "url": "https://www.learntotradethemarket.com/forex-trading-course",
+    "sourceTitle": "Professional Price Action Trading Mastery Course",
+    "titleZh": "精通專業價格行為交易課程",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-nial-fuller-1"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "nial-fuller",
+        "index": 0
+      }
+    ],
+    "resourceIds": [
+      "discovery-nial-fuller-1"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-nial-fuller-1",
+        "scope": "本次官網明列 100% Free Access／Life-Time Membership／No Hidden Fees；需 Sign Up。未代為註冊。 三部分自學課、預錄影片與文章會員庫；沒有從公開頁確認固定盤中直播或完整交易日回放。 現價性質與舊評價不同：不能繼續標成原本付費課。課綱主打 end-of-day、低頻，包含 1h／4h／daily。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Nial Fuller／Learn To Trade The Market"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "d72b1d209556bc820c9a",
+    "url": "https://www.trustpilot.com/review/learntotradethemarket.com",
+    "sourceTitle": "Trustpilot：learntotradethemarket.com（評論來源）",
+    "titleZh": "Trustpilot：learntotradethemarket.com（評論來源）",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "discovery-review",
+        "id": "nial-fuller",
+        "index": 0
       }
     ],
     "resourceIds": [],
@@ -1514,6 +3576,65 @@
     "dateNoteZh": "實讀首帖至 2025-02-17 回覆；原頁時間的時區未核對。"
   },
   {
+    "id": "dd26790db808a9379eaf",
+    "url": "https://www.brookstradingcourse.com/trading-strategies/trading-systems-design/",
+    "sourceTitle": "Trading systems design and development *SA2 open for application*",
+    "titleZh": "交易系統設計與開發——SA2 開放申請",
+    "titleCoverage": "title-only",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "ali-post-150700"
+      }
+    ],
+    "resourceIds": [
+      "ali-post-150700"
+    ],
+    "legacyObservations": [
+      {
+        "id": "ali-post-150700",
+        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "「開放申請」為原歷史題名，沒有重新核實目前招生狀態。",
+    "authors": [
+      "Ali Moin-Afshari"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "dd8bc10a95c6404186be",
+    "url": "https://www.theinnercircletrader.com/",
+    "sourceTitle": "The Inner Circle Trader－官方網站",
+    "titleZh": "The Inner Circle Trader－官方網站",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 0
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "e5df3c433f8f08e4c1b1",
     "url": "https://bookmap.com/blog/how-to-set-profit-targets-using-liquidity-maps",
     "sourceTitle": "用流動性圖規劃目標：掛單與已成交仍要分開",
@@ -1546,6 +3667,50 @@
     },
     "published": "2025-10-14",
     "dateNoteZh": "原頁明列日期並有「Updated」標示；更新日未另提供。"
+  },
+  {
+    "id": "e68c5b574a80c04a4679",
+    "url": "https://www.tradingsetupsreview.com/course/info/overview/",
+    "sourceTitle": "Day Trading With Price Action：課綱與試讀入口",
+    "titleZh": "價格行為日內交易：課綱與試讀入口",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-galen-woods-3"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "galen-woods",
+        "index": 2
+      },
+      {
+        "kind": "book-extra",
+        "id": "Day Trading with Price Action"
+      }
+    ],
+    "resourceIds": [
+      "discovery-galen-woods-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-galen-woods-3",
+        "scope": "已核對官方公開頁面與入口；未完整觀看全部影片或付費課程。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "Galen Woods／Trading Setups Review"
+    ],
+    "accessChecked": "2026-12-24"
   },
   {
     "id": "f51078b6a9c53a692968",
@@ -1619,6 +3784,52 @@
     },
     "published": null,
     "dateNoteZh": "頁面只見相對時間，精確發布日未核對，不稱為今天新帖。"
+  },
+  {
+    "id": "fc790e1e0810fdded33e",
+    "url": "https://www.toptradersunplugged.com/podcasts/systematic-investor/",
+    "sourceTitle": "Systematic Investor",
+    "titleZh": "系統化投資者",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media",
+        "id": "p04"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
+  },
+  {
+    "id": "fcabd1d9bd7c76505d93",
+    "url": "https://podcasts.apple.com/us/podcast/better-system-trader/id985870258",
+    "sourceTitle": "改善系統化交易・平台評分頁",
+    "titleZh": "改善系統化交易・平台評分頁",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "media-review",
+        "id": "p02"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "accessChecked": "2026-12-24"
   },
   {
     "id": "fcf8997c72866e681dbd",
@@ -1747,45 +3958,6 @@
     "titleNote": "",
     "authors": [
       "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "0544d69da503c16d63c1",
-    "url": "https://www.tradingsetupsreview.com/",
-    "sourceTitle": "免費價格行為圖文索引",
-    "titleZh": "免費價格行為圖文索引",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-galen-woods-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "galen-woods",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-galen-woods-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-galen-woods-1",
-        "scope": "已核對官方公開頁面與入口；未完整觀看全部影片或付費課程。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Galen Woods／Trading Setups Review"
     ]
   },
   {
@@ -1925,45 +4097,6 @@
     ]
   },
   {
-    "id": "31f86e07b6a62f73d799",
-    "url": "https://priceactiontradingsystem.com/free-posts-filter/",
-    "sourceTitle": "Free Posts Filter：官方免費文章與課堂入口",
-    "titleZh": "免費文章篩選：官方免費文章與課堂入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-mack-pats-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "mack-pats",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-mack-pats-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-mack-pats-3",
-        "scope": "免費；頁面以 Non Member Articles 按鈕與篩選器載入內容。 文章／概念及圖表教材索引，與付費會員文章分開。 本次確認入口可取回；動態篩選器的每一篇未逐一核對。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Mack／PATs（Price Action Trading System）"
-    ]
-  },
-  {
     "id": "37761ebb596378f9c5fb",
     "url": "https://www.youtube.com/watch?v=OgOF7sluwss",
     "sourceTitle": "Backtesting for System Design",
@@ -2034,1973 +4167,6 @@
     "titleNote": "",
     "authors": [
       "Tom Hougaard／TraderTom"
-    ]
-  },
-  {
-    "id": "3b56fedb482fd2eb9c51",
-    "url": "https://www.youtube.com/watch?v=PfpNjDSeBp0",
-    "sourceTitle": "Coding for Price Action Trading Systems, Part 2",
-    "titleZh": "價格行為交易系統的程式設計，第二部分",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-PfpNjDSeBp0"
-      }
-    ],
-    "resourceIds": [
-      "yt-PfpNjDSeBp0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-PfpNjDSeBp0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "3cf81d409f91f248a5dd",
-    "url": "https://www.youtube.com/watch?v=WmMMGJmy2uc",
-    "sourceTitle": "Coding for Price Action Trading Systems, Part 3",
-    "titleZh": "價格行為交易系統的程式設計，第三部分",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-WmMMGJmy2uc"
-      }
-    ],
-    "resourceIds": [
-      "yt-WmMMGJmy2uc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-WmMMGJmy2uc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "3e2cc94a915d64979600",
-    "url": "https://www.learntotradethemarket.com/forex-university",
-    "sourceTitle": "Beginners Forex Trading Introduction Course",
-    "titleZh": "初學者外匯交易入門課程",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-nial-fuller-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "nial-fuller",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-nial-fuller-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-nial-fuller-3",
-        "scope": "免費公開課程索引。 Forex 入門圖文課；非即時交易室。 適合先補外匯與圖表基礎，但不是期貨合約、保證金與交易所微結構教材。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Nial Fuller／Learn To Trade The Market"
-    ]
-  },
-  {
-    "id": "3fe53e233dc5e2ca8c2d",
-    "url": "https://www.youtube.com/watch?v=ytXNYDMzPAc",
-    "sourceTitle": "Trading Pullbacks",
-    "titleZh": "回檔交易",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-ytXNYDMzPAc"
-      }
-    ],
-    "resourceIds": [
-      "yt-ytXNYDMzPAc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-ytXNYDMzPAc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "46c3de3604f904500882",
-    "url": "https://support.smbtraining.com/support/solutions/articles/44002792391-what-is-included-in-the-smb-inside-access-subscription-",
-    "sourceTitle": "SMB Inside Access：直播與回放範圍",
-    "titleZh": "SMB 內部觀摩：直播與回放範圍",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-smb-capital-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "smb-capital",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-smb-capital-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-smb-capital-3",
-        "scope": "付費訂閱有效期間內存取。 Morning Game Plan、Trader Development、Scalping and Tape Reading、PlayBook Checkup 等排定現場會議；各類近期錄影與完整 archive。 會議不等於全日執行直播。官方說 Positions 僅顯示 long／short／flat，不提供 entry／exit price。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "SMB Capital／SMB Training（Mike Bellafiore 等）"
-    ]
-  },
-  {
-    "id": "4903f90032040fe5d580",
-    "url": "https://www.youtube.com/watch?v=0cm7OufOTYM",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - Breaking Even",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——損益兩平",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0cm7OufOTYM"
-      }
-    ],
-    "resourceIds": [
-      "yt-0cm7OufOTYM"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0cm7OufOTYM",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "4b77d142c5670f2aaa8f",
-    "url": "https://www.youtube.com/watch?v=rZ3XiGtv4Ks",
-    "sourceTitle": "How to Take Profits",
-    "titleZh": "如何獲利了結",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-rZ3XiGtv4Ks"
-      }
-    ],
-    "resourceIds": [
-      "yt-rZ3XiGtv4Ks"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-rZ3XiGtv4Ks",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "4d309c9a998460153513",
-    "url": "https://www.youtube.com/watch?v=audn3JFDTI0",
-    "sourceTitle": "Conducting Research for System Development",
-    "titleZh": "為系統開發進行研究",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-audn3JFDTI0"
-      }
-    ],
-    "resourceIds": [
-      "yt-audn3JFDTI0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-audn3JFDTI0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "4ec2a48726c2cff4734e",
-    "url": "https://www.youtube.com/watch?v=tgMX02x0Aoo",
-    "sourceTitle": "The Event - Response Market Principle",
-    "titleZh": "事件—回應的市場原則",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-tgMX02x0Aoo"
-      }
-    ],
-    "resourceIds": [
-      "yt-tgMX02x0Aoo"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-tgMX02x0Aoo",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "601d861be0981d398a04",
-    "url": "https://www.youtube.com/watch?v=OPa0X-dRhjk",
-    "sourceTitle": "Why Doubt Destroys Even Great Trading Systems",
-    "titleZh": "為何即使優秀的交易系統也會被懷疑摧毀",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-OPa0X-dRhjk"
-      }
-    ],
-    "resourceIds": [
-      "yt-OPa0X-dRhjk"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-OPa0X-dRhjk",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "6620185b3fe657c2a0ce",
-    "url": "https://www.youtube.com/watch?v=9L_7ipYvq_o",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - Who trapped who?",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——誰套住了誰？",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-9L_7ipYvq_o"
-      }
-    ],
-    "resourceIds": [
-      "yt-9L_7ipYvq_o"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-9L_7ipYvq_o",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "6b9c99dbc6a101290d72",
-    "url": "https://www.youtube.com/watch?v=n3eYTnlPBRA",
-    "sourceTitle": "Signal Bars and Entry Sequence",
-    "titleZh": "訊號棒與進場順序",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n3eYTnlPBRA"
-      }
-    ],
-    "resourceIds": [
-      "yt-n3eYTnlPBRA"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n3eYTnlPBRA",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "6c6190f9befc27aa8040",
-    "url": "https://support.smbtraining.com/support/solutions/articles/44002792399-does-smb-training-offer-any-free-content-",
-    "sourceTitle": "SMB 官方免費資源說明",
-    "titleZh": "SMB 官方免費資源說明",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-smb-capital-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "smb-capital",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-smb-capital-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-smb-capital-1",
-        "scope": "免費 YouTube、每日短片與文章；部分電子郵件內容需註冊。 預錄策略／市場分析、real trade reviews 與每週交易計畫；未承諾免費完整交易日直播。 官方直接指向 youtube.com/smbcapital；不能把每一部公開影片都稱完整回放。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "SMB Capital／SMB Training（Mike Bellafiore 等）"
-    ]
-  },
-  {
-    "id": "6fd5a89c4e5f2bdf7123",
-    "url": "https://priceactiontradingsystem.com/",
-    "sourceTitle": "Mack 官方教材入口",
-    "titleZh": "Mack 官方教材入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-mack-pats-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "mack-pats",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-mack-pats-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-mack-pats-1",
-        "scope": "公開教材概覽；manual、premium membership、部分工具付費。 教材銷售與概念介紹；首頁單筆 Live ES Trade 不能代表完整交易日。 官方明列 second entries 與 two-legged pullbacks；首頁的通用性或獲利行銷措辭不作實證背書。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Mack／PATs（Price Action Trading System）"
-    ]
-  },
-  {
-    "id": "6fe3c1658fed4fc5c730",
-    "url": "https://www.tradingwithrayner.com/upat-home/",
-    "sourceTitle": "The Ultimate Price Action Trader",
-    "titleZh": "終極價格行為交易者",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-rayner-teo-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "rayner-teo",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-rayner-teo-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-rayner-teo-3",
-        "scope": "付費課程銷售頁；方案／開課檔期可能變動。 自學課搭配 coaching、支援等方案；live coaching 是教學互動，不能逕稱盤中實盤直播。 與免費 academy 為不同產品，不應混用評價或存取標示。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Rayner Teo／TradingwithRayner"
-    ]
-  },
-  {
-    "id": "72d0d3148c87167a090f",
-    "url": "https://www.youtube.com/watch?v=0cWzlanuaYc",
-    "sourceTitle": "Coding for Price Action",
-    "titleZh": "價格行為的程式設計",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-0cWzlanuaYc"
-      }
-    ],
-    "resourceIds": [
-      "yt-0cWzlanuaYc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-0cWzlanuaYc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "75704a7e6357da984b9c",
-    "url": "https://www.youtube.com/watch?v=n9psGn-iWtQ",
-    "sourceTitle": "Inside Bars in Trading Ranges",
-    "titleZh": "交易區間中的內包棒",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n9psGn-iWtQ"
-      }
-    ],
-    "resourceIds": [
-      "yt-n9psGn-iWtQ"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n9psGn-iWtQ",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "80a92c8e4e23e9adc99c",
-    "url": "https://www.youtube.com/watch?v=WaJ1OHhgfyI",
-    "sourceTitle": "The Three Possible Outcomes",
-    "titleZh": "三種可能的結果",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-WaJ1OHhgfyI"
-      }
-    ],
-    "resourceIds": [
-      "yt-WaJ1OHhgfyI"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-WaJ1OHhgfyI",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "85b56aa825ccfacfe85f",
-    "url": "https://www.youtube.com/watch?v=T7T3WYk1anQ",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - When to stop trading for the day?  #priceactiontrading",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——何時結束當天交易？ #價格行為交易",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-T7T3WYk1anQ"
-      }
-    ],
-    "resourceIds": [
-      "yt-T7T3WYk1anQ"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-T7T3WYk1anQ",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "8908eb0a363a68544dcb",
-    "url": "https://www.youtube.com/watch?v=uSDmjqq1HqY",
-    "sourceTitle": "Brad Wolff - Using Encyclopedia on the Open, Opening Range, and up to Midday.",
-    "titleZh": "Brad Wolff：在開盤、開盤區間至午盤期間使用百科全書",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-uSDmjqq1HqY"
-      }
-    ],
-    "resourceIds": [
-      "yt-uSDmjqq1HqY"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-uSDmjqq1HqY",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "8b99fe61e021c512efaf",
-    "url": "https://www.youtube.com/watch?v=2UZVe8F2qWc",
-    "sourceTitle": "Emini End of Day Review - Monday May 15, 2023 - Brad Wolff",
-    "titleZh": "E-mini 盤後檢視：2023 年 5 月 15 日星期一，Brad Wolff",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-2UZVe8F2qWc"
-      }
-    ],
-    "resourceIds": [
-      "yt-2UZVe8F2qWc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-2UZVe8F2qWc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "90a1fc3b9fa7e6591c8f",
-    "url": "https://www.youtube.com/watch?v=I2KzKTh9VtM",
-    "sourceTitle": "Price Action Trading Strategy - LIVE TRADING SESSION（2021-01-21）",
-    "titleZh": "價格行為交易策略：現場交易錄影（2021-01-21）",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-2",
-        "scope": "免費 YouTube；作者為 Thomas Wade。 公開影片，官方標題與描述稱 live trading session 並解說思路；現為錄影回放。 僅核對標題、作者、日期與描述；沒有確認全交易日、無剪輯、真實帳戶或成交驗證。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
-    ]
-  },
-  {
-    "id": "925a0dcc8a0c20d23fd1",
-    "url": "https://www.youtube.com/watch?v=n_6Fzigd0Mw",
-    "sourceTitle": "A Trend Filter Concept",
-    "titleZh": "一種趨勢濾網的概念",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-n_6Fzigd0Mw"
-      }
-    ],
-    "resourceIds": [
-      "yt-n_6Fzigd0Mw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-n_6Fzigd0Mw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "a3c99caa44df88fd6e35",
-    "url": "https://www.youtube.com/watch?v=gIj8pV_0lNw",
-    "sourceTitle": "Why Manual Backtesting Improves System Performance",
-    "titleZh": "為何手動回測能改善系統績效",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-gIj8pV_0lNw"
-      }
-    ],
-    "resourceIds": [
-      "yt-gIj8pV_0lNw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-gIj8pV_0lNw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "a9e35f1d4dd29926fa60",
-    "url": "https://www.youtube.com/watch?v=uKa3m3vEDJU",
-    "sourceTitle": "Market Energy",
-    "titleZh": "市場能量",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-uKa3m3vEDJU"
-      }
-    ],
-    "resourceIds": [
-      "yt-uKa3m3vEDJU"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-uKa3m3vEDJU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "afac9492aaf43422f2ba",
-    "url": "https://www.youtube.com/watch?v=PohrMfMo2T4",
-    "sourceTitle": "Tactical Entries",
-    "titleZh": "戰術性進場",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-PohrMfMo2T4"
-      }
-    ],
-    "resourceIds": [
-      "yt-PohrMfMo2T4"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-PohrMfMo2T4",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "b9125e6fcdb4401b0472",
-    "url": "https://www.youtube.com/watch?v=Z6lKUPUEYJQ",
-    "sourceTitle": "Price Action Trading For Beginners (The Ultimate Guide)（2021-04-08）",
-    "titleZh": "初學者價格行為交易：完整指南（2021-04-08）",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-rayner-teo-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "rayner-teo",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-rayner-teo-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-rayner-teo-2",
-        "scope": "免費 YouTube；作者 Rayner Teo。 價格行為、進出場與圖表範例的預錄課程；非交易直播。 只核對作者、標題、日期與描述，不採影片標題中的效果宣稱為證據。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Rayner Teo／TradingwithRayner"
-    ]
-  },
-  {
-    "id": "be36eb1f53e0d4927f8d",
-    "url": "https://www.youtube.com/watch?v=j6I4BF-xOm0",
-    "sourceTitle": "Context Filters for System Development",
-    "titleZh": "用於系統開發的行情背景濾網",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-j6I4BF-xOm0"
-      }
-    ],
-    "resourceIds": [
-      "yt-j6I4BF-xOm0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-j6I4BF-xOm0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "c1e4e3a383b2fc520122",
-    "url": "https://www.youtube.com/playlist?list=PLjbvx7ZHf-czwdnkUgteDUJFhPp5QiZix",
-    "sourceTitle": "Trading Tutorial For Beginners：免費播放清單",
-    "titleZh": "初學者交易教學：免費播放清單",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-1",
-        "scope": "免費 YouTube。 預錄主題教學播放清單，不是連續交易日直播。 已取回 YouTube 清單頁；Reddit 直接相關討論亦連到同一清單。未逐部觀看。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
-    ]
-  },
-  {
-    "id": "c800071a664890818c46",
-    "url": "https://www.marketlife.com/subscriptions",
-    "sourceTitle": "Daily Insight／Live Trade Rooms／Vault 內容說明",
-    "titleZh": "每日觀點、即時交易室與資料庫內容說明",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-adam-grimes-marketlife-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "adam-grimes-marketlife",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-adam-grimes-marketlife-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-adam-grimes-marketlife-2",
-        "scope": "付費訂閱；試用與價格以現行方案為準。 Daily Insight 明列每個交易日後發布；另每月兩次 live sessions 並提供 replay。Vault 為歷史日評與直播存檔。 不得把日評影片標成全交易日 live execution。完整存檔與透明度為官方自述，未登入逐檔確認。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Adam Grimes／MarketLife"
-    ]
-  },
-  {
-    "id": "c8019364ae9f42cbe62b",
-    "url": "https://wadetradingacademy.com/",
-    "sourceTitle": "Wade Trading Academy 官方入口",
-    "titleZh": "Wade 交易學院官方入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-thomas-wade-3"
-      },
-      {
-        "kind": "article-source",
-        "id": "practice-replay-evidence",
-        "index": 0
-      },
-      {
-        "kind": "discovery-material",
-        "id": "thomas-wade",
-        "index": 2
-      }
-    ],
-    "resourceIds": [
-      "discovery-thomas-wade-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-thomas-wade-3",
-        "scope": "免費訓練入口；premium 會員付費，首頁本次標示 37 美元／月，方案以結帳頁為準。 付費預錄教育、社群、市場分析與 Q&A；首頁說明 live trading community，但未核對固定直播時間或完整回放權限。 使用無 www 的可取回官網；www 版本本次工具無法存取。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Thomas Wade／Wade Trading Academy"
-    ]
-  },
-  {
-    "id": "ccf6f3e4c6c3a4e581cc",
-    "url": "https://www.youtube.com/watch?v=PMLtztWcpGg",
-    "sourceTitle": "Coding for Price Action Trading Systems, Part 1",
-    "titleZh": "價格行為交易系統的程式設計，第一部分",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-PMLtztWcpGg"
-      }
-    ],
-    "resourceIds": [
-      "yt-PMLtztWcpGg"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-PMLtztWcpGg",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "cda7ae02b3e4753e79f8",
-    "url": "https://www.youtube.com/watch?v=FjxhAbtnKc0",
-    "sourceTitle": "Emini End of Day Review - Brad Wolff - Q&A - When to stop?",
-    "titleZh": "E-mini 盤後檢視：Brad Wolff 問答——何時停止？",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-FjxhAbtnKc0"
-      }
-    ],
-    "resourceIds": [
-      "yt-FjxhAbtnKc0"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-FjxhAbtnKc0",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "d0248cce1a1760b577a6",
-    "url": "https://tradertom.com/youtube/",
-    "sourceTitle": "TraderTom YouTube 直播與錄影索引",
-    "titleZh": "TraderTom 的 YouTube 直播與錄影索引",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-tradertom-2"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "tradertom",
-        "index": 1
-      }
-    ],
-    "resourceIds": [
-      "discovery-tradertom-2"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-tradertom-2",
-        "scope": "免費公開入口。 可選 Live Streaming／Day Trading／Scalping／Psychology 等；搜尋擷取列出多個約 1–2 小時以上錄影。 屬可觀察盤中連續流程的候選；未確認每部都涵蓋整個 EU 或 US 交易時段。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Tom Hougaard／TraderTom"
-    ]
-  },
-  {
-    "id": "d4b4e7b4bbb29d8af8a8",
-    "url": "https://www.learntotradethemarket.com/forex-trading-course",
-    "sourceTitle": "Professional Price Action Trading Mastery Course",
-    "titleZh": "精通專業價格行為交易課程",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-nial-fuller-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "nial-fuller",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-nial-fuller-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-nial-fuller-1",
-        "scope": "本次官網明列 100% Free Access／Life-Time Membership／No Hidden Fees；需 Sign Up。未代為註冊。 三部分自學課、預錄影片與文章會員庫；沒有從公開頁確認固定盤中直播或完整交易日回放。 現價性質與舊評價不同：不能繼續標成原本付費課。課綱主打 end-of-day、低頻，包含 1h／4h／daily。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Nial Fuller／Learn To Trade The Market"
-    ]
-  },
-  {
-    "id": "d714c5fa54bb85e54c71",
-    "url": "https://www.youtube.com/watch?v=XjQ6BnFWCbI",
-    "sourceTitle": "Brad Wolff - Trading Room Sample - Wednesday 1400-1630 ET",
-    "titleZh": "Brad Wolff：交易室樣片，星期三美東時間 14:00–16:30",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-XjQ6BnFWCbI"
-      }
-    ],
-    "resourceIds": [
-      "yt-XjQ6BnFWCbI"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-XjQ6BnFWCbI",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "e68c5b574a80c04a4679",
-    "url": "https://www.tradingsetupsreview.com/course/info/overview/",
-    "sourceTitle": "Day Trading With Price Action：課綱與試讀入口",
-    "titleZh": "價格行為日內交易：課綱與試讀入口",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-galen-woods-3"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "galen-woods",
-        "index": 2
-      },
-      {
-        "kind": "book-extra",
-        "id": "Day Trading with Price Action"
-      }
-    ],
-    "resourceIds": [
-      "discovery-galen-woods-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-galen-woods-3",
-        "scope": "已核對官方公開頁面與入口；未完整觀看全部影片或付費課程。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Galen Woods／Trading Setups Review"
-    ]
-  },
-  {
-    "id": "e984cd9f76527a9c49fa",
-    "url": "https://www.youtube.com/watch?v=PANDw0TEKXc",
-    "sourceTitle": "Quant Systems Q&A with Brad Wolff and James Regan",
-    "titleZh": "Quant Systems 問答：Brad Wolff 與 James Regan",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-PANDw0TEKXc"
-      }
-    ],
-    "resourceIds": [
-      "yt-PANDw0TEKXc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-PANDw0TEKXc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "f005d3ca47ce922a3006",
-    "url": "https://www.youtube.com/watch?v=4Fwt7CcEc1o",
-    "sourceTitle": "How Systematic Traders Study",
-    "titleZh": "系統化交易者如何學習",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-4Fwt7CcEc1o"
-      }
-    ],
-    "resourceIds": [
-      "yt-4Fwt7CcEc1o"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-4Fwt7CcEc1o",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "fc1562d7af2eab15f635",
-    "url": "https://www.youtube.com/watch?v=uLF4z6Z2WeU",
-    "sourceTitle": "Breakout Trading System",
-    "titleZh": "突破交易系統",
-    "titleCoverage": "title-only",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-uLF4z6Z2WeU"
-      }
-    ],
-    "resourceIds": [
-      "yt-uLF4z6Z2WeU"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-uLF4z6Z2WeU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "0016aa5ebb7d21845a77",
-    "url": "https://www.youtube.com/watch?v=EScpoMFNvFw",
-    "sourceTitle": "Emini End of Day Review - Monday June 5, 2023 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-EScpoMFNvFw"
-      }
-    ],
-    "resourceIds": [
-      "yt-EScpoMFNvFw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-EScpoMFNvFw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "002cd98c385c1088d3d5",
-    "url": "https://www.youtube.com/watch?v=vAQbTRRPIIc",
-    "sourceTitle": "Emini End of Day Review - Friday, August 1, 2025 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-vAQbTRRPIIc"
-      }
-    ],
-    "resourceIds": [
-      "yt-vAQbTRRPIIc"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-vAQbTRRPIIc",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "006b6130a75bf094c1fa",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-test-of-5200-likely/",
-    "sourceTitle": "Emini Test of 5,200 Likely",
-    "titleZh": "Brad 日內案例｜2025-04-17｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-234834"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-234834"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-234834",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0089eddf1559db1279b2",
-    "url": "https://www.youtube.com/watch?v=LdebksrlWmk",
-    "sourceTitle": "Trade With Me: Live Trading Program",
-    "titleZh": "Trade With Me｜實作交易計畫介紹",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-LdebksrlWmk"
-      }
-    ],
-    "resourceIds": [
-      "yt-LdebksrlWmk"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-LdebksrlWmk",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali／Quant Systems 頻道"
-    ]
-  },
-  {
-    "id": "00b644cb8c27832dc394",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-19a-support-resistance/",
-    "sourceTitle": "支撐壓力",
-    "titleZh": "支撐壓力",
-    "titleCoverage": "existing-label",
-    "status": "members-only",
-    "summaryZh": "",
-    "readScope": "公開頁只有單元標題與會員登入表單；影片沒有看，本站沒有登入。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "支撐壓力"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "00f28c3a12c12c45aa3b",
-    "url": "https://www.quantsystems.ca/course/sa2i",
-    "sourceTitle": "Systems Academy 2i",
-    "titleZh": "Systems Academy｜公開入門與介紹",
-    "titleCoverage": "existing-label",
-    "status": "members-only",
-    "summaryZh": "",
-    "readScope": "公開頁只有主題清單或模組說明；錄影、圖庫或課程要付費，沒有取得。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-sa2i"
-      }
-    ],
-    "resourceIds": [
-      "qs-sa2i"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-sa2i",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
-    ],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "00f47835b97abbc96126",
-    "url": "https://www.youtube.com/watch?v=Fz-2gFbmSMs",
-    "sourceTitle": "Recap for Thursday 2010-07-08 Part 2, Outlook for 2010-07-09",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-Fz-2gFbmSMs"
-      }
-    ],
-    "resourceIds": [
-      "yt-Fz-2gFbmSMs"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-Fz-2gFbmSMs",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "012edd7f43701888cf23",
-    "url": "https://www.youtube.com/watch?v=S-8zP0KNa6A",
-    "sourceTitle": "E-Mini S&P 500 Lower TR, Bull BO, Upper TR - September 24, 2026",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-S-8zP0KNa6A"
-      }
-    ],
-    "resourceIds": [
-      "yt-S-8zP0KNa6A"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-S-8zP0KNa6A",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "01872109ae1934f5e4fb",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-daily-downside-risk-is-limited/",
-    "sourceTitle": "E-mini Daily Downside Risk is Limited",
-    "titleZh": "E-mini 日線的下跌風險有限",
-    "titleCoverage": "title-only",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-273835"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-273835"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-273835",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "「風險有限」是歷史文章的原題判斷，不是目前行情或風控保證。",
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01acfe8f6b4e76ac2fe3",
-    "url": "https://www.youtube.com/watch?v=JMNIaF9r2vg",
-    "sourceTitle": "How to trade foreign exchange weak breakouts, July 21, 2013",
-    "titleZh": "Brooks 共享影片｜突破與延續",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-JMNIaF9r2vg"
-      }
-    ],
-    "resourceIds": [
-      "yt-JMNIaF9r2vg"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-JMNIaF9r2vg",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "01c18713c5d87b2a661e",
-    "url": "https://www.brookstradingcourse.com/analysis/bears-want-test-of-february-2nd-high/",
-    "sourceTitle": "Emini Bears Want Test of February 2nd High",
-    "titleZh": "Brad 日內案例｜2023-08-18｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-186055"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-186055"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-186055",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "01d7c8fcdd2afde4eaa0",
-    "url": "https://www.youtube.com/watch?v=VB_pN_WL7EU",
-    "sourceTitle": "Recap for 2010-12-01 part 2",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-VB_pN_WL7EU"
-      }
-    ],
-    "resourceIds": [
-      "yt-VB_pN_WL7EU"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-VB_pN_WL7EU",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "02aa07562e7cc794c17d",
-    "url": "https://www.youtube.com/watch?v=c3I9AhGgsic",
-    "sourceTitle": "Emini End of Day Review - Thursday August 10, 2023 - Brad Wolff",
-    "titleZh": "Brad 公開影片｜練習與執行",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-c3I9AhGgsic"
-      }
-    ],
-    "resourceIds": [
-      "yt-c3I9AhGgsic"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-c3I9AhGgsic",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "02ab47efe6f0746aba2b",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-30e-traders-equation-probability/",
-    "sourceTitle": "機率與交易方程式",
-    "titleZh": "機率與交易方程式",
-    "titleCoverage": "existing-label",
-    "status": "members-only",
-    "summaryZh": "",
-    "readScope": "公開頁只有單元標題與會員登入表單；影片沒有看，本站沒有登入。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-index",
-        "id": "機率與交易方程式"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "02e275803e017bd43a9e",
-    "url": "https://www.trustpilot.com/review/quantsystems.ca",
-    "sourceTitle": "Trustpilot：Quant Systems 用戶評論與回覆",
-    "titleZh": "Trustpilot：Quant Systems 用戶評論與回覆",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "discovery-review",
-        "id": "quant",
-        "index": 0
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": []
-  },
-  {
-    "id": "02f3a3e3aca82468d3c2",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-daily-climactic-rally-likely-to-test-moving-average/",
-    "sourceTitle": "E-mini Daily: Climactic Rally Likely to Test Moving Average",
-    "titleZh": "Brad 日內案例｜2026-05-19｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-270044"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-270044"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-270044",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ]
-  },
-  {
-    "id": "0305281feedc0d78daae",
-    "url": "https://www.brookstradingcourse.com/analysis/emini-consecutive-bull-trend-bars/",
-    "sourceTitle": "Emini bulls want consecutive bull trend bars on daily chart",
-    "titleZh": "Brad 日內案例｜2022-04-20｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "pending",
-    "summaryZh": "",
-    "readScope": "尚未讀取本來源內容；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-149106"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-149106"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-149106",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
     ]
   }
 ]

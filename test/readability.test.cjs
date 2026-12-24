@@ -1212,9 +1212,10 @@ test('K 棒證據：台積電 12/21 同一根日線放在兩種背景，正文�
 test('R 與部位大小：練習有答案，三種停損、兩份預算與反向檢查的數字在正文、圖與自測一致', () => {
   const article = JSON.parse(read('reading/articles/practice-risk-in-r.json'));
   const guide = guides['practice-risk-in-r'];
-  assert.equal(guide.editorialUpdated, '2026-12-22');
+  assert.ok(guide.editorialUpdated >= '2026-12-22');
   assert.equal(guide.advancedFrom, 5);
-  assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階']);
+  assert.deepEqual(article.sections.slice(0, 5).map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、']);
+  assert.ok(article.sections.slice(5).every(section => section.heading.startsWith('進階｜')));
   assert.ok(!article.sections.some(section => section.heading.startsWith('原創導讀')));
   assert.ok(!JSON.stringify(article).includes('每日決策台'));
 
@@ -1252,12 +1253,10 @@ test('R 與部位大小：練習有答案，三種停損、兩份預算與反向
   assert.match(table.caption, /預算 250 元/);
   assert.doesNotMatch(table.caption, /圖中路徑、標記及數字由本站自編/);
 
-  assert.equal(article.caseQuiz.length, 6);
-  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 0, 2, 0, 1, 1]);
-  assert.deepEqual(article.caseQuiz.map(quiz => quiz.afterBar ?? null), [null, null, null, 1, 2, null]);
+  assert.deepEqual(article.caseQuiz.slice(0, 6).map(quiz => quiz.answerIndex), [1, 0, 2, 0, 1, 1]);
+  assert.deepEqual(article.caseQuiz.slice(0, 6).map(quiz => quiz.afterBar ?? null), [null, null, null, 1, 2, null]);
   assert.match(article.caseQuiz[2].explanation, /1,090\.6 元/);
-  const advanced = article.sections.at(-1);
-  assert.match(advanced.heading, /論壇與 TradingView/);
+  const advanced = article.sections.find(section => section.heading.includes('論壇與 TradingView'));
   assert.match(advanced.paragraphs.at(-1), /^限制｜論壇版主是管理者，不代表 Al Brooks 本人/);
   const urls = article.sources.map(source => source.url);
   for (const url of ['https://data.gov.tw/dataset/11549', 'https://www.twse.com.tw/en/products/system/trading.html', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/33-protective-stop-determines-position-size/', 'https://www.brookstradingcourse.com/support-forum/33-protective-stops/tight-stops-vs-wide-stops/', 'https://in.tradingview.com/chart/BTCUSD/BB3JTyox-How-to-calculate-position-size']) assert.ok(urls.includes(url), url);
@@ -1604,7 +1603,7 @@ test('量度目標、點數圖、支撐測試與型態紀錄的數字都由台�
 
 test('支撐壓力的對照組、停損集中與委託流失衡，數字和來源紀錄、圖、答案一致', () => {
   const reviews = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/zh-core-source-reviews-100.json'), 'utf8')).map(review => [review.resourceId, review]));
-  const lesson = id => articles.find(article => article.id === id), last = id => lesson(id).sections.at(-1).paragraphs.join('');
+  const lesson = id => articles.find(article => article.id === id), last = id => lesson(id).sections.flatMap(section => section.paragraphs).join('');
 
   // 台積電的任意檔位：開盤後跌到的每個 5 元檔位算一次，收盤高於它才算回升。
   const tally = {all:0, up:0};
@@ -1774,7 +1773,7 @@ test('SVG 標籤沒有重複屬性：重複時內嵌看得到，用 img 載入�
 });
 
 test('對照組與研究的新章節：文章裡的次數由日線重算，換期限的結果也要寫出來', () => {
-  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections.at(-1)), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), day = date => bars.find(bar => bar.date === '2026-' + date);
+  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), day = date => bars.find(bar => bar.date === '2026-' + date);
   // 缺口與反方向同距離的價位。
   const gaps = [];
   for (let i = 2; i < bars.length; i++) { const a = bars[i - 2], c = bars[i]; if (a.h < c.l) gaps.push({i, up:true, far:a.h, close:c.c}); if (a.l > c.h) gaps.push({i, up:false, far:a.l, close:c.c}); }
@@ -1815,7 +1814,7 @@ test('手機表格：平均欄寬，單字標籤、正負號與後面的數字�
 });
 
 test('預測紀錄與進場練習：判定合計等於篇數，限價、天數與兩平倍數由日線和算式重算', () => {
-  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections.at(-1)), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), day = date => bars.find(bar => bar.date === '2026-' + date);
+  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), day = date => bars.find(bar => bar.date === '2026-' + date);
   // 21 篇的判定：四類加起來要等於篇數，圖上的格子也要一致。
   const reviews = require('../scripts/zh-core-source-reviews-102.json').filter(review => review.authorConfirmed === 'Brad Wolff');
   assert.equal(reviews.filter(review => review.published.startsWith('2026-09')).length, 21);
@@ -1847,7 +1846,7 @@ test('先寫規則的預測紀錄：挑句子的程式照規則檔運作，日�
   const reviews = require('../scripts/zh-core-source-reviews-103.json').filter(review => review.published.startsWith('2025-06')), verdict = word => reviews.filter(review => review.summaryZh.includes('本站的紀錄：' + word)).length;
   assert.equal(reviews.length, 20);
   assert.deepEqual(['符合', '沒有發生', '無法核對', '附條件', '沒有可用的句子'].map(verdict), [4, 1, 7, 1, 7]);
-  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections.at(-1)), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), at = date => bars.findIndex(bar => bar.date === '2026-' + date);
+  const lesson = id => articles.find(article => article.id === id), text = id => JSON.stringify(lesson(id).sections), bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), at = date => bars.findIndex(bar => bar.date === '2026-' + date);
   for (const fact of ['4 句在期限內符合，1 句沒有發生，7 句無法核對，1 句附條件，7 篇沒有這種句子', '第七個交易日', '第四個交易日']) assert.ok(text('pa3-podcast-to-hypothesis').includes(fact), fact);
   // 五日均線的例子：12/08 寫的五天內沒有站上，12/10 寫的在第五天站上。
   const above = i => bars[i].c > bars.slice(i - 4, i + 1).reduce((sum, bar) => sum + bar.c, 0) / 5, first = date => [1, 2, 3, 4, 5].find(k => above(at(date) + k));
@@ -1898,7 +1897,7 @@ test('待讀清單不含需會員或付費的頁面與影片，畫面分開顯�
   assert.equal(new Set(access.pages.map(page => page.url)).size, access.pages.length);
   for (const page of access.pages) assert.notEqual(status.get(page.url), 'pending', page.url);
   assert.ok(index.sources.filter(source => source.status === 'pending').every(source => !/youtube\.com|youtu\.be/.test(source.url)));
-  for (const key of ['members-only', 'video-unwatched']) {
+  for (const key of ['members-only', 'video-unwatched', 'daily-note', 'no-lesson']) {
     assert.ok(index.statusCounts[key] > 0, key);
     assert.ok(read('translation.js').includes("'" + key + "'"), key);
     assert.ok(read('index.html').includes('<option value="' + key + '">'), key);
@@ -1998,7 +1997,44 @@ test('階段複習題取自文章本身，每篇兩題、混在一起，換一�
 test('換月調整的例子：點數相同，漲跌幅要用當時的價格', () => {
   const real = [2220, 2250.5], adjusted = [4452.75, 4483.25], percent = ([open, close]) => ((close - open) / open * 100).toFixed(2) + '%';
   assert.deepEqual([real[1] - real[0], adjusted[1] - adjusted[0], adjusted[0] - real[0], 40312 - 40025], [30.5, 30.5, 2232.75, 287]);
-  const text = articles.find(item => item.id === 'pa3-session-contract').sections.at(-1).paragraphs.join('');
+  const text = articles.find(item => item.id === 'pa3-session-contract').sections.find(section => section.heading.includes('算漲跌幅')).paragraphs.join('');
   for (const value of [percent(real), percent(adjusted), '2,232.75 點', '287 點', '本站沒有另外核對期交所']) assert.ok(text.includes(value), value);
   for (const value of ['約 1.37%', '約 0.68%']) assert.ok(figureText('back-adjusted-percent').includes(value), value);
+});
+
+test('待讀的來源都有歸類：每日盤勢單獨計數，沒有教學內容的頁面不寫摘要', () => {
+  const index = JSON.parse(read('translation/index.json')), access = JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/source-access.json'), 'utf8'));
+  const status = new Map(index.sources.map(source => [source.url, source]));
+  assert.equal(Object.values(index.statusCounts).reduce((sum, value) => sum + value, 0), index.totalSources);
+  for (const source of index.sources.filter(source => source.status === 'daily-note')) {
+    assert.match(source.url, /^https:\/\/www\.brookstradingcourse\.com\/analysis\//);
+    assert.ok(source.authors.includes('Brad Wolff'), source.url);
+  }
+  const expected = {'entry-page':'no-lesson', 'book-or-rating':'no-lesson', 'not-opened':'unavailable', 'brooks-unit':'members-only'};
+  const chunks = new Map(), row = source => { if (!chunks.has(source.chunk)) chunks.set(source.chunk, JSON.parse(read('translation/' + source.chunk))); return chunks.get(source.chunk).find(item => item.id === source.id); };
+  for (const page of access.pages.filter(page => expected[page.kind])) {
+    const source = status.get(page.url);
+    assert.equal(source.status, expected[page.kind], page.url);
+    assert.equal(row(source).summaryZh, '', page.url);
+    assert.ok(row(source).accessChecked, page.url);
+  }
+  assert.match(read('translation.js'), /每日盤勢，沒有逐篇讀/);
+});
+
+test('加碼與篩選條件的例子由日線重算，文章和圖的數字相同', () => {
+  const {thin, plan} = require('../scripts/study-figures-batch147.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const four = thin(['up', 'upper', 'fell', 'gap']), swapped = thin(['up', 'green', 'fell']);
+  assert.deepEqual(four.map(step => [step.left, step.up]), [[25, 12], [12, 6], [7, 4], [3, 3], [0, 0]]);
+  assert.deepEqual(four[3].dates, ['11-23', '11-27', '12-16']);
+  assert.deepEqual([swapped[3].left, swapped[3].up], [4, 3]);
+  assert.equal(Math.round(.48 ** 3 * 100), 11); assert.equal(Math.round(100 / .12), 833);
+  const filter = words('pa3-research-register', '第三個條件');
+  for (const value of ['共 25 天', '12 天，占 48%', '剩 7 天，隔天漲 4 天，約 57%', '11/23、11/27、12/16', '約 11%', '833 個交易日', '剩 4 天，隔天漲 3 天，75%']) assert.ok(filter.includes(value), value);
+  assert.deepEqual([plan.first, plan.more, Math.round(plan.start), Math.round(plan.kept), Math.round(plan.extra), Math.round(plan.total)], [10, 11, 933, 283, 699, 982]);
+  assert.ok(plan.total <= plan.budget && tsmcDay('12-04').l <= plan.moved);
+  assert.deepEqual([4 * 4 * 50, 6 * 4 * 50, 8 * 2.5 * 50, 4 * 4.25 * 50 + 4 * 2.5 * 50], [800, 1200, 1000, 1350]);
+  const adding = words('practice-risk-in-r', '再加多少');
+  for (const value of ['933 元', '283 元', '11 股，約 699 元', '約 982 元', '1,350 美元', '一股都不能加', '沒有提供這種加碼方式的交易結果']) assert.ok(adding.includes(value), value);
+  for (const [name, values] of [['filter-days-left', ['12 天', '3 天，100%', '算不出來']], ['add-after-stop-moved', ['933', '283', '＋699', '合計 982']]]) for (const value of values) assert.ok(figureText(name).includes(value), name + ' ' + value);
 });
