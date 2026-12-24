@@ -2981,6 +2981,100 @@
     "authorConfirmed": "Brad Wolff"
   },
   {
+    "id": "4645d48e5d7b45df224e",
+    "url": "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/",
+    "sourceTitle": "Wyckoff Spring and Upthrust + False Breakout Rate [ForexCracked]",
+    "titleZh": "ForexCracked｜區間突破收得多遠、彈簧能不能走到另一邊",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "15 組外匯、黃金與比特幣行情。第一次收在區間外，58% 在 5 根內收回，其他位置同樣距離是 57%。離區間越遠，收回的比例越低。",
+    "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-spring",
+        "index": 6
+      },
+      {
+        "kind": "article-source",
+        "id": "bp2-failed-breakout",
+        "index": 9
+      },
+      {
+        "kind": "community",
+        "id": "tv-range-break-distance"
+      },
+      {
+        "kind": "review",
+        "id": "tv-range-break-distance"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-range-break-distance",
+        "url": "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/",
+        "sourceTitle": "Wyckoff Spring and Upthrust + False Breakout Rate [ForexCracked]",
+        "sourceTitleZh": "ForexCracked｜區間突破收得多遠、彈簧能不能走到另一邊",
+        "authorConfirmed": "ForexCracked",
+        "published": "2026-12-12",
+        "dateNoteZh": "頁面標示 2026-12-12（世界標準時間）。",
+        "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+        "summaryZh": "15 組外匯、黃金與比特幣行情。第一次收在區間外，58% 在 5 根內收回，其他位置同樣距離是 57%。離區間越遠，收回的比例越低。",
+        "keyPointsZh": [
+          "離區間不到四分之一 ATR，74% 收回；一到兩倍 37%；超過兩倍 18%。",
+          "12,468 次彈簧與上衝回落，21% 先走到區間另一邊；同樣高度的其他收盤也是 21%。",
+          "45 組比較裡，41 組看不出明顯差別。"
+        ],
+        "limitsZh": "區間規則是作者自訂，沒有檢查成交量與先前趨勢。作者的網站另外提供外匯交易程式，本站沒有另外核對資料。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "ForexCracked"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "17,133 次收在區間外，58% 在 5 根內收回；其他位置同樣距離是 57%。收得越遠，越少收回。彈簧走到區間另一邊的比例，也和對照一樣是 21%。",
+      "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "tv-range-break-distance"
+    },
+    "published": "2026-12-12",
+    "dateNoteZh": "頁面標示 2026-12-12（世界標準時間）。",
+    "keyPointsZh": [
+      "離區間不到四分之一 ATR，74% 收回；一到兩倍 37%；超過兩倍 18%。",
+      "12,468 次彈簧與上衝回落，21% 先走到區間另一邊；同樣高度的其他收盤也是 21%。",
+      "45 組比較裡，41 組看不出明顯差別。"
+    ],
+    "limitsZh": "區間規則是作者自訂，沒有檢查成交量與先前趨勢。作者的網站另外提供外匯交易程式，本站沒有另外核對資料。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "ForexCracked"
+  },
+  {
     "id": "46e852045623a247eeea",
     "url": "https://www.tradingsetupsreview.com/uncover-price-action-trading-patterns-scratch/",
     "sourceTitle": "How To Uncover Price Action Trading Patterns From Scratch",
@@ -8340,91 +8434,5 @@
     "editorNotesZh": [
       "原文 4.1 節寫超過五次，4.7 節卻寫至少五次，門檻文字不一致；本摘要不自行判定哪個才是實作條件，重現時須另核對。"
     ]
-  },
-  {
-    "id": "6cce17bb101b9f8a0fc2",
-    "url": "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/",
-    "sourceTitle": "Al Brooks Trading Room Session Recap",
-    "titleZh": "方方土複盤：開盤強棒離參考目標還有多遠",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "方方土在複盤中對照開盤連續強棒和相鄰參考價位。他用前一日收盤或低點與當日開盤之間的距離，示範如何標記可能的量度目標。如果強棒已到數個參考價位聚集的區域，他會再觀察價格如何反應。",
-    "readScope": "選讀公開逐字稿中的開盤跟進、量度移動的基準及目標區反應。未觀看影片。",
-    "checked": "2026-12-12",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "louie-replay-audit",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "source-b78-louie-trading-room-recap"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b78-louie-trading-room-recap",
-        "url": "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/",
-        "sourceTitle": "Al Brooks Trading Room Session Recap",
-        "sourceTitleZh": "方方土複盤：開盤強棒離參考目標還有多遠",
-        "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）",
-        "published": "2024-11-06",
-        "checked": "2026-12-12",
-        "status": "excerpt-summary",
-        "readScope": "選讀公開逐字稿中的開盤跟進、量度移動的基準及目標區反應。未觀看影片。",
-        "summaryZh": "方方土在複盤中對照開盤連續強棒和相鄰參考價位。他用前一日收盤或低點與當日開盤之間的距離，示範如何標記可能的量度目標。如果強棒已到數個參考價位聚集的區域，他會再觀察價格如何反應。",
-        "keyPointsZh": [
-          "讀到量度移動時先記參考的兩個價格與投射方向。逐字稿明示引用 Brooks 20A 的一張投影片。"
-        ],
-        "limitsZh": "這是方方土的交易室回顧。本文採用公開文字的可核對部分，沒有核對會員投影片或原場直播。未採信原稿中的主觀機率、個別成交身分與加碼做法。",
-        "dateNoteZh": "頁首標 2024-11-06；回顧場次為 2024-11-01。未核實頁面修訂日期。",
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/"
-          ],
-          "accessMethod": "直接閱讀公開逐字稿並核對官方公開課綱",
-          "scope": "開盤強棒、前日參考價、量度移動與 20A 引用段落。"
-        },
-        "courseRefs": [
-          {
-            "version": "Main／Forex 共用基礎",
-            "unit": "20A",
-            "topic": "量度移動",
-            "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
-            "relation": "方方土在公開逐字稿明示引用 20A 投影片；本站未查閱會員內容"
-          }
-        ]
-      }
-    ],
-    "courseRefs": [
-      {
-        "version": "Main／Forex 共用基礎",
-        "unit": "20A",
-        "topic": "量度移動",
-        "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-20a-measured-moves/",
-        "relation": "方方土在公開逐字稿明示引用 20A 投影片；本站未查閱會員內容"
-      }
-    ],
-    "published": "2024-11-06",
-    "dateNoteZh": "頁首標 2024-11-06；回顧場次為 2024-11-01。未核實頁面修訂日期。",
-    "keyPointsZh": [
-      "讀到量度移動時先記參考的兩個價格與投射方向。逐字稿明示引用 Brooks 20A 的一張投影片。"
-    ],
-    "limitsZh": "這是方方土的交易室回顧。本文採用公開文字的可核對部分，沒有核對會員投影片或原場直播。未採信原稿中的主觀機率、個別成交身分與加碼做法。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/al-brooks-trading-room-session-recap/"
-      ],
-      "accessMethod": "直接閱讀公開逐字稿並核對官方公開課綱",
-      "scope": "開盤強棒、前日參考價、量度移動與 20A 引用段落。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "方方土／Louie Wong（BTC Admin 刊登）"
   }
 ]

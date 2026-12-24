@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img" aria-labelledby="t d">
+<title id="t">和 50% 比，會看到不存在的優勢</title>
+<desc id="d">三列。假資料做多命中 59.6%，比 50% 高 9.6 個百分點，比對照價位低 0.59。假資料做空 38.8%，比 50% 低 11.2，比對照低 0.16。訂單區塊 46.7%，比 50% 低 3.3，比對照低 0.6。</desc>
+<rect width="640" height="500" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">和 50% 比，會看到不存在的優勢</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">命中率，以及和兩種基準的差（百分點）</text>
+<rect x="22" y="100" width="596" height="262" rx="16" fill="#fff"/>
+<text x="42" y="136" font-size="18" fill="#4b5d6e"></text>
+<text x="316" y="136" font-size="18" text-anchor="end" fill="#4b5d6e">命中率</text>
+<text x="452" y="136" font-size="18" text-anchor="end" fill="#4b5d6e">和 50% 比</text>
+<text x="598" y="136" font-size="18" text-anchor="end" fill="#4b5d6e">和對照比</text>
+<line x1="42" y1="152" x2="598" y2="152" stroke="#c3d0da" stroke-width="2"/>
+<text x="42" y="200" font-size="19.5" font-weight="700">假資料，做多</text>
+<text x="316" y="200" font-size="20" text-anchor="end">59.6%</text>
+<text x="452" y="200" font-size="20" text-anchor="end" font-weight="700" fill="#9b4a12">＋9.6</text>
+<text x="598" y="200" font-size="20" text-anchor="end" font-weight="700" fill="#1f5d99">−0.59</text>
+<text x="42" y="262" font-size="19.5" font-weight="700">假資料，做空</text>
+<text x="316" y="262" font-size="20" text-anchor="end">38.8%</text>
+<text x="452" y="262" font-size="20" text-anchor="end" font-weight="700" fill="#9b4a12">−11.2</text>
+<text x="598" y="262" font-size="20" text-anchor="end" font-weight="700" fill="#1f5d99">−0.16</text>
+<text x="42" y="324" font-size="19.5" font-weight="700">訂單區塊，2 倍 ATR</text>
+<text x="316" y="324" font-size="20" text-anchor="end">46.7%</text>
+<text x="452" y="324" font-size="20" text-anchor="end" font-weight="700" fill="#9b4a12">−3.3</text>
+<text x="598" y="324" font-size="20" text-anchor="end" font-weight="700" fill="#1f5d99">−0.6</text>
+<text x="30" y="402" font-size="20">假資料裡沒有任何訊號，只有價格慢慢往上。</text>
+<text x="30" y="434" font-size="20" font-weight="700">和對照價位比，差距都接近 0。</text>
+<text x="30" y="476" font-size="17" fill="#4b5d6e">數字：TradingView 使用者 algolego，2026-08-17。本站沒有另外執行。</text>
+</g>
+</svg>

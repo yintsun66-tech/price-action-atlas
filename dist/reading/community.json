@@ -4,6 +4,84 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "tv-range-break-distance",
+      "platform": "TradingView 公開指標",
+      "kind": "community",
+      "language": "en",
+      "author": "ForexCracked",
+      "title": "收在區間外多遠，會不會跌回來？",
+      "originalTitle": "Wyckoff Spring and Upthrust + False Breakout Rate [ForexCracked]",
+      "url": "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/",
+      "published": "2026-12-12",
+      "dateNote": "頁面標示 2026-12-12（世界標準時間）。",
+      "summary": "17,133 次收在區間外，58% 在 5 根內收回；其他位置同樣距離是 57%。收得越遠，越少收回。彈簧走到區間另一邊的比例，也和對照一樣是 21%。",
+      "figure": {
+        "src": "images/study/close-distance-return.svg",
+        "alt": "第一次收在區間外後 5 根內收回的比例：離區間不到四分之一倍 ATR 為 74%，一到兩倍 37%，超過兩倍 18%；合計 58%，其他位置 57%。",
+        "caption": "本站依作者公布的數字整理，不是原文的圖。"
+      },
+      "access": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "寫出資料期間、次數、對照與隨機資料的結果。",
+        "learning": "判斷突破時，先量收盤離區間多遠。",
+        "limits": "區間規則是作者自訂；作者另外提供外匯程式，本站沒有另外核對。",
+        "engagement": "頁面的讚數與觀看數不當成證明。"
+      },
+      "related": [
+        "bp2-failed-breakout",
+        "wyckoff-spring",
+        "bp2-breakout-followthrough"
+      ],
+      "tags": [
+        "假突破",
+        "彈簧",
+        "區間"
+      ],
+      "batch": 152,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-order-block-baseline",
+      "platform": "TradingView 公開指標",
+      "kind": "community",
+      "language": "en",
+      "author": "algolego",
+      "title": "訂單區塊，和同距離的普通價位比",
+      "originalTitle": "Order Block (OB) Statistics: Real Win Rate vs Random Levels",
+      "url": "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/",
+      "published": "2026-08-17",
+      "dateNote": "頁面標示 2026-08-17。舊文新收錄。",
+      "summary": "作者替每個訂單區塊配一個普通價位當對照。31 次測試裡，沒有一種設定通過他事前訂的規則。他也示範，拿 50% 當基準會看到不存在的優勢。",
+      "figure": {
+        "src": "images/study/baseline-not-half.svg",
+        "alt": "假資料做多 59.6%、做空 38.8%，和 50% 比差 ＋9.6 與 −11.2，和對照比只差 −0.59 與 −0.16；訂單區塊 46.7%，差 −3.3 與 −0.6。",
+        "caption": "本站依作者公布的數字整理，不是原文的圖。"
+      },
+      "access": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "事前訂規則，公布全部測試、誤差範圍與沒有解決的問題。",
+        "learning": "命中率要和同方向、同距離的普通價位比，不是和 50% 比。",
+        "limits": "三個商品、一種定義；本站沒有另外執行。",
+        "engagement": "頁面的讚數與觀看數不當成證明。"
+      },
+      "related": [
+        "ict-event-rates",
+        "ict-liquidity",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "ICT",
+        "訂單區塊",
+        "對照組"
+      ],
+      "batch": 152,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "brad-april-2025",
       "platform": "Brooks Trading Course 每日盤勢",
       "kind": "author",
@@ -4461,6 +4539,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 152,
+      "title": "第一百五十二批｜2026-12-24 TradingView 的兩份對照統計"
+    },
+    {
       "batch": 150,
       "title": "第一百五十批｜2026-12-24 大跌那個月的盤勢"
     },
@@ -4626,20 +4708,20 @@
     }
   ],
   "intro": {
-    "heading": "一個月裡，看法怎麼改？",
-    "text": "2026-12-24 加入 Brad Wolff 2025 年 4 月的盤勢。四天跌 800 點、隔天又大漲，每次改看法都寫了理由。",
+    "heading": "基準不一定是 50%",
+    "text": "2026-12-24 加入兩篇 TradingView 的公開統計。作者都附了對照組：一篇看訂單區塊，一篇看區間突破與彈簧。",
     "links": [
+      {
+        "id": "ict-event-rates",
+        "label": "勝率 54%，為什麼可能比隨便進場差"
+      },
+      {
+        "id": "bp2-failed-breakout",
+        "label": "剛收在區間外，和收得很遠，哪個容易跌回來"
+      },
       {
         "id": "practice-context-hypothesis",
         "label": "大跌的那個月，他每天怎麼改看法"
-      },
-      {
-        "id": "ict-liquidity",
-        "label": "掃過前高再收回，比隨便進場好嗎"
-      },
-      {
-        "id": "pa3-research-register",
-        "label": "加到第三個條件，隔天全漲，可以用了嗎"
       }
     ]
   }

@@ -2075,3 +2075,20 @@ test('大跌那個月的看法紀錄：日期都有實讀紀錄，數字和文�
   const urls = lesson.sources.map(source => source.url);
   for (const day of ['01', '03', '04', '07', '09', '10', '11', '17', '22', '23', '25']) assert.ok(urls.includes(reviews.find(item => item.published === '2025-04-' + day).url), day);
 });
+
+test('兩份對照統計：基準與距離的數字一致，台積電例子由日線算出', () => {
+  const {rows, cases} = require('../scripts/study-figures-batch152.cjs'), {followed} = require('../scripts/study-figures-batch148.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  const bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), next = bars.slice(1, -1).map((bar, i) => bars[i + 2].c - bar.c);
+  assert.equal(next.length, followed.length);
+  assert.deepEqual([next.filter(value => value > 0).length, next.filter(value => value < 0).length, next.filter(value => value === 0).length], [12, 13, 1]);
+  assert.deepEqual([Math.round(12 / 26 * 100), Math.round(13 / 26 * 100)], [46, 50]);
+  has(words('ict-event-rates', '勝率 54%'), ['47.3% 到 52.3%', '43.3% 到 54.6%', '59.6%', '38.8%', '−0.59 和 −0.16', '12 天，46%', '13 天，50%', '約 1.2 個百分點', '沒有另外執行']);
+  assert.deepEqual(rows.map(([, rate]) => (rate - 50).toFixed(1)), ['9.6', '-11.2', '-3.3']);
+  assert.equal(Math.round(10018 / 17133 * 100), 58); assert.equal(Math.round(2640 / 12468 * 100), 21);
+  assert.deepEqual(cases.map(item => [item.out, item.count, Math.round(item.atr), item.ratio.toFixed(2)]), [[100, 10, 113, '0.88'], [30, 14, 70, '0.43']]);
+  has(words('bp2-failed-breakout', '哪個容易跌回來'), ['17,133 次', '10,018 次', '58%', '57%', '74%', '37%', '18%', '約 113 元，所以是 0.88 倍', '是 0.43 倍', '沒有另外核對']);
+  has(words('wyckoff-spring', '挑出最好的一組'), ['12,468 次', '2,640 次，占 21%', '18% 到 21%']);
+  has(figureText('baseline-not-half'), ['59.6%', '＋9.6', '−11.2', '−3.3', '−0.59']); has(figureText('close-distance-return'), ['74%', '37%', '18%', '57%']);
+});

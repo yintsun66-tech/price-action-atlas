@@ -1619,6 +1619,10 @@
       {
         "id": "mql5-spring-324-variants",
         "label": "324 組彈簧規則，前後兩段的結果"
+      },
+      {
+        "id": "tv-range-break-distance",
+        "label": "12,468 次彈簧與上衝回落"
       }
     ]
   },
@@ -1915,13 +1919,17 @@
         "label": "核對甲路徑的區內成交與區域邊界"
       }
     ],
-    "editorialUpdated": "2026-12-23",
+    "editorialUpdated": "2026-12-24",
     "advancedFrom": 4,
     "advancedLabel": "展開觀察尚未完成的記法",
     "sourceCards": [
       {
         "id": "forextester-fvg-control-2026",
         "label": "缺口九成五會回補，對照組呢？"
+      },
+      {
+        "id": "tv-order-block-baseline",
+        "label": "訂單區塊，和同距離的普通價位比"
       }
     ]
   },
@@ -2392,9 +2400,15 @@
         "label": "續練收回區域後的觀察期限"
       }
     ],
-    "editorialUpdated": "2026-12-23",
+    "editorialUpdated": "2026-12-24",
     "advancedFrom": 7,
-    "advancedLabel": "進階｜收回後重新站上"
+    "advancedLabel": "進階｜收回後重新站上",
+    "sourceCards": [
+      {
+        "id": "tv-range-break-distance",
+        "label": "收在區間外多遠，會不會跌回來"
+      }
+    ]
   },
   "bp2-reversal-evidence": {
     "question": "12/16 最低已到 1,960，為什麼不能記「收破 1,970」？",

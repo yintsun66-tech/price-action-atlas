@@ -1,0 +1,58 @@
+[
+  {
+    "resourceId": "tv-order-block-baseline",
+    "url": "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/",
+    "sourceTitle": "Order Block (OB) Statistics: Real Win Rate vs Random Levels",
+    "sourceTitleZh": "algolego｜訂單區塊的命中率，和隨機價位比",
+    "authorConfirmed": "algolego",
+    "published": "2026-08-17",
+    "dateNoteZh": "頁面標示 2026-08-17。",
+    "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+    "summaryZh": "作者替每個訂單區塊放一個大小、方向與距離相同的對照價位，用同樣的停損與目標量測。31 次測試裡，沒有一種設定通過事前訂的規則。",
+    "keyPointsZh": [
+      "普通價位的命中率不是固定 50%：整體 47.3% 到 52.3%，分方向是 43.3% 到 54.6%。",
+      "只看突破時走了 2 倍 ATR 以上的訂單區塊，命中率 46.7%，和 50% 比像是會虧；和對照比只差 0.6 個百分點。",
+      "同一根棒碰到停損與目標，一律不算命中。"
+    ],
+    "limitsZh": "只有三個商品、一種定義；對照沒有配對「剛走了一大段」這個條件。作者說明，歐元三十分鐘圖的結果仍未解決。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+    }
+  },
+  {
+    "resourceId": "tv-range-break-distance",
+    "url": "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/",
+    "sourceTitle": "Wyckoff Spring and Upthrust + False Breakout Rate [ForexCracked]",
+    "sourceTitleZh": "ForexCracked｜區間突破收得多遠、彈簧能不能走到另一邊",
+    "authorConfirmed": "ForexCracked",
+    "published": "2026-12-12",
+    "dateNoteZh": "頁面標示 2026-12-12（世界標準時間）。",
+    "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+    "summaryZh": "15 組外匯、黃金與比特幣行情。第一次收在區間外，58% 在 5 根內收回，其他位置同樣距離是 57%。離區間越遠，收回的比例越低。",
+    "keyPointsZh": [
+      "離區間不到四分之一 ATR，74% 收回；一到兩倍 37%；超過兩倍 18%。",
+      "12,468 次彈簧與上衝回落，21% 先走到區間另一邊；同樣高度的其他收盤也是 21%。",
+      "45 組比較裡，41 組看不出明顯差別。"
+    ],
+    "limitsZh": "區間規則是作者自訂，沒有檢查成交量與先前趨勢。作者的網站另外提供外匯交易程式，本站沒有另外核對資料。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/g9vQFn8c-Wyckoff-Spring-and-Upthrust-False-Breakout-Rate-ForexCracked/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+    }
+  }
+]

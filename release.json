@@ -1,13 +1,14 @@
 {
-  "version": "1.113.1",
+  "version": "1.114.0",
   "released": "2026-12-24",
   "timezone": "Asia/Taipei",
   "repository": "https://github.com/yintsun66-tech/price-action-atlas",
   "site": "https://yintsun66-tech.github.io/price-action-atlas/",
-  "contentEdition": "20261224c151",
-  "contentBuild": "scripts/build-content-batch151.cjs",
+  "contentEdition": "20261224c152",
+  "contentBuild": "scripts/build-content-batch152.cjs",
   "notes": [
-    "把 32 篇文章裡數字太擠的 79 段拆成短句，一句只講一件事。",
-    "每一段都和改寫前比對，沒有少掉數字、名稱或限制。"
+    "新增一節：勝率 54%，為什麼可能比隨便進場差。命中率要和同方向、同距離的普通價位比，不是和 50% 比。",
+    "新增一節：剛收在區間外，和收得很遠，哪個容易跌回來。用台積電量了兩次。",
+    "兩節都根據 TradingView 上附對照組的公開統計，各附一張圖與一題測驗。"
   ]
 }

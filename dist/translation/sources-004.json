@@ -1,5 +1,83 @@
 [
   {
+    "id": "e01b83321b5212b0edab",
+    "url": "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E",
+    "sourceTitle": "Securities Transaction Tax Act",
+    "titleZh": "財政部｜證券交易稅條例（英譯）",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "賣出公司股票的證券交易稅率是成交金額的 0.3%，由賣方負擔。同一帳戶在同一天買進和賣出同一檔股票，數量相同的部分，賣出時的稅率是 0.15%，適用期間從 2017-04-28 到 2027-12-31。",
+    "readScope": "經網頁擷取讀取第 2、2-2、3、4 條的英譯，只採用股票賣出稅率與當沖稅率。未讀完整部條例。",
+    "checked": "2026-12-22",
+    "inventoried": "2026-12-22",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-template-uncertainty",
+        "index": 7
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-scalp-math",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "mof-securities-transaction-tax-act-en"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "mof-securities-transaction-tax-act-en",
+        "url": "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E",
+        "sourceTitle": "Securities Transaction Tax Act",
+        "sourceTitleZh": "財政部｜證券交易稅條例（英譯）",
+        "authorConfirmed": "財政部法令英譯網站",
+        "published": "2025-01-02",
+        "dateNoteZh": "頁面所列的修正日期為 2025-01-02，修正第 2-2、12 條。",
+        "readScope": "經網頁擷取讀取第 2、2-2、3、4 條的英譯，只採用股票賣出稅率與當沖稅率。未讀完整部條例。",
+        "summaryZh": "賣出公司股票的證券交易稅率是成交金額的 0.3%，由賣方負擔。同一帳戶在同一天買進和賣出同一檔股票，數量相同的部分，賣出時的稅率是 0.15%，適用期間從 2017-04-28 到 2027-12-31。",
+        "keyPointsZh": [
+          "賣出股票的稅率 0.3%。",
+          "同日買賣同一檔股票，賣出時 0.15%，適用到 2027-12-31。"
+        ],
+        "limitsZh": "英譯只供參考，以中文條文為準；沒有核對 2025-01-02 以後是否再修正。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-22",
+        "inventoried": "2026-12-22",
+        "courseRefs": [],
+        "evidence": {
+          "urls": [
+            "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E"
+          ],
+          "accessMethod": "網頁擷取讀取財政部公開英譯頁",
+          "scope": "第 2、2-2、3、4 條。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2025-01-02",
+    "dateNoteZh": "頁面所列的修正日期為 2025-01-02，修正第 2-2、12 條。",
+    "keyPointsZh": [
+      "賣出股票的稅率 0.3%。",
+      "同日買賣同一檔股票，賣出時 0.15%，適用到 2027-12-31。"
+    ],
+    "limitsZh": "英譯只供參考，以中文條文為準；沒有核對 2025-01-02 以後是否再修正。",
+    "evidence": {
+      "urls": [
+        "https://law-out.mof.gov.tw/EngLawContent.aspx?id=20707&lan=E"
+      ],
+      "accessMethod": "網頁擷取讀取財政部公開英譯頁",
+      "scope": "第 2、2-2、3、4 條。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "財政部法令英譯網站"
+  },
+  {
     "id": "e0d29f13c880c19fef14",
     "url": "https://www.brookstradingcourse.com/analysis/e-mini-bulls-want-test-of-all-time-high-3/",
     "sourceTitle": "E-mini Bulls Want Test of All-Time High",
@@ -3492,6 +3570,95 @@
     "authorConfirmed": "Brad Wolff"
   },
   {
+    "id": "fb7bcccc25c7dea30356",
+    "url": "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/",
+    "sourceTitle": "Order Block (OB) Statistics: Real Win Rate vs Random Levels",
+    "titleZh": "algolego｜訂單區塊的命中率，和隨機價位比",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者替每個訂單區塊放一個大小、方向與距離相同的對照價位，用同樣的停損與目標量測。31 次測試裡，沒有一種設定通過事前訂的規則。",
+    "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-event-rates",
+        "index": 8
+      },
+      {
+        "kind": "community",
+        "id": "tv-order-block-baseline"
+      },
+      {
+        "kind": "review",
+        "id": "tv-order-block-baseline"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-order-block-baseline",
+        "url": "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/",
+        "sourceTitle": "Order Block (OB) Statistics: Real Win Rate vs Random Levels",
+        "sourceTitleZh": "algolego｜訂單區塊的命中率，和隨機價位比",
+        "authorConfirmed": "algolego",
+        "published": "2026-08-17",
+        "dateNoteZh": "頁面標示 2026-08-17。",
+        "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+        "summaryZh": "作者替每個訂單區塊放一個大小、方向與距離相同的對照價位，用同樣的停損與目標量測。31 次測試裡，沒有一種設定通過事前訂的規則。",
+        "keyPointsZh": [
+          "普通價位的命中率不是固定 50%：整體 47.3% 到 52.3%，分方向是 43.3% 到 54.6%。",
+          "只看突破時走了 2 倍 ATR 以上的訂單區塊，命中率 46.7%，和 50% 比像是會虧；和對照比只差 0.6 個百分點。",
+          "同一根棒碰到停損與目標，一律不算命中。"
+        ],
+        "limitsZh": "只有三個商品、一種定義；對照沒有配對「剛走了一大段」這個條件。作者說明，歐元三十分鐘圖的結果仍未解決。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "algolego"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者替每個訂單區塊配一個普通價位當對照。31 次測試裡，沒有一種設定通過他事前訂的規則。他也示範，拿 50% 當基準會看到不存在的優勢。",
+      "readScope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "tv-order-block-baseline"
+    },
+    "published": "2026-08-17",
+    "dateNoteZh": "頁面標示 2026-08-17。",
+    "keyPointsZh": [
+      "普通價位的命中率不是固定 50%：整體 47.3% 到 52.3%，分方向是 43.3% 到 54.6%。",
+      "只看突破時走了 2 倍 ATR 以上的訂單區塊，命中率 46.7%，和 50% 比像是會虧；和對照比只差 0.6 個百分點。",
+      "同一根棒碰到停損與目標，一律不算命中。"
+    ],
+    "limitsZh": "只有三個商品、一種定義；對照沒有配對「剛走了一大段」這個條件。作者說明，歐元三十分鐘圖的結果仍未解決。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/script/yFmy3VBi-Order-Block-OB-Statistics-Real-Win-Rate-vs-Random-Levels/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀說明全文文字；程式碼與圖片未看，沒有執行指標。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "algolego"
+  },
+  {
     "id": "fbcfd9879c32b02b0eef",
     "url": "https://www.brookstradingcourse.com/analysis/sp500-e-mini-bear-trending-trading-range-into-trading-range/",
     "sourceTitle": "SP500 E-mini Bear Trending Trading Range Trend into Trading Range",
@@ -5516,51 +5683,5 @@
     },
     "published": "2020-06-07",
     "dateNoteZh": "貼文時間 2020-06-07 14:12:25；原頁未明確標示該貼文時區。"
-  },
-  {
-    "id": "92593d7c123abe08b70e",
-    "url": "https://www.wiley.com/en-ie/the-art-and-science-of-technical-analysis-market-structure-price-action-and-trading-strategies-p-9781118115121",
-    "sourceTitle": "The Art and Science of Technical Analysis",
-    "titleZh": "關鍵買賣點：突破實戰交易的科學與藝術",
-    "titleCoverage": "existing-label",
-    "status": "no-lesson",
-    "summaryZh": "",
-    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "book",
-        "id": "grimes"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "93636f6b16cd11eb0066",
-    "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trading-price-action-trading-ranges-978-1-118-06667-6",
-    "sourceTitle": "Trading Price Action Trading Ranges",
-    "titleZh": "高級波段技術分析：價格行為交易系統之區間分析（簡體書）",
-    "titleCoverage": "existing-label",
-    "status": "no-lesson",
-    "summaryZh": "",
-    "readScope": "公開頁已開啟，是書籍資料或評分頁，本文沒有講解交易方法；評分不當成內容品質或獲利的證明。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "book",
-        "id": "brooks-ranges"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "accessChecked": "2026-12-24"
   }
 ]
