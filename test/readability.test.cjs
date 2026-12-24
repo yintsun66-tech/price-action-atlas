@@ -49,7 +49,7 @@ test('多義詞與術語不被無語境替換，英文原文仍可展開',()=>{
  assert.ok(c.AtlasZh.original('Last').includes('lang="en"'));
 });
 test('主線先於探索且路線收合，數量與日期一致',()=>{
- const html=read('index.html');assert.ok(html.indexOf('id="learning-map"')<html.indexOf('id="site-map"'));assert.ok(html.includes('reading-route-options'));assert.ok(html.includes('site-map-options'));assert.ok(html.includes('合計 '+JSON.parse(read('reading/figures.json')).figures.length+' 張原創整理圖'));assert.ok(!html.includes('閱讀庫更新：2026.10.29'));assert.ok(read('reader.js').includes('閱讀庫排序 '));assert.ok(read('reader.js').includes('parent.open=true'));assert.ok(read('readability.css').includes('100dvh'));
+ const html=read('index.html');assert.ok(html.indexOf('id="learning-map"')<html.indexOf('id="site-map"'));assert.ok(html.includes('reading-route-options'));assert.ok(html.includes('site-map-options'));assert.ok(html.includes('合計 '+JSON.parse(read('reading/figures.json')).figures.length+' 張原創整理圖'));assert.ok(!html.includes('閱讀庫更新：2026.10.29'));assert.ok(read('reader.js').includes('主線第 '));assert.ok(read('reader.js').includes('parent.open=true'));assert.ok(read('readability.css').includes('100dvh'));
 });
 test('FVG 自測只在收線後確認，圖表使用同一組邊界',()=>{
  const g=guides['ict-fvg'],first=tsmcDay('11-26'),third=tsmcDay('11-30');
@@ -103,7 +103,7 @@ test('通道與位置例題的距離由台積電日線算出，障礙與停損�
 });
 test('第一階段例題覆蓋與使用者已讀不同，不寫入筆記或偷加已讀',()=>{
  const c={AtlasReadingGuideData:guides};vm.runInNewContext(read('site-maps-data.js'),c);vm.runInNewContext(read('site-maps.js'),c);
- const records={'brooks-context-first':{read:false,note:'保留筆記'}},before=JSON.stringify(records),m=c.AtlasSiteMaps.model(articles,records),html=c.AtlasSiteMaps.stageHTML(m.stages[0]);assert.equal(m.done,0);assert.ok(html.includes('本階段 3 / 3 篇附原創例題與答案'));assert.ok(html.includes('0 / 3 已讀'));assert.equal(JSON.stringify(records),before);
+ const records={'brooks-context-first':{read:false,note:'保留筆記'}},before=JSON.stringify(records),m=c.AtlasSiteMaps.model(articles,records),html=c.AtlasSiteMaps.stageHTML(m.stages[0]);assert.equal(m.done,0);assert.ok(html.includes('每篇都有例題、反例與答案。'));assert.ok(html.includes('0 / 3 已讀'));assert.equal(JSON.stringify(records),before);
  const progress=JSON.parse(read('reading/editorial-progress.json'));assert.equal(progress.reviewed.length,62);assert.equal(progress.pending.length,0);assert.equal(progress.core.reviewed.length,18);assert.equal(progress.core.pending.length,0);assert.equal(new Set([...progress.reviewed,...progress.pending]).size,articles.length);
 });
 test('每個例題的圖與延伸入口都可追溯至現有文章或來源卡',()=>{
@@ -209,7 +209,7 @@ test('停損觸發、價格R與限價未成交保持不同協定，基礎層保�
  const low=tsmcDay('12-22').l;assert.deepEqual([2135,2140].map(limit=>[low<=limit,low<=limit-5]),[[true,false],[true,true]]);
 });
 test('契約尾段與尚未收線分開，六階段例題不改已讀',()=>{
- assert.equal((13*60+45)-(8*60+45),300);assert.equal((13*60+30)-(8*60+45),285);assert.equal(Math.floor(285/10),28);assert.equal(285%10,5);assert.ok(guides['pa3-session-contract'].check.answer.includes('前者是已結束但截短'));const c={AtlasReadingGuideData:guides};vm.runInNewContext(read('site-maps-data.js'),c);vm.runInNewContext(read('site-maps.js'),c);const m=c.AtlasSiteMaps.model(articles,{});for(const s of m.stages){const h=c.AtlasSiteMaps.stageHTML(s);assert.ok(h.includes('本階段 3 / 3 篇附原創例題與答案'));assert.equal(s.done,0);}
+ assert.equal((13*60+45)-(8*60+45),300);assert.equal((13*60+30)-(8*60+45),285);assert.equal(Math.floor(285/10),28);assert.equal(285%10,5);assert.ok(guides['pa3-session-contract'].check.answer.includes('前者是已結束但截短'));const c={AtlasReadingGuideData:guides};vm.runInNewContext(read('site-maps-data.js'),c);vm.runInNewContext(read('site-maps.js'),c);const m=c.AtlasSiteMaps.model(articles,{});for(const s of m.stages){const h=c.AtlasSiteMaps.stageHTML(s);assert.ok(h.includes('每篇都有例題、反例與答案。'));assert.equal(s.done,0);}
 });
 test('相同六筆逐筆資料按筆數及分鐘分組，08:55邊界歸新棒且量守恆',()=>{
  const {trades,aggregate,countBars,timeBars}=require('../scripts/tick-time-figure.cjs');
@@ -1743,7 +1743,7 @@ test('文章開頭：例題、表、圖、反例與自測相連，說明收進�
   for (const article of articles) {
     const html = context.AtlasReadingGuide.compose(page(article), article), at = text => html.indexOf(text), order = list => list.map(at);
     for (const text of ['摘要文字', '來源文字', '重點一', '機率閱讀提醒']) assert.equal(html.split(text).length, 2, article.id + text);
-    const parts = order(['reader-lesson-table', 'reader-guide-figure', 'reader-counterexample', 'reader-selfcheck', 'reader-about', 'id="reader-section-0"', 'reader-keypoints', 'reader-study-note']);
+    const parts = order(['reader-lesson-table', 'reader-guide-figure', 'reader-counterexample', 'reader-selfcheck', 'reader-about', 'id="reader-section-0"', 'reader-keypoints']); assert.ok(!html.includes('reader-study-note'), article.id);
     assert.ok(parts.every(position => position >= 0), article.id + parts);
     assert.deepEqual(parts, [...parts].sort((a, b) => a - b), article.id);
   }
@@ -2265,6 +2265,36 @@ test('時段、假突破與回測三節：隨機模擬與期望值都可以重�
   has(figureText('judas-swing-beside-chance'), ['48.9%', '46%', '25%']); has(figureText('extremes-by-half-hour'), ['43%', '9:00', '13:00']); has(figureText('waiting-for-the-retest'), ['＋0.17R', '＋0.08R']);
 });
 
+test('讀完一篇會到主線的下一篇，延伸閱讀可以回到主線', () => {
+  const c = {}; vm.runInNewContext(read('site-maps-data.js'), c); vm.runInNewContext(read('site-maps.js'), c);
+  const {order, place, resume} = c.AtlasSiteMaps, plain = value => JSON.parse(JSON.stringify(value));
+  const core = require('../scripts/site-maps.json').stages.flatMap(stage => stage.ids), listed = plain(order(articles)), ids = listed.map(item => item.id);
+  assert.deepEqual(ids.slice(0, 18), core); assert.equal(new Set(ids).size, 62); assert.equal(ids.length, 62);
+  core.forEach((id, i) => {
+    const here = plain(place(id, ids));
+    assert.deepEqual([here.core, here.number, here.total, here.previous, here.next], [true, i + 1, 18, core[i - 1] || null, core[i + 1] || null], id);
+    assert.deepEqual([here.stage.number, here.stage.last], [Math.floor(i / 3) + 1, i % 3 === 2], id); assert.ok(here.stage.output.length > 8);
+  });
+  const further = ids.slice(18), sources = listed.slice(18).map(item => item.category);
+  further.forEach((id, i) => { const here = plain(place(id, ids)); assert.deepEqual([here.core, here.stage, here.total, here.previous, here.next], [false, null, 44, further[i - 1] || null, further[i + 1] || null], id); });
+  assert.equal(sources.filter((source, i) => source !== sources[i - 1]).length, new Set(sources).size);  // one source at a time
+  const read1 = {[core[0]]:{read:true}}, all = Object.fromEntries(core.map(id => [id, {read:true}]));
+  assert.equal(resume(ids, {}, null), core[0]); assert.equal(resume(ids, read1, null), core[1]);
+  assert.equal(resume(ids, {}, core[6]), core[6]); assert.equal(resume(ids, {[core[6]]:{read:true}}, core[6]), core[7]); assert.equal(resume(ids, all, core[6]), null);
+});
+
+test('首頁只有一個下一步，用真實股價提問，不顯示編輯批次', () => {
+  const page = read('index.html'), reader = read('reader.js'), {picture, svg} = require('../scripts/build-home.cjs');
+  for (const words of ['批新讀', '批選讀', '內容批次', '批收錄', '全部批次', '教材編排進度', '張整理圖</span></div><div><strong id="video-total"']) assert.ok(!page.includes(words) && !reader.includes(words), words);
+  assert.equal((page.match(/<option value="[^"]*">(?=主線與延伸|主線 18 篇|第 [1-6] 階段|延伸閱讀 44 篇)/g) || []).length, 9);
+  assert.ok(page.indexOf('id="reading-search"') < page.indexOf('class="reading-intro card"'));
+  assert.equal(read(picture.file), svg); assert.ok(page.includes('12/18 最高到 2,165 元，超過前面的高點 2,160 元。這算突破嗎？'));
+  const [high, bar] = [tsmcDay('12-10').h, tsmcDay('12-18')]; assert.deepEqual([high, bar.h, bar.c], [2160, 2165, 2125]);
+  assert.ok(read('atlas.js').includes('$(".progress-panel").hidden=n===0')); assert.ok(!read('atlas.js').includes('2026-10-26'));
+  for (const id of ['reader-next', 'reader-previous', 'reader-resume', 'reader-stage-end', 'reader-read-end', 'reader-quiz-end']) assert.equal(page.split('id="' + id + '"').length, 2, id);
+  assert.match(read('readability.css'), /\.taiwan-band h2\{color:#fff\}/);
+});
+
 test('最好的參數與反過來做：文字、圖與計算一致', () => {
   const {figures} = require('../scripts/study-figures-batch163.cjs');
   const section = (id, words) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(words)).paragraphs.join('');
@@ -2289,7 +2319,7 @@ test('常見說法查證表：每一列連到對的章節，數字和章節一�
   // A figure that the section does not give stops the build.
   assert.throws(() => locate({...rows[0], result:'99.9% 會漲。'}, id => articles.find(item => item.id === id)), /does not give 99\.9%/);
   assert.throws(() => locate({...rows[0], heading:'沒有這一節'}, id => articles.find(item => item.id === id)), /No such section/);
-  assert.ok(page.includes('「差不多」不等於「證明沒有用」')); assert.ok(page.includes('<a href="#claims"><strong>帶著問題找答案</strong>'));
+  assert.ok(page.includes('「差不多」不等於「證明沒有用」')); assert.ok(page.includes('<a href="#claims"><strong>查一個說法</strong>'));
   const reader = read('reader.js'); assert.ok(reader.includes('showSection(section)')); assert.ok(reader.includes('← 常見說法'));
 });
 

@@ -3,6 +3,7 @@ const root=path.resolve(__dirname,'..'),dist=path.join(root,'dist');
 const read=f=>fs.readFileSync(path.join(dist,f),'utf8'),json=f=>JSON.parse(read(f)),write=(f,v)=>fs.writeFileSync(path.join(dist,f),typeof v==='string'?v:JSON.stringify(v,null,2)+'\n');
 const release=JSON.parse(fs.readFileSync(path.join(root,'release.json'),'utf8')),manifest=json('reading/index.json'),figures=json('reading/figures.json');
 const total=manifest.articles.length,figureCount=figures.figures.length;
+const claimCount=require('./claims.json').reduce((sum,group)=>sum+group.claims.length,0);
 const guideBatches=fs.readdirSync(__dirname).filter(f=>/^reading-guides-batch\d+\.json$/.test(f)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0]));
 const guides=Object.assign({},require('./reading-guides.json'),...guideBatches.map(f=>JSON.parse(fs.readFileSync(path.join(__dirname,f),'utf8'))));
 for(const id of Object.keys(guides))if(!manifest.articles.some(a=>a.id===id))throw Error('Unknown guide '+id);
@@ -12,7 +13,6 @@ write('reading-guide-data.js','/* Original editorial examples; no new external s
 fs.copyFileSync(path.join(__dirname,'reading-guide-runtime.js'),path.join(dist,'reading-guide.js'));
 fs.copyFileSync(path.join(__dirname,'readability.css'),path.join(dist,'readability.css'));
 let reader=read('reader.js');
-reader=reader.replace('q("#reader-position").textContent=(i+1)+" / "+ids.length;','q("#reader-position").textContent="閱讀庫排序 "+(i+1)+" / "+ids.length;');
 reader=reader.replace('" · 查核 "+a.revision','" · 文章修訂 "+a.revision');
 if(!reader.includes('AtlasReadingGuide?.compose'))reader=reader.replace('    q("#reader-toc").innerHTML=', '    if(name==="guide"&&globalThis.AtlasReadingGuide?.compose)body.innerHTML=globalThis.AtlasReadingGuide.compose(body.innerHTML,a);\n    q("#reader-toc").innerHTML=');
 // A TOC link into a collapsed advanced lesson opens that lesson before scrolling.
@@ -30,11 +30,10 @@ zh=zh.split(dedupe).join('').replace(".replace(/主課程版（主課程）/g",d
 write('chinese.js',zh);
 let html=read('index.html');
 html=html.replace(/<nav class="topnav" aria-label="主要導覽">[\s\S]*?<\/nav>/,'<nav class="topnav" aria-label="主要導覽"><a href="#learning-map">開始／繼續學習</a><a href="#reading">找文章</a><a href="#site-map">探索全站</a><a href="#plan">練習計畫</a></nav>');
-html=html.replace(/<strong>\d+<\/strong><span>個(?:學習|可讀)單元<\/span>/,'<strong>'+total+'</strong><span>個可讀單元</span>');
 html=html.replace('href="#reading">開始閱讀教材','href="#learning-map">開始學習');
-const choices='<!-- READABILITY_ENTRIES_START --><div class="atlas-entry-choices" aria-label="選擇學習入口"><a href="#learning-map"><strong>第一次來</strong><span>六階段、十八篇主線，從背景與 K 棒開始。</span></a><a href="#learning-map"><strong>接著學下去</strong><span>依已讀紀錄找到下一篇，接著完成階段練習。</span></a><a href="#claims"><strong>帶著問題找答案</strong><span>查常見說法的結果，或往下搜尋文章與術語。</span></a></div><!-- READABILITY_ENTRIES_END -->';
+const choices='<!-- READABILITY_ENTRIES_START --><div class="atlas-entry-choices" aria-label="選擇學習入口"><a href="#learning-map"><strong>照順序學</strong><span>六個階段、十八篇主線，從背景與 K 棒開始。讀過的會記住，下次從下一篇接著讀。</span></a><a href="#claims"><strong>查一個說法</strong><span>'+claimCount+' 個常聽到的說法，例如「回檔常停在 61.8%」，看查過的結果。</span></a><a href="#reading"><strong>找一篇文章</strong><span>'+total+' 篇都可以搜尋，也可以依主題或來源挑選。</span></a></div><!-- READABILITY_ENTRIES_END -->';
 if(html.includes('<!-- READABILITY_ENTRIES_START -->'))html=html.replace(/<!-- READABILITY_ENTRIES_START -->[\s\S]*?<!-- READABILITY_ENTRIES_END -->/,choices);else html=html.replace('<div class="atlas-map-quicklinks">',choices+'\n<div class="atlas-map-quicklinks">');
-html=html.replace(/<p class="intro-note">[\s\S]*?<\/p>/,'<p class="intro-note">網站版本 v'+release.version+' · 發布 '+release.released+'。主線為六階段十八篇精讀；十二個練習單元與四十八項任務搭配各階段使用。各來源的實際查核日期另列於文章與來源卡。</p>');
+html=html.replace(/<p class="intro-note">[\s\S]*?<\/p>/,'<p class="intro-note">讀過的文章和筆記只存在這個瀏覽器，不會上傳。換瀏覽器之前，可以先匯出備份。</p>');
 // Put the core route first; preserve all section IDs and full navigation.
 const maps=html.match(/<!-- ATLAS_SITE_MAPS_START -->([\s\S]*?)<!-- ATLAS_SITE_MAPS_END -->/);
 if(maps){const p=maps[1].indexOf('<section id="learning-map"');if(p>=0){const site=maps[1].slice(0,p).trim(),learn=maps[1].slice(p).trim();html=html.replace(maps[0],'<!-- ATLAS_SITE_MAPS_START -->\n'+learn+'\n<details class="site-map-options"><summary>需要找其他內容？展開全站導覽</summary>'+site+'</details>\n<!-- ATLAS_SITE_MAPS_END -->');}}
@@ -58,8 +57,8 @@ const coreIds=require('./site-maps.json').stages.flatMap(s=>s.ids),coreWorked=co
 const reviewed=Object.keys(guides).filter(id=>guides[id].check&&guides[id].counterexample&&guides[id].table&&figures.figures.some(f=>f.article===id)).length;
 const reviewedIds=Object.keys(guides).filter(id=>guides[id].check&&guides[id].counterexample&&guides[id].table&&figures.figures.some(f=>f.article===id));
 write('reading/editorial-progress.json',{updated:release.released,scope:'原創例題、反例、答案與對應圖的編排；不是外部來源全文校勘、使用者閱讀進度或策略驗證。',total,reviewed:reviewedIds,pending:manifest.articles.filter(a=>!reviewedIds.includes(a.id)).map(a=>a.id),core:{total:coreIds.length,reviewed:coreIds.filter(id=>reviewedIds.includes(id)),pending:coreIds.filter(id=>!reviewedIds.includes(id))}});
-const remainingReview = reviewed < total ? '其餘篇章逐批校讀。' : '';
-const coverage='<p id="readability-progress" class="readability-progress"><strong>'+reviewed+' / '+total+' 篇已補齊原創例題、反例與答案。</strong>十八篇主線已涵蓋 '+coreWorked+' / '+coreIds.length+' 篇。'+remainingReview+'這是教材編排進度，與你的已讀紀錄及外部來源翻譯完成度分開。</p>';
+if(reviewed!==total||coreWorked!==coreIds.length)throw Error('A lesson is missing its example, counterexample or answer');
+const coverage='<p id="readability-progress" class="readability-progress">主線 '+coreIds.length+' 篇排在最前面，後面是 '+(total-coreIds.length)+' 篇延伸閱讀。每篇都有例題、反例與答案。</p>';
 if(html.includes('id="readability-progress"'))html=html.replace(/<p id="readability-progress"[\s\S]*?<\/p>/,coverage);else html=html.replace('<div class="reading-tools">',coverage+'\n<div class="reading-tools">');
 const log=json('reading/content-updates.json');
 const archiveSummary='<summary>教材更新紀錄</summary>';
@@ -80,6 +79,12 @@ if(recentPattern.test(html)){
   html=html.replace(/(<details id="atlas-update-archive"[^>]+>)<summary>教材更新紀錄<\/summary>([\s\S]*?)<\/details>(?=\s*<section id="reading")/,
     (_,openArchive,historical)=>openArchive+archiveSummary+recentUpdates+'<details class="atlas-older-updates"><summary>早期教材入口</summary>'+historical+'</details>\n</details>');
 }
+// The library opens with the search box and the lessons; the introduction and the thirteen routes come after the list.
+const stageSelect='<select id="reading-stage" aria-label="篩選主線階段"><option value="all">主線與延伸</option><option value="core">主線 '+coreIds.length+' 篇</option>'+require('./site-maps.json').stages.map((stage,i)=>'<option value="'+(i+1)+'">第 '+(i+1)+' 階段 '+stage.title+'</option>').join('')+'<option value="more">延伸閱讀 '+(total-coreIds.length)+' 篇</option></select>';
+html=html.replace(/<select id="reading-(?:batch|stage)"[\s\S]*?<\/select>/,()=>stageSelect);
+const toolsAt=html.indexOf(coverage),introAt=html.indexOf('<div class="reading-intro card">'),moreAt=html.indexOf('<details class="reading-policy card">');
+if(toolsAt<0||introAt<0||moreAt<0)throw Error('Library parts not found');
+if(introAt<toolsAt)html=html.slice(0,introAt)+html.slice(toolsAt,moreAt)+html.slice(introAt,toolsAt)+html.slice(moreAt);
 write('index.html',html);
 const entry={id:'readability-20261110',collected:'2026-11-10',updated:'2026-11-10',timezone:'Asia/Taipei',description:'依全站審查重整閱讀層次、入口與三篇示範；修正多義詞替換與數字日期口徑。',articles:[],referencedArticles:Object.keys(guides),sources:[],notes:['62 篇共用問題、核心觀念與練習入口；三篇追加原創算例表與可展開答案。','Footprint 的第六節起、訊號跳空的平均 K 兩節改為可展開進階內容，保留原始文章、圖說、機率及所有來源。','本次為既有資料的編排與語境校正；未讀取新外部來源，不增加正文摘要或全文翻譯完成數。','主線十八篇、十二練習單元、四十八任務的關係明示；進階路線與全站入口按需展開。','原排程維持 Asia/Taipei 每天十點，先校讀、圖文對應與改善理解，再新增少量來源。']};
 // Historical revision records retain their actual scope and ordering.

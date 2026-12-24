@@ -37,6 +37,8 @@
   const updated=g.editorialUpdated?'<p class="reader-editorial-date">閱讀編排更新 '+E(g.editorialUpdated)+'；原文查核日期仍依「來源與授權」各筆記錄。</p>':'';
   const about='<details class="reader-overview reader-about"><summary>關於本篇：摘要、機率註記與查核範圍</summary>'+(label?'<p>'+label+'</p>':'')+(summary?'<p class="reader-lead">'+summary+'</p>':'')+banner+(read?'<h3>來源短摘要與查核範圍</h3>'+read:'')+updated+'</details>';
   if(points)html=html.replace('<p class="reader-study-note">',()=>'<section class="reader-keypoints"><h3>這篇的重點</h3>'+points+'</section><p class="reader-study-note">');
+  // The block after the lesson now leads to the questions and the next lesson, so the old closing note is left out.
+  html=html.replace(/<p class="reader-study-note">[\s\S]*?<\/p>/,'');
   return lead+(g.example?'':figure)+sources+about+html;
  }
  globalThis.AtlasReadingGuide=Object.freeze({compose});

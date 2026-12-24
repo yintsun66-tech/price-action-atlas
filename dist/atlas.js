@@ -11,11 +11,13 @@ function emphasizeLead(value){
 const byId=Object.fromEntries(DATA.resources.map(r=>[r.id,r]));
 const taskIds=new Set(DATA.units.flatMap(u=>u.tasks.map((_,i)=>`u${u.n}-${i}`)));
 const KEY="price-action-atlas-v1";
-let state={version:1,tasks:[],journal:"",hours:6,start:"2026-10-26",stage:0};
+/** The reader's own date. A plan that was never saved starts today. */
+const today=()=>{const now=new Date();return new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);};
+let state={version:1,tasks:[],journal:"",hours:6,start:today(),stage:0};
 let persistence=true,showCount=9,toastTimer;
 function sanitize(raw){
  if(!raw||typeof raw!=="object"||raw.version!==1)throw new Error("備份版本不相容");
- return {version:1,tasks:Array.isArray(raw.tasks)?Array.from(new Set(raw.tasks.filter(x=>typeof x==="string"&&taskIds.has(x)))):[],journal:typeof raw.journal==="string"?raw.journal.slice(0,40000):"",hours:[3,6,10].includes(raw.hours)?raw.hours:6,start:typeof raw.start==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(raw.start)&&!isNaN(new Date(raw.start+"T12:00:00").getTime())?raw.start:"2026-10-26",stage:Number.isInteger(raw.stage)&&raw.stage>=0&&raw.stage<6?raw.stage:0};
+ return {version:1,tasks:Array.isArray(raw.tasks)?Array.from(new Set(raw.tasks.filter(x=>typeof x==="string"&&taskIds.has(x)))):[],journal:typeof raw.journal==="string"?raw.journal.slice(0,40000):"",hours:[3,6,10].includes(raw.hours)?raw.hours:6,start:typeof raw.start==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(raw.start)&&!isNaN(new Date(raw.start+"T12:00:00").getTime())?raw.start:today(),stage:Number.isInteger(raw.stage)&&raw.stage>=0&&raw.stage<6?raw.stage:0};
 }
 try{const raw=localStorage.getItem(KEY);if(raw)state=sanitize(JSON.parse(raw));}catch(e){persistence=false;}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));persistence=true;}catch(e){persistence=false;}updateSaveStatus();}
@@ -39,7 +41,7 @@ function coursePrint(item){const codes=item.courseRefs||[];return `<div class="c
 function mentorLinks(u){return u.mentorResources?.length?`<details class="unit-mentor"><summary>Ali／Brad 延伸練習 · 選讀</summary><p>先完成本單元；以下教材不計入本單元 6 小時估計。</p><div class="unit-resources">${u.mentorResources.map(id=>external(byId[id])).join("")}</div></details>`:"";}
 function unitHTML(u){return `<article class="unit-card card"><div class="unit-top"><span>單元 ${String(u.n).padStart(2,'0')} · 約 6 小時</span><span>${unitDates(u.n)}</span></div><h3>${esc(u.title)}</h3><p class="unit-focus">${esc(u.focus)}</p><div class="unit-block"><h4>閱讀與觀看</h4><p>${esc(u.reading)}</p><div class="unit-resources">${u.resources.map(id=>external(byId[id])).join("")}</div></div>${courseHTML(u)}<div class="unit-block"><h4>刻意練習</h4><p>${esc(u.drill)}</p></div><div class="unit-output"><strong>這次要留下的成果</strong>${esc(u.output)}</div>${mentorLinks(u)}<ul class="tasks">${u.tasks.map((t,i)=>{const id=`u${u.n}-${i}`;return `<li><label><input class="task-check" type="checkbox" data-task="${id}" ${state.tasks.includes(id)?'checked':''}><span>${esc(t)}</span></label></li>`;}).join("")}</ul><p class="unit-gate"><strong>檢核：</strong>${esc(u.gate)}</p></article>`;}
 function selectStage(id,scroll=false){state.stage=id;persist();renderMap();renderPlan();if(scroll)$("#plan").scrollIntoView({behavior:"smooth",block:"start"});}
-function renderProgress(){const n=state.tasks.length;$("#progress-text").textContent=`${n} / ${taskIds.size} 項任務`;
+function renderProgress(){const n=state.tasks.length;/* A new reader sees one next step, the learning map; the practice list joins in once a task is ticked. */$(".progress-panel").hidden=n===0;$("#progress-text").textContent=`${n} / ${taskIds.size} 項任務`;
  $("#progress-fill").style.width=(n/taskIds.size*100)+"%";$(".progress-track").setAttribute("aria-valuenow",n);
  const next=DATA.units.flatMap(u=>u.tasks.map((t,i)=>({id:`u${u.n}-${i}`,text:t,stage:u.stage}))).find(t=>!state.tasks.includes(t.id));
  $("#next-task").textContent=next?"下一步："+next.text:"已完成練習清單；下一步是持續驗證與復盤。";
@@ -111,7 +113,7 @@ $("#show-all").addEventListener('click',()=>{$("#reset-filters").click();showCou
  $$("[data-context]").forEach(b=>b.addEventListener('click',()=>renderContext(b.dataset.context)));
 ['win-rate','win-size','cost-size'].forEach(id=>$("#"+id).addEventListener('input',renderExpectancy));
 function initStateUI(){renderMap();renderPlan();renderProgress();renderSchedule();renderPrint();$("#journal").value=state.journal;updateSaveStatus();}
-$("#resource-total").textContent=DATA.totalResources.toLocaleString();$("#video-total").textContent=DATA.totalVideos;$("#show-all").textContent=`查看全部 ${DATA.totalResources} 筆資源 →`;
+$("#show-all").textContent=`查看全部 ${DATA.totalResources} 筆資源 →`;
 $("#topic-filter").insertAdjacentHTML("beforeend",DATA.topicOptions.map(t=>`<option value="${t.id}">${esc(t.label)}</option>`).join(''));
 $("#glossary-grid").innerHTML=DATA.glossary.map(g=>`<div class="glossary-item"><strong>${esc(g.zh)}</strong><details class="zh-original"><summary>展開英文術語</summary><em lang="en">${esc(g.en)}</em></details><p>${esc(g.definition)}</p>${courseHTML(g,true)}</div>`).join('');
 $("#course-quick-map").innerHTML=DATA.courseQuickMap.map(row=>`<div><h4>${esc(row.title)}</h4>${courseHTML(row,true)}</div>`).join('');

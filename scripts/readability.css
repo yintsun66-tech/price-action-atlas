@@ -108,3 +108,36 @@ section.home-collapsed{padding-block:34px}
 @media(max-width:700px){.claims-group{padding:0 18px}.claims-group li>a{display:block}.claim-verdict{display:table;margin-top:8px}}
 /* A link into a section stops below the bar at the top of the reader. */
 .reader-body section,.reader-advanced{scroll-margin-top:84px}
+
+/* First visit: the opening picture asks the question of the first lesson. */
+.hero-question{margin:0;transform:none;padding:26px;display:grid;gap:14px}
+.hero-question figcaption{font-size:22px;line-height:1.55;color:#17324a}
+.hero-question img{display:block;width:100%;height:auto;border-radius:16px}
+.hero-question p{font-size:17px;line-height:1.75;color:#4b5563;margin:0}
+.hero-question>a{font-size:18px;font-weight:700;color:#0b57a4}
+.hero-copy>.hero-terms{font-size:17px;line-height:1.75;margin-top:14px}
+.taiwan-band h2{color:#fff}
+.map-en,.atlas-map-fine,.reading-order .books>span{color:#5b6169}.learning-path-number{color:#5f6b76}
+
+/* On a phone the brand scrolls away and only the row of links stays, instead of a bar a quarter of the screen high. */
+@media(max-width:760px){
+ html{scroll-padding-top:66px}
+ .topbar{top:-46px}.topbar-inner{min-height:0;padding:10px 0 0;gap:4px 12px;flex-wrap:nowrap;flex-direction:row}
+ .topbar-inner{flex-wrap:wrap}.topnav{padding:8px 0 10px;gap:20px}
+ .hero-question{padding:20px}.hero-question figcaption{font-size:20px}
+}
+
+/* After the lesson: its questions, the mark as read, and where to go next. */
+.reader-end{width:calc(100% - 80px);max-width:var(--reading-width);margin:20px auto 0;padding:30px 0 6px;border-top:1px solid #d9dee3;box-sizing:border-box;font-family:var(--reading-sans)}
+.reader-end h2{font-size:26px;line-height:1.4;margin:0 0 16px}
+.reader-end-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.reader-stage-end{background:#f1f7f3;border:1px solid #cfe3d6;border-radius:16px;padding:20px 24px;margin:0 0 20px}
+.reader-stage-end h3{font-size:21px;line-height:1.5;margin:0 0 8px}.reader-stage-end p{font-size:18px;line-height:1.8;margin:8px 0 0}.reader-stage-end a{font-weight:700}
+.reader-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.reader-steps a{display:block;border:1px solid #d5dee6;border-radius:16px;padding:16px 20px;background:#fff;color:#17324a;text-decoration:none}
+.reader-steps span{display:block;font-size:16px;color:#4b5d6e}.reader-steps strong{display:block;font-size:19px;line-height:1.55;margin-top:4px}
+#reader-next{background:#0b57a4;border-color:#0b57a4;color:#fff}#reader-next strong{color:#fff}#reader-next span{color:#e3eefa}#reader-next strong::after{content:" →"}#reader-previous strong::before{content:"← "}
+.core-label{font-size:14px;font-weight:650;color:#17634d;background:#e9f5ef;border-radius:999px;padding:3px 11px}
+.reading-library>.reading-intro{margin-top:44px}
+@media(max-width:760px){.reader-end{width:calc(100% - 44px)}.reader-steps{grid-template-columns:1fr}.reader-top #reader-position{font-size:14px}}
+@media print{.reader-end{display:none}}

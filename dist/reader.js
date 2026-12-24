@@ -7,6 +7,8 @@
   const dialog = q("#reader-dialog"), cache = new Map();
   let manifest = [], ids = [], state = {version:1,records:{}}, current = null, activeTab = "guide";
   let limit = 6, ticket = 0, saved = true, opener = null, manifestReady = false;
+  const maps = globalThis.AtlasSiteMaps, titleOf = id => manifest.find(a=>a.id===id)?.title || "";
+  let places = new Map(), lastCore = null;
   const url = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : "#"; } catch { return "#"; } };
   const link = (u,t) => '<a href="'+esc(url(u))+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' ↗</a>';
   const Z=globalThis.AtlasZh||{inline:esc,paragraph:v=>"<p>"+esc(v)+"</p>",list:a=>"<ul>"+a.map(v=>"<li>"+esc(v)+"</li>").join("")+"</ul>",setArticle:()=>{},original:v=>"<p>"+esc(v)+"</p>"};
@@ -43,11 +45,12 @@
   function filtered() {
     const text=q("#reading-search").value.trim().toLocaleLowerCase(), terms=text.split(/\s+/).filter(Boolean);
     const category=q("#reading-category").value, progress=q("#reading-state").value;
-    const topic=q("#reading-topic").value, batch=q("#reading-batch").value;
+    const topic=q("#reading-topic").value, stage=q("#reading-stage").value;
+    const inStage=place=>stage==="all"||(stage==="core"?place?.core:stage==="more"?!place?.core:String(place?.stage?.number)===stage);
     return manifest.filter(a=>{
       const r=record(a.id);
       return (category==="all"||a.category===category) &&
-        (topic==="all"||a.topic===topic) && (batch==="all"||String(a.batch)===batch) &&
+        (topic==="all"||a.topic===topic) && inStage(places.get(a.id)) &&
         (progress==="all"||(progress==="read"?r.read:progress==="unread"?!r.read:r.bookmarked)) &&
         terms.every(t=>[a.title,a.subtitle,a.summary,a.category,...a.tags].join(" ").toLocaleLowerCase().includes(t));
     });
@@ -70,11 +73,10 @@
     q("#reading-count").textContent=manifest.length;
     q("#reading-done").textContent=ids.filter(id=>record(id).read).length;
     q("#reading-saved").textContent=ids.filter(id=>record(id).bookmarked).length;
-    const guides=manifest.filter(a=>a.mode==="guide").length, licensed=manifest.filter(a=>a.mode==="licensed-section").length;
-    q("#reading-result").textContent="顯示 "+shown.length+" / "+rows.length+" 個單元 · "+guides+" 篇原創導讀＋"+licensed+" 篇授權節譯";
+    q("#reading-result").textContent="顯示 "+shown.length+" 篇，共 "+rows.length+" 篇";
     q("#reading-grid").innerHTML=shown.length ? shown.map(a=>{
       const r=record(a.id);
-      return '<article class="reading-card card"><div class="reading-card-top"><span class="pill '+(a.mode==="licensed-section"?"green":"blue")+'">'+esc(a.category)+'</span><span>約 '+esc(a.minutes)+' 分鐘</span>'+((a.batch||1)>=2?'<span class="batch-label">'+(a.batch===7?'第七批新讀':a.batch===6?'第六批選讀':a.batch===5?'第五批節譯':a.batch===4?'第四批新增':a.batch===3?'第三批新增':'第二批新增')+'</span>':'')+'</div><h3><a href="#read/'+a.id+'">'+esc(a.title)+'</a></h3><p>'+esc(a.summary)+'</p><div class="reading-card-meta"><span>'+esc(a.mode==="licensed-section"?"CC BY-SA 範圍譯文":"本網站原創導讀")+'</span><span>'+esc(a.level)+'</span><span>'+esc(a.topic||'基礎')+'</span><span>'+esc(a.figureCount||0)+' 張整理圖</span></div><div class="reading-card-bottom"><a href="#read/'+a.id+'" class="text-btn">開啟閱讀 →</a><span aria-label="閱讀狀態">'+(r.read?"已讀 ✓":"尚未標記已讀")+(r.bookmarked?" · 已收藏":"")+'</span></div></article>';
+      return '<article class="reading-card card"><div class="reading-card-top"><span class="pill '+(a.mode==="licensed-section"?"green":"blue")+'">'+esc(a.category)+'</span><span>約 '+esc(a.minutes)+' 分鐘</span>'+(places.get(a.id)?.core?'<span class="core-label">主線 · 第 '+places.get(a.id).stage.number+' 階段</span>':'')+'</div><h3><a href="#read/'+a.id+'">'+esc(a.title)+'</a></h3><p>'+esc(a.summary)+'</p><div class="reading-card-meta">'+(a.mode==="licensed-section"?'<span>授權節譯，中英對照</span>':'')+'<span>難度：'+esc(a.level)+'</span><span>主題：'+esc(a.topic||'基礎')+'</span><span>'+esc(a.figureCount||0)+' 張圖</span></div><div class="reading-card-bottom"><a href="#read/'+a.id+'" class="text-btn">開啟閱讀 →</a><span aria-label="閱讀狀態">'+(r.read?"已讀 ✓":"尚未標記已讀")+(r.bookmarked?" · 已收藏":"")+'</span></div></article>';
     }).join("") : '<div class="empty-state">沒有符合的單元。請縮短關鍵字或改用「全部閱讀來源」。</div>';
     q("#reading-more").hidden=shown.length>=rows.length;
     storageStatus();renderLearningRoutes();
@@ -86,10 +88,23 @@
     q("#reader-read").setAttribute("aria-pressed",String(r.read));
     q("#reader-read").textContent=r.read?"已標記已讀 ✓":"標記已讀";
     q("#reader-note").value=r.note;
-    const i=ids.indexOf(current.id);
-    q("#reader-position").textContent="閱讀庫排序 "+(i+1)+" / "+ids.length;
-    q("#reader-previous").disabled=i===0; q("#reader-next").disabled=i===ids.length-1;
-    storageStatus();
+    q("#reader-read-end").setAttribute("aria-pressed",String(r.read));
+    q("#reader-read-end").textContent=r.read?"已標記已讀 ✓":"標記已讀";
+    neighbours(); storageStatus();
+  }
+  /* What comes after this lesson. A core lesson leads to the next one on the learning map, and the last one of a stage
+     to its practice and review questions; further reading leads back to the core. */
+  function neighbours() {
+    const place=places.get(current.id); if(!place)return;
+    const step=(selector,id,label)=>{const a=q(selector);a.hidden=!id;if(!id)return;a.href="#read/"+id;a.innerHTML='<span>'+esc(label)+'</span><strong>'+esc(titleOf(id))+'</strong>';};
+    q("#reader-position").textContent=place.core?"主線第 "+place.number+" 篇，共 "+place.total+" 篇":"延伸閱讀";
+    step("#reader-next",place.next,place.core?"下一篇 · 主線第 "+(place.number+1)+" 篇":"下一篇延伸閱讀");
+    step("#reader-previous",place.previous,"上一篇");
+    step("#reader-resume",place.core?null:maps?.resume(ids,state.records,lastCore),"回到主線");
+    const quiz=current.caseQuiz?.length||0,test=q("#reader-quiz-end");
+    test.hidden=!quiz||activeTab==="cases"; test.textContent="做這篇的測驗（"+quiz+" 題）";
+    const end=q("#reader-stage-end"),stage=place.stage; end.hidden=!stage?.last;
+    if(stage?.last)end.innerHTML='<h3>第 '+stage.number+' 階段「'+esc(stage.title)+'」讀到這裡</h3><p><strong>動手做：</strong>'+esc(stage.output)+'</p><p><a href="#learning-map" data-stage-review="'+esc(stage.id)+'">做第 '+stage.number+' 階段的複習題 →</a></p>'+(place.next?'':'<p>主線十八篇到這裡結束。接下來可以選一條延伸路線，或回頭重做複習題。</p>');
   }
   function sourceHTML(a) {
     const sourceLinks = globalThis.AtlasArticleSourceLinks?.[a.id] ?? {};
@@ -119,7 +134,7 @@
   function renderTab(name) {
     if (!current) return;
     activeTab=name;
-    const a=current, body=q("#reader-body"); Z.setArticle(a);
+    const a=current, body=q("#reader-body"); Z.setArticle(a); neighbours();
     qa("[data-reader-tab]").forEach(b=>{const selected=b.dataset.readerTab===name;b.setAttribute("aria-selected",String(selected));b.tabIndex=selected?0:-1;});
     if(name==="guide"){
       body.innerHTML='<div class="reader-label">'+(a.mode==="licensed-section"?"節譯導覽與編輯說明":"本網站原創導讀 · 非原作者逐字稿")+'</div><h2 id="reader-summary">本篇學習摘要</h2><p class="reader-lead">'+esc(a.summary)+'</p><section class="reader-keypoints"><h3>先記住這幾點</h3>'+list(a.keyPoints)+'</section><div class="reader-source-summary"><strong>來源短摘要／查核範圍</strong><p>'+esc(a.sourceSummary)+'</p></div>'+a.sections.map((s,i)=>'<section id="reader-section-'+i+'"><h2 id="reader-heading-'+i+'">'+esc(s.heading)+'</h2>'+paragraphs(s.paragraphs)+(globalThis.AtlasFigures?.render(a,i)||'')+'</section>').join("")+'<p class="reader-study-note"><strong>閱讀後：</strong>切換到「整理圖」放大圖像，或用「圖例與測驗」練習；「來源與授權」保留實際取得範圍。</p>';
@@ -176,7 +191,7 @@
       let a=cache.get(id);
       if(!a){const response=await fetch("reading/articles/"+encodeURIComponent(id)+".json",{cache:"no-cache"});if(!response.ok)throw new Error("HTTP "+response.status);a=await response.json();if(a.id!==id||!Array.isArray(a.sections))throw new Error("內容版本不一致");cache.set(id,a);}
       if(token!==ticket)return;
-      current=a;
+      current=a; if(places.get(id)?.core)lastCore=id;
       q("#reader-title").textContent=a.title; q("#reader-subtitle").textContent=a.subtitle;
       q("#reader-meta").textContent=a.language+"來源 · "+(a.minutesAll>a.minutes?"主要內容約 "+a.minutes+" 分鐘，全文約 "+a.minutesAll+" 分鐘":"約 "+a.minutes+" 分鐘")+" · 難度："+a.level+" · 文章修訂 "+a.revision;
       q("#reader-badges").innerHTML='<span class="pill blue">'+esc(a.category)+'</span><span class="pill">'+esc(a.mode==="licensed-section"?"授權範圍節譯":"原創導讀")+'</span>';
@@ -202,12 +217,13 @@
       else if(section!==null){if(activeTab!=="guide")renderTab("guide");showSection(section);}
     } else if(dialog.open){ticket++;dialog.close();}
   }
-  /* A lesson opened from the table of claims goes back to that table, and the button says so. */
+  /* Closing a lesson goes back to the part of the page it was opened from, and the button names it. */
+  const ORIGINS={reading:"← 閱讀庫",claims:"← 常見說法","learning-map":"← 學習地圖",community:"← 社群選讀"};
   let origin="reading";
-  function setOrigin(name){origin=name;q("#reader-back").textContent=name==="claims"?"← 常見說法":"← 閱讀庫";}
+  function setOrigin(name){origin=ORIGINS[name]?name:"reading";q("#reader-back").textContent=ORIGINS[origin];q("#reader-back").href="#"+origin;}
   document.addEventListener("click",e=>{
     const from=e.target.closest?.('a[href^="#read/"]');if(!from||dialog.contains(from))return;
-    setOrigin(from.closest("#claims")?"claims":"reading");
+    setOrigin(from.closest(".hero")?"learning-map":from.closest("section[id]")?.id);
   },true);
   function goCatalog() { const back=origin;setOrigin("reading");location.hash=back; route(); }
   qa("[data-reader-tab]").forEach(b=>{
@@ -227,7 +243,14 @@
     ticket++;current=null;document.documentElement.classList.remove("reader-open");
     if(opener?.isConnected)opener.focus({preventScroll:true});
   });
-  q("#reader-read").addEventListener("click",()=>{update({read:!record(current.id).read});actions();renderCatalog();});
+  for(const id of ["#reader-read","#reader-read-end"])q(id).addEventListener("click",()=>{update({read:!record(current.id).read});actions();renderCatalog();});
+  q("#reader-quiz-end").addEventListener("click",()=>{renderTab("cases");q("#reader-tab-cases").focus({preventScroll:true});q("#reader-body").scrollIntoView({block:"start"});});
+  /* From the end of a stage straight to its review questions. The dialog gives focus back when it closes, so this waits for that. */
+  document.addEventListener("click",e=>{
+    const review=e.target.closest?.("[data-stage-review]");if(!review)return;
+    e.preventDefault();maps?.select(review.dataset.stageReview);location.hash="learning-map";route();
+    setTimeout(()=>{const box=q("#atlas-stage-review");box?.scrollIntoView({block:"center",behavior:"instant"});box?.querySelector("button")?.focus({preventScroll:true});},120);
+  });
   q("#reader-bookmark").addEventListener("click",()=>{update({bookmarked:!record(current.id).bookmarked});actions();renderCatalog();});
   q("#reader-note").addEventListener("input",e=>update({note:e.target.value}));
   q("#reader-export-one").addEventListener("click",()=>current&&backup(current.id));
@@ -244,10 +267,8 @@
       notice("已合併閱讀紀錄；不同筆記保留兩份，學習任務未變更。");
     }catch(err){notice("無法匯入："+err.message);}finally{e.target.value="";}
   });
-  ["reading-search","reading-category","reading-state","reading-topic","reading-batch"].forEach(id=>q("#"+id).addEventListener(id==="reading-search"?"input":"change",()=>{limit=6;renderCatalog();}));
+  ["reading-search","reading-category","reading-state","reading-topic","reading-stage"].forEach(id=>q("#"+id).addEventListener(id==="reading-search"?"input":"change",()=>{limit=6;renderCatalog();}));
   q("#reading-more").addEventListener("click",()=>{limit=manifest.length;renderCatalog();});
-  q("#reader-previous").addEventListener("click",()=>{const i=ids.indexOf(current?.id);if(i>0)location.hash="read/"+ids[i-1];});
-  q("#reader-next").addEventListener("click",()=>{const i=ids.indexOf(current?.id);if(i>=0&&i<ids.length-1)location.hash="read/"+ids[i+1];});
   q("#reading-path-select")?.addEventListener("change",e=>{activeLearningPath=e.target.value;renderLearningRoutes();});
   window.addEventListener("hashchange",route);
   window.addEventListener("storage",e=>{
@@ -256,8 +277,9 @@
   async function init(){
     try{
       const res=await fetch("reading/index.json",{cache:"no-cache"});if(!res.ok)throw new Error("HTTP "+res.status);
-      const data=await res.json();manifest=data.articles;ids=manifest.map(a=>a.id);
+      const data=await res.json();manifest=maps?maps.order(data.articles):data.articles;ids=manifest.map(a=>a.id);
       if(new Set(ids).size!==ids.length||!ids.every(id=>/^[a-z0-9-]+$/.test(id)))throw new Error("目錄格式錯誤");
+      if(maps)places=new Map(ids.map(id=>[id,maps.place(id,ids)]));
       try{state=S.clean(JSON.parse(localStorage.getItem(KEY)||"{}"),ids);}catch{saved=false;}
       learningPaths=globalThis.AtlasLearningPaths?.prepare(data.paths||[],manifest)||[];
       if(learningPaths.length)renderLearningRoutes();
