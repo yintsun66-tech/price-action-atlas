@@ -1,5 +1,80 @@
 [
   {
+    "id": "35e2e313c230833b36e5",
+    "url": "https://quantdata.uk/research/al-brooks-price-action-tested",
+    "sourceTitle": "Al Brooks price action, tested against 3,946 trading days",
+    "titleZh": "Quant Data｜突破失敗的觀察期限與事件分母",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者以 2010–2026 年 ES 日間五分鐘資料檢查部分價格行為事件。突破失敗的事實核對表分 5、10、20 棒報告比例，且事件數會隨觀察期限改變；另一套首筆突破表另按盤別列出結果。每一張表應保留各自的分母。",
+    "readScope": "實讀研究報告的事件比例表、樣本附註及未量測範圍；對照方法頁的兩套事件口徑。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-winrate-uncertainty",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "quantdata-price-action-event-horizons"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "quantdata-price-action-event-horizons",
+        "url": "https://quantdata.uk/research/al-brooks-price-action-tested",
+        "sourceTitle": "Al Brooks price action, tested against 3,946 trading days",
+        "sourceTitleZh": "Quant Data｜突破失敗的觀察期限與事件分母",
+        "authorConfirmed": "Quant Data",
+        "published": "2026-08-08",
+        "inventoried": "2026-12-13",
+        "dateNoteZh": "引用欄標日期 2026-08-08；研究及方法頁可後續修訂。",
+        "readScope": "實讀研究報告的事件比例表、樣本附註及未量測範圍；對照方法頁的兩套事件口徑。",
+        "summaryZh": "作者以 2010–2026 年 ES 日間五分鐘資料檢查部分價格行為事件。突破失敗的事實核對表分 5、10、20 棒報告比例，且事件數會隨觀察期限改變；另一套首筆突破表另按盤別列出結果。每一張表應保留各自的分母。",
+        "keyPointsZh": [
+          "同名的突破失敗可使用不同觀察窗、事件集合或入選條件。",
+          "日間時段的資料與付費 API 為刊登方自有；本次只核對可見方法與描述。"
+        ],
+        "limitsZh": "外部團隊自報的歷史樣本。未取得逐事件明細、未獨立重跑，不能把其口徑宣稱等同 Brooks 或當成本後交易表現。",
+        "evidence": {
+          "urls": [
+            "https://quantdata.uk/research/al-brooks-price-action-tested",
+            "https://quantdata.uk/methodology#claims"
+          ],
+          "accessMethod": "實讀公開研究報告與方法說明指定段落",
+          "scope": "事件比例、樣本與兩套測量口徑。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2026-08-08",
+    "dateNoteZh": "引用欄標日期 2026-08-08；研究及方法頁可後續修訂。",
+    "keyPointsZh": [
+      "同名的突破失敗可使用不同觀察窗、事件集合或入選條件。",
+      "日間時段的資料與付費 API 為刊登方自有；本次只核對可見方法與描述。"
+    ],
+    "limitsZh": "外部團隊自報的歷史樣本。未取得逐事件明細、未獨立重跑，不能把其口徑宣稱等同 Brooks 或當成本後交易表現。",
+    "evidence": {
+      "urls": [
+        "https://quantdata.uk/research/al-brooks-price-action-tested",
+        "https://quantdata.uk/methodology#claims"
+      ],
+      "accessMethod": "實讀公開研究報告與方法說明指定段落",
+      "scope": "事件比例、樣本與兩套測量口徑。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Quant Data"
+  },
+  {
     "id": "3889c07fadb42c09a7ce",
     "url": "https://www.quantsystems.ca/article-visual-learning",
     "sourceTitle": "Visual Learning",
@@ -4095,6 +4170,111 @@
     "authorConfirmed": "Brad Wolff"
   },
   {
+    "id": "59f733e2f48bf1f5bc38",
+    "url": "https://www.quantsystems.ca/course/charts-2021",
+    "sourceTitle": "Chart Archive - 2021",
+    "titleZh": "Ali Moin-Afshari｜圖庫說明：缺口分類與檔名規則",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "付費圖庫的公開說明頁。缺口小於近 21 天平均每日波動的 10% 叫小缺口，比最近五個大缺口裡最大的還大叫大缺口。檔名依序寫日期、商品、缺口、當天的結構和盤型，可以用關鍵字搜尋、數次數。",
+    "readScope": "實讀公開說明頁的文字；圖庫本身要付費，沒有取得。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-charts-2021"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-pattern-laboratory",
+        "index": 6
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-tick-time-transfer",
+        "index": 9
+      },
+      {
+        "kind": "community",
+        "id": "qs-chart-archive"
+      },
+      {
+        "kind": "review",
+        "id": "qs-chart-archive"
+      }
+    ],
+    "resourceIds": [
+      "qs-charts-2021"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-charts-2021",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "qs-chart-archive",
+        "url": "https://www.quantsystems.ca/course/charts-2021",
+        "sourceTitle": "Chart Archive - 2021",
+        "sourceTitleZh": "Ali Moin-Afshari｜圖庫說明：缺口分類與檔名規則",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "published": "",
+        "dateNoteZh": "頁面沒有標示發布日。",
+        "readScope": "實讀公開說明頁的文字；圖庫本身要付費，沒有取得。",
+        "summaryZh": "付費圖庫的公開說明頁。缺口小於近 21 天平均每日波動的 10% 叫小缺口，比最近五個大缺口裡最大的還大叫大缺口。檔名依序寫日期、商品、缺口、當天的結構和盤型，可以用關鍵字搜尋、數次數。",
+        "keyPointsZh": [
+          "作者說大約八成的日子，第一個小時至少有一次反轉；頁面沒有附統計。",
+          "開盤後的第一段走勢，他只分三種：一路走、反轉一次、突破開盤區間。"
+        ],
+        "limitsZh": "頁面的目的是銷售圖庫。分類規則是作者自訂，沒有說明為什麼用 21 天與 10%。",
+        "status": "intro-only",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/course/charts-2021"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀公開說明頁的文字；圖庫本身要付費，沒有取得。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems",
+      "Ali Moin-Afshari"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者把開盤缺口分成小、一般、大三類，並用固定順序替每天的圖命名，之後可以用關鍵字數次數。這是付費圖庫的公開說明頁，圖庫本身沒有取得。",
+      "readScope": "實讀公開說明頁的文字；圖庫要付費，沒有取得。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "qs-chart-archive"
+    },
+    "published": "",
+    "dateNoteZh": "頁面沒有標示發布日。",
+    "keyPointsZh": [
+      "作者說大約八成的日子，第一個小時至少有一次反轉；頁面沒有附統計。",
+      "開盤後的第一段走勢，他只分三種：一路走、反轉一次、突破開盤區間。"
+    ],
+    "limitsZh": "頁面的目的是銷售圖庫。分類規則是作者自訂，沒有說明為什麼用 21 天與 10%。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/course/charts-2021"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀公開說明頁的文字；圖庫本身要付費，沒有取得。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ali Moin-Afshari"
+  },
+  {
     "id": "5a3f1e3f9b7fd7929309",
     "url": "https://www.brookstradingcourse.com/analysis/e-mini-bulls-want-2nd-leg-up/",
     "sourceTitle": "E-mini Bulls Want 2nd Leg Up",
@@ -7834,6 +8014,106 @@
     "authorConfirmed": "David（發問者）；回覆者 Hunter、Daniel、Steven，版上身分皆為 Member"
   },
   {
+    "id": "78881f3d94dd7109e3af",
+    "url": "https://www.quantsystems.ca/blog/wn37-2022",
+    "sourceTitle": "Live Trading Workshop in Orlando, Florida: Oct. 25-27, 2022",
+    "titleZh": "Ali Moin-Afshari｜照 K 棒編號寫下當時的看法與機率",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "這是一篇工作坊的宣傳文。作者附了一張 E-mini 的圖，照 K 棒編號寫下當時怎麼想：第 1 根認為是區間日的機率 55%，第 2、3 根後改成 60%，之後偏向由偏空改成偏多，區間日的機率仍是 60%。",
+    "readScope": "實讀活動說明、講者介紹與逐棒筆記文字；圖與影片未看，文末兩句只讀到開頭。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-wn37-2022"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-context-hypothesis",
+        "index": 2
+      },
+      {
+        "kind": "community",
+        "id": "qs-view-log-2022"
+      },
+      {
+        "kind": "review",
+        "id": "qs-view-log-2022"
+      }
+    ],
+    "resourceIds": [
+      "qs-wn37-2022"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-wn37-2022",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "qs-view-log-2022",
+        "url": "https://www.quantsystems.ca/blog/wn37-2022",
+        "sourceTitle": "Live Trading Workshop in Orlando, Florida: Oct. 25-27, 2022",
+        "sourceTitleZh": "Ali Moin-Afshari｜照 K 棒編號寫下當時的看法與機率",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "published": "2022-09-18",
+        "dateNoteZh": "頁面標示 2022-09-18。",
+        "readScope": "實讀活動說明、講者介紹與逐棒筆記文字；圖與影片未看，文末兩句只讀到開頭。",
+        "summaryZh": "這是一篇工作坊的宣傳文。作者附了一張 E-mini 的圖，照 K 棒編號寫下當時怎麼想：第 1 根認為是區間日的機率 55%，第 2、3 根後改成 60%，之後偏向由偏空改成偏多，區間日的機率仍是 60%。",
+        "keyPointsZh": [
+          "盤型和偏向分開寫，偏向換了，盤型不一定要換。",
+          "作者選進場時，先看背景，再看訊號。"
+        ],
+        "limitsZh": "機率是作者的主觀估計，沒有說明算法與統計。頁面的目的是招生。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/blog/wn37-2022"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀活動說明、講者介紹與逐棒筆記文字；圖與影片未看，文末兩句只讀到開頭。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems",
+      "Ali Moin-Afshari"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者照 K 棒編號寫下當時的看法。區間日的機率由 55% 改成 60% 之後就沒有再變，偏向卻由偏空改成偏多。",
+      "readScope": "實讀活動說明與逐棒筆記文字；圖與影片未看。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "qs-view-log-2022"
+    },
+    "published": "2022-09-18",
+    "dateNoteZh": "頁面標示 2022-09-18。",
+    "keyPointsZh": [
+      "盤型和偏向分開寫，偏向換了，盤型不一定要換。",
+      "作者選進場時，先看背景，再看訊號。"
+    ],
+    "limitsZh": "機率是作者的主觀估計，沒有說明算法與統計。頁面的目的是招生。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/blog/wn37-2022"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀活動說明、講者介紹與逐棒筆記文字；圖與影片未看，文末兩句只讀到開頭。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ali Moin-Afshari"
+  },
+  {
     "id": "7904106fa9065e14bf4a",
     "url": "https://www.brookstradingcourse.com/analysis/emini-low-1-but-bad-context/",
     "sourceTitle": "Emini Low 1 but Bad Context",
@@ -8264,240 +8544,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Rama Cont、Arseniy Kukanov、Sasha Stoikov"
-  },
-  {
-    "id": "7cf4cdb3ddfd7bf75f82",
-    "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
-    "sourceTitle": "How to use long and short position drawing tools",
-    "titleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
-    "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pp2-structural-stop",
-        "index": 3
-      },
-      {
-        "kind": "review",
-        "id": "tradingview-drawing-position-size-risk-vs-leverage"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "published": "",
-        "dateNoteZh": "原頁未見明確發布或修訂年月日。",
-        "courseRefs": [],
-        "resourceId": "tradingview-drawing-position-size-risk-vs-leverage",
-        "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
-        "sourceTitle": "How to use long and short position drawing tools",
-        "sourceTitleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
-        "authorConfirmed": "TradingView",
-        "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
-        "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
-        "keyPointsZh": [
-          "工具估算、實際保證金與成交要分開核對。"
-        ],
-        "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
-          ],
-          "accessMethod": "公開英文原文",
-          "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
-    "keyPointsZh": [
-      "工具估算、實際保證金與成交要分開核對。"
-    ],
-    "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
-      ],
-      "accessMethod": "公開英文原文",
-      "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "7d50490050a2a92af51f",
-    "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/",
-    "sourceTitle": "20B- slide 18: Probability of reaching measured move target in opposite direction",
-    "titleZh": "漲上去又跌回起點，向下目標為什麼說是 50%？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "會員問投影片為什麼把向下到達量度目標的機率寫成 50%，不是 40%。Eric 的解釋是，價格漲上去又跌回起點，多方原先的優勢沒有了；跌破之後數字就不再是一半一半。Hunter 說這時行情已變成區間，向上或向下突破各一半。",
-    "readScope": "實讀全串五則文字；討論的投影片未取得。",
-    "checked": "2026-12-23",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "licensed-measured-move",
-        "index": 7
-      },
-      {
-        "kind": "community",
-        "id": "brooks-forum-20b-fifty-percent"
-      },
-      {
-        "kind": "review",
-        "id": "brooks-forum-20b-fifty-percent"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "brooks-forum-20b-fifty-percent",
-        "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/",
-        "sourceTitle": "20B- slide 18: Probability of reaching measured move target in opposite direction",
-        "sourceTitleZh": "漲上去又跌回起點，向下目標為什麼說是 50%？",
-        "authorConfirmed": "提問 Chloe；回覆 Eric、Hunter（會員）",
-        "published": "2025-11-18",
-        "dateNoteZh": "原頁以日／月／年標示：提問 2025-11-18，最後一則 2025-11-25。",
-        "readScope": "實讀全串五則文字；討論的投影片未取得。",
-        "summaryZh": "會員問投影片為什麼把向下到達量度目標的機率寫成 50%，不是 40%。Eric 的解釋是，價格漲上去又跌回起點，多方原先的優勢沒有了；跌破之後數字就不再是一半一半。Hunter 說這時行情已變成區間，向上或向下突破各一半。",
-        "keyPointsZh": [
-          "50% 在這裡的意思是兩邊都沒有明顯優勢。",
-          "出現新的突破棒後，判斷要更新。"
-        ],
-        "limitsZh": "三位都是會員，不是 Al Brooks；沒有樣本。投影片內容由發問者轉述。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-23",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "Probability of 50% is indicative of 0 edge",
-          "zh": "50% 表示沒有優勢。",
-          "scope": "Eric 的回覆。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/"
-          ],
-          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-          "scope": "全串五則。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "提問 Chloe；回覆 Eric、Hunter（會員）"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "會員的解釋是：價格回到起點，兩邊都沒有明顯優勢，所以是一半一半；等突破出現，數字就要更新。",
-      "readScope": "已讀全串五則；討論的投影片未取得，內容由發問者轉述。",
-      "checked": "2026-12-23",
-      "translationScope": "會員短句翻譯與摘要；不代表已觀看付費課。",
-      "cardId": "brooks-forum-20b-fifty-percent"
-    },
-    "published": "2025-11-18",
-    "dateNoteZh": "原頁以日／月／年標示：提問 2025-11-18，最後一則 2025-11-25。",
-    "keyPointsZh": [
-      "50% 在這裡的意思是兩邊都沒有明顯優勢。",
-      "出現新的突破棒後，判斷要更新。"
-    ],
-    "limitsZh": "三位都是會員，不是 Al Brooks；沒有樣本。投影片內容由發問者轉述。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/"
-      ],
-      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-      "scope": "全串五則。"
-    },
-    "shortExcerpt": {
-      "en": "Probability of 50% is indicative of 0 edge",
-      "zh": "50% 表示沒有優勢。",
-      "scope": "Eric 的回覆。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "提問 Chloe；回覆 Eric、Hunter（會員）"
-  },
-  {
-    "id": "7ef0c7e7e601acbf5f83",
-    "url": "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/",
-    "sourceTitle": "Measured Moves: A Guide to Finding Targets",
-    "titleZh": "StockLeave｜量度推估要保留所選波段與挑樣本限制",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者以類似的先前波段估計下一段活動幅度，也說明人工選取過去案例帶來挑樣本的風險。讀投射目標時需保留當時的波段選法。",
-    "readScope": "實讀開頭、Data、Projection Tool、Application 的文字。",
-    "checked": "2026-12-15",
-    "inventoried": "2026-12-15",
-    "locations": [
-      {
-        "kind": "review",
-        "id": "tv-stockleave-measured-move-selection"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "tv-stockleave-measured-move-selection",
-        "url": "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/",
-        "sourceTitle": "Measured Moves: A Guide to Finding Targets",
-        "sourceTitleZh": "StockLeave｜量度推估要保留所選波段與挑樣本限制",
-        "authorConfirmed": "StockLeave（TradingView 帳號）",
-        "published": "2024-11-30",
-        "dateNoteZh": "依原頁標示日期。",
-        "readScope": "實讀開頭、Data、Projection Tool、Application 的文字。",
-        "summaryZh": "作者以類似的先前波段估計下一段活動幅度，也說明人工選取過去案例帶來挑樣本的風險。讀投射目標時需保留當時的波段選法。",
-        "limitsZh": "讀者不可把原文的幅度區間當成目標命中機率。作者自述的測量沒有獨立重算；未引用頁面互動量作績效。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-15",
-        "inventoried": "2026-12-15",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "there is a high risk of selection bias",
-          "zh": "有很高的選樣偏誤風險。",
-          "scope": "作者描述其人工量測方法的限制。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/"
-          ],
-          "accessMethod": "實讀公開英文原文指定段落",
-          "scope": "實讀開頭、Data、Projection Tool、Application 的文字。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2024-11-30",
-    "dateNoteZh": "依原頁標示日期。",
-    "limitsZh": "讀者不可把原文的幅度區間當成目標命中機率。作者自述的測量沒有獨立重算；未引用頁面互動量作績效。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/"
-      ],
-      "accessMethod": "實讀公開英文原文指定段落",
-      "scope": "實讀開頭、Data、Projection Tool、Application 的文字。"
-    },
-    "shortExcerpt": {
-      "en": "there is a high risk of selection bias",
-      "zh": "有很高的選樣偏誤風險。",
-      "scope": "作者描述其人工量測方法的限制。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "StockLeave（TradingView 帳號）"
   }
 ]

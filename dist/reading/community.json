@@ -4,6 +4,118 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "qs-live-audience-2024",
+      "platform": "Quant Systems｜Ali Moin-Afshari",
+      "kind": "author",
+      "language": "en",
+      "author": "Ali Moin-Afshari",
+      "title": "在一百多人面前當沖：一開始都先虧",
+      "originalTitle": "Day Trading Live in Front of 100+ People",
+      "url": "https://www.quantsystems.ca/blog/wn13-2024",
+      "published": "2024-03-26",
+      "dateNote": "頁面標示 2024-03-26，寫的是 2022 年 10 月的事。舊文新收錄。",
+      "summary": "作者兩天都是一開始先虧，認為一部分是因為還沒專心，建議先做小一點。盤中回答問題很受干擾，第二天改成收盤後才回答。",
+      "access": "實讀全文文字；圖與損益截圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "作者寫出虧損與受干擾的情形，不是只寫成功。",
+        "learning": "比同一個時段的第一筆和其他筆，才知道問題在哪裡。",
+        "limits": "個人經驗，只有兩天；損益是圖片，本站沒有核對。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "brooks-psychology-audit",
+        "brooks-workspace-routine",
+        "practice-journal-before-after"
+      ],
+      "tags": [
+        "專心",
+        "當沖",
+        "日誌"
+      ],
+      "batch": 142,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "qs-view-log-2022",
+      "platform": "Quant Systems｜Ali Moin-Afshari",
+      "kind": "author",
+      "language": "en",
+      "author": "Ali Moin-Afshari",
+      "title": "照 K 棒編號寫下機率怎麼改",
+      "originalTitle": "Live Trading Workshop in Orlando, Florida: Oct. 25-27, 2022",
+      "url": "https://www.quantsystems.ca/blog/wn37-2022",
+      "published": "2022-09-18",
+      "dateNote": "頁面標示 2022-09-18。舊文新收錄。",
+      "summary": "作者照 K 棒編號寫下當時的看法。區間日的機率由 55% 改成 60% 之後就沒有再變，偏向卻由偏空改成偏多。",
+      "figure": {
+        "src": "images/study/pattern-and-bias-two-columns.svg",
+        "alt": "台積電 12/11 到 12/22：收盤都在 1,970 之上，盤型維持區間。偏向在 12/15 是偏下，12/16 改成不明，12/17 改成偏上。",
+        "caption": "本站原創練習圖：盤型沒有變，偏向改了兩次。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀活動說明與逐棒筆記文字；圖與影片未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "逐棒寫下看法與機率，看得到什麼時候改、改了什麼。",
+        "learning": "盤型和偏向分成兩欄，修改時留下時間與證據。",
+        "limits": "機率是主觀估計，沒有事後統計；頁面的目的是招生。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "practice-context-hypothesis",
+        "practice-journal-before-after",
+        "pa3-podcast-to-hypothesis"
+      ],
+      "tags": [
+        "日誌",
+        "機率",
+        "背景"
+      ],
+      "batch": 142,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "qs-chart-archive",
+      "platform": "Quant Systems｜Ali Moin-Afshari",
+      "kind": "author",
+      "language": "en",
+      "author": "Ali Moin-Afshari",
+      "title": "缺口怎麼分大小，圖怎麼命名",
+      "originalTitle": "Chart Archive - 2021",
+      "url": "https://www.quantsystems.ca/course/charts-2021",
+      "published": "",
+      "dateNote": "頁面沒有標示發布日。舊頁新收錄。",
+      "summary": "作者把開盤缺口分成小、一般、大三類，並用固定順序替每天的圖命名，之後可以用關鍵字數次數。這是付費圖庫的公開說明頁，圖庫本身沒有取得。",
+      "figure": {
+        "src": "images/study/small-gap-threshold-transfer.svg",
+        "alt": "台積電 12/14 到 12/22 七天的開盤缺口是 20 到 65 元，小缺口門檻約 5.9 到 7.1 元，七天都超過。",
+        "caption": "本站原創練習圖：搬來的門檻，七天都不是小缺口。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀公開說明頁的文字；圖庫要付費，沒有取得。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "分類門檻與檔名順序都寫得很清楚，可以照著試。",
+        "learning": "把別人的門檻搬過來之前，先用自己的商品算一次。",
+        "limits": "頁面的目的是銷售圖庫；沒有說明為什麼用 21 天與 10%。",
+        "engagement": "頁面沒有讀者評分，本站不另造。"
+      },
+      "related": [
+        "practice-tick-time-transfer",
+        "practice-pattern-laboratory",
+        "pp2-signal-gap"
+      ],
+      "tags": [
+        "缺口",
+        "命名",
+        "門檻"
+      ],
+      "batch": 142,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "tv-volume-plus-rvol",
       "platform": "TradingView 公開腳本說明",
       "kind": "community",
@@ -3702,6 +3814,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 142,
+      "title": "第一百四十二批｜2026-12-24 門檻搬移、圖的命名與看法紀錄"
+    },
+    {
       "batch": 141,
       "title": "第一百四十一批｜2026-12-24 成交量要和同一個時段比"
     },
@@ -3839,20 +3955,20 @@
     }
   ],
   "intro": {
-    "heading": "成交量要先說清楚和誰比",
-    "text": "2026-12-24 加入一篇台股日內成交量的研究、一串 Sierra Chart 討論與一個 TradingView 公開腳本。作者的看法、研究與使用者經驗分開標示。",
+    "heading": "搬別人的規則之前，先用自己的資料算一次",
+    "text": "2026-12-24 加入 Ali Moin-Afshari 的三篇公開頁面：缺口怎麼分大小、逐棒記下看法怎麼改，以及在觀眾面前當沖的經驗。其中兩頁是招生或銷售頁，限制寫在各張卡片裡。",
     "links": [
       {
-        "id": "wyckoff-effort",
-        "label": "和平常的同一個時段比"
+        "id": "practice-tick-time-transfer",
+        "label": "小缺口的門檻能不能搬"
       },
       {
-        "id": "school-same-chart",
-        "label": "成交筆數和成交股數不同"
+        "id": "practice-pattern-laboratory",
+        "label": "把圖存成查得到的檔名"
       },
       {
-        "id": "pa3-podcast-to-hypothesis",
-        "label": "先寫規則的預測紀錄"
+        "id": "practice-context-hypothesis",
+        "label": "盤型和偏向分開記"
       }
     ]
   }

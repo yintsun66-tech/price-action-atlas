@@ -1051,7 +1051,7 @@ test('切棒移植：正文用導讀表的六筆，成本圖、正文與自測�
   const guide = guides['practice-tick-time-transfer'];
   assert.equal(article.title, 'ES 的成交筆數圖，為什麼不能直接搬成微台十分鐘規則');
   assert.doesNotMatch(article.title + article.summary + article.sourceSummary, /tick 圖|FAQ/);
-  assert.deepEqual(article.sections.map(section => section.heading.split('｜')[0].slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階']);
+  assert.deepEqual(article.sections.map(section => section.heading.split('｜')[0].slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階', '進階']);
   assert.ok(!article.sections.some(section => section.heading.startsWith('原創導讀')));
   assert.equal(guide.advancedFrom, 5);
   assert.match(guide.editorialUpdated, /^2026-12-(?:1[7-9]|2\d)$/);
@@ -1080,17 +1080,17 @@ test('切棒移植：正文用導讀表的六筆，成本圖、正文與自測�
   for (const width of [104, 260, 520, 78]) assert.ok(svg.includes('width="' + width + '"'), String(width));
   assert.equal(figures.find(figure => figure.id === 'tick-time-same-trades').afterSection, 0);
   assert.equal(figures.find(figure => figure.id === 'tick-rows-vs-trades').afterSection, 5);
-  assert.equal(figures.length, 3);
+  assert.equal(figures.length, 4);
   // 直式整理圖在手機上縮放，不被 680px 的最小寬度裁切。
   const portrait = JSON.parse(read('reading/figures.json')).figures.filter(figure => figure.width === 640);
   for (const figureId of ['brooks-context-first-map', 'practice-journal-before-after-map', 'practice-tick-time-transfer-map', 'wyckoff-cycle-path']) assert.ok(portrait.some(figure => figure.id === figureId), figureId);
   for (const figure of portrait) assert.equal(figure.mobileSrc, figure.src, figure.id);
 
-  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 2, 0, 2, 2, 0]);
+  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 2, 0, 2, 2, 0, 1]);
   assert.match(article.caseQuiz[1].explanation, /60÷200＝30%/);
   assert.match(article.caseQuiz[0].choices[1], /2 秒與 18 分 59 秒/);
-  assert.equal(article.caseQuiz[4].question.startsWith('原圖的 101／8'), true);
-  const advanced = article.sections.at(-1);
+  assert.equal(article.caseQuiz[4].question.startsWith('圖上的 101／8'), true);
+  const advanced = article.sections.find(section => section.heading.includes('兩個平台卻對不上'));
   assert.match(advanced.heading, /兩個平台卻對不上/);
   assert.match(advanced.paragraphs.join(''), /Combine Trades Into Original Summary Trade/);
   assert.ok(!article.glossary.some(item => item.en === 'Combine trades'));
@@ -1857,7 +1857,7 @@ test('先寫規則的預測紀錄：挑句子的程式照規則檔運作，日�
   assert.deepEqual([mean(picked), mean([...picked, next('12-16')]), next('11-27'), next('12-04')], [-5, 7.5, 100, -120]);
   // 台灣研究的比例由原文的次數重算。
   assert.deepEqual([(2625540 / (2625540 + 4951077) * 100).toFixed(0), (1985382 / (1985382 + 12084306) * 100).toFixed(0)], ['35', '14']);
-  for (const fact of ['賣掉 35%', '賣掉 14%', '53,680 個帳戶']) assert.ok(text('brooks-psychology-audit').includes(fact), fact);
+  for (const fact of ['賣掉 35%', '賣掉 14%', '53,680 個帳戶']) assert.ok(JSON.stringify(lesson('brooks-psychology-audit').sections).includes(fact), fact);
   assert.ok(bars[at('12-07')].l <= 2200 && bars[at('12-07')].o > 2200 && bars.slice(at('12-17')).every(bar => bar.l > 1955));
   // 首頁與文章不留站內用語。
   for (const source of [read('index.html'), JSON.stringify(articles.map(({contentRevisions, ...rest}) => rest)), JSON.stringify(guides)]) assert.doesNotMatch(source, /既有專案|共同驗收|分開驗收|本引擎|實盤提示/);
@@ -1890,4 +1890,34 @@ test('盤中量和同一個時段比，平均與中位數的倍數由資料檔�
   assert.ok(up.c > edge && back.l < edge && back.h > edge && back.c < edge);
   assert.match(prose('bp2-failed-breakout'), /12\/18 的最高價 2,165：12\/21 收 2,195，登記突破；12\/22 最高 2,180、最低 2,135，收 2,145，記失敗/);
   for (const [id, words] of [['practice-risk-in-r', '不需要再找別的圖形'], ['pp2-closed-higher-frame', '忽略這段延遲'], ['practice-pattern-laboratory', '當時還不知道的資訊'], ['louie-context-pairs', '區間中央，上下可能都有交易'], ['school-same-chart', '不是那段時間的成交量']]) assert.ok(prose(id).includes(words), id);
+});
+
+test('待讀清單不含需會員或付費的頁面與影片，畫面分開顯示', () => {
+  const index = JSON.parse(read('translation/index.json')), access = JSON.parse(fs.readFileSync(path.join(__dirname, '../scripts/source-access.json'), 'utf8'));
+  const status = new Map(index.sources.map(source => [source.url, source.status]));
+  assert.equal(new Set(access.pages.map(page => page.url)).size, access.pages.length);
+  for (const page of access.pages) assert.notEqual(status.get(page.url), 'pending', page.url);
+  assert.ok(index.sources.filter(source => source.status === 'pending').every(source => !/youtube\.com|youtu\.be/.test(source.url)));
+  for (const key of ['members-only', 'video-unwatched']) {
+    assert.ok(index.statusCounts[key] > 0, key);
+    assert.ok(read('translation.js').includes("'" + key + "'"), key);
+    assert.ok(read('index.html').includes('<option value="' + key + '">'), key);
+  }
+});
+
+test('搬來的缺口門檻、檔名統計與看法紀錄都由日線算出', () => {
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const bars = tsmc.bars.filter(bar => bar.date <= '2026-12-22'), range = bar => bar.h - bar.l;
+  const recent = bars.slice(21).map((bar, i) => { const at = i + 21, average = bars.slice(at - 21, at).reduce((sum, item) => sum + range(item), 0) / 21; return {gap:Math.abs(bar.o - bars[at - 1].c), average}; });
+  const share = recent.map(item => item.gap / item.average), gap = words('practice-tick-time-transfer', '小缺口');
+  assert.equal(recent.length, 7);
+  assert.deepEqual([recent.at(-1).average.toFixed(2), Math.min(...recent.map(item => item.gap)), Math.max(...recent.map(item => item.gap)), Math.min(...share).toFixed(2), Math.max(...share).toFixed(2), share.filter(value => value < .6).length], ['58.81', 20, 65, '0.30', '1.04', 4]);
+  assert.ok(share.every(value => value > .1));
+  for (const value of ['58.81 元', '5.88 元', '20 到 65 元', '0.30 到 1.04 倍', '四天和三天']) assert.ok(gap.includes(value), value);
+  const named = bars.slice(1).map((bar, i) => ({gap:bar.o - bars[i].c, low:range(bar) > 0 && (bar.c - bar.l) * 3 <= range(bar)}));
+  const down = named.filter(item => item.gap < 0);
+  assert.deepEqual([named.length, down.length, down.filter(item => item.low).length, named.filter(item => item.low).length], [27, 15, 9, 12]);
+  for (const value of ['27 天', '有 15 天，其中 9 天', '占 60%', '有 12 天，占 44%']) assert.ok(words('practice-pattern-laboratory', '檔名').includes(value), value);
+  const view = words('practice-context-hypothesis', '看到一半');
+  for (const value of ['12/15 收 2,000', '最低 1,960，收 2,020', '12/17 收 2,090', '不能算成兩個']) assert.ok(view.includes(value), value);
 });

@@ -1109,6 +1109,92 @@
     "authorConfirmed": "發問者 anbtwb；回覆者含 Sierra Chart 支援人員 John、工程支援（版上署名 Sierra Chart Engineering 與 Sierra_Chart Engineering），以及使用者 fried4104"
   },
   {
+    "id": "01897d64c13f72b819af",
+    "url": "https://www.quantsystems.ca/course/ptm-202409",
+    "sourceTitle": "QuantSystem's Pro Trader Mentoring PTM_202409",
+    "titleZh": "Ali Moin-Afshari｜2024 年 9 月指導課的主題清單",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "付費錄影的公開說明頁，只有四次課的主題：碎形與多週期、高低機率的交易怎麼分、訊號棒進場和限價單進場的條件，以及照顧自己。",
+    "readScope": "實讀公開說明頁的主題清單；錄影要付費，沒有看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-ptm-202409"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-pattern-laboratory",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "qs-ptm-202409"
+      }
+    ],
+    "resourceIds": [
+      "qs-ptm-202409"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-ptm-202409",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "qs-ptm-202409",
+        "url": "https://www.quantsystems.ca/course/ptm-202409",
+        "sourceTitle": "QuantSystem's Pro Trader Mentoring PTM_202409",
+        "sourceTitleZh": "Ali Moin-Afshari｜2024 年 9 月指導課的主題清單",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "published": "",
+        "dateNoteZh": "頁面沒有標示發布日；課程是 2024 年 9 月四次。",
+        "readScope": "實讀公開說明頁的主題清單；錄影要付費，沒有看。",
+        "summaryZh": "付費錄影的公開說明頁，只有四次課的主題：碎形與多週期、高低機率的交易怎麼分、訊號棒進場和限價單進場的條件，以及照顧自己。",
+        "keyPointsZh": [
+          "只有題目，沒有內容。"
+        ],
+        "limitsZh": "頁面的目的是銷售課程。",
+        "status": "intro-only",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/course/ptm-202409"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀公開說明頁的主題清單；錄影要付費，沒有看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "published": "",
+    "dateNoteZh": "頁面沒有標示發布日；課程是 2024 年 9 月四次。",
+    "keyPointsZh": [
+      "只有題目，沒有內容。"
+    ],
+    "limitsZh": "頁面的目的是銷售課程。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/course/ptm-202409"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀公開說明頁的主題清單；錄影要付費，沒有看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ali Moin-Afshari"
+  },
+  {
     "id": "018df77cc2514691faa5",
     "url": "https://www.brookstradingcourse.com/analysis/emini-disappointment-after-last-weeks-outside-up-bar/",
     "sourceTitle": "Emini Disappointment after Last Week’s Outside Up Bar",
@@ -8767,80 +8853,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "35e2e313c230833b36e5",
-    "url": "https://quantdata.uk/research/al-brooks-price-action-tested",
-    "sourceTitle": "Al Brooks price action, tested against 3,946 trading days",
-    "titleZh": "Quant Data｜突破失敗的觀察期限與事件分母",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者以 2010–2026 年 ES 日間五分鐘資料檢查部分價格行為事件。突破失敗的事實核對表分 5、10、20 棒報告比例，且事件數會隨觀察期限改變；另一套首筆突破表另按盤別列出結果。每一張表應保留各自的分母。",
-    "readScope": "實讀研究報告的事件比例表、樣本附註及未量測範圍；對照方法頁的兩套事件口徑。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pa3-winrate-uncertainty",
-        "index": 2
-      },
-      {
-        "kind": "review",
-        "id": "quantdata-price-action-event-horizons"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "checked": "2026-12-13",
-        "status": "excerpt-summary",
-        "courseRefs": [],
-        "resourceId": "quantdata-price-action-event-horizons",
-        "url": "https://quantdata.uk/research/al-brooks-price-action-tested",
-        "sourceTitle": "Al Brooks price action, tested against 3,946 trading days",
-        "sourceTitleZh": "Quant Data｜突破失敗的觀察期限與事件分母",
-        "authorConfirmed": "Quant Data",
-        "published": "2026-08-08",
-        "inventoried": "2026-12-13",
-        "dateNoteZh": "引用欄標日期 2026-08-08；研究及方法頁可後續修訂。",
-        "readScope": "實讀研究報告的事件比例表、樣本附註及未量測範圍；對照方法頁的兩套事件口徑。",
-        "summaryZh": "作者以 2010–2026 年 ES 日間五分鐘資料檢查部分價格行為事件。突破失敗的事實核對表分 5、10、20 棒報告比例，且事件數會隨觀察期限改變；另一套首筆突破表另按盤別列出結果。每一張表應保留各自的分母。",
-        "keyPointsZh": [
-          "同名的突破失敗可使用不同觀察窗、事件集合或入選條件。",
-          "日間時段的資料與付費 API 為刊登方自有；本次只核對可見方法與描述。"
-        ],
-        "limitsZh": "外部團隊自報的歷史樣本。未取得逐事件明細、未獨立重跑，不能把其口徑宣稱等同 Brooks 或當成本後交易表現。",
-        "evidence": {
-          "urls": [
-            "https://quantdata.uk/research/al-brooks-price-action-tested",
-            "https://quantdata.uk/methodology#claims"
-          ],
-          "accessMethod": "實讀公開研究報告與方法說明指定段落",
-          "scope": "事件比例、樣本與兩套測量口徑。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2026-08-08",
-    "dateNoteZh": "引用欄標日期 2026-08-08；研究及方法頁可後續修訂。",
-    "keyPointsZh": [
-      "同名的突破失敗可使用不同觀察窗、事件集合或入選條件。",
-      "日間時段的資料與付費 API 為刊登方自有；本次只核對可見方法與描述。"
-    ],
-    "limitsZh": "外部團隊自報的歷史樣本。未取得逐事件明細、未獨立重跑，不能把其口徑宣稱等同 Brooks 或當成本後交易表現。",
-    "evidence": {
-      "urls": [
-        "https://quantdata.uk/research/al-brooks-price-action-tested",
-        "https://quantdata.uk/methodology#claims"
-      ],
-      "accessMethod": "實讀公開研究報告與方法說明指定段落",
-      "scope": "事件比例、樣本與兩套測量口徑。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Quant Data"
   }
 ]

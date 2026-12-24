@@ -2300,6 +2300,54 @@
       "synthetic": false,
       "priceData": "twse-2330",
       "afterSection": 10
+    },
+    {
+      "id": "small-gap-threshold-transfer",
+      "article": "practice-tick-time-transfer",
+      "title": "搬來的門檻，七天都不是小缺口",
+      "alt": "台積電 12/14 到 12/22 七天的開盤缺口是 20 到 65 元，小缺口門檻約 5.9 到 7.1 元，七天都超過。",
+      "caption": "股價是台積電真實日線；門檻的算法取自 Ali Moin-Afshari 的圖庫說明，用在台積電是本站試算。",
+      "src": "images/study/small-gap-threshold-transfer.svg",
+      "width": 640,
+      "height": 560,
+      "mobileSrc": "images/study/small-gap-threshold-transfer.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 560,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 7
+    },
+    {
+      "id": "filename-keyword-count",
+      "article": "practice-pattern-laboratory",
+      "title": "搜尋檔名：下跳 15 天，9 天收低",
+      "alt": "27 天分成上跳、平開、下跳和收高、收中、收低。下跳 15 天裡 9 天收低，占 60%；全部 27 天裡 12 天收低，占 44%。",
+      "caption": "股價是台積電真實日線；命名規則是本站依 Ali Moin-Afshari 的做法簡化。",
+      "src": "images/study/filename-keyword-count.svg",
+      "width": 640,
+      "height": 620,
+      "mobileSrc": "images/study/filename-keyword-count.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 620,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 7
+    },
+    {
+      "id": "pattern-and-bias-two-columns",
+      "article": "practice-context-hypothesis",
+      "title": "盤型沒有變，偏向改了兩次",
+      "alt": "台積電 12/11 到 12/22：收盤都在 1,970 之上，盤型維持區間。偏向在 12/15 是偏下，12/16 改成不明，12/17 改成偏上。",
+      "caption": "股價是台積電真實日線；盤型與偏向的寫法是本站的練習。",
+      "src": "images/study/pattern-and-bias-two-columns.svg",
+      "width": 640,
+      "height": 572,
+      "mobileSrc": "images/study/pattern-and-bias-two-columns.svg",
+      "mobileWidth": 640,
+      "mobileHeight": 572,
+      "synthetic": false,
+      "priceData": "twse-2330",
+      "afterSection": 5
     }
   ]
 }

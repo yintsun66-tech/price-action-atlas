@@ -1,5 +1,237 @@
 [
   {
+    "id": "bdcec9ad12761c6f24b2",
+    "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+    "sourceTitle": "CME Liquidity Tool User Guide",
+    "titleZh": "CME｜報價差、深度與成交成本分欄",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
+    "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
+    "checked": "2026-12-14",
+    "inventoried": "2026-12-14",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "school4-comparison",
+        "index": 6
+      },
+      {
+        "kind": "article-source",
+        "id": "wyckoff-effort",
+        "index": 7
+      },
+      {
+        "kind": "review",
+        "id": "cme-liquidity-guide-bid-ask-spread"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "status": "excerpt-summary",
+        "checked": "2026-12-14",
+        "inventoried": "2026-12-14",
+        "published": "",
+        "courseRefs": [],
+        "resourceId": "cme-liquidity-guide-bid-ask-spread",
+        "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
+        "sourceTitle": "CME Liquidity Tool User Guide",
+        "sourceTitleZh": "CME｜報價差、深度與成交成本分欄",
+        "authorConfirmed": "CME Group",
+        "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
+        "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
+        "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
+        "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
+        "keyPointsZh": [
+          "要把價位差轉成最小跳動數，須另核商品跳動規格。"
+        ],
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
+          ],
+          "accessMethod": "原作者或平台維護方的英文公開說明",
+          "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
+    "keyPointsZh": [
+      "要把價位差轉成最小跳動數，須另核商品跳動規格。"
+    ],
+    "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
+      ],
+      "accessMethod": "原作者或平台維護方的英文公開說明",
+      "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group"
+  },
+  {
+    "id": "bead2806bb0d2b446e37",
+    "url": "https://www.quantsystems.ca/article-band-trading-part-3",
+    "sourceTitle": "Articles: Band Trading - Part 3",
+    "titleZh": "Ali Moin-Afshari｜用迴歸線和標準誤畫通道",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "介紹標準誤通道：中線是線性迴歸，寬度是標準誤。通道窄表示價格沿著趨勢走得整齊，變寬表示雜訊增加。常用設定是 21 期、平滑 3 期、2 倍。",
+    "readScope": "實讀全文文字；圖表未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-article-band-trading-part-3"
+      },
+      {
+        "kind": "review",
+        "id": "qs-article-band-trading-part-3"
+      }
+    ],
+    "resourceIds": [
+      "qs-article-band-trading-part-3"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-article-band-trading-part-3",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "qs-article-band-trading-part-3",
+        "url": "https://www.quantsystems.ca/article-band-trading-part-3",
+        "sourceTitle": "Articles: Band Trading - Part 3",
+        "sourceTitleZh": "Ali Moin-Afshari｜用迴歸線和標準誤畫通道",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "published": "2013-06-26",
+        "dateNoteZh": "文末標示首次刊登於 Van Tharp Institute 週報，2013-06-26。",
+        "readScope": "實讀全文文字；圖表未看。",
+        "summaryZh": "介紹標準誤通道：中線是線性迴歸，寬度是標準誤。通道窄表示價格沿著趨勢走得整齊，變寬表示雜訊增加。常用設定是 21 期、平滑 3 期、2 倍。",
+        "keyPointsZh": [
+          "通道變寬不等於反轉，只表示走勢變得不整齊。"
+        ],
+        "limitsZh": "作者認為它比均線早看出趨勢，根據是圖例，沒有列出統計比較。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/article-band-trading-part-3"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "文章文字。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "published": "2013-06-26",
+    "dateNoteZh": "文末標示首次刊登於 Van Tharp Institute 週報，2013-06-26。",
+    "keyPointsZh": [
+      "通道變寬不等於反轉，只表示走勢變得不整齊。"
+    ],
+    "limitsZh": "作者認為它比均線早看出趨勢，根據是圖例，沒有列出統計比較。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/article-band-trading-part-3"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "文章文字。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ali Moin-Afshari"
+  },
+  {
+    "id": "bf0ae9c0ba610abb4162",
+    "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
+    "sourceTitle": "115: Adam Grimes – What Hand Traders Can Learn From System Traders, and Vice Versa",
+    "titleZh": "Chat With Traders 第 115 集：主觀與系統化交易如何互補",
+    "titleCoverage": "reviewed-title",
+    "status": "intro-only",
+    "summaryZh": "節目簡介列出兩個主題：主觀判讀與量化交易如何互相借鏡，以及遇到學習瓶頸時可以先問什麼問題。",
+    "readScope": "實讀官方節目簡介。未核對音訊與逐字稿。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-podcast-to-hypothesis",
+        "index": 0
+      },
+      {
+        "kind": "media-episode",
+        "id": "p01",
+        "index": 0
+      },
+      {
+        "kind": "review",
+        "id": "source-b72-cwt-grimes-115"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b72-cwt-grimes-115",
+        "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
+        "sourceTitle": "115: Adam Grimes – What Hand Traders Can Learn From System Traders, and Vice Versa",
+        "sourceTitleZh": "Chat With Traders 第 115 集：主觀與系統化交易如何互補",
+        "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）",
+        "published": "2017-03-09",
+        "checked": "2026-12-11",
+        "status": "intro-only",
+        "readScope": "實讀官方節目簡介。未核對音訊與逐字稿。",
+        "summaryZh": "節目簡介列出兩個主題：主觀判讀與量化交易如何互相借鏡，以及遇到學習瓶頸時可以先問什麼問題。",
+        "keyPointsZh": [
+          "站內的人工篩選候選練習，是依主題提出的自編研究。"
+        ],
+        "limitsZh": "簡介足以核對節目主題。策略細節及績效仍未從本次範圍取得。",
+        "dateNoteZh": "官方頁標示 2017-03-09。",
+        "evidence": {
+          "urls": [
+            "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa"
+          ],
+          "accessMethod": "公開節目簡介",
+          "scope": "官方節目介紹與日期。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": "2017-03-09",
+    "dateNoteZh": "官方頁標示 2017-03-09。",
+    "keyPointsZh": [
+      "站內的人工篩選候選練習，是依主題提出的自編研究。"
+    ],
+    "limitsZh": "簡介足以核對節目主題。策略細節及績效仍未從本次範圍取得。",
+    "evidence": {
+      "urls": [
+        "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa"
+      ],
+      "accessMethod": "公開節目簡介",
+      "scope": "官方節目介紹與日期。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）"
+  },
+  {
     "id": "bf39e30c98859b486e9b",
     "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/breakout-pullback/",
     "sourceTitle": "Breakout Pullback",
@@ -3197,6 +3429,92 @@
     "authorConfirmed": "TradingView"
   },
   {
+    "id": "da03b40f8fd000d1fc9b",
+    "url": "https://www.quantsystems.ca/blog/wn12-2024",
+    "sourceTitle": "Live Trading Workshop in Orlando, Florida: June 1-4, 2024",
+    "titleZh": "Ali Moin-Afshari｜2024 年工作坊說明",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "2024 年工作坊的宣傳文。作者把要學的分成四塊：突破、市場行為、進場執行、部位管理。文中的逐棒筆記和 2022 年那篇是同一段。",
+    "readScope": "實讀全文文字；圖與影片未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-wn12-2024"
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-context-hypothesis",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "qs-workshop-2024"
+      }
+    ],
+    "resourceIds": [
+      "qs-wn12-2024"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-wn12-2024",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "qs-workshop-2024",
+        "url": "https://www.quantsystems.ca/blog/wn12-2024",
+        "sourceTitle": "Live Trading Workshop in Orlando, Florida: June 1-4, 2024",
+        "sourceTitleZh": "Ali Moin-Afshari｜2024 年工作坊說明",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "published": "2024-03-28",
+        "dateNoteZh": "頁面標示 2024-03-28。",
+        "readScope": "實讀全文文字；圖與影片未看。",
+        "summaryZh": "2024 年工作坊的宣傳文。作者把要學的分成四塊：突破、市場行為、進場執行、部位管理。文中的逐棒筆記和 2022 年那篇是同一段。",
+        "keyPointsZh": [
+          "同一段逐棒筆記出現在兩篇文章，只能算一個例子。"
+        ],
+        "limitsZh": "頁面的目的是招生，沒有提供績效資料。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/blog/wn12-2024"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀全文文字；圖與影片未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems"
+    ],
+    "published": "2024-03-28",
+    "dateNoteZh": "頁面標示 2024-03-28。",
+    "keyPointsZh": [
+      "同一段逐棒筆記出現在兩篇文章，只能算一個例子。"
+    ],
+    "limitsZh": "頁面的目的是招生，沒有提供績效資料。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/blog/wn12-2024"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全文文字；圖與影片未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ali Moin-Afshari"
+  },
+  {
     "id": "da3162e2ea6c958819af",
     "url": "https://www.brookstradingcourse.com/ask-al/how-many-points-to-risk-per-trade/",
     "sourceTitle": "Ask Al #113: How many points to risk per trade?",
@@ -4852,6 +5170,106 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Adam H. Grimes"
+  },
+  {
+    "id": "e473137dd92a9ca84308",
+    "url": "https://www.quantsystems.ca/blog/wn13-2024",
+    "sourceTitle": "Day Trading Live in Front of 100+ People",
+    "titleZh": "Ali Moin-Afshari｜在一百多人面前當沖的經驗",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者用一口微型 E-mini 做短線，兩天都是一開始先虧。他認為一部分是因為還沒專心，建議先做小一點。第一天盤中回答問題很受干擾，第二天改成收盤後才回答。",
+    "readScope": "實讀全文文字；圖與損益截圖未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "qs-wn13-2024"
+      },
+      {
+        "kind": "article-source",
+        "id": "brooks-psychology-audit",
+        "index": 3
+      },
+      {
+        "kind": "community",
+        "id": "qs-live-audience-2024"
+      },
+      {
+        "kind": "review",
+        "id": "qs-live-audience-2024"
+      }
+    ],
+    "resourceIds": [
+      "qs-wn13-2024"
+    ],
+    "legacyObservations": [
+      {
+        "id": "qs-wn13-2024",
+        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
+        "checked": "2026-10-22"
+      }
+    ],
+    "reviews": [
+      {
+        "resourceId": "qs-live-audience-2024",
+        "url": "https://www.quantsystems.ca/blog/wn13-2024",
+        "sourceTitle": "Day Trading Live in Front of 100+ People",
+        "sourceTitleZh": "Ali Moin-Afshari｜在一百多人面前當沖的經驗",
+        "authorConfirmed": "Ali Moin-Afshari",
+        "published": "2024-03-26",
+        "dateNoteZh": "頁面標示 2024-03-26，寫的是 2022 年 10 月的工作坊。",
+        "readScope": "實讀全文文字；圖與損益截圖未看。",
+        "summaryZh": "作者用一口微型 E-mini 做短線，兩天都是一開始先虧。他認為一部分是因為還沒專心，建議先做小一點。第一天盤中回答問題很受干擾，第二天改成收盤後才回答。",
+        "keyPointsZh": [
+          "平常他在交易日開始前不和人談事情，讓自己保持專心。",
+          "他認為當沖像一種動作技能，要練到能自動反應。"
+        ],
+        "limitsZh": "個人經驗，只有兩天；損益是圖片，本站沒有核對數字。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.quantsystems.ca/blog/wn13-2024"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "實讀全文文字；圖與損益截圖未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Ali Moin-Afshari／Quant Systems",
+      "Ali Moin-Afshari"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者兩天都是一開始先虧，認為一部分是因為還沒專心，建議先做小一點。盤中回答問題很受干擾，第二天改成收盤後才回答。",
+      "readScope": "實讀全文文字；圖與損益截圖未看。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "qs-live-audience-2024"
+    },
+    "published": "2024-03-26",
+    "dateNoteZh": "頁面標示 2024-03-26，寫的是 2022 年 10 月的工作坊。",
+    "keyPointsZh": [
+      "平常他在交易日開始前不和人談事情，讓自己保持專心。",
+      "他認為當沖像一種動作技能，要練到能自動反應。"
+    ],
+    "limitsZh": "個人經驗，只有兩天；損益是圖片，本站沒有核對數字。",
+    "evidence": {
+      "urls": [
+        "https://www.quantsystems.ca/blog/wn13-2024"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全文文字；圖與損益截圖未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Ali Moin-Afshari"
   },
   {
     "id": "e4efa020bcd54ddc697e",
@@ -7889,292 +8307,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Al Brooks（依 Brooks 官網交叉連結）"
-  },
-  {
-    "id": "ff475d50db04e61deb7e",
-    "url": "https://www.brookstradingcourse.com/analysis/e-mini-bears-want-breakout-below-wedge-bull-flag/",
-    "sourceTitle": "E-mini Bears Want Breakout below Wedge Bull Flag",
-    "titleZh": "Brad Wolff｜9/9 直接寫前一次反轉失敗",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "作者寫明 9/2、9/3 的連續陽線反轉失敗了，並把勝算調到接近中性；空方仍要在 8/31 低點下方有跟進。",
-    "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-277109"
-      },
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-277109"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-277109"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-277109",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-277109",
-        "url": "https://www.brookstradingcourse.com/analysis/e-mini-bears-want-breakout-below-wedge-bull-flag/",
-        "sourceTitle": "E-mini Bears Want Breakout below Wedge Bull Flag",
-        "sourceTitleZh": "Brad Wolff｜9/9 直接寫前一次反轉失敗",
-        "authorConfirmed": "Brad Wolff",
-        "published": "2026-09-09",
-        "dateNoteZh": "頁面標示 2026-09-09；沒有修訂日。",
-        "readScope": "實讀日線與五分鐘兩段書面盤勢全文；影片與圖表未看。",
-        "summaryZh": "作者寫明 9/2、9/3 的連續陽線反轉失敗了，並把勝算調到接近中性；空方仍要在 8/31 低點下方有跟進。",
-        "keyPointsZh": [
-          "看法錯了就寫錯了，再列出接下來要看的條件。"
-        ],
-        "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/e-mini-bears-want-breakout-below-wedge-bull-flag/"
-          ],
-          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-          "scope": "日線與五分鐘書面盤勢。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2026-09-09",
-    "dateNoteZh": "頁面標示 2026-09-09；沒有修訂日。",
-    "keyPointsZh": [
-      "看法錯了就寫錯了，再列出接下來要看的條件。"
-    ],
-    "limitsZh": "歷史盤勢的個人看法，價格依文章描述，沒有另外核對行情。文章沒有給進場、停損與張數，不是績效紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/e-mini-bears-want-breakout-below-wedge-bull-flag/"
-      ],
-      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-      "scope": "日線與五分鐘書面盤勢。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff"
-  },
-  {
-    "id": "ffa2a347ae824ba155ac",
-    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
-    "sourceTitle": "2000 Tic chart different from Ninja Trader Tic chart",
-    "titleZh": "Sierra Chart 公開支援區｜2000 筆圖和 NinjaTrader 不同，改成 2002 後看似一樣",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "發問者跟著一位用 NinjaTrader 2000 筆圖的交易者學習，對方資料來源不明。兩邊的高低點價位相同，到達高低點的棒卻不同；發問者說，以 2025-03-27 的資料，把 Sierra Chart 改成 2002 筆後看起來幾乎一樣，問能否完全對齊。工程支援回覆，最可能的原因是每根棒開始計數的時刻不同，也可能是其中一方的資料缺筆，並說 Sierra Chart 自己的資料不缺筆；結論是要完全一致大概非常困難。",
-    "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀。",
-    "checked": "2026-12-17",
-    "inventoried": "2026-12-17",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "practice-tick-time-transfer",
-        "index": 7
-      },
-      {
-        "kind": "review",
-        "id": "sierra-thread-99131-2000-vs-2002"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "sierra-thread-99131-2000-vs-2002",
-        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131",
-        "sourceTitle": "2000 Tic chart different from Ninja Trader Tic chart",
-        "sourceTitleZh": "Sierra Chart 公開支援區｜2000 筆圖和 NinjaTrader 不同，改成 2002 後看似一樣",
-        "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）",
-        "published": "2025-03-28",
-        "dateNoteZh": "首帖 2025-03-28 00:13:09，回覆 2025-03-28 01:38:02（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
-        "readScope": "實讀 2 則公開貼文。回覆連到的說明頁未重讀。",
-        "summaryZh": "發問者跟著一位用 NinjaTrader 2000 筆圖的交易者學習，對方資料來源不明。兩邊的高低點價位相同，到達高低點的棒卻不同；發問者說，以 2025-03-27 的資料，把 Sierra Chart 改成 2002 筆後看起來幾乎一樣，問能否完全對齊。工程支援回覆，最可能的原因是每根棒開始計數的時刻不同，也可能是其中一方的資料缺筆，並說 Sierra Chart 自己的資料不缺筆；結論是要完全一致大概非常困難。",
-        "keyPointsZh": [
-          "把設定從 2000 改成 2002 讓外觀接近，只在發問者看的那一天成立，不代表兩邊成交資料相同。",
-          "工程支援提出兩個原因：計數起點不同、某一方資料缺筆。"
-        ],
-        "limitsZh": "改成 2002 的效果只是發問者對一天資料的觀察；「Sierra Chart 資料不缺筆」是廠商對自家產品的說法，本站未驗證。問題沒有解決紀錄。",
-        "status": "body-summary",
-        "checked": "2026-12-17",
-        "inventoried": "2026-12-17",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "I would think this is technically related as to when the count of tics for a bar is initiated.",
-          "zh": "我猜這在技術上和每根棒從什麼時候開始計數有關。",
-          "scope": "發問者 User153286 的首帖；工程支援的回覆也指向計數起點。"
-        },
-        "termNotes": [],
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131"
-          ],
-          "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
-          "scope": "全部 2 則貼文；不含連結的說明頁。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2025-03-28",
-    "dateNoteZh": "首帖 2025-03-28 00:13:09，回覆 2025-03-28 01:38:02（頁面格式為年-月-日，時區未標）；共 2 則，單頁。",
-    "keyPointsZh": [
-      "把設定從 2000 改成 2002 讓外觀接近，只在發問者看的那一天成立，不代表兩邊成交資料相同。",
-      "工程支援提出兩個原因：計數起點不同、某一方資料缺筆。"
-    ],
-    "limitsZh": "改成 2002 的效果只是發問者對一天資料的觀察；「Sierra Chart 資料不缺筆」是廠商對自家產品的說法，本站未驗證。問題沒有解決紀錄。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?ThreadID=99131"
-      ],
-      "accessMethod": "實讀 Sierra Chart 公開支援串（閱讀不需登入）",
-      "scope": "全部 2 則貼文；不含連結的說明頁。"
-    },
-    "shortExcerpt": {
-      "en": "I would think this is technically related as to when the count of tics for a bar is initiated.",
-      "zh": "我猜這在技術上和每根棒從什麼時候開始計數有關。",
-      "scope": "發問者 User153286 的首帖；工程支援的回覆也指向計數起點。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "發問者 User153286；回覆者為工程支援（版上署名 Sierra_Chart Engineering）"
-  },
-  {
-    "id": "1d596485e1eff3e7a57f",
-    "url": "https://www.tradingview.com/pine-script-docs/concepts/repainting/",
-    "sourceTitle": "重繪有不同種類：即時更新與偷看未來分開檢查",
-    "titleZh": "重繪有不同種類：即時更新與偷看未來分開檢查",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
-    "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查任何相關腳本的實際程式。",
-    "checked": "2026-10-29",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-event-rates",
-        "index": 1
-      },
-      {
-        "kind": "community",
-        "id": "tv-repainting-definition"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "TradingView"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "官方文件區分未收線值變動、回畫過去、未來資料洩漏與資料修訂等情況，不能只用重繪二字判定所有工具。",
-      "readScope": "已讀官方文件的定義、分類及使用者檢查問題；未審查任何相關腳本的實際程式。",
-      "checked": "2026-10-29",
-      "translationScope": "短句與繁中摘要，不轉載完整文件或程式碼。",
-      "cardId": "tv-repainting-definition"
-    },
-    "published": null,
-    "dateNoteZh": "文件沒有標示發布日；查核的是目前可讀的 v6 文件。"
-  },
-  {
-    "id": "223ed9e47d26a4e68640",
-    "url": "https://www.adamhgrimes.com/breakouts-and-breakout-failures-real-world-trading/",
-    "sourceTitle": "突破失敗後沒有續跌：重新檢查大背景",
-    "titleZh": "突破失敗後沒有續跌：重新檢查大背景",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "作者以玉米案例提醒：短期型態未如預期發展時，要重看較大結構，空手也可以是有效選擇。",
-    "readScope": "已讀公開文字；未重用原文圖表。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "community-failed-followthrough",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "grimes-failure"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Adam H. Grimes"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "作者以玉米案例提醒：短期型態未如預期發展時，要重看較大結構，空手也可以是有效選擇。",
-      "readScope": "已讀公開文字；未重用原文圖表。",
-      "checked": "2026-10-28",
-      "translationScope": "來源短摘要與必要短句翻譯；非全文譯文。",
-      "cardId": "grimes-failure"
-    },
-    "published": "2021-04-09",
-    "dateNoteZh": "原頁明列發布日；舊文新收錄。"
-  },
-  {
-    "id": "2617ab025c0fe09d104e",
-    "url": "https://www.tradingsetupsreview.com/beginners-guide-reading-price-action/",
-    "sourceTitle": "從一根到三根棒：把預期與結果分開",
-    "titleZh": "從一根到三根棒：把預期與結果分開",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "文章由單棒外觀擴展到兩棒背景、價位測試與第三棒對預期的確認或否定，強調讀圖還不是完整交易方法。",
-    "readScope": "已讀公開正文；來源圖未搬入本站。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "community-three-bar-notes",
-        "index": 0
-      },
-      {
-        "kind": "community",
-        "id": "woods-three-bars"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Galen Woods"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "文章由單棒外觀擴展到兩棒背景、價位測試與第三棒對預期的確認或否定，強調讀圖還不是完整交易方法。",
-      "readScope": "已讀公開正文；來源圖未搬入本站。",
-      "checked": "2026-10-28",
-      "translationScope": "必要短句翻譯、繁中短摘要與本站自編練習。",
-      "cardId": "woods-three-bars"
-    },
-    "published": null,
-    "dateNoteZh": "原頁未顯示可核對的發布日；不以搜尋估算年份代替。"
   }
 ]

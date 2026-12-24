@@ -1,5 +1,240 @@
 [
   {
+    "id": "7cf4cdb3ddfd7bf75f82",
+    "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
+    "sourceTitle": "How to use long and short position drawing tools",
+    "titleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
+    "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pp2-structural-stop",
+        "index": 3
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-drawing-position-size-risk-vs-leverage"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "published": "",
+        "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+        "courseRefs": [],
+        "resourceId": "tradingview-drawing-position-size-risk-vs-leverage",
+        "url": "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/",
+        "sourceTitle": "How to use long and short position drawing tools",
+        "sourceTitleZh": "TradingView｜繪圖部位工具的風險與槓桿上限",
+        "authorConfirmed": "TradingView",
+        "readScope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。",
+        "summaryZh": "工具把依風險計得的數量與依槓桿計得的數量分開，再使用較小值。公開風險數量公式以進場至停損的價格差、點值與每手數量換算。本站另列來回成本和得到的成交回報。",
+        "keyPointsZh": [
+          "工具估算、實際保證金與成交要分開核對。"
+        ],
+        "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
+          ],
+          "accessMethod": "公開英文原文",
+          "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "原頁未見明確發布或修訂年月日。",
+    "keyPointsZh": [
+      "工具估算、實際保證金與成交要分開核對。"
+    ],
+    "limitsZh": "未在交易平台執行測試。僅摘要指定工具公式，沒有將其當作帳戶可提交口數、成交價或未列費用的保證。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000475660-how-to-use-long-and-short-position-drawing-tools/"
+      ],
+      "accessMethod": "公開英文原文",
+      "scope": "實讀多空部位工具的風險與槓桿公式、點值、口數及停損試算。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "7d50490050a2a92af51f",
+    "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/",
+    "sourceTitle": "20B- slide 18: Probability of reaching measured move target in opposite direction",
+    "titleZh": "漲上去又跌回起點，向下目標為什麼說是 50%？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "會員問投影片為什麼把向下到達量度目標的機率寫成 50%，不是 40%。Eric 的解釋是，價格漲上去又跌回起點，多方原先的優勢沒有了；跌破之後數字就不再是一半一半。Hunter 說這時行情已變成區間，向上或向下突破各一半。",
+    "readScope": "實讀全串五則文字；討論的投影片未取得。",
+    "checked": "2026-12-23",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "licensed-measured-move",
+        "index": 7
+      },
+      {
+        "kind": "community",
+        "id": "brooks-forum-20b-fifty-percent"
+      },
+      {
+        "kind": "review",
+        "id": "brooks-forum-20b-fifty-percent"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brooks-forum-20b-fifty-percent",
+        "url": "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/",
+        "sourceTitle": "20B- slide 18: Probability of reaching measured move target in opposite direction",
+        "sourceTitleZh": "漲上去又跌回起點，向下目標為什麼說是 50%？",
+        "authorConfirmed": "提問 Chloe；回覆 Eric、Hunter（會員）",
+        "published": "2025-11-18",
+        "dateNoteZh": "原頁以日／月／年標示：提問 2025-11-18，最後一則 2025-11-25。",
+        "readScope": "實讀全串五則文字；討論的投影片未取得。",
+        "summaryZh": "會員問投影片為什麼把向下到達量度目標的機率寫成 50%，不是 40%。Eric 的解釋是，價格漲上去又跌回起點，多方原先的優勢沒有了；跌破之後數字就不再是一半一半。Hunter 說這時行情已變成區間，向上或向下突破各一半。",
+        "keyPointsZh": [
+          "50% 在這裡的意思是兩邊都沒有明顯優勢。",
+          "出現新的突破棒後，判斷要更新。"
+        ],
+        "limitsZh": "三位都是會員，不是 Al Brooks；沒有樣本。投影片內容由發問者轉述。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-23",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "Probability of 50% is indicative of 0 edge",
+          "zh": "50% 表示沒有優勢。",
+          "scope": "Eric 的回覆。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+          "scope": "全串五則。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "提問 Chloe；回覆 Eric、Hunter（會員）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "會員的解釋是：價格回到起點，兩邊都沒有明顯優勢，所以是一半一半；等突破出現，數字就要更新。",
+      "readScope": "已讀全串五則；討論的投影片未取得，內容由發問者轉述。",
+      "checked": "2026-12-23",
+      "translationScope": "會員短句翻譯與摘要；不代表已觀看付費課。",
+      "cardId": "brooks-forum-20b-fifty-percent"
+    },
+    "published": "2025-11-18",
+    "dateNoteZh": "原頁以日／月／年標示：提問 2025-11-18，最後一則 2025-11-25。",
+    "keyPointsZh": [
+      "50% 在這裡的意思是兩邊都沒有明顯優勢。",
+      "出現新的突破棒後，判斷要更新。"
+    ],
+    "limitsZh": "三位都是會員，不是 Al Brooks；沒有樣本。投影片內容由發問者轉述。",
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/20-measured-moves/20b-slide-18probability-of-reaching-measured-move-target-in-opposite-direction/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "全串五則。"
+    },
+    "shortExcerpt": {
+      "en": "Probability of 50% is indicative of 0 edge",
+      "zh": "50% 表示沒有優勢。",
+      "scope": "Eric 的回覆。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "提問 Chloe；回覆 Eric、Hunter（會員）"
+  },
+  {
+    "id": "7ef0c7e7e601acbf5f83",
+    "url": "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/",
+    "sourceTitle": "Measured Moves: A Guide to Finding Targets",
+    "titleZh": "StockLeave｜量度推估要保留所選波段與挑樣本限制",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者以類似的先前波段估計下一段活動幅度，也說明人工選取過去案例帶來挑樣本的風險。讀投射目標時需保留當時的波段選法。",
+    "readScope": "實讀開頭、Data、Projection Tool、Application 的文字。",
+    "checked": "2026-12-15",
+    "inventoried": "2026-12-15",
+    "locations": [
+      {
+        "kind": "review",
+        "id": "tv-stockleave-measured-move-selection"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "tv-stockleave-measured-move-selection",
+        "url": "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/",
+        "sourceTitle": "Measured Moves: A Guide to Finding Targets",
+        "sourceTitleZh": "StockLeave｜量度推估要保留所選波段與挑樣本限制",
+        "authorConfirmed": "StockLeave（TradingView 帳號）",
+        "published": "2024-11-30",
+        "dateNoteZh": "依原頁標示日期。",
+        "readScope": "實讀開頭、Data、Projection Tool、Application 的文字。",
+        "summaryZh": "作者以類似的先前波段估計下一段活動幅度，也說明人工選取過去案例帶來挑樣本的風險。讀投射目標時需保留當時的波段選法。",
+        "limitsZh": "讀者不可把原文的幅度區間當成目標命中機率。作者自述的測量沒有獨立重算；未引用頁面互動量作績效。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-15",
+        "inventoried": "2026-12-15",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "there is a high risk of selection bias",
+          "zh": "有很高的選樣偏誤風險。",
+          "scope": "作者描述其人工量測方法的限制。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/"
+          ],
+          "accessMethod": "實讀公開英文原文指定段落",
+          "scope": "實讀開頭、Data、Projection Tool、Application 的文字。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2024-11-30",
+    "dateNoteZh": "依原頁標示日期。",
+    "limitsZh": "讀者不可把原文的幅度區間當成目標命中機率。作者自述的測量沒有獨立重算；未引用頁面互動量作績效。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/chart/QQQ/OOtba7sm-Measured-Moves-A-Guide-to-Finding-Targets/"
+      ],
+      "accessMethod": "實讀公開英文原文指定段落",
+      "scope": "實讀開頭、Data、Projection Tool、Application 的文字。"
+    },
+    "shortExcerpt": {
+      "en": "there is a high risk of selection bias",
+      "zh": "有很高的選樣偏誤風險。",
+      "scope": "作者描述其人工量測方法的限制。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "StockLeave（TradingView 帳號）"
+  },
+  {
     "id": "8079781d63397f66df43",
     "url": "https://www.marketlife.com/firststeps",
     "sourceTitle": "First Steps in Trading",
@@ -8720,237 +8955,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Noah（會員）"
-  },
-  {
-    "id": "bdcec9ad12761c6f24b2",
-    "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
-    "sourceTitle": "CME Liquidity Tool User Guide",
-    "titleZh": "CME｜報價差、深度與成交成本分欄",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
-    "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
-    "checked": "2026-12-14",
-    "inventoried": "2026-12-14",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "school4-comparison",
-        "index": 6
-      },
-      {
-        "kind": "article-source",
-        "id": "wyckoff-effort",
-        "index": 7
-      },
-      {
-        "kind": "review",
-        "id": "cme-liquidity-guide-bid-ask-spread"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "status": "excerpt-summary",
-        "checked": "2026-12-14",
-        "inventoried": "2026-12-14",
-        "published": "",
-        "courseRefs": [],
-        "resourceId": "cme-liquidity-guide-bid-ask-spread",
-        "url": "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide",
-        "sourceTitle": "CME Liquidity Tool User Guide",
-        "sourceTitleZh": "CME｜報價差、深度與成交成本分欄",
-        "authorConfirmed": "CME Group",
-        "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
-        "readScope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。",
-        "summaryZh": "CME 的工具分開呈現買賣報價差、各價格層的委託深度，以及以指定部位大小計算的交易成本。報價差可用最接近的買賣價計算，在該工具中以最小跳動數顯示。",
-        "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
-        "keyPointsZh": [
-          "要把價位差轉成最小跳動數，須另核商品跳動規格。"
-        ],
-        "evidence": {
-          "urls": [
-            "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
-          ],
-          "accessMethod": "原作者或平台維護方的英文公開說明",
-          "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "",
-    "dateNoteZh": "原頁未見可核對的確切發布或修訂日。",
-    "keyPointsZh": [
-      "要把價位差轉成最小跳動數，須另核商品跳動規格。"
-    ],
-    "limitsZh": "本站例題用合成價位單位。沒有驗證指定合約的掛量、實際成交或成本。",
-    "evidence": {
-      "urls": [
-        "https://www.cmegroup.com/education/demos-and-tutorials/cme-liquidity-tool-user-guide"
-      ],
-      "accessMethod": "原作者或平台維護方的英文公開說明",
-      "scope": "實讀 Bid-Ask、Book Depth、Cost to Trade 及第一檔顯示口徑。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "CME Group"
-  },
-  {
-    "id": "bead2806bb0d2b446e37",
-    "url": "https://www.quantsystems.ca/article-band-trading-part-3",
-    "sourceTitle": "Articles: Band Trading - Part 3",
-    "titleZh": "Ali Moin-Afshari｜用迴歸線和標準誤畫通道",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "介紹標準誤通道：中線是線性迴歸，寬度是標準誤。通道窄表示價格沿著趨勢走得整齊，變寬表示雜訊增加。常用設定是 21 期、平滑 3 期、2 倍。",
-    "readScope": "實讀全文文字；圖表未看。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "qs-article-band-trading-part-3"
-      },
-      {
-        "kind": "review",
-        "id": "qs-article-band-trading-part-3"
-      }
-    ],
-    "resourceIds": [
-      "qs-article-band-trading-part-3"
-    ],
-    "legacyObservations": [
-      {
-        "id": "qs-article-band-trading-part-3",
-        "scope": "官方 sitemap 已列教學頁面核對；付費影片不在取得範圍",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "qs-article-band-trading-part-3",
-        "url": "https://www.quantsystems.ca/article-band-trading-part-3",
-        "sourceTitle": "Articles: Band Trading - Part 3",
-        "sourceTitleZh": "Ali Moin-Afshari｜用迴歸線和標準誤畫通道",
-        "authorConfirmed": "Ali Moin-Afshari",
-        "published": "2013-06-26",
-        "dateNoteZh": "文末標示首次刊登於 Van Tharp Institute 週報，2013-06-26。",
-        "readScope": "實讀全文文字；圖表未看。",
-        "summaryZh": "介紹標準誤通道：中線是線性迴歸，寬度是標準誤。通道窄表示價格沿著趨勢走得整齊，變寬表示雜訊增加。常用設定是 21 期、平滑 3 期、2 倍。",
-        "keyPointsZh": [
-          "通道變寬不等於反轉，只表示走勢變得不整齊。"
-        ],
-        "limitsZh": "作者認為它比均線早看出趨勢，根據是圖例，沒有列出統計比較。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.quantsystems.ca/article-band-trading-part-3"
-          ],
-          "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-          "scope": "文章文字。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Ali Moin-Afshari／Quant Systems"
-    ],
-    "published": "2013-06-26",
-    "dateNoteZh": "文末標示首次刊登於 Van Tharp Institute 週報，2013-06-26。",
-    "keyPointsZh": [
-      "通道變寬不等於反轉，只表示走勢變得不整齊。"
-    ],
-    "limitsZh": "作者認為它比均線早看出趨勢，根據是圖例，沒有列出統計比較。",
-    "evidence": {
-      "urls": [
-        "https://www.quantsystems.ca/article-band-trading-part-3"
-      ],
-      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
-      "scope": "文章文字。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Ali Moin-Afshari"
-  },
-  {
-    "id": "bf0ae9c0ba610abb4162",
-    "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
-    "sourceTitle": "115: Adam Grimes – What Hand Traders Can Learn From System Traders, and Vice Versa",
-    "titleZh": "Chat With Traders 第 115 集：主觀與系統化交易如何互補",
-    "titleCoverage": "reviewed-title",
-    "status": "intro-only",
-    "summaryZh": "節目簡介列出兩個主題：主觀判讀與量化交易如何互相借鏡，以及遇到學習瓶頸時可以先問什麼問題。",
-    "readScope": "實讀官方節目簡介。未核對音訊與逐字稿。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pa3-podcast-to-hypothesis",
-        "index": 0
-      },
-      {
-        "kind": "media-episode",
-        "id": "p01",
-        "index": 0
-      },
-      {
-        "kind": "review",
-        "id": "source-b72-cwt-grimes-115"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b72-cwt-grimes-115",
-        "url": "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa",
-        "sourceTitle": "115: Adam Grimes – What Hand Traders Can Learn From System Traders, and Vice Versa",
-        "sourceTitleZh": "Chat With Traders 第 115 集：主觀與系統化交易如何互補",
-        "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）",
-        "published": "2017-03-09",
-        "checked": "2026-12-11",
-        "status": "intro-only",
-        "readScope": "實讀官方節目簡介。未核對音訊與逐字稿。",
-        "summaryZh": "節目簡介列出兩個主題：主觀判讀與量化交易如何互相借鏡，以及遇到學習瓶頸時可以先問什麼問題。",
-        "keyPointsZh": [
-          "站內的人工篩選候選練習，是依主題提出的自編研究。"
-        ],
-        "limitsZh": "簡介足以核對節目主題。策略細節及績效仍未從本次範圍取得。",
-        "dateNoteZh": "官方頁標示 2017-03-09。",
-        "evidence": {
-          "urls": [
-            "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa"
-          ],
-          "accessMethod": "公開節目簡介",
-          "scope": "官方節目介紹與日期。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": "2017-03-09",
-    "dateNoteZh": "官方頁標示 2017-03-09。",
-    "keyPointsZh": [
-      "站內的人工篩選候選練習，是依主題提出的自編研究。"
-    ],
-    "limitsZh": "簡介足以核對節目主題。策略細節及績效仍未從本次範圍取得。",
-    "evidence": {
-      "urls": [
-        "https://chatwithtraders.com/episode/115-adam-grimes-what-hand-traders-can-learn-from-system-traders-and-vice-versa"
-      ],
-      "accessMethod": "公開節目簡介",
-      "scope": "官方節目介紹與日期。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Chat With Traders（節目）／Adam Grimes（來賓）"
   }
 ]
