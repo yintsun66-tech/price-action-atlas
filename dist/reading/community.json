@@ -4,6 +4,88 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-williams-short-term",
+      "isbn": "978-7-111-30631-3",
+      "author": "Larry Williams；穆瑞年等譯",
+      "title": "書上的 87% 和 90%，先看怎麼算出來",
+      "originalTitle": "短线交易秘诀（珍藏版）｜Long-Term Secrets to Short-Term Trading",
+      "url": "https://openlibrary.org/books/OL382546M/Long-term_secrets_to_short-term_trading",
+      "published": "2010-06",
+      "dateNote": "簡體中譯本 2010 年 6 月第 1 版；英文原書 1999 年，之後另有第二版。書目連結是英文第一版。",
+      "summary": "作者用很多測試說明短線規則。本站檢查其中兩個數字：一個用到收盤後才知道的最低價，一個拿掉了最差的星期幾。",
+      "figure": {
+        "src": "images/study/low-near-open-by-chance.svg",
+        "alt": "最低價離開盤很近的日子，收高的比例：書上 87%，隨機價格 94%。",
+        "caption": "隨機價格由本站模擬，不是書裡的圖。"
+      },
+      "access": "實讀第 2 章、第 5 章與第 7 章的相關段落，第 31 到 34 頁、第 73 頁、第 89 到 96 頁。",
+      "related": [
+        "pp2-closed-higher-frame",
+        "pa3-research-register",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "偷看未來",
+        "勝率",
+        "挑選偏誤",
+        "書籍"
+      ],
+      "review": {
+        "basis": "列出測試的次數、期間、平均賺賠和佣金，可以重算。",
+        "learning": "看到很高的比例，先問：這個條件當下看得到嗎？試過幾種？",
+        "limits": "測試沒有計入滑價；多半沒有用沒看過的資料再測。有一處資料年份可能印錯。",
+        "engagement": "讀者評價兩極，也有讀者說中譯本錯譯多。作者的比賽與代客績效，公開說法不一，本站不採用。"
+      },
+      "batch": 158,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-sperandeo-trader-vic-2",
+      "isbn": "957-8457-33-2",
+      "author": "Victor Sperandeo；真如譯",
+      "title": "回檔多深、連漲幾天：一百年的次數",
+      "originalTitle": "專業投機原理 II｜Trader Vic II—Principles of Professional Speculation",
+      "url": "https://openlibrary.org/books/OL1419248M",
+      "published": "1998-02",
+      "dateNote": "中譯本 1998 年 2 月初版，讀的是 2008 年 3 月的印刷；英文原書 1994 年。書目連結是英文版。",
+      "summary": "作者把道瓊指數每次回檔的深度、每次連漲連跌的天數都列出來。本站重新統計：常說的 38.2%、50%、61.8% 沒有特別突出；連漲三天，隔天上漲還是比下跌多。",
+      "figure": {
+        "src": "images/study/correction-depths.svg",
+        "alt": "176 次回檔：38.2% 附近 13 次，41% 附近 14 次；50% 附近 9 次；61.8% 附近 7 次。",
+        "caption": "次數由本站統計，不是書裡的圖。"
+      },
+      "access": "實讀第 9 章與第 13 章的相關段落，第 161 到 166 頁、第 287 到 297 頁。",
+      "related": [
+        "brooks-pullback-language",
+        "bp2-breakout-followthrough",
+        "bp2-reversal-evidence"
+      ],
+      "tags": [
+        "回檔",
+        "費波那契",
+        "連漲連跌",
+        "書籍"
+      ],
+      "review": {
+        "basis": "公布全部數字，別人可以重新統計。",
+        "learning": "看到常用的比例或次數，先和旁邊的位置、平常的日子比。",
+        "limits": "哪些算回檔、哪些算多頭市場，是作者事後判定的。中譯本有幾處表格對不齊，標題也有疑問，本站只用對得上的部分。",
+        "engagement": "讀者書評多半正面，也有人說和第一本重複。本站沒有找到對這些統計的獨立檢查。"
+      },
+      "batch": 158,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "bulkowski-2b-tops",
       "platform": "ThePatternSite",
       "kind": "author",
@@ -5078,6 +5160,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 158,
+      "title": "第一百五十八批｜2026-12-24 兩本書裡的次數"
+    },
+    {
       "batch": 157,
       "title": "第一百五十七批｜2026-12-24 三本書與兩份統計"
     },
@@ -5263,24 +5349,24 @@
     }
   ],
   "intro": {
-    "heading": "書裡的規則，拿資料檢查一次",
-    "text": "2026-12-24 加入三本出版書的摘要（附 ISBN 與頁碼）和一份 2B 型態的統計。每個規則都用台積電日線走一遍，也寫出看錯的例子。",
+    "heading": "看到比例，先問旁邊和平常是多少",
+    "text": "2026-12-24 加入兩本出版書的摘要（附 ISBN 與頁碼），以及兩篇論文摘要。書裡公布的次數重新統計過，再和純粹靠運氣的結果比較。",
     "links": [
       {
-        "id": "bp2-failed-breakout",
-        "label": "突破後要跌回多深，才算多頭陷阱"
+        "id": "brooks-pullback-language",
+        "label": "回檔常常停在 38.2%、50%、61.8% 嗎"
       },
       {
-        "id": "bp2-reversal-evidence",
-        "label": "創新高又跌回前高之下，趨勢就反轉了嗎"
+        "id": "bp2-breakout-followthrough",
+        "label": "連漲三天了，明天比較容易跌嗎"
       },
       {
-        "id": "brooks-context-first",
-        "label": "看對方向、隨便進場，會比只等突破訊號差嗎"
+        "id": "pp2-closed-higher-frame",
+        "label": "最低價離開盤很近的日子，87% 收高，可以拿來進場嗎"
       },
       {
         "id": "pa3-research-register",
-        "label": "擲銅板做 100 次，最好的一次賺多少"
+        "label": "拿掉星期四，勝率從 82% 變 90%，是發現還是挑出來的"
       }
     ]
   }

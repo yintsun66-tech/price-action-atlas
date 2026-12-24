@@ -2201,6 +2201,26 @@ test('三本書的五節：規則用日線走一遍，統計與平常比較，�
   has(figureText('second-peak-drop'), ['16%', '平常 10%', '6,456 次']); has(figureText('direction-before-signal'), ['1.20', '1.27', '1.33']); has(figureText('three-conditions-then-new-low'), ['19.3%', '3.1%']);
 });
 
+test('兩本書的四節：次數、平常的比例與隨機模擬都可以重算', () => {
+  const {depths, rise, held, runs, usual, after, near, real, example, trades, dropped, noSignal} = require('../scripts/study-figures-batch158.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  const count = Object.fromEntries(depths.map(([name, times]) => [name, times]));
+  assert.deepEqual([count['38.2%'], count['41%'], count['50%'], count['47%'], count['61.8%'], count['59%'], count['65%']], [13, 14, 9, 9, 7, 5, 5]);
+  assert.equal(rise.to - rise.from, 380); assert.ok(held.lows.every(value => Math.abs(value - held.levels[2]) <= 15)); assert.equal(held.closes[2] - held.next[1], 100);
+  has(words('brooks-pullback-language', '38.2%'), ['一共 176 次', '38.2% 有 13 次', '41% 有 14 次', '沒有特別突出', '2,205', '2,160', '2,115', '一天就虧 100 元', '只讀了摘要']);
+  assert.deepEqual([usual.up, after.up[2], after.down[2]], [59, 54, 40]); assert.equal(runs.up.slice(8).reduce((x, y) => x + y, 0), 15);
+  assert.ok(['12-04', '12-07', '12-08', '12-09', '12-10', '12-11'].every((date, i, list) => tsmcDay(date).c < tsmcDay(i ? list[i - 1] : '12-03').c)); assert.ok(tsmcDay('12-14').c > tsmcDay('12-11').c);
+  assert.equal(tsmcDay('12-08').c - tsmcDay('12-11').c, 120);
+  has(words('bp2-breakout-followthrough', '連漲三天'), ['1,981 次', '漲 3 天是 54%', '59% 是上漲', '46%、41%、40%、40%', '每股虧 120 元', '事後才知道的分類']);
+  assert.deepEqual([near.book, near.random, near.all, near.far], [87, 94, 50, 17]); assert.deepEqual([example.open - example.low, example.open - example.close], [75, 70]);
+  has(words('pp2-closed-higher-frame', '87%'), ['20,000 個交易日', '變成 94%', '每股虧 70 元', '25 天裡', '有 10 天，只有 1 天收高', '只有 17% 收高', '年份可能有誤']); assert.deepEqual([real.days, real.far, real.farUp], [25, 10, 1]);
+  assert.deepEqual(dropped, {before:82, chance:86, book:90, rare:2, needed:73});
+  const net = wins => Math.round(wins * trades.average - (trades.all - wins) * trades.loss); assert.deepEqual([net(47), net(42) > 0, net(41)], [12115, true, -747]);
+  has(words('pa3-research-register', '星期四'), ['57 次，賺 47 次', '從 82% 變成 86%', '約有 2%', '73% 才不賺不賠', '虧約 747 美元', '滑價設為 0', '19 次賺']); assert.deepEqual(noSignal, {entries:27, closed:26, wins:19});
+  has(figureText('correction-depths'), ['38.2%', '13 次', '14 次']); has(figureText('low-near-open-by-chance'), ['87%', '94%', '50%']); has(figureText('dropping-the-worst-weekday'), ['82%', '86%', '90%', '不賺不賠 73%']);
+});
+
 test('全形加號和後面的數字留在同一行', () => {
   const context = {};
   vm.runInNewContext(read('chinese-data.js'), context); vm.runInNewContext(read('chinese.js'), context);

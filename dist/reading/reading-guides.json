@@ -602,7 +602,13 @@
         "label": "對照連續收在均線下與收破前低"
       }
     ],
-    "editorialUpdated": "2026-12-24"
+    "editorialUpdated": "2026-12-24",
+    "sourceCards": [
+      {
+        "id": "book-williams-short-term",
+        "label": "87% 是怎麼算出來的"
+      }
+    ]
   },
   "bp2-breakout-followthrough": {
     "question": "兩次都收在上緣外，為什麼隔天一次支持延續，另一次卻削弱它？",
@@ -663,7 +669,13 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 6,
-    "advancedLabel": "進階｜棒內路徑與內包棒"
+    "advancedLabel": "進階｜棒內路徑與內包棒",
+    "sourceCards": [
+      {
+        "id": "book-sperandeo-trader-vic-2",
+        "label": "連漲與連跌天數的次數"
+      }
+    ]
   },
   "bp2-second-entry": {
     "question": "第二次進場，數的是第二根陽線嗎？",
@@ -1312,6 +1324,10 @@
       {
         "id": "book-faith-way-of-the-turtle",
         "label": "隨機進場做 100 次的結果"
+      },
+      {
+        "id": "book-williams-short-term",
+        "label": "拿掉星期四的測試"
       }
     ],
     "related": [
@@ -3505,7 +3521,13 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜三根日線的逐根紀錄"
+    "advancedLabel": "進階｜三根日線的逐根紀錄",
+    "sourceCards": [
+      {
+        "id": "book-sperandeo-trader-vic-2",
+        "label": "176 次回檔的深度"
+      }
+    ]
   },
   "louie-context-pairs": {
     "question": "兩根棒的外觀幾乎一樣，為什麼到同一上緣的距離不同？",

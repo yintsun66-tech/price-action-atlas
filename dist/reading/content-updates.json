@@ -2,6 +2,31 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch158-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "讀了兩本出版書裡有次數可查的章節，新增四節，並用隨機模擬與台積電日線檢查；另改寫兩篇文章的九段文字。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-pullback-language",
+        "bp2-breakout-followthrough",
+        "pp2-closed-higher-frame",
+        "pa3-research-register"
+      ],
+      "sources": [
+        "https://openlibrary.org/books/OL1419248M",
+        "https://openlibrary.org/books/OL382546M/Long-term_secrets_to_short-term_trading",
+        "https://openaccess.city.ac.uk/id/eprint/16276/",
+        "https://www.researchgate.net/publication/354702159_Automatic_identification_and_evaluation_of_Fibonacci_retracements_Empirical_evidence_from_three_equity_markets"
+      ],
+      "notes": [
+        "採用：《專業投機原理 II》第 9 章與第 13 章、《短線交易秘訣》第 2 章與第 7 章，都核對過 ISBN；Batchelor 與 Ramyar 2006 年、Tsinaslanidis 等人 2021 年兩篇論文的公開摘要。",
+        "沒有採用：《專業投機原理 II》第 293 到 297 頁的次數表。表格對不齊，標題與前一頁的例子也不一致。",
+        "沒有找到：對這兩本書統計的獨立檢查。"
+      ]
+    },
+    {
       "id": "content-batch157-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",
