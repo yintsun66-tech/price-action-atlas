@@ -2,6 +2,28 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch163-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "讀了一本期貨書談測試的一章與兩份回測研究，新增兩節；另改寫兩篇文章的十二段文字。查證表加兩列。",
+      "articles": [],
+      "referencedArticles": [
+        "pa3-research-register",
+        "brooks-scalp-math"
+      ],
+      "sources": [
+        "https://openlibrary.org/books/OL7598649M/Schwager_on_Futures",
+        "https://www.fmg.ac.uk/sites/default/files/2020-11/dp303.pdf",
+        "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/"
+      ],
+      "notes": [
+        "採用：《史瓦格期貨技術分析》下冊第 20 章，ISBN 已核對；Sullivan、Timmermann 與 White 的論文，讀了主要章節；888 個策略的研究，只讀到摘要與摘錄。",
+        "沒有重複收錄：同一章的拋硬幣例子，本站已有海龜書的隨機進場實驗。",
+        "取得失敗：888 個策略的論文全文，SSRN 頁面拒絕擷取。"
+      ]
+    },
+    {
       "id": "content-batch162-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

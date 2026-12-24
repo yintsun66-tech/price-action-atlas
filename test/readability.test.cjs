@@ -2265,6 +2265,19 @@ test('時段、假突破與回測三節：隨機模擬與期望值都可以重�
   has(figureText('judas-swing-beside-chance'), ['48.9%', '46%', '25%']); has(figureText('extremes-by-half-hour'), ['43%', '9:00', '13:00']); has(figureText('waiting-for-the-retest'), ['＋0.17R', '＋0.08R']);
 });
 
+test('最好的參數與反過來做：文字、圖與計算一致', () => {
+  const {figures} = require('../scripts/study-figures-batch163.cjs');
+  const section = (id, words) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(words)).paragraphs.join('');
+  const best = section('pa3-research-register', '歷史上最好的參數'), turned = section('brooks-scalp-math', '反過來做就會賺嗎');
+  for (const words of ['共 30 次', '平均是第 5.4 名', '只賺 10 美元', '9,660 美元', '111,070 美元', '每年賺 18.65%', '每年只賺 2.8%', 'p 值變成 0.91', 'R² 小於 0.025', '賺 80 元', '賠 142 元', '賺 255 元和 208 元', '不能當成證據', '沒有讀到全文']) assert.ok(best.includes(words), words);
+  for (const words of ['一年賺 287%', '有 19 個虧錢', '結果賠 1,000', '每股賠 322 元', '約 75 元', '約 246 元', '約 59 元', '可能買不回來']) assert.ok(turned.includes(words), words);
+  for (const words of ['第 8 名 4 次，第 9 名 6 次', '10 美元', '9,660', '111,070']) assert.ok(figures['best-setting-ranks-next'].svg.includes(words), words);
+  assert.ok(figures['two-halves-of-2330'].svg.includes('N 等於 6 是 -142 元') && !figures['two-halves-of-2330'].basis);
+  assert.ok(figures['losing-rule-turned-round'].svg.includes('25 個市場裡 19 個虧錢'));
+  const quiz = articles.find(item => item.id === 'brooks-scalp-math').caseQuiz.find(item => item.question.includes('淨賠 50,000 元'));
+  assert.equal(quiz.choices[quiz.answerIndex], '賠 10,000 元');
+});
+
 test('常見說法查證表：每一列連到對的章節，數字和章節一致', () => {
   const {groups, locate, count} = require('../scripts/build-claims.cjs'), page = read('index.html'), rows = groups.flatMap(group => group.claims);
   assert.equal(count, rows.length); assert.ok(count >= 35); assert.equal(new Set(rows.map(row => row.claim)).size, count);

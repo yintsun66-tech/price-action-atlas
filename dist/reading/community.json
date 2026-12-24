@@ -4,6 +4,46 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-schwager-testing",
+      "isbn": "957-8457-53-7（下冊）",
+      "author": "Jack D. Schwager；寰宇財務顧問公司譯",
+      "title": "過去最好的參數，後來只賺 10 美元",
+      "originalTitle": "史瓦格期貨技術分析（下）｜Schwager on Futures: Technical Analysis",
+      "url": "https://openlibrary.org/books/OL7598649M/Schwager_on_Futures",
+      "published": "1998",
+      "dateNote": "中譯本初版 1998 年，讀的是後來的印刷；英文原書 1996 年版。書目連結是英文版。",
+      "summary": "第 20 章講怎麼測試交易規則。作者用十個期貨市場檢查：前八年最好的參數，後兩年排第幾；也用一套雜誌上的系統，示範漂亮的例子和長期結果差多少。",
+      "figure": {
+        "src": "images/study/best-setting-ranks-next.svg",
+        "alt": "前八年第一名的設定，後兩年仍是第一名的只有 2 次，落到第八、九名的有 10 次。",
+        "caption": "本站依書裡的表重算後畫成，不是書裡的圖。"
+      },
+      "access": "讀下冊第 20 章，第 769 到 808 頁；表格與引用的頁面看過原頁，其餘讀辨識出的文字。十張排名表逐格抄錄後重算。",
+      "related": [
+        "pa3-research-register",
+        "brooks-scalp-math",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "最佳化",
+        "回測",
+        "書籍"
+      ],
+      "review": {
+        "basis": "列出每個市場、每一輪的名次和金額，可以重算。",
+        "learning": "估計一套規則時，看全部設定的平均，不要看最好的一組。",
+        "limits": "只有一種突破規則、九個參數；這幾張表沒有寫明成本。作者說這是舉例，不是證明。",
+        "engagement": "本站另外找到一篇 1999 年的論文和一份 2016 年的研究，結論的方向相同。"
+      },
+      "batch": 163,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "tv-break-versus-retest",
       "platform": "TradingView 公開指標",
       "kind": "community",
@@ -5319,6 +5359,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 163,
+      "title": "第一百六十三批｜2026-12-24 最好的參數與反過來做"
+    },
+    {
       "batch": 161,
       "title": "第一百六十一批｜2026-12-24 時段、假突破與回測"
     },
@@ -5516,20 +5560,16 @@
     }
   ],
   "intro": {
-    "heading": "和隨機的走勢比一次",
-    "text": "2026-12-24 加入三份公開測試：黃金的猶大擺動、ICT 時段的排名，以及突破後要不要等回測。本站用隨機模擬或重算檢查，發現有兩處結論需要加註。",
+    "heading": "過去最好的，後來怎麼樣",
+    "text": "2026-12-24 加入一本期貨書下冊的摘要（附 ISBN 與頁碼），以及兩份關於回測的研究。三份都在問：過去成績最好的規則，後來還好不好。",
     "links": [
       {
-        "id": "ict-liquidity",
-        "label": "倫敦先假突破、紐約再反轉？18 年的黃金測過"
+        "id": "pa3-research-register",
+        "label": "歷史上最好的參數，接下來還會最好嗎"
       },
       {
-        "id": "pa3-session-contract",
-        "label": "開盤半小時常出現當天高低點，有什麼特別嗎"
-      },
-      {
-        "id": "brooks-breakout-test",
-        "label": "等回測再進場比較好嗎？先算等不到的次數"
+        "id": "brooks-scalp-math",
+        "label": "一直賠錢的規則，反過來做就會賺嗎"
       }
     ]
   }

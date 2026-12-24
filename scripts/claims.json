@@ -40,7 +40,9 @@
     {"claim":"最低價離開盤很近的日子，87% 收高", "verdict":"當下看不到", "result":"當天的最低價要到收盤才知道；完全隨機的價格，這種日子也有 94% 收高。", "article":"pp2-closed-higher-frame", "heading":"最低價離開盤很近"},
     {"claim":"三年的漂亮績效，代表方法有效", "verdict":"可能是運氣", "result":"100 次隨機進場裡，有 17 次的 MAR（每年報酬除以最大連續虧損）贏過書裡最好的系統。", "article":"pa3-research-register", "heading":"擲銅板做 100 次"},
     {"claim":"某個特別的日子平均會漲", "verdict":"還看不出來", "result":"27 個 13 號星期五，平均約漲 11 點；拿掉漲最多的兩次，只剩 0.3 點。", "article":"pa3-winrate-uncertainty", "heading":"27 次平均賺 11 點"},
-    {"claim":"做當沖賺錢的人很多", "verdict":"很少", "result":"1992 到 2006 年的台股紀錄裡，當沖的人扣掉成本後，當年仍賺錢的約兩成；能穩定賺錢的不到全部的 1%。", "article":"brooks-scalp-math", "heading":"台股當沖的人"}
+    {"claim":"做當沖賺錢的人很多", "verdict":"很少", "result":"1992 到 2006 年的台股紀錄裡，當沖的人扣掉成本後，當年仍賺錢的約兩成；能穩定賺錢的不到全部的 1%。", "article":"brooks-scalp-math", "heading":"台股當沖的人"},
+    {"claim":"過去最好的參數，以後也會最好","verdict":"和隨便挑差不多","result":"十個期貨市場共 30 次，前八年的第一名，後兩年又是第一名的有 2 次，平均排第 5.4 名。","article":"pa3-research-register","heading":"歷史上最好的參數"},
+    {"claim":"一直賠錢的規則，反過來做就會賺","verdict":"先看成本","result":"書裡的算例：一年賠 3,000 美元，其中 2,000 是成本。反過來做，還是賠 1,000。","article":"brooks-scalp-math","heading":"反過來做就會賺嗎"}
   ]},
   {"title":"進場、停損與出場", "claims":[
     {"claim":"停損設近一點比較安全", "verdict":"常被掃出場", "result":"台積電 27 天，每天開盤買進、停損 10 元：收盤高於開盤的 11 天裡，有 10 天先被掃出場。", "article":"pp2-structural-stop", "heading":"停損固定 10 點"},

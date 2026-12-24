@@ -1,0 +1,59 @@
+[
+  {
+    "resourceId": "sullivan-data-snooping-1999",
+    "url": "https://www.fmg.ac.uk/sites/default/files/2020-11/dp303.pdf",
+    "sourceTitle": "Data-Snooping, Technical Trading Rule Performance, and the Bootstrap",
+    "sourceTitleZh": "Sullivan、Timmermann 與 White｜7,846 條技術規則，挑出來的第一名後來如何",
+    "authorConfirmed": "Ryan Sullivan、Allan Timmermann、Halbert White",
+    "published": "1998-10",
+    "dateNoteZh": "連結是倫敦政經學院 1998 年 10 月的討論稿；正式版在 1999 年 10 月的 Journal of Finance。引用的數字兩版相同。舊文新收錄。",
+    "readScope": "實讀前言、規則範圍、結果表、樣本外測試與結論；方法推導和附錄的參數沒有細讀。",
+    "summaryZh": "用道瓊工業指數 1897 到 1996 年的日資料比較 7,846 條規則。到 1986 年為止的第一名是 5 日均線，每年 18.65%；接下來十年每年 2.8%，看不出比空手好。",
+    "keyPointsZh": [
+      "S&P 500 期貨 1984 到 1996 年，最好的規則每年 9.4%；單獨看 p 值 0.042，把挑選算進去是 0.908。",
+      "作者說，前 90 年的好成績在調整挑選的影響後仍然成立。",
+      "後來失效的三種可能：那十年不具代表性、規則來自更大的範圍、市場變得更有效率。",
+      "最好的規則在 100 年裡做了 6,310 次，每次成本超過 0.27% 就沒有賺。"
+    ],
+    "limitsZh": "沒有扣成本；道瓊的資料沒有股利；早期不一定能放空。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.fmg.ac.uk/sites/default/files/2020-11/dp303.pdf",
+        "https://ideas.repec.org/p/fmg/fmgdps/dp303.html"
+      ],
+      "accessMethod": "下載公開 PDF 後擷取文字閱讀英文原文",
+      "scope": "實讀前言、規則範圍、結果表、樣本外測試與結論。"
+    }
+  },
+  {
+    "resourceId": "quantopian-888-strategies-2016",
+    "url": "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/",
+    "sourceTitle": "All that Glitters Is Not Gold: Comparing Backtest and Out-of-Sample Performance on a Large Cohort of Trading Algorithms",
+    "sourceTitleZh": "Wiecki 等人｜888 個策略，回測成績能不能預測後來的表現",
+    "authorConfirmed": "Wiecki、Campbell、Lent、Stauth",
+    "published": "2016",
+    "dateNoteZh": "QuantPedia 在 2016-05-04 轉載摘要與部分段落。舊文新收錄。",
+    "readScope": "只讀 QuantPedia 刊出的摘要與部分摘錄；論文全文在 SSRN，擷取被拒絕，沒有讀到。",
+    "summaryZh": "Quantopian 平台上的 888 個策略，每個都有至少六個月的後續成績。夏普率等常見的回測指標，幾乎不能預測後來的表現（R² 小於 0.025）；回測越多次，前後的落差越大。",
+    "keyPointsZh": [
+      "波動、最大回撤與是否避險，比夏普率有預測力。",
+      "用機器學習綜合多個特徵，R² 是 0.17；作者說還不能確定對之後的資料有效。"
+    ],
+    "limitsZh": "只讀到摘要與摘錄，沒有看到限制的章節；作者是 Quantopian 平台的人；後續成績只有半年以上。",
+    "status": "excerpt-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面閱讀英文摘要與摘錄",
+      "scope": "摘要與部分摘錄；全文沒有讀到。"
+    }
+  }
+]

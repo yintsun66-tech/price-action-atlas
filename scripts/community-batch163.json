@@ -1,0 +1,39 @@
+[
+  {
+    "platform": "書籍",
+    "kind": "author",
+    "language": "zh-Hant",
+    "translation": "本站只用自己的話寫摘要，沒有收錄書裡的圖或段落。",
+    "id": "book-schwager-testing",
+    "isbn": "957-8457-53-7（下冊）",
+    "author": "Jack D. Schwager；寰宇財務顧問公司譯",
+    "title": "過去最好的參數，後來只賺 10 美元",
+    "originalTitle": "史瓦格期貨技術分析（下）｜Schwager on Futures: Technical Analysis",
+    "url": "https://openlibrary.org/books/OL7598649M/Schwager_on_Futures",
+    "published": "1998",
+    "dateNote": "中譯本初版 1998 年，讀的是後來的印刷；英文原書 1996 年版。書目連結是英文版。",
+    "summary": "第 20 章講怎麼測試交易規則。作者用十個期貨市場檢查：前八年最好的參數，後兩年排第幾；也用一套雜誌上的系統，示範漂亮的例子和長期結果差多少。",
+    "figure": {
+      "src": "images/study/best-setting-ranks-next.svg",
+      "alt": "前八年第一名的設定，後兩年仍是第一名的只有 2 次，落到第八、九名的有 10 次。",
+      "caption": "本站依書裡的表重算後畫成，不是書裡的圖。"
+    },
+    "access": "讀下冊第 20 章，第 769 到 808 頁；表格與引用的頁面看過原頁，其餘讀辨識出的文字。十張排名表逐格抄錄後重算。",
+    "related": [
+      "pa3-research-register",
+      "brooks-scalp-math",
+      "pa3-winrate-uncertainty"
+    ],
+    "tags": [
+      "最佳化",
+      "回測",
+      "書籍"
+    ],
+    "review": {
+      "basis": "列出每個市場、每一輪的名次和金額，可以重算。",
+      "learning": "估計一套規則時，看全部設定的平均，不要看最好的一組。",
+      "limits": "只有一種突破規則、九個參數；這幾張表沒有寫明成本。作者說這是舉例，不是證明。",
+      "engagement": "本站另外找到一篇 1999 年的論文和一份 2016 年的研究，結論的方向相同。"
+    }
+  }
+]

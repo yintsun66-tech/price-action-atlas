@@ -6890,6 +6890,79 @@
     "authorConfirmed": "Manuel（公開會員）"
   },
   {
+    "id": "98331d1b528ff00ee2df",
+    "url": "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/",
+    "sourceTitle": "All that Glitters Is Not Gold: Comparing Backtest and Out-of-Sample Performance on a Large Cohort of Trading Algorithms",
+    "titleZh": "Wiecki 等人｜888 個策略，回測成績能不能預測後來的表現",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Quantopian 平台上的 888 個策略，每個都有至少六個月的後續成績。夏普率等常見的回測指標，幾乎不能預測後來的表現（R² 小於 0.025）；回測越多次，前後的落差越大。",
+    "readScope": "只讀 QuantPedia 刊出的摘要與部分摘錄；論文全文在 SSRN，擷取被拒絕，沒有讀到。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-research-register",
+        "index": 11
+      },
+      {
+        "kind": "review",
+        "id": "quantopian-888-strategies-2016"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "quantopian-888-strategies-2016",
+        "url": "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/",
+        "sourceTitle": "All that Glitters Is Not Gold: Comparing Backtest and Out-of-Sample Performance on a Large Cohort of Trading Algorithms",
+        "sourceTitleZh": "Wiecki 等人｜888 個策略，回測成績能不能預測後來的表現",
+        "authorConfirmed": "Wiecki、Campbell、Lent、Stauth",
+        "published": "2016",
+        "dateNoteZh": "QuantPedia 在 2016-05-04 轉載摘要與部分段落。舊文新收錄。",
+        "readScope": "只讀 QuantPedia 刊出的摘要與部分摘錄；論文全文在 SSRN，擷取被拒絕，沒有讀到。",
+        "summaryZh": "Quantopian 平台上的 888 個策略，每個都有至少六個月的後續成績。夏普率等常見的回測指標，幾乎不能預測後來的表現（R² 小於 0.025）；回測越多次，前後的落差越大。",
+        "keyPointsZh": [
+          "波動、最大回撤與是否避險，比夏普率有預測力。",
+          "用機器學習綜合多個特徵，R² 是 0.17；作者說還不能確定對之後的資料有效。"
+        ],
+        "limitsZh": "只讀到摘要與摘錄，沒有看到限制的章節；作者是 Quantopian 平台的人；後續成績只有半年以上。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面閱讀英文摘要與摘錄",
+          "scope": "摘要與部分摘錄；全文沒有讀到。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2016",
+    "dateNoteZh": "QuantPedia 在 2016-05-04 轉載摘要與部分段落。舊文新收錄。",
+    "keyPointsZh": [
+      "波動、最大回撤與是否避險，比夏普率有預測力。",
+      "用機器學習綜合多個特徵，R² 是 0.17；作者說還不能確定對之後的資料有效。"
+    ],
+    "limitsZh": "只讀到摘要與摘錄，沒有看到限制的章節；作者是 Quantopian 平台的人；後續成績只有半年以上。",
+    "evidence": {
+      "urls": [
+        "https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面閱讀英文摘要與摘錄",
+      "scope": "摘要與部分摘錄；全文沒有讀到。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Wiecki、Campbell、Lent、Stauth"
+  },
+  {
     "id": "98483d3c0d8ed171dd61",
     "url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
     "sourceTitle": "Stop Orders: Factors to Consider During Volatile Markets",
@@ -9085,76 +9158,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "C. L. Osler"
-  },
-  {
-    "id": "a5494bc19eba3fb1e875",
-    "url": "https://tw.tradingview.com/support/solutions/43000516459/",
-    "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
-    "titleZh": "TradingView 市場深度：買賣掛量與報價來源",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
-    "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-12-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 17
-      },
-      {
-        "kind": "review",
-        "id": "source-b68-tradingview-dom"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b68-tradingview-dom",
-        "url": "https://tw.tradingview.com/support/solutions/43000516459/",
-        "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
-        "sourceTitleZh": "TradingView 市場深度：買賣掛量與報價來源",
-        "authorConfirmed": "TradingView 支援中心",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。",
-        "summaryZh": "DOM 顯示不同價位的買賣掛量。TradingView 說明該面板使用券商提供的資料，和圖表的來源可能不同。",
-        "keyPointsZh": [
-          "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
-        ],
-        "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
-        "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
-        "evidence": {
-          "urls": [
-            "https://tw.tradingview.com/support/solutions/43000516459/"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
-        },
-        "courseRefs": [],
-        "inventoried": "2026-12-11"
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁面修訂日期未核實；未列發布日期者保留未知。",
-    "keyPointsZh": [
-      "若圖表與深度顯示不同，先核對商品、報價時間及券商來源。"
-    ],
-    "limitsZh": "平台功能說明。查核集中在讀圖欄位，未登入券商、送單或評估支撐壓力績效。",
-    "evidence": {
-      "urls": [
-        "https://tw.tradingview.com/support/solutions/43000516459/"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "實讀欄位說明與 What data is used for the DOM? 段落。繁中路徑本次回傳英文正文。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView 支援中心"
   }
 ]
