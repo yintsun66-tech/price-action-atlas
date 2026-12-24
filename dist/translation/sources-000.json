@@ -4414,6 +4414,95 @@
     "authorConfirmed": "Binance"
   },
   {
+    "id": "16e37128f9a894ed0ada",
+    "url": "https://backtrial.com/ict-smc-win-rate",
+    "sourceTitle": "What is the win rate of ICT and SMC? We tested it",
+    "titleZh": "Backtrial｜ICT 型態的勝率，和沒有訊號時比",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "用比特幣與以太幣兩年的資料，比較型態與沒有訊號時的勝率。目標是停損的兩倍時，五分鐘圖的訂單區塊 34.8% 對 35.3%；十五分鐘圖的三棒失衡 36.3% 對 34.8%。扣掉手續費後，沒有一種平均賺錢。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 19
+      },
+      {
+        "kind": "community",
+        "id": "backtrial-pattern-controls"
+      },
+      {
+        "kind": "review",
+        "id": "backtrial-pattern-controls"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "backtrial-pattern-controls",
+        "url": "https://backtrial.com/ict-smc-win-rate",
+        "sourceTitle": "What is the win rate of ICT and SMC? We tested it",
+        "sourceTitleZh": "Backtrial｜ICT 型態的勝率，和沒有訊號時比",
+        "authorConfirmed": "Backtrial（未列個人作者）",
+        "published": "",
+        "dateNoteZh": "頁面標示 2026-12-23 更新；沒有首次發布日。",
+        "readScope": "實讀全文文字；圖片未看。",
+        "summaryZh": "用比特幣與以太幣兩年的資料，比較型態與沒有訊號時的勝率。目標是停損的兩倍時，五分鐘圖的訂單區塊 34.8% 對 35.3%；十五分鐘圖的三棒失衡 36.3% 對 34.8%。扣掉手續費後，沒有一種平均賺錢。",
+        "keyPointsZh": [
+          "對照組是同樣方向與距離，在一到四週後的同一時間重新進場。",
+          "銀彈時段 7,419 筆，35.0% 對 35.6%。",
+          "作者提醒，比較了約十組，有些差距可能只是運氣。"
+        ],
+        "limitsZh": "只有兩種加密貨幣；價格由去中心化交易所的成交組成。頁面在推廣回測工具。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://backtrial.com/ict-smc-win-rate"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全文文字；圖片未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Backtrial（未列個人作者）"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "五分鐘圖的訂單區塊勝率 34.8%，沒有訊號的對照組 35.3%。十五分鐘圖的三棒失衡高 1.5 個百分點，扣掉手續費後仍然不賺。",
+      "readScope": "實讀全文文字；圖片未看。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "backtrial-pattern-controls"
+    },
+    "published": "",
+    "dateNoteZh": "頁面標示 2026-12-23 更新；沒有首次發布日。",
+    "keyPointsZh": [
+      "對照組是同樣方向與距離，在一到四週後的同一時間重新進場。",
+      "銀彈時段 7,419 筆，35.0% 對 35.6%。",
+      "作者提醒，比較了約十組，有些差距可能只是運氣。"
+    ],
+    "limitsZh": "只有兩種加密貨幣；價格由去中心化交易所的成交組成。頁面在推廣回測工具。",
+    "evidence": {
+      "urls": [
+        "https://backtrial.com/ict-smc-win-rate"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Backtrial（未列個人作者）"
+  },
+  {
     "id": "1776fb224e4a08199530",
     "url": "https://ideas.repec.org/a/eee/pacfin/v26y2014icp65-78.html",
     "sourceTitle": "The profitability of candlestick charting in the Taiwan stock market",
@@ -6487,6 +6576,95 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Databento"
+  },
+  {
+    "id": "24bb8e2df8d773c0b5f4",
+    "url": "https://www.mql5.com/en/blogs/post/782618",
+    "sourceTitle": "I Tested the Wyckoff Spring on 17 Years of Gold Data. Here Is What Happened.",
+    "titleZh": "Muhammad Karman Kadir｜用 17 年黃金資料測試彈簧",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "作者用 324 組規則測試黃金的彈簧與上衝回落，2010 到 2017 年挑選，2018 到 2026 年檢查。小時與四小時圖裡，筆數夠的 161 組，後段只有 50 組平均賺錢，中位數每筆 −0.07R。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "wyckoff-spring",
+        "index": 5
+      },
+      {
+        "kind": "community",
+        "id": "mql5-spring-324-variants"
+      },
+      {
+        "kind": "review",
+        "id": "mql5-spring-324-variants"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "mql5-spring-324-variants",
+        "url": "https://www.mql5.com/en/blogs/post/782618",
+        "sourceTitle": "I Tested the Wyckoff Spring on 17 Years of Gold Data. Here Is What Happened.",
+        "sourceTitleZh": "Muhammad Karman Kadir｜用 17 年黃金資料測試彈簧",
+        "authorConfirmed": "Muhammad Karman Kadir",
+        "published": "2026-11-30",
+        "dateNoteZh": "頁面標示 2026-11-30。",
+        "readScope": "實讀全文文字；圖片未看。",
+        "summaryZh": "作者用 324 組規則測試黃金的彈簧與上衝回落，2010 到 2017 年挑選，2018 到 2026 年檢查。小時與四小時圖裡，筆數夠的 161 組，後段只有 50 組平均賺錢，中位數每筆 −0.07R。",
+        "keyPointsZh": [
+          "四小時圖前段最好的一組每筆 +0.23R，後段 −0.27R。",
+          "量能條件比不加略差。",
+          "日線一年約 3 筆，換目標就從 −0.27R 變成 +0.32R，作者說不顯著。"
+        ],
+        "limitsZh": "只測黃金差價合約，量是跳動次數；區間只用固定根數判斷。作者販售自己的指標，沒有列出點差數字。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.mql5.com/en/blogs/post/782618"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全文文字；圖片未看。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "Muhammad Karman Kadir"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "作者把彈簧寫成 324 組規則，用黃金測試。四小時圖在前八年最好的一組每筆 +0.23R，到後面九年變成 −0.27R。",
+      "readScope": "實讀全文文字；圖片未看。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "mql5-spring-324-variants"
+    },
+    "published": "2026-11-30",
+    "dateNoteZh": "頁面標示 2026-11-30。",
+    "keyPointsZh": [
+      "四小時圖前段最好的一組每筆 +0.23R，後段 −0.27R。",
+      "量能條件比不加略差。",
+      "日線一年約 3 筆，換目標就從 −0.27R 變成 +0.32R，作者說不顯著。"
+    ],
+    "limitsZh": "只測黃金差價合約，量是跳動次數；區間只用固定根數判斷。作者販售自己的指標，沒有列出點差數字。",
+    "evidence": {
+      "urls": [
+        "https://www.mql5.com/en/blogs/post/782618"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Muhammad Karman Kadir"
   },
   {
     "id": "24edf4a68eaede7673d7",
@@ -8683,157 +8861,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari"
-  },
-  {
-    "id": "33b2ec745f8f76d1e800",
-    "url": "https://www.brookstradingcourse.com/analysis/failed-breakout-below-wedge-bottom/",
-    "sourceTitle": "Emini bulls want failed breakout below wedge bottom",
-    "titleZh": "Brad Wolff｜楔形下破能否失敗，仍要等後續證據",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者同時列出楔形下破及多方期待下破失敗的情境。他把約 4,400 的區間中段視為多空機會接近五成，並保留後面可能向下推或上測先前收盤的兩條路徑。",
-    "readScope": "實讀 E-mini 日線區間、楔形與兩方情境，及五分鐘盤前的跟進段。",
-    "checked": "2026-12-15",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "brad-post-148612"
-      },
-      {
-        "kind": "article-source",
-        "id": "bp2-reversal-evidence",
-        "index": 5
-      },
-      {
-        "kind": "review",
-        "id": "brad-post-148612"
-      }
-    ],
-    "resourceIds": [
-      "brad-post-148612"
-    ],
-    "legacyObservations": [
-      {
-        "id": "brad-post-148612",
-        "scope": "官方作者目錄標題與日期已核對；正文未逐篇精讀",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [
-      {
-        "resourceId": "brad-post-148612",
-        "url": "https://www.brookstradingcourse.com/analysis/failed-breakout-below-wedge-bottom/",
-        "sourceTitle": "Emini bulls want failed breakout below wedge bottom",
-        "sourceTitleZh": "Brad Wolff｜楔形下破能否失敗，仍要等後續證據",
-        "authorConfirmed": "Brad Wolff（原頁署名 Brad）",
-        "published": "2022-04-18",
-        "dateNoteZh": "依原頁刊登日。",
-        "readScope": "實讀 E-mini 日線區間、楔形與兩方情境，及五分鐘盤前的跟進段。",
-        "summaryZh": "作者同時列出楔形下破及多方期待下破失敗的情境。他把約 4,400 的區間中段視為多空機會接近五成，並保留後面可能向下推或上測先前收盤的兩條路徑。",
-        "limitsZh": "約五成是作者對當時市場平衡的判讀，非新進場的實測勝率。未納入本文其他市場的段落。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-15",
-        "courseRefs": [],
-        "evidence": {
-          "urls": [
-            "https://www.brookstradingcourse.com/analysis/failed-breakout-below-wedge-bottom/"
-          ],
-          "accessMethod": "實讀原作者公開英文日報指定段落",
-          "scope": "實讀 E-mini 日線區間、楔形與兩方情境，及五分鐘盤前的跟進段。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "Brad Wolff"
-    ],
-    "published": "2022-04-18",
-    "dateNoteZh": "依原頁刊登日。",
-    "limitsZh": "約五成是作者對當時市場平衡的判讀，非新進場的實測勝率。未納入本文其他市場的段落。",
-    "evidence": {
-      "urls": [
-        "https://www.brookstradingcourse.com/analysis/failed-breakout-below-wedge-bottom/"
-      ],
-      "accessMethod": "實讀原作者公開英文日報指定段落",
-      "scope": "實讀 E-mini 日線區間、楔形與兩方情境，及五分鐘盤前的跟進段。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Brad Wolff（原頁署名 Brad）"
-  },
-  {
-    "id": "33d4b5b5cbb5405193e2",
-    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590",
-    "sourceTitle": "Cumulative Volume at Time of Day Relative to Prior X Days",
-    "titleZh": "Sierra Chart 支援板｜累計到現在的量，和前幾天同一時間比",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "使用者想知道今天累計到某個時間的量，比前幾天同一時間多或少。客服先給了單根棒相減的做法，使用者舉例說明那不是累計，工程人員確認後，在後來的版本加上累計的差額。",
-    "readScope": "實讀全串文字。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "wyckoff-effort",
-        "index": 18
-      },
-      {
-        "kind": "review",
-        "id": "sierra-support-34590"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "sierra-support-34590",
-        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590",
-        "sourceTitle": "Cumulative Volume at Time of Day Relative to Prior X Days",
-        "sourceTitleZh": "Sierra Chart 支援板｜累計到現在的量，和前幾天同一時間比",
-        "authorConfirmed": "Sierra Chart 使用者與工程人員",
-        "published": "2018-05-17",
-        "dateNoteZh": "討論自 2018-05-17 到 2025-04-07。",
-        "readScope": "實讀全串文字。",
-        "summaryZh": "使用者想知道今天累計到某個時間的量，比前幾天同一時間多或少。客服先給了單根棒相減的做法，使用者舉例說明那不是累計，工程人員確認後，在後來的版本加上累計的差額。",
-        "keyPointsZh": [
-          "單根棒和累計是兩種不同的比較。",
-          "2025 年客服說明，這個指標不能指定過去某一段期間。"
-        ],
-        "limitsZh": "沒有談半日交易與缺資料的日子。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590"
-          ],
-          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
-          "scope": "實讀全串文字。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2018-05-17",
-    "dateNoteZh": "討論自 2018-05-17 到 2025-04-07。",
-    "keyPointsZh": [
-      "單根棒和累計是兩種不同的比較。",
-      "2025 年客服說明，這個指標不能指定過去某一段期間。"
-    ],
-    "limitsZh": "沒有談半日交易與缺資料的日子。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?ThreadID=34590"
-      ],
-      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
-      "scope": "實讀全串文字。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart 使用者與工程人員"
   }
 ]

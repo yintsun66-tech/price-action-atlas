@@ -1,0 +1,328 @@
+[
+  {
+    "resourceId": "mql5-spring-324-variants",
+    "url": "https://www.mql5.com/en/blogs/post/782618",
+    "sourceTitle": "I Tested the Wyckoff Spring on 17 Years of Gold Data. Here Is What Happened.",
+    "sourceTitleZh": "Muhammad Karman Kadir｜用 17 年黃金資料測試彈簧",
+    "authorConfirmed": "Muhammad Karman Kadir",
+    "published": "2026-11-30",
+    "dateNoteZh": "頁面標示 2026-11-30。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "summaryZh": "作者用 324 組規則測試黃金的彈簧與上衝回落，2010 到 2017 年挑選，2018 到 2026 年檢查。小時與四小時圖裡，筆數夠的 161 組，後段只有 50 組平均賺錢，中位數每筆 −0.07R。",
+    "keyPointsZh": [
+      "四小時圖前段最好的一組每筆 +0.23R，後段 −0.27R。",
+      "量能條件比不加略差。",
+      "日線一年約 3 筆，換目標就從 −0.27R 變成 +0.32R，作者說不顯著。"
+    ],
+    "limitsZh": "只測黃金差價合約，量是跳動次數；區間只用固定根數判斷。作者販售自己的指標，沒有列出點差數字。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.mql5.com/en/blogs/post/782618"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    }
+  },
+  {
+    "resourceId": "tej-sweeps-against-random",
+    "url": "https://tradingedgejournal.com/blog/do-liquidity-sweeps-work/",
+    "sourceTitle": "Do Liquidity Sweeps Work? 16 Years of ES and NQ Tested",
+    "sourceTitleZh": "Hank Fortuna｜掃過高低點有用嗎？16 年期貨資料",
+    "authorConfirmed": "Hank Fortuna",
+    "published": "2026-11-02",
+    "dateNoteZh": "頁面標示 2026-11-02。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "summaryZh": "用標普與那斯達克期貨一分鐘資料，比較掃過高低點後進場與隨機時間進場。其中一個模型 1,540 筆，勝率 48.4%，每筆 −0.102R；隨機進場 −0.197R。比隨機好，但扣掉成本還是虧。",
+    "keyPointsZh": [
+      "成本以那斯達克期貨每趟 0.788 點、標普每趟 0.615 點計算。",
+      "另一套做法從 3,182 次掃過開始，套上全部條件只剩 10 筆。",
+      "要求結構轉變，筆數少七成，結果更差。",
+      "同一根棒碰到停損與目標，一律算虧。"
+    ],
+    "limitsZh": "只測兩種期貨；沒有測三十秒圖，也沒有測較細的量能與訂單流。網站販售交易日誌軟體。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://tradingedgejournal.com/blog/do-liquidity-sweeps-work/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    }
+  },
+  {
+    "resourceId": "backtrial-pattern-controls",
+    "url": "https://backtrial.com/ict-smc-win-rate",
+    "sourceTitle": "What is the win rate of ICT and SMC? We tested it",
+    "sourceTitleZh": "Backtrial｜ICT 型態的勝率，和沒有訊號時比",
+    "authorConfirmed": "Backtrial（未列個人作者）",
+    "published": "",
+    "dateNoteZh": "頁面標示 2026-12-23 更新；沒有首次發布日。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "summaryZh": "用比特幣與以太幣兩年的資料，比較型態與沒有訊號時的勝率。目標是停損的兩倍時，五分鐘圖的訂單區塊 34.8% 對 35.3%；十五分鐘圖的三棒失衡 36.3% 對 34.8%。扣掉手續費後，沒有一種平均賺錢。",
+    "keyPointsZh": [
+      "對照組是同樣方向與距離，在一到四週後的同一時間重新進場。",
+      "銀彈時段 7,419 筆，35.0% 對 35.6%。",
+      "作者提醒，比較了約十組，有些差距可能只是運氣。"
+    ],
+    "limitsZh": "只有兩種加密貨幣；價格由去中心化交易所的成交組成。頁面在推廣回測工具。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://backtrial.com/ict-smc-win-rate"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    }
+  },
+  {
+    "resourceId": "holdout-sweeps-nq",
+    "url": "https://holdouttrading.com/learn/liquidity-sweep-backtest/",
+    "sourceTitle": "Liquidity Sweeps and ERL to IRL, Backtested on NQ",
+    "sourceTitleZh": "Holdout｜那斯達克期貨掃過高低點的回測",
+    "authorConfirmed": "Holdout（未列個人作者）",
+    "published": "2026-10-28",
+    "dateNoteZh": "頁面標示 2026-10-28。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "summaryZh": "盤中每個轉折被掃過就反向做，三年 11,294 筆，共虧 243R。只看前一天高低點，2023 到 2026 年每筆約 +0.07R，換成 2014 到 2020 年就虧錢。",
+    "keyPointsZh": [
+      "把成交改成下一分鐘的開盤價，前一天高低點的結果少了約三成。",
+      "加上三棒失衡當目標，三年只剩 20 到 48 筆，沒有穩定優勢。"
+    ],
+    "limitsZh": "沒有隨機進場的對照組；只有那斯達克期貨。網站販售指標。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://holdouttrading.com/learn/liquidity-sweep-backtest/"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    }
+  },
+  {
+    "resourceId": "statoasis-ict-daily",
+    "url": "https://statoasis.com/overfit/research/ict-backtest-what-survives",
+    "sourceTitle": "I Backtested ICT / Smart Money Concepts — What Survives",
+    "sourceTitleZh": "Ali Casey｜把四種 ICT 概念寫成日線規則",
+    "authorConfirmed": "Ali Casey",
+    "published": "2026-09-03",
+    "dateNoteZh": "2026-09-03 發布，2026-09-17 修訂。",
+    "readScope": "實讀全文文字；圖片未看。",
+    "summaryZh": "把訂單區塊、三棒失衡、掃流動性與最佳進場區寫成規則，在四檔美國 ETF 的日線上做 648 次回測。沒有一次的淨利超過買進持有。",
+    "keyPointsZh": [
+      "標普 ETF 上，訂單區塊有 81.5% 的組合勝過隨機進場，掃流動性只有 33.3%。",
+      "四種概念的五日差距，統計上都不顯著。"
+    ],
+    "limitsZh": "只有日線，沒有算成本；作者說盤中的做法沒有測。網站推廣課程與軟體。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://statoasis.com/overfit/research/ict-backtest-what-survives"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；圖片未看。"
+    }
+  },
+  {
+    "resourceId": "sec-orders-traded-2013",
+    "url": "https://www.sec.gov/about/trade-order-volume-ratios",
+    "sourceTitle": "Trade to Order Volume Ratios",
+    "sourceTitleZh": "美國證券交易委員會｜掛出來的股數，有多少成交",
+    "authorConfirmed": "U.S. Securities and Exchange Commission staff",
+    "published": "2013-10-09",
+    "dateNoteZh": "統計標示 2013-10-09；頁面最後檢視 2025-08-13。",
+    "readScope": "實讀全文文字；互動圖表未操作。",
+    "summaryZh": "比較看得到的限價單股數與成交股數，期間為 2012 年 10 月到 2013 年 6 月。股票大多在 2.5% 到 4.2% 之間，2013 年第二季平均 3.2%；ETF 這類商品平均 0.24%。",
+    "keyPointsZh": [
+      "用股數而不是筆數，部分成交與部分撤單才不會重複計算。",
+      "不含開盤與收盤的集合競價。",
+      "說明指出，這類商品的掛單要跟著成分股改價，不論有沒有成交。"
+    ],
+    "limitsZh": "2013 年的美國股票；只算看得到的單。這是職員分析，委員會沒有表示意見。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sec.gov/about/trade-order-volume-ratios"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；互動圖表未操作。"
+    }
+  },
+  {
+    "resourceId": "sec-equity-speed-2013",
+    "url": "https://www.sec.gov/about/speed-equity-markets",
+    "sourceTitle": "The Speed of the Equity Markets",
+    "sourceTitleZh": "美國證券交易委員會｜掛單多久會被撤掉",
+    "authorConfirmed": "U.S. Securities and Exchange Commission staff",
+    "published": "2013-10-09",
+    "dateNoteZh": "統計標示 2013-10-09；頁面最後檢視 2021-03-25。",
+    "readScope": "實讀全文文字；互動圖表未操作。",
+    "summaryZh": "2013 年第二季的美國股票：被撤掉的單，38.7% 在半秒內撤掉，0.05 秒內撤掉的不超過四分之一。全部掛單有三分之一以上留了 5 秒以上。",
+    "keyPointsZh": [
+      "27.2% 的成交，發生在掛單出現後半秒之內。",
+      "幾乎所有掛單在 10 分鐘內成交或撤掉。"
+    ],
+    "limitsZh": "只有一季；計算掛單時間的方法寫在另一頁，本次沒有讀。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sec.gov/about/speed-equity-markets"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；互動圖表未操作。"
+    }
+  },
+  {
+    "resourceId": "sierra-support-86830",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=86830",
+    "sourceTitle": "Order flow 'indiocators'",
+    "sourceTitleZh": "Sierra Chart 支援板｜用警示找量差背離",
+    "authorConfirmed": "rjhand99、John - SC Support、Sierra_Chart Engineering",
+    "published": "2023-10-03",
+    "dateNoteZh": "討論自 2023-10-03 到 10-11，共 15 則。",
+    "readScope": "實讀全串文字；兩張截圖與圖表檔未看。",
+    "summaryZh": "提問者要找價格與量差方向相反的 K 棒，客服給的公式是量差大於 0 且收盤高於開盤。提問者回報標錯，客服查到他用的是磚形圖，畫面的開收盤和公式讀到的不同。",
+    "keyPointsZh": [
+      "要用畫面上的磚形開收盤，得改用 ID0.SG22 與 ID0.SG23。",
+      "警示可以設定成收線才判斷。"
+    ],
+    "limitsZh": "公式和提問者的定義方向不同，這是本站對照後的看法，討論串沒有提到。沒有任何績效。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=86830"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全串文字；兩張截圖與圖表檔未看。"
+    }
+  },
+  {
+    "resourceId": "sierra-support-53164",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=53164",
+    "sourceTitle": "ABSORTION within Numbers Bars",
+    "sourceTitleZh": "Sierra Chart 支援板｜怎麼標出吸收",
+    "authorConfirmed": "Dietmar、binaryduke、Ackin",
+    "published": "2020-06-06",
+    "dateNoteZh": "討論自 2020-06-06 到 06-07。",
+    "readScope": "實讀全串文字。",
+    "summaryZh": "提問者想標出「大量成交、價格卻不再往前」的位置，舉例是 1,303 成交 200 口以上。會員回答，量差很大而價格不動，就是吸收；要自動標出，得自己組合條件或寫程式。",
+    "keyPointsZh": [
+      "官方客服沒有回覆。"
+    ],
+    "limitsZh": "回答的會員同時販售相關工具；沒有數字門檻，也沒有結果統計。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=53164"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全串文字。"
+    }
+  },
+  {
+    "resourceId": "brooks-forum-stop-or-limit",
+    "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/",
+    "sourceTitle": "Stop order vs Limit order",
+    "sourceTitleZh": "Brooks 討論區｜停損單進場，還是掛限價等拉回？",
+    "authorConfirmed": "Peyman、Kevin、Kevvy",
+    "published": "2024-09-04",
+    "dateNoteZh": "討論自 2024-09-04 到 09-05。",
+    "readScope": "實讀全串文字；附圖未看。",
+    "summaryZh": "提問者一天 8 筆空單都用停損單進場，幾乎沒賺；在別的趨勢日掛限價單，卻整天沒有成交。兩位會員說自己很少用停損單，強勢棒收盤就用市價，或等拉回。",
+    "keyPointsZh": [
+      "Kevin 看的條件包括：前幾根重疊少、收在高點附近、前方沒有壓力、不是趨勢末段。"
+    ],
+    "limitsZh": "會員經驗，沒有紀錄；不是 Al Brooks 或版主的回答。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全串文字；附圖未看。"
+    }
+  },
+  {
+    "resourceId": "brooks-forum-good-entries",
+    "url": "https://www.brookstradingcourse.com/support-forum/trading-journals/good-entries-but-still-not-profitable/",
+    "sourceTitle": "Good Entries but still not Profitable",
+    "sourceTitleZh": "Brooks 討論區｜進場和 Al 差不多，為什麼還是不賺？",
+    "authorConfirmed": "Rodrigo、Abir Chatterjee、Vy A 等會員",
+    "published": "2025-03-04",
+    "dateNoteZh": "討論自 2025-03-04 到 03-12。",
+    "readScope": "實讀全串文字；附圖未看。",
+    "summaryZh": "提問者說自己的進場有九成和 Al Brooks 標的一樣，但他不停利，等反向訊號才反手，獲利常常變成打平或虧損。會員建議先拿部分獲利、少做幾筆，並指出那天其實是區間。",
+    "keyPointsZh": [
+      "Vy A 逐根說明：在區間中段或上緣用停損單買進，再用反向訊號反手，容易兩邊都被掃出場。",
+      "Jean 說自己改成不加碼、不移停損，每筆只冒帳戶的 0.33% 到 1%。"
+    ],
+    "limitsZh": "會員的個人經驗；九成是提問者自己的估計，沒有附統計。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/trading-journals/good-entries-but-still-not-profitable/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全串文字；附圖未看。"
+    }
+  },
+  {
+    "resourceId": "brooks-forum-always-in-follow",
+    "url": "https://www.brookstradingcourse.com/support-forum/13-always-in/always-in-and-follow-through/",
+    "sourceTitle": "Always in and Follow-Through",
+    "sourceTitleZh": "Brooks 討論區｜突破後延續不夠強，方向算改變了嗎？",
+    "authorConfirmed": "Nikolaos、Eric",
+    "published": "2025-05-19",
+    "dateNoteZh": "2025-05-19 當天的五則討論。",
+    "readScope": "實讀全串文字；附圖未看。",
+    "summaryZh": "提問者問，反彈收在前高之上，但下一根很弱，始終在場（Always In）的方向算不算改變。會員 Eric 沒有直接給答案，請他重看第 13 單元，並說這個概念看的是方向的強度，不是線型。",
+    "keyPointsZh": [
+      "Eric 的說法：始終在場有偏向時，往那一邊走的機率大於 50%。"
+    ],
+    "limitsZh": "會員的解讀，沒有統計；圖沒有標日期。",
+    "status": "body-summary",
+    "checked": "2026-12-24",
+    "courseRefs": [],
+    "shortExcerpt": null,
+    "evidence": {
+      "urls": [
+        "https://www.brookstradingcourse.com/support-forum/13-always-in/always-in-and-follow-through/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面實讀英文原文",
+      "scope": "實讀全串文字；附圖未看。"
+    }
+  }
+]

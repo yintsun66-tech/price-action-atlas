@@ -456,7 +456,7 @@ test('換月例的接圖差額與分月成交對帳使用同一組合成價', ()
     assert.ok(figures.every(svg => svg.includes(value)), value);
   }
   assert.match(chart.caseQuiz.find(item => item.question.startsWith('本例未調整圖')).explanation, /20,114 − 20,110 剩 4 點/);
-  assert.match(ledger.caseQuiz.at(-1).explanation, /38 點，毛損益 380 元/);
+  assert.ok(ledger.caseQuiz.some(quiz => /38 點，毛損益 380 元/.test(quiz.explanation)), "38 點，毛損益 380 元");
 });
 
 test('回放區分兩個區間、陰棒與跌破前低，第三根答案不提前', () => {
@@ -489,7 +489,7 @@ test('同批成交只算一側，事件完成後依減量更新委託簿', () =>
   assert.equal(eventOne.trade + eventTwo.trade, 12);
   assert.equal(20 - sum(eventOne.fills), 11);
   assert.equal(11 - sum(eventTwo.fills), 8);
-  assert.match(footprint.caseQuiz.at(-1).explanation,/9＋3，結果 12 口/);
+  assert.ok(footprint.caseQuiz.some(quiz => /9＋3，結果 12 口/.test(quiz.explanation)), "9＋3，結果 12 口");
   assert.match(depth.caseQuiz.find(quiz=>quiz.question.startsWith('起始掛量 20 口')).explanation,/20 − 4 − 5 = 11，11 − 3 = 8/);
   const svg = read('images/study/flow-trade-fill-reconciliation.svg');
   for (const label of ['4＋5 口','20 → 11','11 → 8','9＋3＝12 口']) assert.ok(svg.includes(label));
@@ -523,8 +523,8 @@ test('一根價棒的棒幅、真實波幅及報價差各自用正確欄位', ()
   const effort = articles.find(article => article.id === 'wyckoff-effort');
   const school = articles.find(article => article.id === 'school4-comparison');
   assert.match(effort.caseQuiz.find(item => item.question.startsWith('前收 2,020')).explanation,/2,095 − 2,090 = 5/);
-  assert.match(school.sections.at(-1).paragraphs[2],/棒幅 45 元.*真實波幅 85 元/);
-  assert.match(school.caseQuiz.at(-1).explanation,/Delta 另需可核對的成交分類/);
+  assert.ok(school.sections.some(section => section.paragraphs.some(text => /棒幅 45 元.*真實波幅 85 元/.test(text))), "棒幅 45 元.*真實波幅 85 元");
+  assert.ok(school.caseQuiz.some(quiz => /Delta 另需可核對的成交分類/.test(quiz.explanation)), "Delta 另需可核對的成交分類");
   const event = tsmcDay('12-16'), floor = tsmcDay('11-20').l;
   assert.ok(event.l < floor && event.c > floor);
   const svg = figureText('wyckoff-spread-tr-quote');
@@ -572,7 +572,7 @@ test('兩次同價掛量淨變動相同，撤單順位決定模擬部分成交',
   ]);
   const cancellation = depth.sections.find(section => section.heading.includes("撤單排在哪裡"));
   assert.deepEqual(order.sections.at(-1).paragraphs.slice(0,2),cancellation.paragraphs.slice(0,2));
-  assert.match(order.caseQuiz.at(-1).explanation,/3 − 2＝1/);
+  assert.ok(order.caseQuiz.some(quiz => /3 − 2＝1/.test(quiz.explanation)), "3 − 2＝1");
   const depthQuiz = depth.caseQuiz.find(item => item.explanation.includes("2 張、0 張"));
   assert.match(depthQuiz.explanation,/2 張、0 張/);
   const figures=JSON.parse(read('reading/figures.json'));
@@ -606,7 +606,7 @@ test('同平均機率仍能得到不同校準點與二元分數',()=>{
   assert.deepEqual([pA,pB,pC].map(brier),[.25,.1875,.4375]);
   assert.deepEqual([.25,.75].map(p=>mean(y.filter((_,i)=>pC[i]===p))),[.75,.25]);
   assert.equal(event.sections.at(-1).paragraphs[0],scoreArticle.sections.filter(section => !section.heading.includes('可以換真錢嗎')).at(-1).paragraphs[0]);
-  assert.match(event.caseQuiz.at(-1).explanation,/3／4 成立，為 75%/);
+  assert.ok(event.caseQuiz.some(quiz => /3／4 成立，為 75%/.test(quiz.explanation)), "3／4 成立，為 75%");
   assert.match(scoreArticle.caseQuiz.filter(quiz => !quiz.question.includes('重設四次模擬帳戶')).at(-1).explanation,/0\.5625.*0\.1875/);
   const figures=JSON.parse(read('reading/figures.json'));
   const figure=figures.figures.find(item=>item.id==='forecast-calibration-eight-candidates');
@@ -712,7 +712,7 @@ test('回測守住與期限內失敗可在同一候選相繼出現，碰到前�
  const edge=tsmcDay('11-30').c;
  assert.equal(edge,tsmcDay('12-01').c);assert.ok(tsmcDay('12-02').c>edge);
  assert.deepEqual(tsmcSpan('12-03','12-04').map(bar=>classify(bar,edge)),[[true,false],[false,true]]);
- assert.match(retest.caseQuiz.at(-1).explanation,/同一候選的兩個事件/);
+ assert.ok(retest.caseQuiz.some(quiz => /同一候選的兩個事件/.test(quiz.explanation)), "同一候選的兩個事件");
  // Touching the old low is not passing it: 11/23 equals 1,970, 12/16 goes below and closes back above.
  const failure=articles.find(article=>article.id==='bp2-failed-breakout'),floor=tsmcDay('11-20').l;
  assert.deepEqual(['11-23','12-16'].map(day=>[tsmcDay(day).l<floor,tsmcDay(day).c<floor]),[[false,false],[true,false]]);
@@ -769,8 +769,8 @@ test('二次進場的共識比例、機會基準與收線比較使用相同資�
   assert.equal(kappa([0, 2, 2, 16]), '-0.11');
   assert.equal(kappa([0, 0, 0, 20]), null);
   const markers = articles.find(article => article.id === 'pa3-label-consistency');
-  assert.match(markers.caseQuiz.at(-1).explanation, /82%，因此 κ 約為 −0\.11/);
-  assert.match(markers.sections.at(-1).paragraphs.at(-1), /κ 的分母為 0/);
+  assert.ok(markers.caseQuiz.some(quiz => /82%，因此 κ 約為 −0\.11/.test(quiz.explanation)), "82%，因此 κ 約為 −0\\.11");
+  assert.ok(markers.sections.some(section => section.paragraphs.some(text => /κ 的分母為 0/.test(text))), "κ 的分母為 0");
   const matrix = read('images/study/same-agreement-different-margins.svg');
   assert.match(matrix, /參考一致 50%.*κ 0\.60/);
   assert.match(matrix, /參考一致 82%.*κ 約 −0\.11/);
@@ -795,7 +795,7 @@ test('盤中破前低、兩日收低於均線與日收破前低分開驗算', ()
   assert.equal(avg([weekly[2], weekly[3], 2135]), 2135);
   assert.ok(tsmcDay('12-18').h > 2135 && tsmcDay('12-16').l < lowOf(tsmcSpan('12-07', '12-11')));
   const highFrame = articles.find(article => article.id === 'pp2-closed-higher-frame');
-  assert.match(highFrame.caseQuiz.at(-1).explanation, /週收盤要等 12\/18 收盤/);
+  assert.ok(highFrame.caseQuiz.some(quiz => /週收盤要等 12\/18 收盤/.test(quiz.explanation)), "週收盤要等 12\\/18 收盤");
   assert.match(figureText('two-intraday-closes-two-daily-outcomes'), /2,125 ＜ 三週均線 2,131\.67/);
 
   const average = day => { const at = tsmc.bars.indexOf(tsmcDay(day)); return avg(tsmc.bars.slice(at - 2, at + 1).map(bar => bar.c)); };
@@ -805,8 +805,8 @@ test('盤中破前低、兩日收低於均線與日收破前低分開驗算', ()
   assert.equal(tsmcDay('12-09').c < tsmcDay('12-08').l, false);
   assert.equal(tsmcDay('12-09').l < tsmcDay('12-08').l, true);
   const followThrough = articles.find(article => article.id === 'bp2-breakout-followthrough');
-  assert.match(followThrough.sections.at(-1).paragraphs[0], /2,238\.33.*2,176\.67.*2,130/);
-  assert.match(followThrough.caseQuiz.at(-1).explanation, /2,120 仍高於 2,105/);
+  assert.ok(followThrough.sections.some(section => section.paragraphs.some(text => /2,238\.33.*2,176\.67.*2,130/.test(text))), "2,238\\.33.*2,176\\.67.*2,130");
+  assert.ok(followThrough.caseQuiz.some(quiz => /2,120 仍高於 2,105/.test(quiz.explanation)), "2,120 仍高於 2,105");
 });
 
 test('同一筆公開賣出可對應三種獨立帳戶紀錄', () => {
@@ -814,13 +814,13 @@ test('同一筆公開賣出可對應三種獨立帳戶紀錄', () => {
   const depth = articles.find(article => article.id === 'flow-depth');
   const exit = tsmcDay('12-07').o;
   assert.deepEqual(['12-02', '11-26'].map(day => exit - tsmcDay(day).o), [-125, 65]);
-  assert.match(reversal.caseQuiz.at(-1).explanation, /2,215 − 2,340＝−125 元.*2,215 − 2,150＝＋65 元/);
+  assert.ok(reversal.caseQuiz.some(quiz => /2,215 − 2,340＝−125 元.*2,215 − 2,150＝＋65 元/.test(quiz.explanation)), "2,215 − 2,340＝−125 元.*2,215 − ");
   const text = figureText('same-sell-different-position-histories');
   for (const value of ['每股 −125 元', '每股 ＋65 元', '尚未平倉']) assert.ok(text.includes(value), value);
   const short = tsmcDay('12-08').o;
   assert.deepEqual([tsmcDay('12-07').h + 5 - short, short - tsmcDay('11-25').l], [115, 105]);
-  assert.match(depth.caseQuiz.at(-1).explanation, /賣方是否平倉以及開倉成本未知/);
-  assert.match(depth.sections.at(-1).paragraphs.at(-1), /公開行情能證明的事不同/);
+  assert.ok(depth.caseQuiz.some(quiz => /賣方是否平倉以及開倉成本未知/.test(quiz.explanation)), "賣方是否平倉以及開倉成本未知");
+  assert.ok(depth.sections.some(section => section.paragraphs.some(text => /公開行情能證明的事不同/.test(text))), "公開行情能證明的事不同");
 });
 
 test('相對量前後半、全棒與歷史缺漏各自對照分母', () => {
@@ -864,11 +864,11 @@ test('候選期限與委託效期分開，筆記追加版本沿用同一組數�
   assert.match(wait.sections.at(-2).paragraphs.join(''), /ROD 只在委託申報的交易時段有效/);
   assert.match(wait.caseQuiz.at(-3).explanation, /整筆取消/);
   assert.match(wait.caseQuiz.at(-2).explanation, /晚於 10:15/);
-  assert.match(wait.sections.at(-1).paragraphs[0], /2018-01-11/);
+  assert.ok(wait.sections.some(section => section.paragraphs.some(text => /2018-01-11/.test(text))), "2018-01-11");
   assert.equal(guides['louie-wait-cancel'].advancedFrom, 5);
   assert.equal(guides['louie-chart-notes'].advancedFrom, 5);
   assert.match(guides['louie-chart-notes'].check.question, /2,145/);
-  assert.match(notes.sections.at(-1).paragraphs[0], /2,165.*2,195.*2,145/);
+  assert.ok(notes.sections.some(section => section.paragraphs.some(text => /2,165.*2,195.*2,145/.test(text))), "2,165.*2,195.*2,145");
   assert.equal(notes.caseQuiz.at(-2).answerIndex, 0);
   assert.equal(notes.caseQuiz.at(-1).answerIndex, 1);
   const figures = JSON.parse(read('reading/figures.json')).figures;
@@ -1962,7 +1962,7 @@ test('模擬賺錢的機率由二項分布算出，文章、圖與自測相同',
   const lesson = articles.find(item => item.id === 'pa3-winrate-uncertainty'), text = lesson.sections.find(section => section.heading.includes('可以換真錢嗎')).paragraphs.join('');
   for (const value of [...shown.slice(1), '69%', '沒有附統計', 'Al Brooks 本人沒有']) assert.ok(text.includes(value), value);
   for (const value of shown) assert.ok(figureText('sim-profit-by-luck').includes(value), value);
-  assert.match(lesson.caseQuiz.at(-1).explanation, /69%/);
+  assert.ok(lesson.caseQuiz.some(quiz => /69%/.test(quiz.explanation)), "69%");
 });
 
 test('階段複習題取自文章本身，每篇兩題、混在一起，換一組時盡量不重複', () => {
@@ -2037,4 +2037,25 @@ test('加碼與篩選條件的例子由日線重算，文章和圖的數字相�
   const adding = words('practice-risk-in-r', '再加多少');
   for (const value of ['933 元', '283 元', '11 股，約 699 元', '約 982 元', '1,350 美元', '一股都不能加', '沒有提供這種加碼方式的交易結果']) assert.ok(adding.includes(value), value);
   for (const [name, values] of [['filter-days-left', ['12 天', '3 天，100%', '算不出來']], ['add-after-stop-moved', ['933', '283', '＋699', '合計 982']]]) for (const value of values) assert.ok(figureText(name).includes(value), name + ' ' + value);
+});
+
+test('彈簧次數、掃過前高、限價單與背離條件，都由資料重算', () => {
+  const {springs, followed, strong} = require('../scripts/study-figures-batch148.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.deepEqual([3, 5, 8, 10].map(look => springs(look).length), [3, 2, 3, 1]);
+  assert.ok([3, 5, 8, 10].every(look => springs(look).filter(item => item.higher).map(item => item.date).join() === '12/16'));
+  has(words('wyckoff-spring', '挑出最好的一組'), ['324 組', '161 組', '50 組', '−0.07R', '+0.23R', '−0.27R', '找到 3 次；前 5 天 2 次；前 8 天 3 次；前 10 天只有 1 次', '沒有另外核對']);
+  const swept = followed.filter(item => item.sweep);
+  assert.deepEqual([swept.length, swept.filter(item => item.lower).length, followed.length, followed.filter(item => item.lower).length], [4, 2, 26, 13]);
+  has(words('ict-liquidity', '隨便進場'), ['1,540 筆', '48.4%', '−0.102R', '−0.197R', '34.8%', '35.3%', '有 4 天，隔天收低的是 2 天，50%', '有 13 天，也是 50%', '不能證明 ICT 的做法一定沒有用']);
+  const got = strong.filter(item => item.filled), missed = strong.filter(item => !item.filled);
+  assert.deepEqual([strong.length, strong.filter(item => item.touched).length, got.length, missed.length], [9, 7, 4, 5]);
+  assert.ok(got.every(item => item.change < 0) && missed.every(item => item.change >= 0));
+  // The ex-dividend day still closes lower with the 7 per share added back.
+  assert.ok(got.find(item => item.next === '12/10').change + tsmc.events[0].cashDividend < 0);
+  has(words('pp2-signal-gap', '代價是什麼'), ['12/04、12/09、12/10 和 12/22', '甲有 7 天碰到價位', '12/04 甲在 2,335 買進，乙在 2,305，收盤都是 2,260', '不是 Al Brooks 的回答']);
+  has(words('flow-depth', '最後有多少成交'), ['2.5% 到 4.2%', '3.2%', '0.24%', '38.7%', '不超過四分之一', '本站沒有資料']);
+  has(words('flow-footprint', '背離警示'), ['=AND(ID1.SG1 > 0, C > O)', '量差小於 0', '只會選到甲', '乙和丁', '討論串裡沒有人提到']);
+  for (const [name, values] of [['spring-lookback-count', ['3 次裡 1 次', '1 次裡 1 次']], ['sweep-against-random', ['−0.102R', '−0.197R']], ['posted-against-traded', ['3.2%', '38.7%']], ['delta-divergence-check', ['選到']], ['limit-fills-weaker-days', ['＋200', '−55', '一樣']]]) has(figureText(name), values);
 });

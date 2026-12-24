@@ -2,6 +2,40 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch148-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "威科夫、ICT、訂單流與價格行為各新增一節，共五節；例子盡量附上對照組。",
+      "articles": [],
+      "referencedArticles": [
+        "wyckoff-spring",
+        "ict-liquidity",
+        "flow-depth",
+        "flow-footprint",
+        "pp2-signal-gap"
+      ],
+      "sources": [
+        "https://www.mql5.com/en/blogs/post/782618",
+        "https://tradingedgejournal.com/blog/do-liquidity-sweeps-work/",
+        "https://backtrial.com/ict-smc-win-rate",
+        "https://holdouttrading.com/learn/liquidity-sweep-backtest/",
+        "https://statoasis.com/overfit/research/ict-backtest-what-survives",
+        "https://www.sec.gov/about/trade-order-volume-ratios",
+        "https://www.sec.gov/about/speed-equity-markets",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=86830",
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=53164",
+        "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/",
+        "https://www.brookstradingcourse.com/support-forum/trading-journals/good-entries-but-still-not-profitable/",
+        "https://www.brookstradingcourse.com/support-forum/13-always-in/always-in-and-follow-through/"
+      ],
+      "notes": [
+        "採用 12 個來源：MQL5、TradingEdge Journal、Backtrial、Holdout、StatOasis 各一篇，美國證券交易委員會兩篇，Sierra Chart 支援板兩串，Brooks 討論區三串。",
+        "略過：Cont 等人的委託流失衡論文先前已經收錄；Backtrex 的勝率文章沒有對照組。",
+        "取得失敗：Dcard 一篇拆解台指期高勝率策略的文章拒絕讀取。TradingView 這次沒有取得開啟的許可，有一篇訂單區塊統計沒有讀。"
+      ]
+    },
+    {
       "id": "content-batch147-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

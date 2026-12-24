@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="0 0 640 540" role="img" aria-labelledby="t d">
+<title id="t">找背離，條件要寫相反的方向</title>
+<desc id="d">四根假設的棒。討論串的公式只選到價格與量差同向的甲；提問者要找的是價格與量差相反的乙和丁。</desc>
+<rect width="640" height="540" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">找背離，條件要寫相反的方向</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">四根假設的棒，兩個條件各選到誰</text>
+<rect x="22" y="100" width="596" height="302" rx="16" fill="#fff"/>
+<text x="70" y="136" font-size="18" text-anchor="middle" fill="#4b5d6e">棒</text>
+<text x="168" y="136" font-size="18" text-anchor="middle" fill="#4b5d6e">價格</text>
+<text x="276" y="136" font-size="18" text-anchor="middle" fill="#4b5d6e">量差</text>
+<text x="418" y="136" font-size="18" text-anchor="middle" fill="#4b5d6e">討論串的公式</text>
+<text x="548" y="136" font-size="18" text-anchor="middle" fill="#4b5d6e">真的背離</text>
+<line x1="42" y1="152" x2="598" y2="152" stroke="#c3d0da" stroke-width="2"/>
+<text x="70" y="192" font-size="21" text-anchor="middle" font-weight="700">甲</text>
+<text x="168" y="192" font-size="20" text-anchor="middle">漲 5</text>
+<text x="276" y="192" font-size="20" text-anchor="middle">＋60</text>
+<text x="418" y="192" font-size="20" text-anchor="middle" font-weight="700" fill="#9b4a12">選到</text>
+<text x="548" y="192" font-size="20" text-anchor="middle" fill="#4b5d6e">—</text>
+<text x="70" y="248" font-size="21" text-anchor="middle" font-weight="700">乙</text>
+<text x="168" y="248" font-size="20" text-anchor="middle">漲 5</text>
+<text x="276" y="248" font-size="20" text-anchor="middle">−60</text>
+<text x="418" y="248" font-size="20" text-anchor="middle" fill="#4b5d6e">—</text>
+<text x="548" y="248" font-size="20" text-anchor="middle" font-weight="700" fill="#1f5d99">是</text>
+<text x="70" y="304" font-size="21" text-anchor="middle" font-weight="700">丙</text>
+<text x="168" y="304" font-size="20" text-anchor="middle">跌 5</text>
+<text x="276" y="304" font-size="20" text-anchor="middle">−60</text>
+<text x="418" y="304" font-size="20" text-anchor="middle" fill="#4b5d6e">—</text>
+<text x="548" y="304" font-size="20" text-anchor="middle" fill="#4b5d6e">—</text>
+<text x="70" y="360" font-size="21" text-anchor="middle" font-weight="700">丁</text>
+<text x="168" y="360" font-size="20" text-anchor="middle">跌 5</text>
+<text x="276" y="360" font-size="20" text-anchor="middle">＋60</text>
+<text x="418" y="360" font-size="20" text-anchor="middle" fill="#4b5d6e">—</text>
+<text x="548" y="360" font-size="20" text-anchor="middle" font-weight="700" fill="#1f5d99">是</text>
+<text x="30" y="442" font-size="19">公式：量差大於 0，而且收盤高於開盤。</text>
+<text x="30" y="474" font-size="20" font-weight="700">這是同方向。漲的背離，量差應該小於 0。</text>
+<text x="30" y="518" font-size="17" fill="#4b5d6e">價格與量差都是假設，用來檢查條件，不是實際成交。</text>
+</g>
+</svg>

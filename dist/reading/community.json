@@ -4,6 +4,269 @@
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
     {
+      "id": "brooks-forum-good-entries",
+      "platform": "Brooks Trading Course 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "Rodrigo、Abir Chatterjee、Vy A 等會員",
+      "title": "進場和 Al 差不多，為什麼還是不賺？",
+      "originalTitle": "Good Entries but still not Profitable",
+      "url": "https://www.brookstradingcourse.com/support-forum/trading-journals/good-entries-but-still-not-profitable/",
+      "published": "2025-03-04",
+      "dateNote": "討論自 2025-03-04 到 03-12。舊文新收錄。",
+      "summary": "提問者不設停利，等反向訊號才反手，獲利常常變成打平。會員逐根說明，那天是區間，用停損單追買再反手，容易兩邊都虧。",
+      "access": "實讀全串文字；附圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "提問者說明自己的規則，會員逐根回覆。",
+        "learning": "進場之前先決定怎麼出場，也先看清楚是不是區間。",
+        "limits": "會員的個人經驗；「九成相同」是提問者自己的估計。",
+        "engagement": "九位會員參與；頁面的觀看數與按讚不當成證明。"
+      },
+      "related": [
+        "pp2-target-trailing",
+        "bp2-range-location",
+        "practice-plan-not-stop-only"
+      ],
+      "tags": [
+        "出場",
+        "區間",
+        "反手"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "brooks-forum-stop-or-limit",
+      "platform": "Brooks Trading Course 公開討論區",
+      "kind": "community",
+      "language": "en",
+      "author": "Peyman、Kevin、Kevvy",
+      "title": "停損單進場，還是掛限價等拉回？",
+      "originalTitle": "Stop order vs Limit order",
+      "url": "https://www.brookstradingcourse.com/support-forum/general-trading-discussion/how-to-know-when-to-enter-using-a-stop-vs-limit/",
+      "published": "2024-09-04",
+      "dateNote": "討論自 2024-09-04 到 09-05。舊文新收錄。",
+      "summary": "一天 8 筆空單用停損單進場，幾乎沒賺；換一個趨勢日掛限價單，整天沒有成交。兩位會員說明自己怎麼選。",
+      "figure": {
+        "src": "images/study/limit-fills-weaker-days.svg",
+        "alt": "限價單買到的 12/04、12/09、12/10、12/22，收盤都比強勢棒低；沒買到的 11/24、11/30、12/17、12/18 收得更高，12/01 一樣。",
+        "caption": "本站原創練習圖：這 9 天，限價單買到的都收得更低。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀全串文字；附圖未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "提問者寫出筆數與兩種日子的差別。",
+        "learning": "等拉回比較便宜，但要把沒買到的日子也記下來。",
+        "limits": "會員經驗，沒有紀錄；不是 Al Brooks 或版主的回答。",
+        "engagement": "三位會員參與；頁面的觀看數與按讚不當成證明。"
+      },
+      "related": [
+        "pp2-signal-gap",
+        "bp2-breakout-followthrough",
+        "pa3-stop-execution"
+      ],
+      "tags": [
+        "限價單",
+        "停損單",
+        "進場"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "sierra-support-86830",
+      "platform": "Sierra Chart 公開支援板",
+      "kind": "community",
+      "language": "en",
+      "author": "rjhand99、John - SC Support",
+      "title": "背離警示的公式，實際在找什麼？",
+      "originalTitle": "Order flow 'indiocators'",
+      "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=86830",
+      "published": "2023-10-03",
+      "dateNote": "討論自 2023-10-03 到 10-11。舊文新收錄。",
+      "summary": "提問者要找價格上漲、量差為負的棒。客服給的公式卻是量差大於 0 且收漲。後來警示標錯，客服查到他用的是磚形圖。",
+      "figure": {
+        "src": "images/study/delta-divergence-check.svg",
+        "alt": "甲漲 5、量差 ＋60；乙漲 5、量差 −60；丙跌 5、量差 −60；丁跌 5、量差 ＋60。公式只選到甲，真的背離是乙和丁。",
+        "caption": "本站整理圖，不是原文的圖。"
+      },
+      "access": "實讀全串文字；截圖與圖表檔未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "公式與提問者的定義都寫得清楚，可以逐項對照。",
+        "learning": "設好警示之後，先用幾根已知答案的棒檢查。",
+        "limits": "公式方向的問題是本站的看法，討論串沒有提到；沒有任何績效。",
+        "engagement": "一位使用者與客服往返；這不是準確率。"
+      },
+      "related": [
+        "flow-footprint",
+        "flow-absorption",
+        "practice-tick-time-transfer"
+      ],
+      "tags": [
+        "量差",
+        "背離",
+        "警示"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "sec-orders-traded-2013",
+      "platform": "美國證券交易委員會（SEC）",
+      "kind": "author",
+      "language": "en",
+      "author": "SEC 職員分析",
+      "title": "每掛出 100 股，約 3 股成交",
+      "originalTitle": "Trade to Order Volume Ratios",
+      "url": "https://www.sec.gov/about/trade-order-volume-ratios",
+      "published": "2013-10-09",
+      "dateNote": "統計標示 2013-10-09。舊資料新收錄。",
+      "summary": "看得到的限價單，2013 年第二季平均只有 3.2% 的股數成交。ETF 這類商品平均 0.24%，因為掛單要一直跟著成分股改價。",
+      "figure": {
+        "src": "images/study/posted-against-traded.svg",
+        "alt": "一百格裡三格深藍，代表每掛出 100 股約 3 股成交；撤掉的單有 38.7% 在半秒內撤掉。",
+        "caption": "本站整理圖，不是原文的圖。"
+      },
+      "access": "實讀全文文字；互動圖表未操作。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "官方資料，寫明期間、算法與排除的項目。",
+        "learning": "掛單不見了，不一定是成交，要看成交紀錄。",
+        "limits": "2013 年的美國股票，不能直接套到台股或期貨。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "flow-depth",
+        "flow-absorption",
+        "ict-liquidity"
+      ],
+      "tags": [
+        "掛單",
+        "撤單",
+        "訂單流"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "backtrial-pattern-controls",
+      "platform": "Backtrial",
+      "kind": "author",
+      "language": "en",
+      "author": "Backtrial（未列個人作者）",
+      "title": "訂單區塊的勝率，和沒有訊號時差不多",
+      "originalTitle": "What is the win rate of ICT and SMC? We tested it",
+      "url": "https://backtrial.com/ict-smc-win-rate",
+      "published": "",
+      "dateNote": "頁面標示 2026-12-23 更新。",
+      "summary": "五分鐘圖的訂單區塊勝率 34.8%，沒有訊號的對照組 35.3%。十五分鐘圖的三棒失衡高 1.5 個百分點，扣掉手續費後仍然不賺。",
+      "access": "實讀全文文字；圖片未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "每種型態都列出筆數、對照組與誤差範圍。",
+        "learning": "看到勝率，先找同樣停損與目標的對照組。",
+        "limits": "只有比特幣與以太幣；頁面在推廣回測工具，本站沒有另外核對。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "ict-liquidity",
+        "ict-fvg",
+        "ict-event-rates"
+      ],
+      "tags": [
+        "ICT",
+        "訂單區塊",
+        "對照組"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tej-sweeps-against-random",
+      "platform": "TradingEdge Journal",
+      "kind": "author",
+      "language": "en",
+      "author": "Hank Fortuna",
+      "title": "掃過高低點，比隨機進場好，但還是虧",
+      "originalTitle": "Do Liquidity Sweeps Work? 16 Years of ES and NQ Tested",
+      "url": "https://tradingedgejournal.com/blog/do-liquidity-sweeps-work/",
+      "published": "2026-11-02",
+      "dateNote": "頁面標示 2026-11-02。",
+      "summary": "用十六年的期貨一分鐘資料測試。掃過高低點後進場，每筆平均 −0.102R；同樣停損與目標、隨機時間進場，每筆 −0.197R。",
+      "figure": {
+        "src": "images/study/sweep-against-random.svg",
+        "alt": "同一組停損與目標：掃過高低點後進場每筆平均 −0.102R，隨機時間進場每筆平均 −0.197R，兩者都虧。",
+        "caption": "本站整理圖，不是原文的圖。"
+      },
+      "access": "實讀全文文字；圖片未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "有隨機對照組、成本、筆數與分段檢查。",
+        "learning": "「比隨便進場好」和「賺錢」是兩個問題。",
+        "limits": "只測標普與那斯達克期貨；網站販售交易日誌軟體，本站沒有另外核對。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "ict-liquidity",
+        "ict-event-rates",
+        "pa3-winrate-uncertainty"
+      ],
+      "tags": [
+        "ICT",
+        "流動性",
+        "對照組"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "mql5-spring-324-variants",
+      "platform": "MQL5 部落格",
+      "kind": "author",
+      "language": "en",
+      "author": "Muhammad Karman Kadir",
+      "title": "324 組彈簧規則，前段最好的一組後來虧錢",
+      "originalTitle": "I Tested the Wyckoff Spring on 17 Years of Gold Data. Here Is What Happened.",
+      "url": "https://www.mql5.com/en/blogs/post/782618",
+      "published": "2026-11-30",
+      "dateNote": "頁面標示 2026-11-30。",
+      "summary": "作者把彈簧寫成 324 組規則，用黃金測試。四小時圖在前八年最好的一組每筆 +0.23R，到後面九年變成 −0.27R。",
+      "figure": {
+        "src": "images/study/spring-lookback-count.svg",
+        "alt": "看前 3、5、8、10 天的低點，分別找到 3、2、3、1 次跌破後收回；隔天收更高的都只有 12/16 那一次。",
+        "caption": "本站原創練習圖：看幾天算區間，彈簧的次數就不同。股價是台積電真實日線，假設的部分已在圖上標明；不是這篇來源的原圖、行情或績效。"
+      },
+      "access": "實讀全文文字；圖片未看。",
+      "translation": "提供繁中摘要，沒有全文翻譯。",
+      "review": {
+        "basis": "規則、週期與前後兩段資料都有寫明。",
+        "learning": "挑出最好的一組之後，要拿沒看過的資料再檢查。",
+        "limits": "只有黃金差價合約；作者販售自己的指標，本站沒有另外核對。",
+        "engagement": "本次沒有統計讀者評分；不另造評價。"
+      },
+      "related": [
+        "wyckoff-spring",
+        "pa3-research-register",
+        "wyckoff-template-uncertainty"
+      ],
+      "tags": [
+        "威科夫",
+        "彈簧",
+        "回測"
+      ],
+      "batch": 148,
+      "collected": "2026-12-24",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "bst-grimes-hundred-by-hand",
       "platform": "Better System Trader",
       "kind": "author",
@@ -4159,6 +4422,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 148,
+      "title": "第一百四十八批｜2026-12-24 對照組、掛單與限價單"
+    },
+    {
       "batch": 147,
       "title": "第一百四十七批｜2026-12-24 加碼與篩選條件"
     },
@@ -4316,20 +4583,20 @@
     }
   ],
   "intro": {
-    "heading": "三天全漲，可以說 100% 嗎？",
-    "text": "2026-12-24 加入三篇：停損移近後怎麼加碼、篩選條件最多幾個，以及寫系統之前先用筆做一百筆。",
+    "heading": "看到勝率，先問對照組",
+    "text": "2026-12-24 加入七篇：彈簧與掃流動性的長期測試、美國證管機構的掛單統計，以及 Sierra Chart 和 Brooks 討論區的三串討論。",
     "links": [
       {
-        "id": "pa3-research-register",
-        "label": "加到第三個條件，隔天全漲，可以用了嗎"
+        "id": "ict-liquidity",
+        "label": "掃過前高再收回，比隨便進場好嗎"
       },
       {
-        "id": "practice-risk-in-r",
-        "label": "停損移近之後，可以再加多少"
+        "id": "wyckoff-spring",
+        "label": "挑出最好的一組彈簧規則，後來還有用嗎"
       },
       {
-        "id": "pa3-session-contract",
-        "label": "調整過的價格能不能算漲跌幅"
+        "id": "pp2-signal-gap",
+        "label": "等拉回再買比較便宜，代價是什麼"
       }
     ]
   }

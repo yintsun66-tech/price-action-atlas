@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="t d">
+<title id="t">看幾天算區間，彈簧的次數就不同</title>
+<desc id="d">台積電 11/13 到 12/22。看前 3、5、8、10 天的低點，分別找到 3、2、3、1 次跌破後收回；隔天收更高的都只有 12/16。</desc>
+<rect width="640" height="560" rx="22" fill="#f0f5f9"/>
+<g font-family="system-ui, 'Microsoft JhengHei', 'PingFang TC', sans-serif" fill="#18394f">
+<text x="30" y="48" font-size="25" font-weight="700">看幾天算區間，彈簧的次數就不同</text>
+<text x="30" y="80" font-size="18" fill="#4b5d6e">台積電 11/13 到 12/22，跌破前幾天的低點又收回</text>
+<rect x="22" y="100" width="596" height="322" rx="16" fill="#fff"/>
+<text x="42" y="156" font-size="20" font-weight="700">看前 3 天</text>
+<rect x="166" y="122" width="84" height="52" rx="10" fill="#e3e9ee"/>
+<text x="208" y="155" font-size="19" text-anchor="middle">11/18</text>
+<rect x="260" y="122" width="84" height="52" rx="10" fill="#e3e9ee"/>
+<text x="302" y="155" font-size="19" text-anchor="middle">12/09</text>
+<rect x="354" y="122" width="84" height="52" rx="10" fill="#7fa9cf"/>
+<text x="396" y="155" font-size="19" text-anchor="middle" font-weight="700">12/16</text>
+<text x="598" y="156" font-size="19" text-anchor="end" font-weight="700">3 次裡 1 次</text>
+<text x="42" y="230" font-size="20" font-weight="700">看前 5 天</text>
+<rect x="166" y="196" width="84" height="52" rx="10" fill="#e3e9ee"/>
+<text x="208" y="229" font-size="19" text-anchor="middle">12/09</text>
+<rect x="260" y="196" width="84" height="52" rx="10" fill="#7fa9cf"/>
+<text x="302" y="229" font-size="19" text-anchor="middle" font-weight="700">12/16</text>
+<text x="598" y="230" font-size="19" text-anchor="end" font-weight="700">2 次裡 1 次</text>
+<text x="42" y="304" font-size="20" font-weight="700">看前 8 天</text>
+<rect x="166" y="270" width="84" height="52" rx="10" fill="#e3e9ee"/>
+<text x="208" y="303" font-size="19" text-anchor="middle">12/08</text>
+<rect x="260" y="270" width="84" height="52" rx="10" fill="#e3e9ee"/>
+<text x="302" y="303" font-size="19" text-anchor="middle">12/09</text>
+<rect x="354" y="270" width="84" height="52" rx="10" fill="#7fa9cf"/>
+<text x="396" y="303" font-size="19" text-anchor="middle" font-weight="700">12/16</text>
+<text x="598" y="304" font-size="19" text-anchor="end" font-weight="700">3 次裡 1 次</text>
+<text x="42" y="378" font-size="20" font-weight="700">看前 10 天</text>
+<rect x="166" y="344" width="84" height="52" rx="10" fill="#7fa9cf"/>
+<text x="208" y="377" font-size="19" text-anchor="middle" font-weight="700">12/16</text>
+<text x="598" y="378" font-size="19" text-anchor="end" font-weight="700">1 次裡 1 次</text>
+<text x="30" y="460" font-size="20" font-weight="700">藍色是隔天收更高的日子：四種都只有 12/16。</text>
+<text x="30" y="492" font-size="20" fill="#9b4a12">看前 10 天寫成 100%，其實只有一筆。</text>
+<text x="30" y="534" font-size="17" fill="#4b5d6e">資料來源：臺灣證券交易所（政府資料開放授權條款第 1 版）</text>
+</g>
+</svg>

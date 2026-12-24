@@ -213,7 +213,13 @@
       "src": "images/study/pp2-signal-gap-candle.svg",
       "alt": "台積電 11/27 收在最高價 2,180，隔天開 2,225。停損 2,130、目標 2,350；報酬風險比由 3.4 變成約 1.32。",
       "caption": "價格是台積電真實日線。棒形沒有變，改變的是隔天能買到的價格。"
-    }
+    },
+    "sourceCards": [
+      {
+        "id": "brooks-forum-stop-or-limit",
+        "label": "停損單進場，還是等拉回掛限價？"
+      }
+    ]
   },
   "flow-footprint": {
     "question": "Footprint 的買賣量差，到底在比較什麼？",
@@ -270,7 +276,13 @@
       "src": "images/study/flow-footprint-table.svg",
       "alt": "台積電 2,345 元：內盤 120 張、外盤 180 張，成交量差 ＋60 張，合計 300 張，外盤比 60%。",
       "caption": "2,345 元在 12/02 的真實高低之間；成交張數與方向是本站假設。"
-    }
+    },
+    "sourceCards": [
+      {
+        "id": "sierra-support-86830",
+        "label": "背離警示的公式，實際在找什麼"
+      }
+    ]
   },
   "brooks-candle-evidence": {
     "question": "一根收高的 K 棒，哪些能算出來，哪些仍不知道？",
@@ -1338,7 +1350,13 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜成交欄、更新序號與逐單涵蓋"
+    "advancedLabel": "進階｜成交欄、更新序號與逐單涵蓋",
+    "sourceCards": [
+      {
+        "id": "sec-orders-traded-2013",
+        "label": "掛出 100 股，約 3 股成交"
+      }
+    ]
   },
   "flow-absorption": {
     "question": "價格碰到 2,350，主動買進較多卻沒有越過，這個觀察支持什麼？",
@@ -1596,7 +1614,13 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階回測案例"
+    "advancedLabel": "進階回測案例",
+    "sourceCards": [
+      {
+        "id": "mql5-spring-324-variants",
+        "label": "324 組彈簧規則，前後兩段的結果"
+      }
+    ]
   },
   "pp2-intrabar-path": {
     "question": "同一根 K 棒碰到停利與停損，回測應怎麼判定？",
@@ -2068,7 +2092,17 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜時段邊界與前高穿越"
+    "advancedLabel": "進階｜時段邊界與前高穿越",
+    "sourceCards": [
+      {
+        "id": "tej-sweeps-against-random",
+        "label": "掃過高低點，和隨機進場比"
+      },
+      {
+        "id": "backtrial-pattern-controls",
+        "label": "訂單區塊的勝率，和沒有訊號時比"
+      }
+    ]
   },
   "ict-structure": {
     "question": "12/02 創高 2,350，回放時要等到哪一根收線才能確認它是擺動高點？",
