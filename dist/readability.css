@@ -70,3 +70,9 @@
 .reader-advanced>section{position:relative}
 .reader-advanced>section>h2:first-child{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .reader-advanced[open]>summary{font-size:23px;line-height:1.5;margin-bottom:14px}
+/* Reference sections of the home page start closed; home-sections.js opens them. */
+.home-collapsed>:not(.section-head):not(.home-section-toggle){display:none!important}
+.home-section-toggle{margin:4px 0 0;min-height:46px}
+.home-collapsed .section-head{margin-bottom:14px}
+section.home-collapsed{padding-block:34px}
+@media print{.home-section-toggle{display:none!important}}

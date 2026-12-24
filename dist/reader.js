@@ -102,7 +102,7 @@
     const license=a.license?'<section class="reader-license"><h2>本小節的重用授權</h2><p>'+esc(a.license.attribution)+'</p><p><strong>範圍：</strong>'+esc(a.license.scope)+'</p><p><strong>修改：</strong>'+esc(a.license.changes)+'</p><p>'+link(a.license.url,a.license.id)+' · '+link(a.license.sourceRevision,"固定原文版本")+' · '+link(a.license.history,"作者與修訂歷史")+'</p><p>此授權適用本篇節譯與附加說明，不將整個網站程式或其他作者教材一併變更授權。下載檔保留原文、譯文與署名，可依相同授權重用。</p></section>':"";
     const catalog = Object.keys(sourceLinks).length || a.courseRefs.length
       ? '<p><a href="#translation-article-'+esc(encodeURIComponent(a.id))+'">瀏覽本篇所有英文來源 →</a></p>' : "";
-    return catalog+'<h2 id="reader-provenance">查核與使用界線</h2><p>'+esc(a.provenance)+'</p><p><strong>翻譯狀態：</strong>'+esc(a.translationStatus)+'</p>'+sources+refs+license+'<p class="reader-revision">本頁版本 '+esc(a.revision)+' · 網站編輯與翻譯由 AI 協助，閱讀時請對照原始資料。<a href="#plan" data-reader-plan>返回原有學習任務 →</a></p>';
+    return catalog+'<h2 id="reader-provenance">查核與使用界線</h2><p>'+esc(a.provenance)+'</p><p><strong>翻譯狀態：</strong>'+esc(a.translationStatus)+'</p>'+sources+refs+license+'<p class="reader-revision">本頁版本 '+esc(a.revision)+' · 網站編輯與翻譯由 AI 協助，閱讀時請對照原始資料。<a href="#plan" data-reader-plan>返回學習任務 →</a></p>';
   }
   function diagram() {
     return '<figure class="reader-figure"><svg viewBox="0 0 680 150" role="img" aria-label="自編研究流程：事實、假說、失效條件、記錄結果"><rect x="8" y="30" width="140" height="80" rx="16" fill="#eef5ff"/><rect x="182" y="30" width="140" height="80" rx="16" fill="#eef5ff"/><rect x="356" y="30" width="140" height="80" rx="16" fill="#fff4e5"/><rect x="530" y="30" width="140" height="80" rx="16" fill="#eef6ef"/><g fill="#1d1d1f" font-size="19" text-anchor="middle" font-weight="700"><text x="78" y="76">觀察事實</text><text x="252" y="76">提出假說</text><text x="426" y="76">失效條件</text><text x="600" y="76">保留結果</text></g><g fill="#86868b" font-size="24"><text x="156" y="77">→</text><text x="330" y="77">→</text><text x="504" y="77">→</text></g></svg><figcaption>本網站自編示意流程，非作者原圖、交易訊號或績效證據。</figcaption></figure>';
@@ -180,7 +180,7 @@
     } catch(e) {
       if(token!==ticket)return;
       q("#reader-loading").replaceChildren();
-      const p=document.createElement("p");p.textContent="內容暫時無法載入（"+e.message+"）。原有學習計畫仍可使用。";
+      const p=document.createElement("p");p.textContent="內容暫時無法載入（"+e.message+"）。學習計畫仍可使用。";
       const retry=document.createElement("button");retry.className="btn secondary";retry.textContent="重新載入本篇";retry.addEventListener("click",()=>openArticle(id));
       q("#reader-loading").append(p,retry);
     }
@@ -222,9 +222,9 @@
     try{
       if(f.size>2000000)throw new Error("檔案超過 2 MB");
       const raw=JSON.parse(await f.text());
-      if(raw.application!=="price-action-atlas-reading"||raw.version!==1||!raw.records)throw new Error("這不是閱讀庫備份；原有 48 項任務請使用學習計畫的匯入");
+      if(raw.application!=="price-action-atlas-reading"||raw.version!==1||!raw.records)throw new Error("這不是閱讀庫備份；48 項任務請使用學習計畫的匯入");
       const merged=S.merge(state,raw,ids);state=merged;persist();renderCatalog();if(current)actions();
-      notice("已合併閱讀紀錄；不同筆記保留兩份，原有學習任務未變更。");
+      notice("已合併閱讀紀錄；不同筆記保留兩份，學習任務未變更。");
     }catch(err){notice("無法匯入："+err.message);}finally{e.target.value="";}
   });
   ["reading-search","reading-category","reading-state","reading-topic","reading-batch"].forEach(id=>q("#"+id).addEventListener(id==="reading-search"?"input":"change",()=>{limit=6;renderCatalog();}));
@@ -251,7 +251,7 @@
     }catch(e){
       globalThis.AtlasSiteMaps?.unavailable();
       notice("閱讀目錄暫時無法載入："+e.message);
-      q("#reading-grid").innerHTML='<div class="empty-state">請重新整理後再試。你仍可使用原有學習計畫與教材連結。</div>';
+      q("#reading-grid").innerHTML='<div class="empty-state">請重新整理後再試。你仍可使用學習計畫與教材連結。</div>';
     }
   }
   init();

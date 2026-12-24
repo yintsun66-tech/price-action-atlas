@@ -14,7 +14,7 @@ globalThis.AtlasMapData = {
         {
           "title": "六階段練習",
           "href": "#map",
-          "description": "原有十二單元與四十八項任務總覽。",
+          "description": "十二單元與四十八項任務總覽。",
           "tags": "課表 檢核"
         },
         {

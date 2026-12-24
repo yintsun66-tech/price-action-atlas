@@ -16,7 +16,7 @@
  function stageHTML(s){
   const next=s.steps.find(a=>!a.read),all=s.steps.length>0&&!next;
   const withAnswers=s.steps.filter(a=>root.AtlasReadingGuideData?.[a.id]?.check).length;
-  return '<div class="atlas-stage-intro"><span class="atlas-map-kicker">這一階段要回答</span><h3>'+E(s.title)+'</h3><p>'+E(s.question)+'</p><div class="atlas-map-output"><strong>留下的成果</strong><p>'+E(s.output)+'</p></div><a class="atlas-map-plan" href="#plan">搭配原有每週計畫 →</a></div><div class="atlas-stage-reading"><div class="atlas-stage-reading-head"><strong>精讀順序</strong><span>'+s.done+' / '+s.steps.length+' 已讀 · 約 '+s.minutes+' 分鐘</span></div><p class="atlas-map-fine atlas-map-answer-coverage">本階段 '+withAnswers+' / '+s.steps.length+' 篇附原創例題與答案；這是教材編排進度。</p><ol>'+s.steps.map((a,i)=>'<li><span class="atlas-map-step" aria-hidden="true">'+String(i+1).padStart(2,'0')+'</span><div><a href="'+articleHref(a.id)+'">'+E(a.title)+'</a><span class="atlas-map-reading-state">'+(a.read?'已標記已讀 ✓':'尚未標記已讀')+' · 約 '+E(a.minutes)+' 分鐘</span>'+(root.AtlasReadingGuideData?.[a.id]?.check?'<span class="atlas-map-example-badge">附例題、反例與答案</span>':'')+'</div></li>').join('')+'</ol>'+(s.steps.length?'<a class="btn primary" href="'+articleHref((next||s.steps[0]).id)+'">'+(all?'重讀本階段':'閱讀本階段下一篇')+' →</a>':'<p>這一階段的文章暫未載入，請從閱讀庫查找。</p>')+'<p class="atlas-map-fine">時間為文章標示合計，練習另計。</p></div>';
+  return '<div class="atlas-stage-intro"><span class="atlas-map-kicker">這一階段要回答</span><h3>'+E(s.title)+'</h3><p>'+E(s.question)+'</p><div class="atlas-map-output"><strong>留下的成果</strong><p>'+E(s.output)+'</p></div><a class="atlas-map-plan" href="#plan">搭配每週計畫 →</a></div><div class="atlas-stage-reading"><div class="atlas-stage-reading-head"><strong>精讀順序</strong><span>'+s.done+' / '+s.steps.length+' 已讀 · 約 '+s.minutes+' 分鐘</span></div><p class="atlas-map-fine atlas-map-answer-coverage">本階段 '+withAnswers+' / '+s.steps.length+' 篇附原創例題與答案；這是教材編排進度。</p><ol>'+s.steps.map((a,i)=>'<li><span class="atlas-map-step" aria-hidden="true">'+String(i+1).padStart(2,'0')+'</span><div><a href="'+articleHref(a.id)+'">'+E(a.title)+'</a><span class="atlas-map-reading-state">'+(a.read?'已標記已讀 ✓':'尚未標記已讀')+' · 約 '+E(a.minutes)+' 分鐘</span>'+(root.AtlasReadingGuideData?.[a.id]?.check?'<span class="atlas-map-example-badge">附例題、反例與答案</span>':'')+'</div></li>').join('')+'</ol>'+(s.steps.length?'<a class="btn primary" href="'+articleHref((next||s.steps[0]).id)+'">'+(all?'重讀本階段':'閱讀本階段下一篇')+' →</a>':'<p>這一階段的文章暫未載入，請從閱讀庫查找。</p>')+'<p class="atlas-map-fine">時間為文章標示合計，練習另計。</p></div>';
  }
  let current=null,selected=null,mounted=false;
  const q=s=>document.querySelector(s);
@@ -32,7 +32,7 @@
   q('#atlas-next-article').textContent=current.next?.title||'選一個階段，重做一次練習';
   q('#atlas-next-article').href=current.next?articleHref(current.next.id):'#learning-map';
   q('#atlas-next-context').textContent=current.next?'第 '+String(current.stages.findIndex(s=>s.id===current.nextStage)+1).padStart(2,'0')+' 階段 · 約 '+current.next.minutes+' 分鐘':'閱讀標記不代表理解或交易驗證通過。';
-  q('#atlas-map-status').textContent='沿用此瀏覽器的閱讀標記。開啟或收藏文章不會自動變成已讀。';
+  q('#atlas-map-status').textContent='使用此瀏覽器的閱讀標記。開啟或收藏文章不會自動變成已讀。';
  }
  function update(articles,records){current=model(articles,records);render();}
  function unavailable(){if(mounted)q('#atlas-map-status').textContent='閱讀進度暫時無法載入；下方文章連結與各階段完整清單仍可使用。';}

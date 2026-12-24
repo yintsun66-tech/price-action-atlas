@@ -1931,3 +1931,26 @@ test('長段落已拆短，兩個追蹤停損測試的數字在文章、圖與�
   // Per-trade result recomputed from the totals the author gives.
   assert.deepEqual([(88 / 2181).toFixed(2), (387 / 2181).toFixed(2)], ['0.04', '0.18']);
 });
+
+test('首頁專區預設收合，連結進入時展開；標題平實，沒有編輯過程的用語', () => {
+  const html = read('index.html'), script = read('home-sections.js');
+  assert.ok(html.indexOf('home-sections.js') < html.indexOf('chinese-data.js'), 'runs before the scripts that follow links');
+  for (const id of ['translation', 'community', 'schools', 'probabilities', 'media', 'books', 'map', 'plan', 'mentors', 'discovery', 'library', 'lab']) {
+    assert.ok(script.includes("'" + id + "'"), id);
+    assert.match(html, new RegExp('<section id="' + id + '"[^>]*>\\s*<div class="section-head">'), id);
+  }
+  assert.ok(read('readability.css').includes('.home-collapsed>:not(.section-head):not(.home-section-toggle)'));
+  const visible = html.replace(/<details class="card translation-coverage-note">[\s\S]*?<\/details>/g, '').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
+  for (const phrase of ['為微台日內研究', '也聽懂判斷', '讓文章有下一頁', '讓學習，有下一步', '也多問一層證據', '沿用原有', '原有六階段']) assert.ok(!visible.includes(phrase), phrase);
+  assert.ok(visible.includes('股價例子用台積電的真實日線'));
+});
+
+test('連到一張選讀卡時只多顯示那一張', () => {
+  const cards = Array.from({length:10}, (_, i) => ({id:'community-c' + i, hidden:false, textContent:'c' + i, dataset:{kind:'author', language:'en', batch:'1'}, scrollIntoView(){ this.seen = true; }}));
+  const control = value => ({value, textContent:'', hidden:false, addEventListener(){}}), parts = {search:control(''), kind:control('all'), language:control('all'), batch:control('all'), status:control(''), more:control(''), empty:control(''), reset:control(''), controls:control('')};
+  const context = {document:{getElementById:id => id === 'community' ? {querySelectorAll:() => cards} : parts[id.replace('community-', '')]}, location:{hash:'#community-c8'}, window:{addEventListener(){}}};
+  vm.runInNewContext(read('community.js'), context);
+  assert.deepEqual(cards.filter(card => !card.hidden).map(card => card.id), ['community-c0', 'community-c1', 'community-c2', 'community-c3', 'community-c8']);
+  assert.ok(cards[8].seen);
+  assert.match(parts.status.textContent, /顯示 5 \/ 10/);
+});
