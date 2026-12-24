@@ -339,7 +339,17 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜比較基準、價格精度與論壇的訊號棒爭論"
+    "advancedLabel": "進階｜比較基準、價格精度與論壇的訊號棒爭論",
+    "sourceCards": [
+      {
+        "id": "alphagold-hammer-baseline",
+        "label": "錘子線的比例，和平常的日子比"
+      },
+      {
+        "id": "bituzi-long-candle-2016",
+        "label": "長紅與長黑之後的平均漲幅"
+      }
+    ]
   },
   "louie-chart-notes": {
     "question": "新證據推翻看法時，筆記應該怎麼改？",
@@ -882,6 +892,10 @@
       {
         "id": "sierra-client-trigger-lifecycle",
         "label": "英文官方選段：哪些觸發仍由本機管理？"
+      },
+      {
+        "id": "ptt-program-trading-2025",
+        "label": "回測的滑價和實際差多少"
       }
     ],
     "related": [
@@ -1100,7 +1114,13 @@
     ],
     "editorialUpdated": "2026-12-24",
     "advancedFrom": 5,
-    "advancedLabel": "進階｜換月的成交帳"
+    "advancedLabel": "進階｜換月的成交帳",
+    "sourceCards": [
+      {
+        "id": "ptt-txf-roll-20y",
+        "label": "台指多單換月二十年的回測"
+      }
+    ]
   },
   "practice-journal-before-after": {
     "question": "網頁重新整理與後來的反轉，應增加交易，還是增加紀錄版本？",
@@ -1801,6 +1821,10 @@
       {
         "id": "finlab-atr-trailing-tw",
         "label": "台股選股加上追蹤停損，反而變差"
+      },
+      {
+        "id": "ptt-kd-breakout-2228",
+        "label": "2,228 次、勝率 29.35% 的回測"
       }
     ]
   },

@@ -198,7 +198,7 @@ test('停損觸發、價格R與限價未成交保持不同協定，基礎層保�
  const entry=tsmcDay('12-10').o,stop=tsmcDay('12-09').l-5,open=tsmcDay('12-11').o;
  assert.deepEqual([entry,stop,open,((entry-open)/(entry-stop)).toFixed(2)],[2160,2095,2010,'2.31']);
  assert.ok(g.check.answer.includes('先查委託有沒有送出、被接受'));assert.ok(g.check.answer.includes('部位可能還在'));
- const h=context.AtlasReadingGuide.compose(original(a),a);assert.equal((h.match(/class="reader-advanced"/g)||[]).length,3);
+ const h=context.AtlasReadingGuide.compose(original(a),a);assert.equal((h.match(/class="reader-advanced"/g)||[]).length,a.sections.length-guides[a.id].advancedFrom);
  assert.ok(h.indexOf('id="reader-section-4"')<h.indexOf('class="reader-advanced"'));
  // Same day, two trigger sources: the low passes 1,970, the close does not.
  const trigger=a.caseQuiz.find(quiz=>quiz.question.startsWith('另一張賣出停損價'));
@@ -1135,7 +1135,8 @@ test('K 棒證據：台積電 12/21 同一根日線放在兩種背景，正文�
   assert.ok(guide.editorialUpdated >= '2026-12-22');
   assert.equal(guide.advancedFrom, 5);
   assert.deepEqual(guide.table.rows.map(row => row[1]), ['2,200 − 2,145 = 55', '2,195 − 2,160 = 35', '2,200 − 2,195 = 5', '2,160 − 2,145 = 15']);
-  assert.deepEqual(article.sections.map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、', '進階', '進階', '進階', '進階']);
+  assert.deepEqual(article.sections.slice(0, 5).map(section => section.heading.slice(0, 2)), ['一、', '二、', '三、', '四、', '五、']);
+  assert.ok(article.sections.slice(5).every(section => section.heading.startsWith('進階｜')));
 
   // 第二節與第五節沿用導讀表的同一根棒。
   const two = article.sections[1].paragraphs.join('');
@@ -1167,8 +1168,8 @@ test('K 棒證據：台積電 12/21 同一根日線放在兩種背景，正文�
   vm.runInNewContext(read('reader-figures.js'), renderer);
   assert.match(renderer.AtlasFigures.render(article, 1), /candle-two-backgrounds\.svg/);
 
-  assert.equal(article.caseQuiz.length, 7);
-  assert.deepEqual(article.caseQuiz.map(quiz => quiz.answerIndex), [1, 0, 2, 1, 1, 0, 1]);
+  assert.ok(article.caseQuiz.length >= 7);
+  assert.deepEqual(article.caseQuiz.slice(0, 7).map(quiz => quiz.answerIndex), [1, 0, 2, 1, 1, 0, 1]);
   assert.match(article.caseQuiz[2].explanation, /陰線不等於失敗/);
   const advanced = article.sections[7];
   assert.match(advanced.heading, /好買點不一定是好訊號棒/);
@@ -1313,7 +1314,7 @@ test('停損觸發之後：限價等待的取捨用 12/11 至 12/17 的日線算
   assert.match(waited, /限價保護的是成交價，不是虧損的上限/);
   assert.match(article.sections[0].paragraphs[0], /CME Group 的教材/);
   assert.match(article.sections[0].paragraphs[2], /美國金融業監管局/);
-  assert.equal(article.caseQuiz.length, 5);
+  assert.ok(article.caseQuiz.length >= 5);
   const staged = article.caseQuiz.filter(quiz => quiz.afterBar != null);
   assert.deepEqual(staged.map(quiz => quiz.afterBar), [4, 4, 7, 8]);
   assert.match(staged[1].choices[staged[1].answerIndex], /150 元、約 2\.31R/);
@@ -2129,4 +2130,31 @@ test('停止單與限價單的例子由日線算出，分類誤差的數字可�
   has(words('flow-footprint', '八成是對的'), ['76.4%', '77.66%', '81.05%', '量差 ＋36', '量差 −12', '量差 ＋108', '沒有讀全文']);
   has(figureText('misclassified-delta'), ['＋36', '−12', '＋108']); has(figureText('order-side-of-price'), ['買進停止單', '賣出限價單', '買進限價單', '賣出停止單', '2,205']);
   assert.ok(articles.find(item => item.id === 'brooks-order-intent').courseRefs.some(ref => ref.unit === '32A' && ref.topic === '訂單' && ref.relation === '相關主題補讀'));
+});
+
+test('中文作者的統計：運氣的機會、每點金額與滑價都可以重算', () => {
+  const {atLeast, three, sizes, slip, ten} = require('../scripts/study-figures-batch155.cjs');
+  const words = (id, heading) => articles.find(item => item.id === id).sections.find(item => item.heading.includes(heading)).paragraphs.join('');
+  const has = (text, values) => { for (const value of values) assert.ok(text.includes(value), value); };
+  assert.equal(Math.round(13 / 19 * 100), 68); assert.equal(Math.round(18 / 34 * 100), 53); assert.equal(Math.round(atLeast(19, 13, .57) * 100), 22);
+  assert.deepEqual([three.length, three.filter(item => item.higher).length, three.filter(item => item.long).length], [25, 12, 4]);
+  assert.equal(three.at(-1).date, '12-17');
+  has(words('brooks-candle-evidence', '錘子線'), ['19 次，13 次收高', '約 55%', '約 57%', '約 22%', '0.177%', '0.1854%', '長紅有 4 天', '有 12 天，48%', '都沒有計入手續費']);
+  assert.deepEqual(sizes.map(row => row[2]), [787600, 196900, 39380]);
+  assert.equal(((1 + 7492 * 200 / 2e6) ** (1 / 20) * 100 - 100).toFixed(2), '2.84'); assert.equal(Math.round(7492 / 241), 31);
+  has(words('school-market-fit', '二十年'), ['7,492 點', '241 個月', '約 149.8 萬元', '787,600 元', '乘 50 的結果', '2.84%', '沒有另外核對期交所資料']);
+  assert.deepEqual([slip.kept, slip.lost, 12 - 14], [4, -8, -2]);
+  assert.deepEqual([ten.reduce((x, y) => x + y, 0), ten.filter(item => item !== -90).reduce((x, y) => x + y, 0)], [-60, 30]);
+  has(words('pa3-stop-execution', '滑價設 4 點'), ['每筆賠 8 點', '賠 1,600 元', '合計 −60 點', '變成 ＋30 點', '不能當成獲利證明']);
+  assert.equal(((1 - .2935) / .2935).toFixed(2), '2.41');
+  has(words('pp2-target-trailing', '勝率只有三成'), ['2,228 次，勝率 29.35%', '2.41 倍', '11.6%']);
+  has(figureText('points-to-money'), ['787,600', '196,900', '39,380']); has(figureText('pattern-against-ordinary-days'), ['68%', '53%', '57%', '55%']); has(figureText('slippage-assumption'), ['＋4 點', '−8 點']);
+});
+
+test('全形加號和後面的數字留在同一行', () => {
+  const context = {};
+  vm.runInNewContext(read('chinese-data.js'), context); vm.runInNewContext(read('chinese.js'), context);
+  assert.match(context.AtlasZh.paragraph('量差 ＋60 會變成 ＋1,036。'), /<span class="reader-number">＋60<\/span> 會變成 <span class="reader-number">＋1,036<\/span>/);
+  assert.equal(context.AtlasZh.text('量差 ＋60'), '量差 ＋60');
+  assert.match(read('readability.css'), /\.reader-number\{white-space:nowrap\}/);
 });

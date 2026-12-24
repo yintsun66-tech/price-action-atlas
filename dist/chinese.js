@@ -44,7 +44,9 @@
   return source.replace(all,(_,pre,key,offset)=>key.toLowerCase()==='price action'&&source.slice(offset+pre.length+key.length).startsWith(' Atlas')?pre+key:mark(pre,folded[key.toLocaleLowerCase()],key,offset)).replace(/([㐀-鿿　-〿＀-￯])[ \t]+\u0001/g,'$1\u0001').replace(/\u0002[ \t]+(?=[㐀-鿿　-〿＀-￯])/g,'\u0002').replace(/[\u0001\u0002]/g,'').replace(/^([^｜]+)\s*｜\s*\1$/, '$1').replace(/主課程版（主課程）/g,'主課程版').replace(/芝加哥商業交易所\s*交易所/g,'芝加哥商業交易所').replace(/三棒失衡區間\s*三棒失衡/g,'三棒失衡區間').replace(/三棒\s*三棒失衡區間/g,'三棒失衡區間');
  }
  function original(value,label='展開英文用語與原版文字') {return '<details class="zh-original"><summary>'+E(label)+'</summary><div lang="en">'+E(value)+'</div></details>';}
- function paragraph(value,glossary=[]){const translated=text(value,glossary);return '<p lang="zh-Hant">'+E(translated)+'</p>'+(translated!==String(value)?original(value):'');}
+ // A full-width plus sign may end a line, so it is kept on the same line as its number.
+ const signed=html=>html.replace(/＋\d[\d,.]*/g,'<span class="reader-number">$&</span>');
+ function paragraph(value,glossary=[]){const translated=text(value,glossary);return '<p lang="zh-Hant">'+signed(E(translated))+'</p>'+(translated!==String(value)?original(value):'');}
  function list(values,glossary=[]){return '<ul>'+values.map(v=>'<li>'+E(text(v,glossary))+(text(v,glossary)!==String(v)?original(v):'')+'</li>').join('')+'</ul>';}
  function title(r){return titles[r.id]?.titleZh||text(r.title);}
  function resource(r){

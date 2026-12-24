@@ -2,6 +2,32 @@
   "version": 1,
   "batches": [
     {
+      "id": "content-batch155-20261224",
+      "collected": "2026-12-24",
+      "updated": "2026-12-24",
+      "timezone": "Asia/Taipei",
+      "description": "讀了五篇中文作者自己做的統計與回測，新增三節，並核對其中的算式。",
+      "articles": [],
+      "referencedArticles": [
+        "brooks-candle-evidence",
+        "school-market-fit",
+        "pa3-stop-execution",
+        "pp2-target-trailing"
+      ],
+      "sources": [
+        "https://vocus.cc/article/6ad06b58fd89780001c93091",
+        "https://www.bituzi.com/2016/06/r-k.html",
+        "https://www.ptt.cc/bbs/Option/M.1541335657.A.670.html",
+        "https://www.ptt.cc/bbs/Stock/M.1653912033.A.DA2.html",
+        "https://www.ptt.cc/bbs/Stock/M.1766918322.A.F8C.html"
+      ],
+      "notes": [
+        "採用：方格子一篇、幣圖誌一篇、PTT 期權板一篇（上下兩篇）、PTT 股票板兩篇。",
+        "更正先前的紀錄：PTT 對網頁擷取工具回應 403，但用瀏覽器可以正常開啟，不是無法讀取。",
+        "略過：PTT 股票板一篇介紹模擬看盤遊戲的文章，沒有可以核對的數據。"
+      ]
+    },
+    {
       "id": "content-batch154-20261224",
       "collected": "2026-12-24",
       "updated": "2026-12-24",

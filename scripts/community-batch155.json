@@ -1,0 +1,171 @@
+[
+  {
+    "id": "alphagold-hammer-baseline",
+    "platform": "方格子",
+    "kind": "author",
+    "author": "淘金脈絡",
+    "title": "錘子線 68% 會漲，平常的日子呢？",
+    "originalTitle": "不是 K 線沒用，是你踩中這 7 個新手致命盲區！看圖前先改掉這些虧錢習慣｜K 線 #11",
+    "url": "https://vocus.cc/article/6ad06b58fd89780001c93091",
+    "published": "2026-12-11",
+    "dateNote": "2026-12-11 發布，2026-12-24 更新。",
+    "summary": "作者統計 11 檔人工智慧股：錘子線 19 次，五天後 68% 收高；多頭吞噬 34 次，53%。他也列出平常的日子是 55%，並說錘子線的結果很可能只是運氣。",
+    "figure": {
+      "src": "images/study/pattern-against-ordinary-days.svg",
+      "alt": "五個交易日後收得更高的比例：錘子線 19 次 68%，多頭吞噬 34 次 53%，下跌中的每一天 57%，全部交易日 55%。",
+      "caption": "本站依作者公布的數字整理，不是原文的圖。"
+    },
+    "access": "實讀全文文字；圖片未看。",
+    "related": [
+      "brooks-candle-evidence",
+      "ict-event-rates",
+      "pa3-winrate-uncertainty"
+    ],
+    "tags": [
+      "K 線型態",
+      "對照組",
+      "台股"
+    ],
+    "language": "zh-Hant",
+    "translation": "中文文章，本站只做摘要。",
+    "review": {
+      "basis": "有次數、期間、定義，也列出對照。",
+      "learning": "看到型態的勝率，先找平常的日子是多少。",
+      "limits": "沒有計入交易成本；11 檔股票常一起漲跌。頁面標示含人工智慧應用內容，並推廣作者的免費手冊。",
+      "engagement": "本次沒有統計讀者評分；不另造評價。"
+    }
+  },
+  {
+    "id": "bituzi-long-candle-2016",
+    "platform": "幣圖誌",
+    "kind": "author",
+    "author": "幣圖誌（頁面沒有列出個人作者）",
+    "title": "長紅之後會漲，長黑之後呢？",
+    "originalTitle": "使用R語言當自己的股市分析師 -- K線型態是否具有預測性?",
+    "url": "https://www.bituzi.com/2016/06/r-k.html",
+    "published": "2016-06",
+    "dateNote": "網址標示 2016 年 6 月；頁面沒有寫日期。舊文新收錄。",
+    "summary": "用加權指數 2007 到 2016 年的日線統計。長紅棒三天後平均漲 0.177%，長黑棒三天後也平均漲 0.1854%。空頭吞噬只出現 10 次，之後的平均報酬幾乎都是正的。",
+    "access": "實讀全文文字；四張統計圖未看。",
+    "related": [
+      "brooks-candle-evidence",
+      "pa3-research-register"
+    ],
+    "tags": [
+      "K 線型態",
+      "加權指數",
+      "統計"
+    ],
+    "language": "zh-Hant",
+    "translation": "中文文章，本站只做摘要。",
+    "review": {
+      "basis": "寫出每種型態的定義、期間與次數。",
+      "learning": "相反的兩種棒，之後的平均漲幅幾乎一樣，要先問平常是多少。",
+      "limits": "沒有列出全部日子的比例，也沒有計入成本。",
+      "engagement": "本次沒有統計讀者評分；不另造評價。"
+    }
+  },
+  {
+    "id": "ptt-txf-roll-20y",
+    "platform": "PTT Option",
+    "kind": "community",
+    "author": "kjhkj",
+    "title": "台指多單換月二十年：先檢查每點乘多少",
+    "originalTitle": "[心得]台指多單無腦轉倉20年完整回測（上）（下）",
+    "url": "https://www.ptt.cc/bbs/Option/M.1541335657.A.670.html",
+    "published": "2018-11-04",
+    "dateNote": "上篇 2018-11-04，下篇 2018-11-07。舊文新收錄。",
+    "summary": "每個月結算日買進下個月的台指期，241 個月每口累積 7,492 點。文中有一處把大台的虧損乘成小台的金額，結論因此相反。",
+    "figure": {
+      "src": "images/study/points-to-money.svg",
+      "alt": "虧 3,938 點：大台 787,600 元、小台 196,900 元、微台 39,380 元；大台超過 50 萬元本金。",
+      "caption": "點數來自文章，金額由本站計算，不是原文的圖。"
+    },
+    "access": "實讀兩篇正文與頁面上的推文；圖片未看。",
+    "related": [
+      "school-market-fit",
+      "pa3-session-contract",
+      "practice-risk-in-r"
+    ],
+    "tags": [
+      "台指期",
+      "換月",
+      "每點金額"
+    ],
+    "language": "zh-Hant",
+    "translation": "中文文章，本站只做摘要。",
+    "review": {
+      "basis": "寫出進出場規則、期間、月數與每年的點數。",
+      "learning": "點數換成錢之前，先查契約每點多少元。",
+      "limits": "沒有列出手續費、稅與滑價；本站沒有另外核對期交所資料。",
+      "engagement": "推文意見不一：有人肯定，也有人質疑起點與終點。推文數不當成證明。"
+    }
+  },
+  {
+    "id": "ptt-kd-breakout-2228",
+    "platform": "PTT Stock",
+    "kind": "community",
+    "author": "niji5143",
+    "title": "七個條件找起漲點，2,228 次後輸給大盤",
+    "originalTitle": "[請益] 用簡單KD指標及均線回測多頭市場成效",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1653912033.A.DA2.html",
+    "published": "2022-05-30",
+    "dateNote": "2022-05-30 發文，05-31 最後編輯。舊文新收錄。",
+    "summary": "用 KD、均線、量與 20 日新高等條件選台股，測了三組。勝率都不到三成，報酬輸給大盤，作者自己說還不如隨便選股抱著。",
+    "access": "實讀正文與頁面上的推文；圖片未看。",
+    "related": [
+      "pp2-target-trailing",
+      "pa3-research-register",
+      "pa3-anti-playbook"
+    ],
+    "tags": [
+      "KD",
+      "均線",
+      "回測"
+    ],
+    "language": "zh-Hant",
+    "translation": "中文文章，本站只做摘要。",
+    "review": {
+      "basis": "列出全部進場條件、出場規則、次數與勝率，也公布不好的結果。",
+      "learning": "加條件之前，先和大盤比。",
+      "limits": "只有過去三年的多頭；沒有寫是否扣成本。",
+      "engagement": "推文有人提醒，參數太多容易過度配適。推文數不當成證明。"
+    }
+  },
+  {
+    "id": "ptt-program-trading-2025",
+    "platform": "PTT Stock",
+    "kind": "community",
+    "author": "danielar",
+    "title": "回測滑價設 3 到 5 點，實際遇過超過 10 點",
+    "originalTitle": "[心得] 2025台指期程式交易＋選擇權年報",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1766918322.A.F8C.html",
+    "published": "2025-12-28",
+    "dateNote": "2025-12-28 發文，當天有編輯。舊文新收錄。",
+    "summary": "作者說明用買來的策略交易台指期的過程：槓桿太大時回落很快、滑價比回測大、最佳化常常只是避開一兩筆大虧。",
+    "figure": {
+      "src": "images/study/slippage-assumption.svg",
+      "alt": "平均每筆：不計滑價 ＋12 點，進出場各滑 4 點剩 ＋4 點，各滑 10 點變成 −8 點。",
+      "caption": "本站用假設的點數計算，不是原文的圖。"
+    },
+    "access": "實讀正文；推文只讀到前半，對帳單圖片未看。",
+    "related": [
+      "pa3-stop-execution",
+      "pa3-research-register",
+      "practice-plan-not-stop-only"
+    ],
+    "tags": [
+      "滑價",
+      "程式交易",
+      "最佳化"
+    ],
+    "language": "zh-Hant",
+    "translation": "中文文章，本站只做摘要。",
+    "review": {
+      "basis": "寫出成本項目、回落幅度與自己改過的地方。",
+      "learning": "回測的滑價，要用實際遇過的數字再算一次。",
+      "limits": "網友自述的獲利，本站沒有核對，不當成證明；只有兩年。文章說明有請人工智慧協助整理。",
+      "engagement": "推文有人提醒，才跑兩年，可能還沒遇到不利的盤勢。推文數不當成證明。"
+    }
+  }
+]

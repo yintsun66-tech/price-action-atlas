@@ -5,7 +5,7 @@
  // In the narrow columns of a phone table, a price stays on the same line as its one-character label or its sign (收 2,125, ＋70).
  const cell=v=>E(v).replace(/(^|[^\u4e00-\u9fff])([開高低收約]) (?=−?\d)(?!\d\d\/)/g,'$1$2\u00a0').replace(/[＋+](?=\d)|UTC−(?=\d)/g,'$&\u2060');
  // A line break in a guide text starts a new paragraph.
- const P=(v,attributes='',lead='')=>String(v??'').split('\n').map((x,i)=>'<p'+attributes+'>'+(i?'':lead)+E(x)+'</p>').join('');
+ const P=(v,attributes='',lead='')=>String(v??'').split('\n').map((x,i)=>'<p'+attributes+'>'+(i?'':lead)+E(x).replace(/＋\d[\d,.]*/g,'<span class="reader-number">$&</span>')+'</p>').join('');
  const guides=globalThis.AtlasReadingGuideData||{};
  function compose(html,a){
   const g=guides[a.id]||{}, takeaway=g.takeaway||a.keyPoints[0];
