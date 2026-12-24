@@ -2265,6 +2265,21 @@ test('時段、假突破與回測三節：隨機模擬與期望值都可以重�
   has(figureText('judas-swing-beside-chance'), ['48.9%', '46%', '25%']); has(figureText('extremes-by-half-hour'), ['43%', '9:00', '13:00']); has(figureText('waiting-for-the-retest'), ['＋0.17R', '＋0.08R']);
 });
 
+test('常見說法查證表：每一列連到對的章節，數字和章節一致', () => {
+  const {groups, locate, count} = require('../scripts/build-claims.cjs'), page = read('index.html'), rows = groups.flatMap(group => group.claims);
+  assert.equal(count, rows.length); assert.ok(count >= 35); assert.equal(new Set(rows.map(row => row.claim)).size, count);
+  for (const row of rows) {
+    const {index} = locate(row, id => articles.find(item => item.id === id));
+    assert.ok(page.includes('<a href="#read/' + row.article + '/' + index + '"><span class="claim-said">「' + row.claim + '」'), row.claim);
+    assert.ok(row.verdict.length <= 10, row.verdict); assert.match(row.result, /\d/);
+  }
+  // A figure that the section does not give stops the build.
+  assert.throws(() => locate({...rows[0], result:'99.9% 會漲。'}, id => articles.find(item => item.id === id)), /does not give 99\.9%/);
+  assert.throws(() => locate({...rows[0], heading:'沒有這一節'}, id => articles.find(item => item.id === id)), /No such section/);
+  assert.ok(page.includes('「差不多」不等於「證明沒有用」')); assert.ok(page.includes('<a href="#claims"><strong>帶著問題找答案</strong>'));
+  const reader = read('reader.js'); assert.ok(reader.includes('showSection(section)')); assert.ok(reader.includes('← 常見說法'));
+});
+
 test('全形加號和後面的數字留在同一行', () => {
   const context = {};
   vm.runInNewContext(read('chinese-data.js'), context); vm.runInNewContext(read('chinese.js'), context);

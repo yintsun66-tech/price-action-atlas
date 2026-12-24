@@ -158,7 +158,15 @@
     });
     body.setAttribute("aria-labelledby","reader-tab-"+name);
   }
-  async function openArticle(id) {
+  /* A link such as #read/pa3-stop-execution/9 opens the lesson at that section, inside a closed advanced part if need be. */
+  function showSection(index) {
+    const target=document.getElementById("reader-section-"+index);if(!target)return false;
+    let parent=target.parentElement;while(parent&&parent!==dialog){if(parent.tagName==="DETAILS")parent.open=true;parent=parent.parentElement;}
+    const shown=target.closest("details")||target;shown.scrollIntoView({block:"start"});
+    const heading=target.querySelector("h2");if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}
+    return true;
+  }
+  async function openArticle(id,section=null) {
     const found=manifest.find(a=>a.id===id), token=++ticket;
     if (!dialog.open) { opener=document.activeElement; dialog.showModal(); document.documentElement.classList.add("reader-open"); }
     q("#reader-document").hidden=true; q("#reader-loading").hidden=false;
@@ -176,23 +184,32 @@
       q('[data-reader-tab="cases"]').hidden=!a.caseQuiz?.length;
       q("#reader-license-download").hidden=!a.license;
       q("#reader-loading").hidden=true; q("#reader-document").hidden=false;
-      actions(); renderTab("guide"); dialog.scrollTop=0; q("#reader-title").focus({preventScroll:true});
+      actions(); renderTab("guide"); dialog.scrollTop=0;
+      if(section===null||!showSection(section))q("#reader-title").focus({preventScroll:true});
     } catch(e) {
       if(token!==ticket)return;
       q("#reader-loading").replaceChildren();
       const p=document.createElement("p");p.textContent="內容暫時無法載入（"+e.message+"）。學習計畫仍可使用。";
-      const retry=document.createElement("button");retry.className="btn secondary";retry.textContent="重新載入本篇";retry.addEventListener("click",()=>openArticle(id));
+      const retry=document.createElement("button");retry.className="btn secondary";retry.textContent="重新載入本篇";retry.addEventListener("click",()=>openArticle(id,section));
       q("#reader-loading").append(p,retry);
     }
   }
   function route() {
     if(!manifestReady)return;
     if(location.hash.startsWith("#read/")){
-      const id=location.hash.slice(6);
-      if(current?.id!==id)openArticle(id);
+      const [id,part]=location.hash.slice(6).split("/"),section=/^\d+$/.test(part||"")?Number(part):null;
+      if(current?.id!==id)openArticle(id,section);
+      else if(section!==null){if(activeTab!=="guide")renderTab("guide");showSection(section);}
     } else if(dialog.open){ticket++;dialog.close();}
   }
-  function goCatalog() { location.hash="reading"; route(); }
+  /* A lesson opened from the table of claims goes back to that table, and the button says so. */
+  let origin="reading";
+  function setOrigin(name){origin=name;q("#reader-back").textContent=name==="claims"?"← 常見說法":"← 閱讀庫";}
+  document.addEventListener("click",e=>{
+    const from=e.target.closest?.('a[href^="#read/"]');if(!from||dialog.contains(from))return;
+    setOrigin(from.closest("#claims")?"claims":"reading");
+  },true);
+  function goCatalog() { const back=origin;setOrigin("reading");location.hash=back; route(); }
   qa("[data-reader-tab]").forEach(b=>{
     b.id="reader-tab-"+b.dataset.readerTab;b.setAttribute("aria-controls","reader-body");
     b.addEventListener("click",()=>renderTab(b.dataset.readerTab));
@@ -247,7 +264,7 @@
       else q("#reading-route-grid").innerHTML=(data.paths||[]).map(p=>'<div><strong>'+esc(p.title)+'</strong><p>'+esc(p.description)+'</p>'+p.ids.filter(id=>ids.includes(id)).map((id,i)=>'<a href="#read/'+id+'">'+(i+1)+'．'+esc(manifest.find(a=>a.id===id).title)+' →</a>').join('<br>')+'</div>').join("");
       manifestReady=true;q("#reader-start").href="#read/"+(learningPaths[0]?.steps[0]?.id||ids[0]);renderCatalog();route();
       // Catalog routes add height above this section. Resolve its initial deep link afterwards.
-      if(["#probabilities","#schools","#community","#site-map","#learning-map","#map","#plan","#journal"].includes(location.hash)||location.hash.startsWith("#community-"))q(location.hash)?.scrollIntoView({block:"start"});
+      if(["#probabilities","#schools","#community","#site-map","#learning-map","#map","#plan","#journal","#claims"].includes(location.hash)||location.hash.startsWith("#community-"))q(location.hash)?.scrollIntoView({block:"start"});
     }catch(e){
       globalThis.AtlasSiteMaps?.unavailable();
       notice("閱讀目錄暫時無法載入："+e.message);

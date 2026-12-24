@@ -1,0 +1,51 @@
+[
+  {"title":"K 線與型態", "claims":[
+    {"claim":"錘子線出現後，多半會漲", "verdict":"次數太少", "result":"11 檔股票裡只出現 19 次，五天後 68% 收高；平常的下跌日也有約 57%。", "article":"brooks-candle-evidence", "heading":"錘子線有 68% 會漲"},
+    {"claim":"錘子線看漲，吊人線看跌", "verdict":"兩種都偏跌", "result":"2,277 檔美股裡，隔天上漲的比例，錘子線 45%，吊人線約 35%。", "article":"brooks-candle-evidence", "heading":"錘子線和吊人線形狀一樣"},
+    {"claim":"有些型態的成功率超過八成", "verdict":"只有 7 次", "result":"成功率 84% 的型態只出現過 7 次；88 種型態全部平均是 51%。", "article":"practice-pattern-laboratory", "heading":"勝率 84% 的型態"},
+    {"claim":"連漲三天，明天該跌了", "verdict":"和平常差不多", "result":"道瓊工業指數 1926 到 1985 年的上升走勢裡，連漲 3 天後，隔天仍有 54% 上漲，平常是 59%。", "article":"bp2-breakout-followthrough", "heading":"連漲三天了"},
+    {"claim":"創新高又跌回前高之下，趨勢就反轉", "verdict":"不到一半", "result":"468 檔美股裡，這種高點之後，跌得比平常多的只有 42%。", "article":"bp2-reversal-evidence", "heading":"創新高又跌回前高之下"},
+    {"claim":"1-2-3 三個條件到齊，趨勢就變了", "verdict":"看從哪裡量", "result":"101 個例子裡，73% 從最低點漲了 20% 以上；台積電的例子，從條件到齊那天算，最多只再漲 3.1%。", "article":"bp2-reversal-evidence", "heading":"1-2-3 三個條件"}
+  ]},
+  {"title":"支撐、壓力與回檔", "claims":[
+    {"claim":"畫好的支撐壓力，價格比較容易反彈", "verdict":"只多一點", "result":"外匯業者公布的價位平均反彈 60.8%，隨機挑的價位也有 56.2%。", "article":"licensed-support-resistance", "heading":"公布的支撐壓力"},
+    {"claim":"每天公布的點位很準", "verdict":"亂算的更近", "result":"公布的點位和當天最高價平均差 28.85 點；用開盤價加減 30 點，只差 18.27 點。", "article":"licensed-support-resistance", "heading":"亂算的點位"},
+    {"claim":"回檔常停在 38.2%、50%、61.8%", "verdict":"沒有特別多", "result":"176 次回檔裡，38.2% 附近 13 次，旁邊的 41% 有 14 次。", "article":"brooks-pullback-language", "heading":"38.2%、50%、61.8%"},
+    {"claim":"布林通道裡有 95% 的價格", "verdict":"不是 95%", "result":"兩倍標準差不能直接換成 95% 的機率；五天的通道如果包含今天，永遠不可能收在通道外。", "article":"bp2-trend-channel", "heading":"布林通道的兩倍標準差"},
+    {"claim":"停損單常放在整數附近", "verdict":"有這個現象", "result":"一家外匯銀行的 9,655 筆委託裡，將近一成掛在以 00 結尾的價位；但這不能證明有人故意去碰。", "article":"ict-liquidity", "heading":"停損單會集中在哪裡"}
+  ]},
+  {"title":"突破與假突破", "claims":[
+    {"claim":"區間的突破特別容易失敗", "verdict":"幾乎一樣", "result":"17,133 次突破裡，58% 在 5 根內收回；圖上其他位置走同樣的距離，也有 57% 會回來。", "article":"bp2-failed-breakout", "heading":"剛收在區間外"},
+    {"claim":"收得離區間越遠，突破越可靠", "verdict":"差別明顯", "result":"離區間不到四分之一倍平均真實波幅的，74% 會收回；超過兩倍的，只有 18%。", "article":"bp2-failed-breakout", "heading":"剛收在區間外"},
+    {"claim":"突破後等回測再進場比較好", "verdict":"合計差不多", "result":"示範數字裡，等回測單筆平均 ＋0.17R；算進等不到的次數，每次突破只有 ＋0.08R，直接進場是 ＋0.09R。", "article":"brooks-breakout-test", "heading":"等回測再進場"},
+    {"claim":"等回檔再買，價格比較便宜", "verdict":"漏掉強的", "result":"台積電 28 天裡有五次訊號：買到的兩筆，隔天都先走弱；沒買到的三筆直接上漲。", "article":"practice-plan-not-stop-only", "heading":"等回檔才買"},
+    {"claim":"出現彈簧，價格會走到區間另一邊", "verdict":"和平常一樣", "result":"12,468 次彈簧或上衝回落裡，21% 先走到另一邊；差不多高度的其他收盤，也是 21%。", "article":"wyckoff-spring", "heading":"挑出最好的一組彈簧規則"},
+    {"claim":"越靠近漲停，價格漲得越快", "verdict":"結論不一", "result":"較早的台股研究看到這個現象；2021 年的一篇說，2015 年漲跌幅放寬到 10% 之後就消失了。", "article":"bp2-trend-channel", "heading":"漲停前後"}
+  ]},
+  {"title":"ICT 與交易時段", "claims":[
+    {"claim":"掃過前高再收回，適合反向進場", "verdict":"比隨機好，仍虧損", "result":"那斯達克期貨 1,540 筆，扣掉成本後每筆 −0.102R；隨機時間進場是 −0.197R。", "article":"ict-liquidity", "heading":"掃過前高再收回"},
+    {"claim":"訂單區塊的勝率比較高", "verdict":"和隨機一樣", "result":"五分鐘圖 11,416 筆，勝率 34.8%；沒有訊號的對照組是 35.3%。", "article":"ict-liquidity", "heading":"掃過前高再收回"},
+    {"claim":"三棒失衡的缺口，多半會被回補", "verdict":"對照也會", "result":"歐元兌美元一小時圖的 3,703 個缺口，94.9% 在一個月內填滿；可是對照區間被碰到的比率是 86.4%，比缺口的 81.9% 還高。", "article":"ict-event-rates", "heading":"隨便取一個同距離的價位"},
+    {"claim":"倫敦先假突破，紐約再反轉", "verdict":"像擲銅板", "result":"18 年的黃金資料裡，三種說法成立的比例都在 48.9% 到 50.0%。", "article":"ict-liquidity", "heading":"倫敦先假突破"},
+    {"claim":"開盤半小時最容易出現當天高低點", "verdict":"隨機也這樣", "result":"模擬完全隨機的走勢，第一個半小時也有 43% 的日子出現當天最高或最低。", "article":"pa3-session-contract", "heading":"開盤半小時"}
+  ]},
+  {"title":"訂單流與掛單", "claims":[
+    {"claim":"成交量差就是真正的買賣力道", "verdict":"會被低估", "result":"主動買賣的分類都標錯兩成時，真正的量差 ＋60 會變成 ＋36；只有買的標錯兩成，會變成 −12。", "article":"flow-footprint", "heading":"分類有八成是對的"},
+    {"claim":"看到大掛單，表示那裡會成交", "verdict":"多半會撤掉", "result":"2013 年第二季的美股，看得到的限價單，掛出來的股數平均只有 3.2% 成交。", "article":"flow-depth", "heading":"畫面上的掛單"},
+    {"claim":"主動賣出比較多，價格就會跌", "verdict":"少看了掛單", "result":"50 檔美股的 10 秒資料裡，只看成交平均解釋 32% 的價格變動；加入掛單的增減，是 65%。", "article":"flow-absorption", "heading":"主動賣出比較多"}
+  ]},
+  {"title":"勝率與回測", "claims":[
+    {"claim":"勝率超過五成，就有優勢", "verdict":"基準不是一半", "result":"停損和目標一樣遠時，普通價位的命中率，分成做多和做空，是 43.3% 到 54.6%。", "article":"ict-event-rates", "heading":"勝率 54%"},
+    {"claim":"拿掉表現差的星期幾，規則會更好", "verdict":"本來就會變高", "result":"把 57 次交易隨機分到五天，再拿掉最差的一天，勝率平均也會從 82% 變成 86%。", "article":"pa3-research-register", "heading":"拿掉星期四"},
+    {"claim":"最低價離開盤很近的日子，87% 收高", "verdict":"當下看不到", "result":"當天的最低價要到收盤才知道；完全隨機的價格，這種日子也有 94% 收高。", "article":"pp2-closed-higher-frame", "heading":"最低價離開盤很近"},
+    {"claim":"三年的漂亮績效，代表方法有效", "verdict":"可能是運氣", "result":"100 次隨機進場裡，有 17 次的 MAR（每年報酬除以最大連續虧損）贏過書裡最好的系統。", "article":"pa3-research-register", "heading":"擲銅板做 100 次"},
+    {"claim":"某個特別的日子平均會漲", "verdict":"還看不出來", "result":"27 個 13 號星期五，平均約漲 11 點；拿掉漲最多的兩次，只剩 0.3 點。", "article":"pa3-winrate-uncertainty", "heading":"27 次平均賺 11 點"},
+    {"claim":"做當沖賺錢的人很多", "verdict":"很少", "result":"1992 到 2006 年的台股紀錄裡，當沖的人扣掉成本後，當年仍賺錢的約兩成；能穩定賺錢的不到全部的 1%。", "article":"brooks-scalp-math", "heading":"台股當沖的人"}
+  ]},
+  {"title":"進場、停損與出場", "claims":[
+    {"claim":"停損設近一點比較安全", "verdict":"常被掃出場", "result":"台積電 27 天，每天開盤買進、停損 10 元：收盤高於開盤的 11 天裡，有 10 天先被掃出場。", "article":"pp2-structural-stop", "heading":"停損固定 10 點"},
+    {"claim":"追蹤停損一定比較好", "verdict":"結論相反", "result":"外匯與指數的 2,181 筆，換成追蹤停損後從 ＋88R 變成 ＋387R；台股的一套選股方法，年化報酬從 8.0% 變成 −3.6%。", "article":"pp2-target-trailing", "heading":"兩個人測追蹤停損"},
+    {"claim":"進場訊號比方向重要", "verdict":"方向多一點", "result":"28 個期貨市場的測試裡，優勢比只看方向是 1.27，只看突破訊號是 1.20，兩個一起用是 1.33。", "article":"brooks-context-first", "heading":"看對方向、隨便進場"},
+    {"claim":"滑價差幾點，影響不大", "verdict":"會由賺變賠", "result":"平均每筆賺 12 點的策略，進出場各滑 4 點還剩 4 點；各滑 10 點，就變成每筆賠 8 點。", "article":"pa3-stop-execution", "heading":"滑價設 4 點還是 10 點"}
+  ]}
+]

@@ -32,7 +32,7 @@ let html=read('index.html');
 html=html.replace(/<nav class="topnav" aria-label="主要導覽">[\s\S]*?<\/nav>/,'<nav class="topnav" aria-label="主要導覽"><a href="#learning-map">開始／繼續學習</a><a href="#reading">找文章</a><a href="#site-map">探索全站</a><a href="#plan">練習計畫</a></nav>');
 html=html.replace(/<strong>\d+<\/strong><span>個(?:學習|可讀)單元<\/span>/,'<strong>'+total+'</strong><span>個可讀單元</span>');
 html=html.replace('href="#reading">開始閱讀教材','href="#learning-map">開始學習');
-const choices='<!-- READABILITY_ENTRIES_START --><div class="atlas-entry-choices" aria-label="選擇學習入口"><a href="#learning-map"><strong>第一次來</strong><span>六階段、十八篇主線，從背景與 K 棒開始。</span></a><a href="#learning-map"><strong>接著學下去</strong><span>依已讀紀錄找到下一篇，接著完成階段練習。</span></a><a href="#reading"><strong>帶著問題找答案</strong><span>搜尋文章與術語，或展開進階閱讀路線。</span></a></div><!-- READABILITY_ENTRIES_END -->';
+const choices='<!-- READABILITY_ENTRIES_START --><div class="atlas-entry-choices" aria-label="選擇學習入口"><a href="#learning-map"><strong>第一次來</strong><span>六階段、十八篇主線，從背景與 K 棒開始。</span></a><a href="#learning-map"><strong>接著學下去</strong><span>依已讀紀錄找到下一篇，接著完成階段練習。</span></a><a href="#claims"><strong>帶著問題找答案</strong><span>查常見說法的結果，或往下搜尋文章與術語。</span></a></div><!-- READABILITY_ENTRIES_END -->';
 if(html.includes('<!-- READABILITY_ENTRIES_START -->'))html=html.replace(/<!-- READABILITY_ENTRIES_START -->[\s\S]*?<!-- READABILITY_ENTRIES_END -->/,choices);else html=html.replace('<div class="atlas-map-quicklinks">',choices+'\n<div class="atlas-map-quicklinks">');
 html=html.replace(/<p class="intro-note">[\s\S]*?<\/p>/,'<p class="intro-note">網站版本 v'+release.version+' · 發布 '+release.released+'。主線為六階段十八篇精讀；十二個練習單元與四十八項任務搭配各階段使用。各來源的實際查核日期另列於文章與來源卡。</p>');
 // Put the core route first; preserve all section IDs and full navigation.

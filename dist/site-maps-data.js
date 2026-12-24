@@ -36,6 +36,12 @@ globalThis.AtlasMapData = {
           "tags": "文章 搜尋 繁中 文字 停損 突破"
         },
         {
+          "title": "常見說法查證",
+          "href": "#claims",
+          "description": "常聽到的說法，和平常或隨機的情況比過之後，結果是什麼。",
+          "tags": "迷思 勝率 支撐 壓力 費波那契 錘子線 突破 回測 ICT 當沖"
+        },
+        {
           "title": "翻譯進度",
           "href": "#translation",
           "description": "查看中英對照、摘要範圍與尚待處理的來源。",
