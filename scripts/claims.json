@@ -20,14 +20,16 @@
     {"claim":"突破後等回測再進場比較好", "verdict":"合計差不多", "result":"示範數字裡，等回測單筆平均 ＋0.17R；算進等不到的次數，每次突破只有 ＋0.08R，直接進場是 ＋0.09R。", "article":"brooks-breakout-test", "heading":"等回測再進場"},
     {"claim":"等回檔再買，價格比較便宜", "verdict":"漏掉強的", "result":"台積電 28 天裡有五次訊號：買到的兩筆，隔天都先走弱；沒買到的三筆直接上漲。", "article":"practice-plan-not-stop-only", "heading":"等回檔才買"},
     {"claim":"出現彈簧，價格會走到區間另一邊", "verdict":"和平常一樣", "result":"12,468 次彈簧或上衝回落裡，21% 先走到另一邊；差不多高度的其他收盤，也是 21%。", "article":"wyckoff-spring", "heading":"挑出最好的一組彈簧規則"},
-    {"claim":"越靠近漲停，價格漲得越快", "verdict":"結論不一", "result":"較早的台股研究看到這個現象；2021 年的一篇說，2015 年漲跌幅放寬到 10% 之後就消失了。", "article":"bp2-trend-channel", "heading":"漲停前後"}
+    {"claim":"越靠近漲停，價格漲得越快", "verdict":"結論不一", "result":"較早的台股研究看到這個現象；2021 年的一篇說，2015 年漲跌幅放寬到 10% 之後就消失了。", "article":"bp2-trend-channel", "heading":"漲停前後"},
+    {"claim":"等趨勢確認再進場，比較穩","verdict":"拿到的少很多","result":"1949 年以後的 14 次多頭，整段漲幅的中位數約 74%；等漲 19% 才買、跌 16% 才賣，約 19%，其中 4 次賠錢。","article":"book-dow-theory-21c","heading":"確認之後還剩多少"}
   ]},
   {"title":"ICT 與交易時段", "claims":[
     {"claim":"掃過前高再收回，適合反向進場", "verdict":"比隨機好，仍虧損", "result":"那斯達克期貨 1,540 筆，扣掉成本後每筆 −0.102R；隨機時間進場是 −0.197R。", "article":"ict-liquidity", "heading":"掃過前高再收回"},
     {"claim":"訂單區塊的勝率比較高", "verdict":"和隨機一樣", "result":"五分鐘圖 11,416 筆，勝率 34.8%；沒有訊號的對照組是 35.3%。", "article":"ict-liquidity", "heading":"掃過前高再收回"},
     {"claim":"三棒失衡的缺口，多半會被回補", "verdict":"對照也會", "result":"歐元兌美元一小時圖的 3,703 個缺口，94.9% 在一個月內填滿；可是對照區間被碰到的比率是 86.4%，比缺口的 81.9% 還高。", "article":"ict-event-rates", "heading":"隨便取一個同距離的價位"},
     {"claim":"倫敦先假突破，紐約再反轉", "verdict":"像擲銅板", "result":"18 年的黃金資料裡，三種說法成立的比例都在 48.9% 到 50.0%。", "article":"ict-liquidity", "heading":"倫敦先假突破"},
-    {"claim":"開盤半小時最容易出現當天高低點", "verdict":"隨機也這樣", "result":"模擬完全隨機的走勢，第一個半小時也有 43% 的日子出現當天最高或最低。", "article":"pa3-session-contract", "heading":"開盤半小時"}
+    {"claim":"開盤半小時最容易出現當天高低點", "verdict":"隨機也這樣", "result":"模擬完全隨機的走勢，第一個半小時也有 43% 的日子出現當天最高或最低。", "article":"pa3-session-contract", "heading":"開盤半小時"},
+    {"claim":"一年的低點常在 1 月","verdict":"隨機也有三成","result":"58 年裡有 40% 的年度低點落在 1 月；沒有月份規律的模擬走勢，也有 29%。","article":"book-dow-theory-21c","heading":"一年的低點為什麼常在 1 月"}
   ]},
   {"title":"訂單流與掛單", "claims":[
     {"claim":"成交量差就是真正的買賣力道", "verdict":"會被低估", "result":"主動買賣的分類都標錯兩成時，真正的量差 ＋60 會變成 ＋36；只有買的標錯兩成，會變成 −12。", "article":"flow-footprint", "heading":"分類有八成是對的"},
@@ -42,7 +44,9 @@
     {"claim":"某個特別的日子平均會漲", "verdict":"還看不出來", "result":"27 個 13 號星期五，平均約漲 11 點；拿掉漲最多的兩次，只剩 0.3 點。", "article":"pa3-winrate-uncertainty", "heading":"27 次平均賺 11 點"},
     {"claim":"做當沖賺錢的人很多", "verdict":"很少", "result":"1992 到 2006 年的台股紀錄裡，當沖的人扣掉成本後，當年仍賺錢的約兩成；能穩定賺錢的不到全部的 1%。", "article":"brooks-scalp-math", "heading":"台股當沖的人"},
     {"claim":"過去最好的參數，以後也會最好","verdict":"和隨便挑差不多","result":"十個期貨市場共 30 次，前八年的第一名，後兩年又是第一名的有 2 次，平均排第 5.4 名。","article":"pa3-research-register","heading":"歷史上最好的參數"},
-    {"claim":"一直賠錢的規則，反過來做就會賺","verdict":"先看成本","result":"書裡的算例：一年賠 3,000 美元，其中 2,000 是成本。反過來做，還是賠 1,000。","article":"brooks-scalp-math","heading":"反過來做就會賺嗎"}
+    {"claim":"一直賠錢的規則，反過來做就會賺","verdict":"先看成本","result":"書裡的算例：一年賠 3,000 美元，其中 2,000 是成本。反過來做，還是賠 1,000。","article":"brooks-scalp-math","heading":"反過來做就會賺嗎"},
+    {"claim":"書裡的百年績效，現在照做也一樣","verdict":"優勢變小","result":"道氏理論的一套改良規則，出版前每年比一直持有多 3.7 個百分點，之後的 18 年約多 0.4 個。","article":"book-dow-theory-21c","heading":"書出版之後的 18 年"},
+    {"claim":"表格裡的平均，就是一般的結果","verdict":"先數漏了幾筆","result":"書裡說買進後一年平均漲 19.5%；補上留白的 6 筆，平均是 11.8%。","article":"book-dow-theory-21c","heading":"差距從哪裡來"}
   ]},
   {"title":"進場、停損與出場", "claims":[
     {"claim":"停損設近一點比較安全", "verdict":"常被掃出場", "result":"台積電 27 天，每天開盤買進、停損 10 元：收盤高於開盤的 11 天裡，有 10 天先被掃出場。", "article":"pp2-structural-stop", "heading":"停損固定 10 點"},

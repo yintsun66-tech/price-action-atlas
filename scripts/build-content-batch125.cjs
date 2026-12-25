@@ -14,7 +14,8 @@ const read = file => JSON.parse(text(file));
 const save = (file, value) => fs.writeFileSync(path.join(dist, file), value);
 const write = (file, value) => save(file, JSON.stringify(value, null, 2) + '\n');
 const date = '2026-12-22';
-const ids = fs.readdirSync(path.join(dist, 'reading/articles')).map(file => file.replace(/\.json$/, ''));
+// The book guides came later (scripts/books) and are not part of this pass.
+const ids = fs.readdirSync(path.join(dist, 'reading/articles')).map(file => file.replace(/\.json$/, '')).filter(id => !id.startsWith('book-'));
 if (ids.length !== 62) throw new Error('Expected 62 lessons, got ' + ids.length);
 
 // Every lesson changed; the revision date says so. Source check dates are not touched.

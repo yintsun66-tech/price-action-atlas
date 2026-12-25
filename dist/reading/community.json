@@ -1,8 +1,49 @@
 {
   "version": 1,
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "policy": "編輯選讀順序依本站學習用途排列，並非獲利或跨平台人氣排名。社群經驗只能作為問題來源。",
   "items": [
+    {
+      "platform": "書籍",
+      "kind": "author",
+      "language": "zh-Hant",
+      "translation": "本站只用自己的話寫逐章摘要，沒有收錄書裡的圖或段落。",
+      "id": "book-schannep-dow-theory",
+      "isbn": "978-986-6602-54-2",
+      "author": "Jack Schannep；吳國卿譯",
+      "title": "整本讀完：道氏理論的規則、紀錄與限制",
+      "originalTitle": "新世紀道氏理論｜Dow Theory for the 21st Century",
+      "url": "https://thedowtheory.com/about/book/",
+      "published": "2009-09",
+      "dateNote": "中譯本 2009 年 9 月初版，英文原書 2008 年。連結是作者網站的書籍頁。",
+      "summary": "道氏理論用高點和低點判斷趨勢。這本書列出 1897 到 2007 年的每一個訊號，可以重算。重算之後，有些漂亮的平均要打折。",
+      "figure": {
+        "src": "images/study/bull-left-after-confirmation.svg",
+        "alt": "14 次多頭，每次兩根長條：左邊是整段漲幅，右邊是等確認才進出的結果。右邊大多矮很多。",
+        "caption": "本站依書裡的表重算後畫成，不是書裡的圖。"
+      },
+      "access": "整本讀完，第 13 到 255 頁，每頁看過原頁。第 3、5、6、7 章的表重算過；第 9 章與附錄的小表沒有重算。",
+      "related": [
+        "book-dow-theory-21c",
+        "bp2-trend-channel",
+        "pa3-research-register"
+      ],
+      "tags": [
+        "道氏理論",
+        "趨勢確認",
+        "書籍",
+        "整本導讀"
+      ],
+      "review": {
+        "basis": "每個訊號都有日期和價位，讀者可以自己核對。",
+        "learning": "學怎麼用高低點定義趨勢，也學怎麼檢查別人的績效表。",
+        "limits": "作者賣市場通訊，部分規則是看著同一段資料改的；規則有人工判斷的空間；沒有算手續費和稅。",
+        "engagement": "封底的推薦語不當成證明。本站沒有找到獨立的書評；1998 年有一篇學術論文支持漢密爾頓的判斷，但測的不是這本書的規則。"
+      },
+      "batch": 165,
+      "collected": "2026-12-25",
+      "checked": "2026-12-25"
+    },
     {
       "platform": "書籍",
       "kind": "author",
@@ -5359,6 +5400,10 @@
   "legacyChecked": "2026-10-28",
   "batches": [
     {
+      "batch": 165,
+      "title": "第一百六十五批｜2026-12-25 整本導讀：道氏理論"
+    },
+    {
       "batch": 163,
       "title": "第一百六十三批｜2026-12-24 最好的參數與反過來做"
     },
@@ -5560,16 +5605,12 @@
     }
   ],
   "intro": {
-    "heading": "過去最好的，後來怎麼樣",
-    "text": "2026-12-24 加入一本期貨書下冊的摘要（附 ISBN 與頁碼），以及兩份關於回測的研究。三份都在問：過去成績最好的規則，後來還好不好。",
+    "heading": "整本讀完，再重算一次",
+    "text": "2026-12-25 加入第一篇整本導讀：《新世紀道氏理論》（附 ISBN 與頁碼）。逐章整理規則，重算書裡的表，並用作者公開的紀錄檢查書出版之後的 18 年。",
     "links": [
       {
-        "id": "pa3-research-register",
-        "label": "歷史上最好的參數，接下來還會最好嗎"
-      },
-      {
-        "id": "brooks-scalp-math",
-        "label": "一直賠錢的規則，反過來做就會賺嗎"
+        "id": "book-dow-theory-21c",
+        "label": "怎麼確認趨勢，確認之後還剩多少"
       }
     ]
   }

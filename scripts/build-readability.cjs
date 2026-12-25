@@ -5,7 +5,7 @@ const release=JSON.parse(fs.readFileSync(path.join(root,'release.json'),'utf8'))
 const total=manifest.articles.length,figureCount=figures.figures.length;
 const claimCount=require('./claims.json').reduce((sum,group)=>sum+group.claims.length,0);
 const guideBatches=fs.readdirSync(__dirname).filter(f=>/^reading-guides-batch\d+\.json$/.test(f)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0]));
-const guides=Object.assign({},require('./reading-guides.json'),...guideBatches.map(f=>JSON.parse(fs.readFileSync(path.join(__dirname,f),'utf8'))));
+const guides=Object.assign({},require('./reading-guides.json'),...guideBatches.map(f=>JSON.parse(fs.readFileSync(path.join(__dirname,f),'utf8'))),...require('./build-book-guides.cjs').books().map(book=>({[book.id]:book.guide})));
 for(const id of Object.keys(guides))if(!manifest.articles.some(a=>a.id===id))throw Error('Unknown guide '+id);
 write('reading/reading-guides.json',guides);
 write('reading-guide-data.js','/* Original editorial examples; no new external source review. */\nglobalThis.AtlasReadingGuideData='+JSON.stringify(guides)+';\n');
@@ -45,6 +45,10 @@ if(routeSelect>=0&&!html.includes('class="reading-route-options"')){
  if(begin>=0&&end>begin)html=html.slice(0,begin)+'<details class="reading-route-options"><summary>進階選讀：展開十三條閱讀路線</summary>'+html.slice(begin,end)+'</details>'+html.slice(end);
 }
 html=html.replace(/全庫 \d+ 篇皆有整理圖，合計 \d+ 張原創(?: SVG|整理圖)。/,'全庫 '+total+' 篇皆有整理圖，合計 '+figureCount+' 張原創整理圖。');
+const licensedCount=manifest.articles.filter(a=>a.mode==='licensed-section').length;
+html=html.replace(/累積 \d+ 篇繁中原創導讀與 \d+ 篇授權節譯/,'累積 '+(total-licensedCount)+' 篇繁中原創導讀與 '+licensedCount+' 篇授權節譯');
+html=html.replace(/<strong id="reading-count">\d+<\/strong>/,'<strong id="reading-count">'+total+'</strong>').replace(/(<meta name="description" content=")\d+ 篇/,'$1'+total+' 篇');
+html=html.replace(/<option>流派比較<\/option>(?:<option>書籍導讀<\/option>)?<option>授權節譯<\/option>/,'<option>流派比較</option><option>書籍導讀</option><option>授權節譯</option>');
 html=html.replace(/全部 \d+ 篇附有整理圖，共 \d+ 張原創(?: SVG|整理圖)/,'全部 '+total+' 篇附有整理圖，共 '+figureCount+' 張原創整理圖');
 // 整理圖含 SVG 與少數 PNG，不稱「向量圖」。
 html=html.replace(/<strong>\d+<\/strong><span>張原創(?:向量圖|整理圖)<\/span>/,'<strong>'+figureCount+'</strong><span>張原創整理圖</span>');

@@ -1,5 +1,152 @@
 [
   {
+    "id": "db7a0bcf6653ed9d7c2e",
+    "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+    "sourceTitle": "Trading Sessions",
+    "titleZh": "TradingView 交易時段指標：時段設定與夏令時間",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
+    "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 13
+      },
+      {
+        "kind": "review",
+        "id": "source-b69-tradingview-sessions"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b69-tradingview-sessions",
+        "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
+        "sourceTitle": "Trading Sessions",
+        "sourceTitleZh": "TradingView 交易時段指標：時段設定與夏令時間",
+        "authorConfirmed": "TradingView",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "body-summary",
+        "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
+        "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
+        "keyPointsZh": [
+          "指標的時段時區留空時，使用圖上商品的交易所時區。",
+          "結束時刻早於起始時刻時，此指標視為跨日。"
+        ],
+        "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
+        "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
+    "keyPointsZh": [
+      "指標的時段時區留空時，使用圖上商品的交易所時區。",
+      "結束時刻早於起始時刻時，此指標視為跨日。"
+    ],
+    "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
+    "id": "dbbafe27cc7f928b2788",
+    "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf",
+    "sourceTitle": "CME Globex Reference Guide",
+    "titleZh": "CME Globex｜只揭示部分委託量",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
+    "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "cme-globex-displayed-quantity"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "cme-globex-displayed-quantity",
+        "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+        "sourceTitle": "CME Globex Reference Guide",
+        "sourceTitleZh": "CME Globex｜只揭示部分委託量",
+        "authorConfirmed": "CME Group",
+        "published": null,
+        "checked": "2026-12-13",
+        "inventoried": "2026-12-13",
+        "status": "excerpt-summary",
+        "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
+        "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
+        "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
+        "keyPointsZh": [
+          "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
+        ],
+        "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
+        "evidence": {
+          "urls": [
+            "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+            "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+            "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
+          ],
+          "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
+          "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
+    "keyPointsZh": [
+      "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
+    ],
+    "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
+    "evidence": {
+      "urls": [
+        "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
+        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
+      ],
+      "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
+      "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "CME Group"
+  },
+  {
     "id": "dc077a4c44eb66cbd5a4",
     "url": "https://www.adamhgrimes.com/being-right-being-wrong/",
     "sourceTitle": "Being Right Being Wrong",
@@ -6286,80 +6433,6 @@
     "legacyObservations": [],
     "reviews": [],
     "courseRefs": [],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "610f078cfecc628a0208",
-    "url": "https://www.tradingview.com/script/gjFSGRCo-Dynamic-Swing-Anchored-VWAP-STRAT-Zeiierman-PineIndicators/",
-    "sourceTitle": "歷史標籤的位置，當時還看不到",
-    "titleZh": "歷史標籤的位置，當時還看不到",
-    "titleCoverage": "existing-label",
-    "status": "excerpt-summary",
-    "summaryZh": "腳本作者明示擺動標籤需等後續棒完成才定案，無法在回畫的歷史標籤位置實時成交。",
-    "readScope": "已讀英文公開說明與重繪警示；未執行或驗證策略回測。",
-    "checked": "2026-10-28",
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "community",
-        "id": "tv-repainting"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "PineIndicators；頁面致謝 Zeiierman"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "腳本作者明示擺動標籤需等後續棒完成才定案，無法在回畫的歷史標籤位置實時成交。",
-      "readScope": "已讀英文公開說明與重繪警示；未執行或驗證策略回測。",
-      "checked": "2026-10-28",
-      "translationScope": "僅短句與摘要，不重刊開源腳本全文。",
-      "cardId": "tv-repainting"
-    },
-    "published": "2025-09-09",
-    "dateNoteZh": "原頁發布日；只讀作者說明，未審查或執行程式碼。"
-  },
-  {
-    "id": "6c6190f9befc27aa8040",
-    "url": "https://support.smbtraining.com/support/solutions/articles/44002792399-does-smb-training-offer-any-free-content-",
-    "sourceTitle": "SMB 官方免費資源說明",
-    "titleZh": "SMB 官方免費資源說明",
-    "titleCoverage": "existing-label",
-    "status": "no-lesson",
-    "summaryZh": "",
-    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "discovery-smb-capital-1"
-      },
-      {
-        "kind": "discovery-material",
-        "id": "smb-capital",
-        "index": 0
-      }
-    ],
-    "resourceIds": [
-      "discovery-smb-capital-1"
-    ],
-    "legacyObservations": [
-      {
-        "id": "discovery-smb-capital-1",
-        "scope": "免費 YouTube、每日短片與文章；部分電子郵件內容需註冊。 預錄策略／市場分析、real trade reviews 與每週交易計畫；未承諾免費完整交易日直播。 官方直接指向 youtube.com/smbcapital；不能把每一部公開影片都稱完整回放。 本輪未逐部完整觀看或核實真實成交。",
-        "checked": "2026-10-24"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "titleNote": "",
-    "authors": [
-      "SMB Capital／SMB Training（Mike Bellafiore 等）"
-    ],
     "accessChecked": "2026-12-24"
   }
 ]

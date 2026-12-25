@@ -16,7 +16,7 @@
   const practice=a.caseQuiz?.some(question=>question.afterBar!=null)?'<p><button type="button" class="btn secondary" data-open-replay>先做逐步練習 →</button></p>':"";
   const example=g.example?P(g.example)+table+figure+P(g.counterexample,' class="reader-counterexample"','<strong>反例與界線：</strong>'):'<p class="reader-first-task"><strong>讀完做這一步：</strong>'+E(a.exercise.steps[0])+'</p>';
   const recap=practice?'<details class="reader-overview"><summary>展開完整例題與圖解</summary>'+example+check+'</details>':example;
-  const lead='<aside class="reader-compass" aria-label="本篇閱讀重點"><span class="reader-label">這篇先學會一件事</span><h2 id="reader-focus">'+E(g.question||a.title)+'</h2><p><strong>'+E(takeaway)+'</strong></p>'+practice+recap+(practice?"":check)+terms+(g.related?.length?'<nav class="reader-prerequisite" aria-label="相關閱讀"><strong>相關閱讀</strong><ul>'+g.related.map(r=>'<li><a href="#read/'+E(r.id)+'">'+E(r.label)+' →</a></li>').join('')+'</ul></nav>':'')+'</aside>';
+  const lead='<aside class="reader-compass" aria-label="本篇閱讀重點"><span class="reader-label">這篇先學會一件事</span><h2 id="reader-focus">'+E(g.question||a.title)+'</h2><p><strong>'+E(takeaway)+'</strong></p>'+practice+recap+(practice?"":check)+terms+(g.related?.length?'<nav class="reader-prerequisite" aria-label="相關閱讀"><strong>相關閱讀</strong><ul>'+g.related.map(r=>'<li><a href="#read/'+E(r.id)+(Number.isInteger(r.section)?'/'+r.section:'')+'">'+E(r.label)+' →</a></li>').join('')+'</ul></nav>':'')+'</aside>';
   if(Number.isInteger(g.advancedFrom)){
    for(let i=g.advancedFrom;i<a.sections.length;i++){
     const start='<section id="reader-section-'+i+'">', next=i+1<a.sections.length?'<section id="reader-section-'+(i+1)+'">':'<p class="reader-study-note">';

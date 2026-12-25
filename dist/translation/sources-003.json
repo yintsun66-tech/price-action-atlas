@@ -1,5 +1,177 @@
 [
   {
+    "id": "a3fbb0453866b84dbee8",
+    "url": "https://www.sec.gov/about/trade-order-volume-ratios",
+    "sourceTitle": "Trade to Order Volume Ratios",
+    "titleZh": "美國證券交易委員會｜掛出來的股數，有多少成交",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "比較看得到的限價單股數與成交股數，期間為 2012 年 10 月到 2013 年 6 月。股票大多在 2.5% 到 4.2% 之間，2013 年第二季平均 3.2%；ETF 這類商品平均 0.24%。",
+    "readScope": "實讀全文文字；互動圖表未操作。",
+    "checked": "2026-12-24",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "flow-depth",
+        "index": 19
+      },
+      {
+        "kind": "community",
+        "id": "sec-orders-traded-2013"
+      },
+      {
+        "kind": "review",
+        "id": "sec-orders-traded-2013"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sec-orders-traded-2013",
+        "url": "https://www.sec.gov/about/trade-order-volume-ratios",
+        "sourceTitle": "Trade to Order Volume Ratios",
+        "sourceTitleZh": "美國證券交易委員會｜掛出來的股數，有多少成交",
+        "authorConfirmed": "U.S. Securities and Exchange Commission staff",
+        "published": "2013-10-09",
+        "dateNoteZh": "統計標示 2013-10-09；頁面最後檢視 2025-08-13。",
+        "readScope": "實讀全文文字；互動圖表未操作。",
+        "summaryZh": "比較看得到的限價單股數與成交股數，期間為 2012 年 10 月到 2013 年 6 月。股票大多在 2.5% 到 4.2% 之間，2013 年第二季平均 3.2%；ETF 這類商品平均 0.24%。",
+        "keyPointsZh": [
+          "用股數而不是筆數，部分成交與部分撤單才不會重複計算。",
+          "不含開盤與收盤的集合競價。",
+          "說明指出，這類商品的掛單要跟著成分股改價，不論有沒有成交。"
+        ],
+        "limitsZh": "2013 年的美國股票；只算看得到的單。這是職員分析，委員會沒有表示意見。",
+        "status": "body-summary",
+        "checked": "2026-12-24",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://www.sec.gov/about/trade-order-volume-ratios"
+          ],
+          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+          "scope": "實讀全文文字；互動圖表未操作。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "SEC 職員分析"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "看得到的限價單，2013 年第二季平均只有 3.2% 的股數成交。ETF 這類商品平均 0.24%，因為掛單要一直跟著成分股改價。",
+      "readScope": "實讀全文文字；互動圖表未操作。",
+      "checked": "2026-12-24",
+      "translationScope": "提供繁中摘要，沒有全文翻譯。",
+      "cardId": "sec-orders-traded-2013"
+    },
+    "published": "2013-10-09",
+    "dateNoteZh": "統計標示 2013-10-09；頁面最後檢視 2025-08-13。",
+    "keyPointsZh": [
+      "用股數而不是筆數，部分成交與部分撤單才不會重複計算。",
+      "不含開盤與收盤的集合競價。",
+      "說明指出，這類商品的掛單要跟著成分股改價，不論有沒有成交。"
+    ],
+    "limitsZh": "2013 年的美國股票；只算看得到的單。這是職員分析，委員會沒有表示意見。",
+    "evidence": {
+      "urls": [
+        "https://www.sec.gov/about/trade-order-volume-ratios"
+      ],
+      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
+      "scope": "實讀全文文字；互動圖表未操作。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "U.S. Securities and Exchange Commission staff"
+  },
+  {
+    "id": "a538f7728088219b5385",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf",
+    "sourceTitle": "Stop-Loss Orders and Price Cascades in Currency Markets",
+    "titleZh": "紐約聯準銀行｜停損單集中在整數附近，穿過後走得比較快",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "作者用一家大型外匯銀行 1999 年 8 月到 2000 年 4 月的 9,655 筆客戶停損與停利單，說明委託集中在整數：將近一成掛在以 00 結尾的價位。被執行的停損買單有 14.3% 落在整數上方 1 到 10 點，下方 10 點內只有 6.9%；停損賣單則偏向整數下方。匯率穿過整數後 15 分鐘，移動略快於穿過隨機價位，美元兌馬克平均是 0.061% 對 0.054%。",
+    "readScope": "實讀摘要、前言、第一節資料與委託分布、第二節檢驗與結果、第三節停利單的結果，以及第四節的方法與相對大小；其餘檢驗、附錄與表格細目未逐一讀。",
+    "checked": "2026-12-23",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "ict-liquidity",
+        "index": 16
+      },
+      {
+        "kind": "review",
+        "id": "osler-stop-loss-cascades-2002"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "osler-stop-loss-cascades-2002",
+        "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf",
+        "sourceTitle": "Stop-Loss Orders and Price Cascades in Currency Markets",
+        "sourceTitleZh": "紐約聯準銀行｜停損單集中在整數附近，穿過後走得比較快",
+        "authorConfirmed": "C. L. Osler",
+        "published": "2002-06",
+        "dateNoteZh": "Staff Report 150，封面標 2002 年 6 月。",
+        "readScope": "實讀摘要、前言、第一節資料與委託分布、第二節檢驗與結果、第三節停利單的結果，以及第四節的方法與相對大小；其餘檢驗、附錄與表格細目未逐一讀。",
+        "summaryZh": "作者用一家大型外匯銀行 1999 年 8 月到 2000 年 4 月的 9,655 筆客戶停損與停利單，說明委託集中在整數：將近一成掛在以 00 結尾的價位。被執行的停損買單有 14.3% 落在整數上方 1 到 10 點，下方 10 點內只有 6.9%；停損賣單則偏向整數下方。匯率穿過整數後 15 分鐘，移動略快於穿過隨機價位，美元兌馬克平均是 0.061% 對 0.054%。",
+        "keyPointsZh": [
+          "停利單多半掛在整數本身，停損單偏向整數的另一側。",
+          "穿過整數後走得較快，差距可量到，但很小。",
+          "停損單只是大幅波動的可能原因之一。"
+        ],
+        "limitsZh": "委託來自單一銀行，價格檢驗用的是另一段期間。作者說明統計無法證明因果，也沒有主張停損單是主要原因。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-23",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "executed stop-loss sell orders cluster just below round numbers",
+          "zh": "被執行的停損賣單，集中在整數下方不遠處。",
+          "scope": "前言對委託分布的整理。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf"
+          ],
+          "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
+          "scope": "摘要、前言、第一到三節及第四節前段。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "2002-06",
+    "dateNoteZh": "Staff Report 150，封面標 2002 年 6 月。",
+    "keyPointsZh": [
+      "停利單多半掛在整數本身，停損單偏向整數的另一側。",
+      "穿過整數後走得較快，差距可量到，但很小。",
+      "停損單只是大幅波動的可能原因之一。"
+    ],
+    "limitsZh": "委託來自單一銀行，價格檢驗用的是另一段期間。作者說明統計無法證明因果，也沒有主張停損單是主要原因。",
+    "evidence": {
+      "urls": [
+        "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf"
+      ],
+      "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
+      "scope": "摘要、前言、第一到三節及第四節前段。"
+    },
+    "shortExcerpt": {
+      "en": "executed stop-loss sell orders cluster just below round numbers",
+      "zh": "被執行的停損賣單，集中在整數下方不遠處。",
+      "scope": "前言對委託分布的整理。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "C. L. Osler"
+  },
+  {
     "id": "a5494bc19eba3fb1e875",
     "url": "https://tw.tradingview.com/support/solutions/43000516459/",
     "sourceTitle": "Depth of market (DOM): what it is and how traders can use it",
@@ -7974,152 +8146,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari"
-  },
-  {
-    "id": "db7a0bcf6653ed9d7c2e",
-    "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
-    "sourceTitle": "Trading Sessions",
-    "titleZh": "TradingView 交易時段指標：時段設定與夏令時間",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
-    "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 13
-      },
-      {
-        "kind": "review",
-        "id": "source-b69-tradingview-sessions"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b69-tradingview-sessions",
-        "url": "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/",
-        "sourceTitle": "Trading Sessions",
-        "sourceTitleZh": "TradingView 交易時段指標：時段設定與夏令時間",
-        "authorConfirmed": "TradingView",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "body-summary",
-        "readScope": "實讀指標用途、一般與個別時段設定、夏令與標準時間的對照例文字。",
-        "summaryZh": "Trading Sessions 指標在日內週期畫出使用者指定的時段。以 09:30–16:00 紐約時間為例，America/New_York 會按日期調整偏移。固定 GMT−4 在美東標準時間期間會把時段畫早一小時。",
-        "keyPointsZh": [
-          "指標的時段時區留空時，使用圖上商品的交易所時區。",
-          "結束時刻早於起始時刻時，此指標視為跨日。"
-        ],
-        "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
-        "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
-        "evidence": {
-          "urls": [
-            "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁面未列可確認的發布或修訂日期。保留既有英文索引，繁中路徑的同一說明另不重收。",
-    "keyPointsZh": [
-      "指標的時段時區留空時，使用圖上商品的交易所時區。",
-      "結束時刻早於起始時刻時，此指標視為跨日。"
-    ],
-    "limitsZh": "這是特定指標的設定文件。時段框是否對齊應以同一商品、週期與日期核對。",
-    "evidence": {
-      "urls": [
-        "https://www.tradingview.com/support/solutions/43000729030-trading-sessions/"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "Trading Sessions 指標說明正文，含輸入選項與紐約時段案例。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "TradingView"
-  },
-  {
-    "id": "dbbafe27cc7f928b2788",
-    "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf",
-    "sourceTitle": "CME Globex Reference Guide",
-    "titleZh": "CME Globex｜只揭示部分委託量",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
-    "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
-    "checked": "2026-12-13",
-    "inventoried": "2026-12-13",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "cme-globex-displayed-quantity"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "cme-globex-displayed-quantity",
-        "url": "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
-        "sourceTitle": "CME Globex Reference Guide",
-        "sourceTitleZh": "CME Globex｜只揭示部分委託量",
-        "authorConfirmed": "CME Group",
-        "published": null,
-        "checked": "2026-12-13",
-        "inventoried": "2026-12-13",
-        "status": "excerpt-summary",
-        "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
-        "readScope": "實讀指南印刷頁 12 的 Display Quantity 及詞彙表的 Hidden Quantity；對讀 CME 逐單資料問答的冰山識別碼段落。",
-        "summaryZh": "此類委託只向市場顯示部分數量。已揭示的部分成交完畢後，可再顯示另一部分。CME 逐單問答區分交易所代管與外部系統代管：前者補量沿用該委託的匿名識別碼，後者重新送出的量作為新單。",
-        "keyPointsZh": [
-          "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
-        ],
-        "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
-        "evidence": {
-          "urls": [
-            "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
-            "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
-            "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
-          ],
-          "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
-          "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "參考指南選段未見可確認的發布及修訂日期。另讀 2019-02-15 的 CME Direct 軟體公告核對名稱。",
-    "keyPointsZh": [
-      "只憑價位掛量回升，仍需區分原委託補量和其他新增委託。"
-    ],
-    "limitsZh": "只核對 CME 的指定文件。指南與逐單說明所描述的展示及識別碼粒度不同；不推論不同交易場所或商品也採相同規則。未取得真實逐單資料或核對排隊成交。",
-    "evidence": {
-      "urls": [
-        "https://www.cmegroup.com/content/dam/cmegroup/globex/files/GlobexRefGd.pdf#page=14",
-        "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
-        "https://www.cmegroup.com/notices/cme-direct/2019/02/20190215.html"
-      ],
-      "accessMethod": "直接讀取公開參考指南、問答與軟體公告文字",
-      "scope": "顯示量、補量識別碼、匿名性，以及 CME Direct 用語。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "CME Group"
   }
 ]

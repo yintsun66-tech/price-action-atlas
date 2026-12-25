@@ -1,5 +1,214 @@
 [
   {
+    "id": "676d660099c7f172f37b",
+    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
+    "sourceTitle": "stop order disappeared",
+    "titleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
+    "titleCoverage": "reviewed-title",
+    "status": "body-summary",
+    "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
+    "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
+    "checked": "2026-12-16",
+    "inventoried": "2026-12-16",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "louie-wait-cancel",
+        "index": 6
+      },
+      {
+        "kind": "community",
+        "id": "sierra-attached-stop-day-expiry"
+      },
+      {
+        "kind": "review",
+        "id": "sierra-stop-day-expiry-32022"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "sierra-stop-day-expiry-32022",
+        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
+        "sourceTitle": "stop order disappeared",
+        "sourceTitleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
+        "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering",
+        "published": "2018-01-11",
+        "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
+        "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
+        "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
+        "keyPointsZh": [
+          "主單與附掛的停利、停損可以各有自己的效期設定。",
+          "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
+          "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
+        ],
+        "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
+        "status": "body-summary",
+        "checked": "2026-12-16",
+        "inventoried": "2026-12-16",
+        "courseRefs": [],
+        "shortExcerpt": {
+          "en": "target and stop orders were set to TIF: DAY",
+          "zh": "停利與停損單的效期被設成 DAY。",
+          "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
+        },
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
+          ],
+          "accessMethod": "實讀公開支援討論串全部貼文",
+          "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "authors": [
+      "User859795（署名 Zolie）；Sierra Chart Engineering"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "發問者以為 ES 附掛賣出停損是 GTC，休市再開盤後停損消失、部位仍開著，紀錄顯示委託到期。他查到附掛停利與停損的效期是 DAY，工程團隊回覆確認為原因並附效期文件。",
+      "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定，也未核對現行版本預設值。",
+      "checked": "2026-12-16",
+      "translationScope": "繁中摘要與一則短句對照；不翻譯整串討論。",
+      "cardId": "sierra-attached-stop-day-expiry"
+    },
+    "published": "2018-01-11",
+    "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
+    "keyPointsZh": [
+      "主單與附掛的停利、停損可以各有自己的效期設定。",
+      "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
+      "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
+    ],
+    "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
+      ],
+      "accessMethod": "實讀公開支援討論串全部貼文",
+      "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
+    },
+    "shortExcerpt": {
+      "en": "target and stop orders were set to TIF: DAY",
+      "zh": "停利與停損單的效期被設成 DAY。",
+      "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
+    },
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering"
+  },
+  {
+    "id": "67d78cf8f30d370ca8f1",
+    "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
+    "sourceTitle": "Trade Simulation",
+    "titleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+    "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+    "checked": "2026-12-11",
+    "inventoried": "2026-11-06",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "pa3-stop-execution",
+        "index": 3
+      },
+      {
+        "kind": "article-source",
+        "id": "practice-replay-evidence",
+        "index": 6
+      },
+      {
+        "kind": "review",
+        "id": "source-b28-sierra-simulation-limit-scope"
+      },
+      {
+        "kind": "review",
+        "id": "source-b70-sierra-quote-origin"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "source-b28-sierra-simulation-limit-scope",
+        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+        "sourceTitle": "Trade Simulation",
+        "sourceTitleZh": "回放成交使用哪些價格？佇列選項又適用何時？",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "dateNoteZh": "官方動態文件，發布及修訂確日未核對。",
+        "checked": "2026-11-06",
+        "status": "excerpt-summary",
+        "readScope": "實讀 Trade Simulation Accuracy and Bid/Ask Prices During Replays、How Orders are Filled 的相關買賣價、紀錄及 Limit Orders 段落；未讀完全部文件、操作軟體或逐項測試設定。",
+        "summaryZh": "限價模擬使用 Bid／Ask；回放可能使用記錄或估算的報價。文件將依佇列追蹤的成交選項限於非回放圖表，不能以回放成交冒充實盤順位。",
+        "keyPointsZh": [
+          "先保存回放／非回放模式、報價來源、設定及成交回報，再討論填單結果。"
+        ],
+        "shortExcerpt": {
+          "en": "This option only applies to non-replaying charts.",
+          "zh": "此選項僅適用於非回放中的圖表。",
+          "scope": "特指 Limit Orders 段落的 Estimated Position in Queue Tracking 選項，不泛指所有模擬功能。"
+        },
+        "limitsZh": "只有指定範圍摘要，未完成全部文件或實測軟體；平台算法不是 TMF 或 Binance 交易所撮合規則。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+          ],
+          "accessMethod": "實讀官方公開指定段落",
+          "scope": "回放 Bid／Ask 資料、成交紀錄與限價模擬條件"
+        },
+        "courseRefs": []
+      },
+      {
+        "resourceId": "source-b70-sierra-quote-origin",
+        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
+        "sourceTitle": "Trade Simulation",
+        "sourceTitleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
+        "authorConfirmed": "Sierra Chart",
+        "published": null,
+        "checked": "2026-12-11",
+        "status": "excerpt-summary",
+        "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
+        "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
+        "keyPointsZh": [
+          "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+          "文件中的估算排隊選項僅適用於非回放圖表。"
+        ],
+        "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
+        "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
+        "evidence": {
+          "urls": [
+            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+          ],
+          "accessMethod": "公開原文",
+          "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
+        },
+        "courseRefs": []
+      }
+    ],
+    "courseRefs": [],
+    "published": null,
+    "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
+    "keyPointsZh": [
+      "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
+      "文件中的估算排隊選項僅適用於非回放圖表。"
+    ],
+    "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
+    "evidence": {
+      "urls": [
+        "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
+      ],
+      "accessMethod": "公開原文",
+      "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Sierra Chart"
+  },
+  {
     "id": "695857265650c2858a61",
     "url": "https://articles.stockcharts.com/article/articles-wyckoff-2015-07-wyckoff-power-charting-lets-review/",
     "sourceTitle": "Wyckoff Power Charting. Let's Review",
@@ -8986,177 +9195,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "Ali Moin-Afshari"
-  },
-  {
-    "id": "a3fbb0453866b84dbee8",
-    "url": "https://www.sec.gov/about/trade-order-volume-ratios",
-    "sourceTitle": "Trade to Order Volume Ratios",
-    "titleZh": "美國證券交易委員會｜掛出來的股數，有多少成交",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "比較看得到的限價單股數與成交股數，期間為 2012 年 10 月到 2013 年 6 月。股票大多在 2.5% 到 4.2% 之間，2013 年第二季平均 3.2%；ETF 這類商品平均 0.24%。",
-    "readScope": "實讀全文文字；互動圖表未操作。",
-    "checked": "2026-12-24",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "flow-depth",
-        "index": 19
-      },
-      {
-        "kind": "community",
-        "id": "sec-orders-traded-2013"
-      },
-      {
-        "kind": "review",
-        "id": "sec-orders-traded-2013"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "sec-orders-traded-2013",
-        "url": "https://www.sec.gov/about/trade-order-volume-ratios",
-        "sourceTitle": "Trade to Order Volume Ratios",
-        "sourceTitleZh": "美國證券交易委員會｜掛出來的股數，有多少成交",
-        "authorConfirmed": "U.S. Securities and Exchange Commission staff",
-        "published": "2013-10-09",
-        "dateNoteZh": "統計標示 2013-10-09；頁面最後檢視 2025-08-13。",
-        "readScope": "實讀全文文字；互動圖表未操作。",
-        "summaryZh": "比較看得到的限價單股數與成交股數，期間為 2012 年 10 月到 2013 年 6 月。股票大多在 2.5% 到 4.2% 之間，2013 年第二季平均 3.2%；ETF 這類商品平均 0.24%。",
-        "keyPointsZh": [
-          "用股數而不是筆數，部分成交與部分撤單才不會重複計算。",
-          "不含開盤與收盤的集合競價。",
-          "說明指出，這類商品的掛單要跟著成分股改價，不論有沒有成交。"
-        ],
-        "limitsZh": "2013 年的美國股票；只算看得到的單。這是職員分析，委員會沒有表示意見。",
-        "status": "body-summary",
-        "checked": "2026-12-24",
-        "courseRefs": [],
-        "shortExcerpt": null,
-        "evidence": {
-          "urls": [
-            "https://www.sec.gov/about/trade-order-volume-ratios"
-          ],
-          "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
-          "scope": "實讀全文文字；互動圖表未操作。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "SEC 職員分析"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "看得到的限價單，2013 年第二季平均只有 3.2% 的股數成交。ETF 這類商品平均 0.24%，因為掛單要一直跟著成分股改價。",
-      "readScope": "實讀全文文字；互動圖表未操作。",
-      "checked": "2026-12-24",
-      "translationScope": "提供繁中摘要，沒有全文翻譯。",
-      "cardId": "sec-orders-traded-2013"
-    },
-    "published": "2013-10-09",
-    "dateNoteZh": "統計標示 2013-10-09；頁面最後檢視 2025-08-13。",
-    "keyPointsZh": [
-      "用股數而不是筆數，部分成交與部分撤單才不會重複計算。",
-      "不含開盤與收盤的集合競價。",
-      "說明指出，這類商品的掛單要跟著成分股改價，不論有沒有成交。"
-    ],
-    "limitsZh": "2013 年的美國股票；只算看得到的單。這是職員分析，委員會沒有表示意見。",
-    "evidence": {
-      "urls": [
-        "https://www.sec.gov/about/trade-order-volume-ratios"
-      ],
-      "accessMethod": "經網頁擷取實讀公開頁面的英文文字",
-      "scope": "實讀全文文字；互動圖表未操作。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "U.S. Securities and Exchange Commission staff"
-  },
-  {
-    "id": "a538f7728088219b5385",
-    "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf",
-    "sourceTitle": "Stop-Loss Orders and Price Cascades in Currency Markets",
-    "titleZh": "紐約聯準銀行｜停損單集中在整數附近，穿過後走得比較快",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "作者用一家大型外匯銀行 1999 年 8 月到 2000 年 4 月的 9,655 筆客戶停損與停利單，說明委託集中在整數：將近一成掛在以 00 結尾的價位。被執行的停損買單有 14.3% 落在整數上方 1 到 10 點，下方 10 點內只有 6.9%；停損賣單則偏向整數下方。匯率穿過整數後 15 分鐘，移動略快於穿過隨機價位，美元兌馬克平均是 0.061% 對 0.054%。",
-    "readScope": "實讀摘要、前言、第一節資料與委託分布、第二節檢驗與結果、第三節停利單的結果，以及第四節的方法與相對大小；其餘檢驗、附錄與表格細目未逐一讀。",
-    "checked": "2026-12-23",
-    "inventoried": "2026-11-11",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "ict-liquidity",
-        "index": 16
-      },
-      {
-        "kind": "review",
-        "id": "osler-stop-loss-cascades-2002"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "osler-stop-loss-cascades-2002",
-        "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf",
-        "sourceTitle": "Stop-Loss Orders and Price Cascades in Currency Markets",
-        "sourceTitleZh": "紐約聯準銀行｜停損單集中在整數附近，穿過後走得比較快",
-        "authorConfirmed": "C. L. Osler",
-        "published": "2002-06",
-        "dateNoteZh": "Staff Report 150，封面標 2002 年 6 月。",
-        "readScope": "實讀摘要、前言、第一節資料與委託分布、第二節檢驗與結果、第三節停利單的結果，以及第四節的方法與相對大小；其餘檢驗、附錄與表格細目未逐一讀。",
-        "summaryZh": "作者用一家大型外匯銀行 1999 年 8 月到 2000 年 4 月的 9,655 筆客戶停損與停利單，說明委託集中在整數：將近一成掛在以 00 結尾的價位。被執行的停損買單有 14.3% 落在整數上方 1 到 10 點，下方 10 點內只有 6.9%；停損賣單則偏向整數下方。匯率穿過整數後 15 分鐘，移動略快於穿過隨機價位，美元兌馬克平均是 0.061% 對 0.054%。",
-        "keyPointsZh": [
-          "停利單多半掛在整數本身，停損單偏向整數的另一側。",
-          "穿過整數後走得較快，差距可量到，但很小。",
-          "停損單只是大幅波動的可能原因之一。"
-        ],
-        "limitsZh": "委託來自單一銀行，價格檢驗用的是另一段期間。作者說明統計無法證明因果，也沒有主張停損單是主要原因。",
-        "status": "excerpt-summary",
-        "checked": "2026-12-23",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "executed stop-loss sell orders cluster just below round numbers",
-          "zh": "被執行的停損賣單，集中在整數下方不遠處。",
-          "scope": "前言對委託分布的整理。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf"
-          ],
-          "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
-          "scope": "摘要、前言、第一到三節及第四節前段。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "published": "2002-06",
-    "dateNoteZh": "Staff Report 150，封面標 2002 年 6 月。",
-    "keyPointsZh": [
-      "停利單多半掛在整數本身，停損單偏向整數的另一側。",
-      "穿過整數後走得較快，差距可量到，但很小。",
-      "停損單只是大幅波動的可能原因之一。"
-    ],
-    "limitsZh": "委託來自單一銀行，價格檢驗用的是另一段期間。作者說明統計無法證明因果，也沒有主張停損單是主要原因。",
-    "evidence": {
-      "urls": [
-        "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf"
-      ],
-      "accessMethod": "公開 PDF 抽出文字後實讀英文原文",
-      "scope": "摘要、前言、第一到三節及第四節前段。"
-    },
-    "shortExcerpt": {
-      "en": "executed stop-loss sell orders cluster just below round numbers",
-      "zh": "被執行的停損賣單，集中在整數下方不遠處。",
-      "scope": "前言對委託分布的整理。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "C. L. Osler"
   }
 ]

@@ -10,7 +10,7 @@
   return {stages,total:steps.length,done:steps.filter(a=>a.read).length,next:nextStage?.steps.find(a=>!a.read)||null,nextStage:nextStage?.id||null};
  }
  /* Reading order: the core lessons as the learning map lists them, then the rest, source by source. */
- const SOURCES=['Brooks','方方土','推薦來源','威科夫','ICT','訂單流','流派比較','授權節譯'];
+ const SOURCES=['書籍導讀','Brooks','方方土','推薦來源','威科夫','ICT','訂單流','流派比較','授權節譯'];
  function order(articles){
   const core=DATA.stages.flatMap(s=>s.ids),byId=new Map(articles.map(a=>[a.id,a])),rank=a=>{const i=SOURCES.indexOf(a.category);return i<0?SOURCES.length:i;};
   const rest=articles.filter(a=>!core.includes(a.id)).map((a,i)=>({a,i})).sort((x,y)=>rank(x.a)-rank(y.a)||x.i-y.i).map(x=>x.a);

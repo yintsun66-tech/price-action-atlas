@@ -1,5 +1,79 @@
 [
   {
+    "id": "610f078cfecc628a0208",
+    "url": "https://www.tradingview.com/script/gjFSGRCo-Dynamic-Swing-Anchored-VWAP-STRAT-Zeiierman-PineIndicators/",
+    "sourceTitle": "歷史標籤的位置，當時還看不到",
+    "titleZh": "歷史標籤的位置，當時還看不到",
+    "titleCoverage": "existing-label",
+    "status": "excerpt-summary",
+    "summaryZh": "腳本作者明示擺動標籤需等後續棒完成才定案，無法在回畫的歷史標籤位置實時成交。",
+    "readScope": "已讀英文公開說明與重繪警示；未執行或驗證策略回測。",
+    "checked": "2026-10-28",
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "community",
+        "id": "tv-repainting"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [],
+    "courseRefs": [],
+    "authors": [
+      "PineIndicators；頁面致謝 Zeiierman"
+    ],
+    "existingExcerpt": {
+      "summaryZh": "腳本作者明示擺動標籤需等後續棒完成才定案，無法在回畫的歷史標籤位置實時成交。",
+      "readScope": "已讀英文公開說明與重繪警示；未執行或驗證策略回測。",
+      "checked": "2026-10-28",
+      "translationScope": "僅短句與摘要，不重刊開源腳本全文。",
+      "cardId": "tv-repainting"
+    },
+    "published": "2025-09-09",
+    "dateNoteZh": "原頁發布日；只讀作者說明，未審查或執行程式碼。"
+  },
+  {
+    "id": "6c6190f9befc27aa8040",
+    "url": "https://support.smbtraining.com/support/solutions/articles/44002792399-does-smb-training-offer-any-free-content-",
+    "sourceTitle": "SMB 官方免費資源說明",
+    "titleZh": "SMB 官方免費資源說明",
+    "titleCoverage": "existing-label",
+    "status": "no-lesson",
+    "summaryZh": "",
+    "readScope": "公開頁已開啟，是網站入口、課程介紹、節目清單、使用說明或授權政策，本文沒有講解交易方法。",
+    "checked": null,
+    "inventoried": "2026-10-30",
+    "locations": [
+      {
+        "kind": "resource",
+        "id": "discovery-smb-capital-1"
+      },
+      {
+        "kind": "discovery-material",
+        "id": "smb-capital",
+        "index": 0
+      }
+    ],
+    "resourceIds": [
+      "discovery-smb-capital-1"
+    ],
+    "legacyObservations": [
+      {
+        "id": "discovery-smb-capital-1",
+        "scope": "免費 YouTube、每日短片與文章；部分電子郵件內容需註冊。 預錄策略／市場分析、real trade reviews 與每週交易計畫；未承諾免費完整交易日直播。 官方直接指向 youtube.com/smbcapital；不能把每一部公開影片都稱完整回放。 本輪未逐部完整觀看或核實真實成交。",
+        "checked": "2026-10-24"
+      }
+    ],
+    "reviews": [],
+    "courseRefs": [],
+    "titleNote": "",
+    "authors": [
+      "SMB Capital／SMB Training（Mike Bellafiore 等）"
+    ],
+    "accessChecked": "2026-12-24"
+  },
+  {
     "id": "6eaa722f24f5f57ff0a4",
     "url": "https://books.google.com/books/about/Understanding_Price_Action.html?id=xjThoQEACAAJ",
     "sourceTitle": "Understanding Price Action: Practical Analysis of the 5-minute Time Frame",
@@ -3214,72 +3288,6 @@
     "authors": [
       "Ali Moin-Afshari／Quant Systems"
     ],
-    "accessChecked": "2026-12-24"
-  },
-  {
-    "id": "03e05b390c504438a2ff",
-    "url": "https://www.youtube.com/watch?v=JRW6Y2Xr5Cw",
-    "sourceTitle": "Focus is the Key to Long-Term Trading Success",
-    "titleZh": "Brooks 共享影片｜行情觀察與決策",
-    "titleCoverage": "existing-label",
-    "status": "video-unwatched",
-    "summaryZh": "",
-    "readScope": "影片沒有看，也沒有讀取字幕；既有索引或學習方向不等於內容摘要。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "resource",
-        "id": "yt-JRW6Y2Xr5Cw"
-      }
-    ],
-    "resourceIds": [
-      "yt-JRW6Y2Xr5Cw"
-    ],
-    "legacyObservations": [
-      {
-        "id": "yt-JRW6Y2Xr5Cw",
-        "scope": "官方頻道／片單公開標題與片長已核對；未逐支完整觀看",
-        "checked": "2026-10-22"
-      }
-    ],
-    "reviews": [],
-    "courseRefs": [],
-    "authors": [
-      "Brooks 團隊（講者未逐支確認）"
-    ]
-  },
-  {
-    "id": "03e42b399df5d3e9eab8",
-    "url": "https://www.brookstradingcourse.com/price-action-fundamentals/video-18a-trading-ranges/",
-    "sourceTitle": "交易區間",
-    "titleZh": "交易區間",
-    "titleCoverage": "existing-label",
-    "status": "members-only",
-    "summaryZh": "",
-    "readScope": "公開頁只有單元標題與會員登入表單；影片沒有看，本站沒有登入。",
-    "checked": null,
-    "inventoried": "2026-10-30",
-    "locations": [
-      {
-        "kind": "course-reference",
-        "id": "bp2-breakout-followthrough",
-        "unit": "18A"
-      },
-      {
-        "kind": "course-reference",
-        "id": "bp2-range-location",
-        "unit": "18A"
-      },
-      {
-        "kind": "course-index",
-        "id": "交易區間"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [],
-    "courseRefs": [],
     "accessChecked": "2026-12-24"
   }
 ]

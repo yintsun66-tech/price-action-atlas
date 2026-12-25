@@ -1,5 +1,76 @@
 [
   {
+    "id": "2f9cbe89e8acf2dd4f6d",
+    "url": "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/",
+    "sourceTitle": "How much data is available for Bar Replay?",
+    "titleZh": "TradingView｜回放資料可能因商品與週期不同而缺少",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "能回放的歷史取決於商品、週期、方案與資料類型。官方說明，高週期可回放時，切換至更短週期仍可能顯示資料無法取得。遇到缺資料要把觀察窗標成不完整。",
+    "readScope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。",
+    "checked": "2026-12-13",
+    "inventoried": "2026-12-13",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "community-failed-followthrough",
+        "index": 1
+      },
+      {
+        "kind": "review",
+        "id": "tradingview-bar-replay-history-coverage"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "checked": "2026-12-13",
+        "status": "excerpt-summary",
+        "courseRefs": [],
+        "resourceId": "tradingview-bar-replay-history-coverage",
+        "url": "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/",
+        "sourceTitle": "How much data is available for Bar Replay?",
+        "sourceTitleZh": "TradingView｜回放資料可能因商品與週期不同而缺少",
+        "authorConfirmed": "TradingView",
+        "published": "",
+        "inventoried": "2026-12-13",
+        "dateNoteZh": "官方支援頁未標確切發布日；方案內容會隨平台變動。",
+        "readScope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。",
+        "summaryZh": "能回放的歷史取決於商品、週期、方案與資料類型。官方說明，高週期可回放時，切換至更短週期仍可能顯示資料無法取得。遇到缺資料要把觀察窗標成不完整。",
+        "keyPointsZh": [
+          "回放按鈕能前進和指定日期具備所需資料，是兩件分別查核的事。"
+        ],
+        "limitsZh": "未登入或驗證特定商品、方案、歷史起日與可用範圍。本次不重刊方案數字。",
+        "evidence": {
+          "urls": [
+            "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/"
+          ],
+          "accessMethod": "公開英文正文",
+          "scope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "",
+    "dateNoteZh": "官方支援頁未標確切發布日；方案內容會隨平台變動。",
+    "keyPointsZh": [
+      "回放按鈕能前進和指定日期具備所需資料，是兩件分別查核的事。"
+    ],
+    "limitsZh": "未登入或驗證特定商品、方案、歷史起日與可用範圍。本次不重刊方案數字。",
+    "evidence": {
+      "urls": [
+        "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/"
+      ],
+      "accessMethod": "公開英文正文",
+      "scope": "實讀開頭的覆蓋說明、商品別限制與找不到較短週期資料時的段落。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "TradingView"
+  },
+  {
     "id": "2feb1fd4f4a2748172de",
     "url": "https://databento.com/docs/conventions/common-fields-enums-types",
     "sourceTitle": "Common fields, enums, and types",
@@ -3413,6 +3484,79 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "ForexCracked"
+  },
+  {
+    "id": "46a74fcc328f581d9adf",
+    "url": "https://ideas.repec.org/p/ysm/somwrk/ysm30.html",
+    "sourceTitle": "The Dow Theory: William Peter Hamilton's Track Record Re-considered",
+    "titleZh": "Brown、Goetzmann 與 Kumar｜重新檢查漢密爾頓的道氏理論紀錄",
+    "titleCoverage": "reviewed-title",
+    "status": "excerpt-summary",
+    "summaryZh": "Cowles 在 1934 年認為道氏理論不能預測股市。三位作者重看同一批證據，也就是漢密爾頓 1902 到 1929 年的社論，結論相反：計入風險之後的報酬是正的。他們另外用類神經網路模仿漢密爾頓的判斷，拿到之後的年份測試。",
+    "readScope": "只讀公開摘要與作者的說明頁；論文全文沒有讀。",
+    "checked": "2026-12-25",
+    "inventoried": "2026-11-11",
+    "locations": [
+      {
+        "kind": "article-source",
+        "id": "book-dow-theory-21c",
+        "index": 2
+      },
+      {
+        "kind": "review",
+        "id": "brown-goetzmann-kumar-dow-1998"
+      }
+    ],
+    "resourceIds": [],
+    "legacyObservations": [],
+    "reviews": [
+      {
+        "resourceId": "brown-goetzmann-kumar-dow-1998",
+        "url": "https://ideas.repec.org/p/ysm/somwrk/ysm30.html",
+        "sourceTitle": "The Dow Theory: William Peter Hamilton's Track Record Re-considered",
+        "sourceTitleZh": "Brown、Goetzmann 與 Kumar｜重新檢查漢密爾頓的道氏理論紀錄",
+        "authorConfirmed": "Stephen J. Brown、William N. Goetzmann、Alok Kumar",
+        "published": "1998",
+        "dateNoteZh": "正式版在 1998 年 8 月的 Journal of Finance；連結是耶魯大學的工作論文頁。舊文新收錄。",
+        "readScope": "只讀公開摘要與作者的說明頁；論文全文沒有讀。",
+        "summaryZh": "Cowles 在 1934 年認為道氏理論不能預測股市。三位作者重看同一批證據，也就是漢密爾頓 1902 到 1929 年的社論，結論相反：計入風險之後的報酬是正的。他們另外用類神經網路模仿漢密爾頓的判斷，拿到之後的年份測試。",
+        "keyPointsZh": [
+          "測的是漢密爾頓的社論，不是後來任何一本書的規則。"
+        ],
+        "limitsZh": "只有摘要，沒有看到數字、成本與檢定細節。",
+        "status": "excerpt-summary",
+        "checked": "2026-12-25",
+        "courseRefs": [],
+        "shortExcerpt": null,
+        "evidence": {
+          "urls": [
+            "https://ideas.repec.org/p/ysm/somwrk/ysm30.html",
+            "https://viking.som.yale.edu/the-dow-theory-william-peter-hamiltons-track-record-re-considered/"
+          ],
+          "accessMethod": "以瀏覽器開啟公開頁面閱讀英文摘要",
+          "scope": "公開摘要與作者的說明頁。"
+        }
+      }
+    ],
+    "courseRefs": [],
+    "published": "1998",
+    "dateNoteZh": "正式版在 1998 年 8 月的 Journal of Finance；連結是耶魯大學的工作論文頁。舊文新收錄。",
+    "keyPointsZh": [
+      "測的是漢密爾頓的社論，不是後來任何一本書的規則。"
+    ],
+    "limitsZh": "只有摘要，沒有看到數字、成本與檢定細節。",
+    "evidence": {
+      "urls": [
+        "https://ideas.repec.org/p/ysm/somwrk/ysm30.html",
+        "https://viking.som.yale.edu/the-dow-theory-william-peter-hamiltons-track-record-re-considered/"
+      ],
+      "accessMethod": "以瀏覽器開啟公開頁面閱讀英文摘要",
+      "scope": "公開摘要與作者的說明頁。"
+    },
+    "shortExcerpt": null,
+    "termNotes": [],
+    "editorNotesZh": [],
+    "authorConfirmed": "Stephen J. Brown、William N. Goetzmann、Alok Kumar"
   },
   {
     "id": "46e852045623a247eeea",
@@ -8192,214 +8336,5 @@
     "termNotes": [],
     "editorNotesZh": [],
     "authorConfirmed": "CME Group DataMine"
-  },
-  {
-    "id": "676d660099c7f172f37b",
-    "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
-    "sourceTitle": "stop order disappeared",
-    "titleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
-    "titleCoverage": "reviewed-title",
-    "status": "body-summary",
-    "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
-    "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
-    "checked": "2026-12-16",
-    "inventoried": "2026-12-16",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "louie-wait-cancel",
-        "index": 6
-      },
-      {
-        "kind": "community",
-        "id": "sierra-attached-stop-day-expiry"
-      },
-      {
-        "kind": "review",
-        "id": "sierra-stop-day-expiry-32022"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "sierra-stop-day-expiry-32022",
-        "url": "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022",
-        "sourceTitle": "stop order disappeared",
-        "sourceTitleZh": "Sierra Chart 公開討論｜附掛停損設成 DAY，休市後到期",
-        "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering",
-        "published": "2018-01-11",
-        "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
-        "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定。",
-        "summaryZh": "發問者在 ES 持有部位並附掛賣出停損，以為效期是平常用的 GTC。休市再開盤後停損消失，部位仍開著，交易活動紀錄出現交易所傳回的委託到期訊息。他查到交易視窗「目標」分頁的附掛停利與停損被設成 DAY；工程團隊第 3 則回覆確認這就是原因，並附附掛委託效期的說明文件。",
-        "keyPointsZh": [
-          "主單與附掛的停利、停損可以各有自己的效期設定。",
-          "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
-          "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
-        ],
-        "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
-        "status": "body-summary",
-        "checked": "2026-12-16",
-        "inventoried": "2026-12-16",
-        "courseRefs": [],
-        "shortExcerpt": {
-          "en": "target and stop orders were set to TIF: DAY",
-          "zh": "停利與停損單的效期被設成 DAY。",
-          "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
-        },
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
-          ],
-          "accessMethod": "實讀公開支援討論串全部貼文",
-          "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
-        }
-      }
-    ],
-    "courseRefs": [],
-    "authors": [
-      "User859795（署名 Zolie）；Sierra Chart Engineering"
-    ],
-    "existingExcerpt": {
-      "summaryZh": "發問者以為 ES 附掛賣出停損是 GTC，休市再開盤後停損消失、部位仍開著，紀錄顯示委託到期。他查到附掛停利與停損的效期是 DAY，工程團隊回覆確認為原因並附效期文件。",
-      "readScope": "實讀全部三則公開貼文；未開啟所附文件連結、未重現軟體設定，也未核對現行版本預設值。",
-      "checked": "2026-12-16",
-      "translationScope": "繁中摘要與一則短句對照；不翻譯整串討論。",
-      "cardId": "sierra-attached-stop-day-expiry"
-    },
-    "published": "2018-01-11",
-    "dateNoteZh": "首帖 2018-01-11，發問者於 2018-01-12 編輯補上原因；工程團隊兩則回覆皆為 2018-01-12。貼文與交易紀錄的時區未標。",
-    "keyPointsZh": [
-      "主單與附掛的停利、停損可以各有自己的效期設定。",
-      "工程團隊第 2 則回覆指出：軟體當時有執行，就能在交易活動紀錄查取消原因；沒有執行時要問經紀商。",
-      "圖上看見保護線，不代表交易所端仍有一筆有效委託。"
-    ],
-    "limitsZh": "單一使用者 2018 年的個案。平台版本與預設值可能已變；經紀商端的處理未在討論中核對。不能推論所有平台或期貨商都有相同行為，也不能把頁面檢視數當教學評分。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/SupportBoard.php?ThreadID=32022"
-      ],
-      "accessMethod": "實讀公開支援討論串全部貼文",
-      "scope": "首帖、第 2 則與第 3 則工程團隊回覆。"
-    },
-    "shortExcerpt": {
-      "en": "target and stop orders were set to TIF: DAY",
-      "zh": "停利與停損單的效期被設成 DAY。",
-      "scope": "發問者 2018-01-12 編輯補充的原因；TIF 指委託效期（Time in Force）。"
-    },
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "User859795（署名 Zolie）；Sierra Chart Engineering"
-  },
-  {
-    "id": "67d78cf8f30d370ca8f1",
-    "url": "https://www.sierrachart.com/index.php?page=doc%2FTradeSimulation.php",
-    "sourceTitle": "Trade Simulation",
-    "titleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
-    "titleCoverage": "reviewed-title",
-    "status": "excerpt-summary",
-    "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
-    "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
-    "checked": "2026-12-11",
-    "inventoried": "2026-11-06",
-    "locations": [
-      {
-        "kind": "article-source",
-        "id": "pa3-stop-execution",
-        "index": 3
-      },
-      {
-        "kind": "article-source",
-        "id": "practice-replay-evidence",
-        "index": 6
-      },
-      {
-        "kind": "review",
-        "id": "source-b28-sierra-simulation-limit-scope"
-      },
-      {
-        "kind": "review",
-        "id": "source-b70-sierra-quote-origin"
-      }
-    ],
-    "resourceIds": [],
-    "legacyObservations": [],
-    "reviews": [
-      {
-        "resourceId": "source-b28-sierra-simulation-limit-scope",
-        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
-        "sourceTitle": "Trade Simulation",
-        "sourceTitleZh": "回放成交使用哪些價格？佇列選項又適用何時？",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "dateNoteZh": "官方動態文件，發布及修訂確日未核對。",
-        "checked": "2026-11-06",
-        "status": "excerpt-summary",
-        "readScope": "實讀 Trade Simulation Accuracy and Bid/Ask Prices During Replays、How Orders are Filled 的相關買賣價、紀錄及 Limit Orders 段落；未讀完全部文件、操作軟體或逐項測試設定。",
-        "summaryZh": "限價模擬使用 Bid／Ask；回放可能使用記錄或估算的報價。文件將依佇列追蹤的成交選項限於非回放圖表，不能以回放成交冒充實盤順位。",
-        "keyPointsZh": [
-          "先保存回放／非回放模式、報價來源、設定及成交回報，再討論填單結果。"
-        ],
-        "shortExcerpt": {
-          "en": "This option only applies to non-replaying charts.",
-          "zh": "此選項僅適用於非回放中的圖表。",
-          "scope": "特指 Limit Orders 段落的 Estimated Position in Queue Tracking 選項，不泛指所有模擬功能。"
-        },
-        "limitsZh": "只有指定範圍摘要，未完成全部文件或實測軟體；平台算法不是 TMF 或 Binance 交易所撮合規則。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
-          ],
-          "accessMethod": "實讀官方公開指定段落",
-          "scope": "回放 Bid／Ask 資料、成交紀錄與限價模擬條件"
-        },
-        "courseRefs": []
-      },
-      {
-        "resourceId": "source-b70-sierra-quote-origin",
-        "url": "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php",
-        "sourceTitle": "Trade Simulation",
-        "sourceTitleZh": "Sierra Chart 模擬成交：如何辨認歷史與估算報價？",
-        "authorConfirmed": "Sierra Chart",
-        "published": null,
-        "checked": "2026-12-11",
-        "status": "excerpt-summary",
-        "readScope": "實讀回放中兩種 Bid／Ask 來源、報價修正、成交紀錄欄位及模擬限價委託。",
-        "summaryZh": "回放可依資料來源使用成交時保存的買賣報價，也可由歷史資料的高低與收盤或末筆成交重建報價。文件還列出平台何時修正報價，以及如何在模擬成交紀錄看出修正。",
-        "keyPointsZh": [
-          "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
-          "文件中的估算排隊選項僅適用於非回放圖表。"
-        ],
-        "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
-        "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
-        "evidence": {
-          "urls": [
-            "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
-          ],
-          "accessMethod": "公開原文",
-          "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
-        },
-        "courseRefs": []
-      }
-    ],
-    "courseRefs": [],
-    "published": null,
-    "dateNoteZh": "頁尾標示 2026-11-05 修訂，初版日期未知。保留原索引及先前查核紀錄。",
-    "keyPointsZh": [
-      "比對成交時的買價（Bid）、賣價（Ask）與最近成交價（Last），並另記這些報價的來源。",
-      "文件中的估算排隊選項僅適用於非回放圖表。"
-    ],
-    "limitsZh": "模擬成交紀錄可對帳至該模擬環境。即使回放讀到當時實存報價，仍需另外取得實盤成交證據，才能驗證委託是否真的排到或成交。",
-    "evidence": {
-      "urls": [
-        "https://www.sierrachart.com/index.php?page=doc/TradeSimulation.php"
-      ],
-      "accessMethod": "公開原文",
-      "scope": "兩種買賣報價算法、成交紀錄來源欄位、模擬限價及佇列適用範圍。"
-    },
-    "shortExcerpt": null,
-    "termNotes": [],
-    "editorNotesZh": [],
-    "authorConfirmed": "Sierra Chart"
   }
 ]
